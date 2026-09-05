@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import type { Job } from "./types.ts";
 
-function normalize(value: string): string {
+export function normalize(value: string): string {
   return value
     .toLowerCase()
     .replace(/&/g, " and ")

@@ -22,6 +22,7 @@
   { "name": "Walleye Capital", "ats": "greenhouse", "slug": "walleyecapital" },
   { "name": "Engineers Gate", "ats": "greenhouse", "slug": "engineersgate" },
   { "name": "Winton", "ats": "greenhouse", "slug": "winton" },
+  { "name": "Aquatic Capital Management", "ats": "greenhouse", "slug": "aquaticcapitalmanagement" },
   { "name": "Belvedere Trading", "ats": "lever", "slug": "belvederetrading" },
   { "name": "Citadel", "ats": "webview", "slug": "citadel" },
   { "name": "Citadel Securities", "ats": "webview", "slug": "citadelsecurities" },

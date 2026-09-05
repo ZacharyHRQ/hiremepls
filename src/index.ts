@@ -21,6 +21,7 @@ import {
   parseLocationFilter,
 } from "./filter.ts";
 import { canonicalJobId, dedupeJobs } from "./dedupe.ts";
+import { reconcileCompanyNames } from "./reconcileCompany.ts";
 import { compareJobsByScore, scoreJobs } from "./rank.ts";
 import { sendJob, sendText } from "./notifier.ts";
 import { renderMarkdown } from "./render/markdown.ts";
@@ -278,7 +279,7 @@ async function main() {
     }
   }
 
-  const jobs = scoreJobs(dedupeJobs(allInterns));
+  const jobs = scoreJobs(dedupeJobs(reconcileCompanyNames(allInterns, companies)));
   const previousFirstSeen = buildPreviousFirstSeen(previousSnapshot);
   const firstSeen: Record<string, string> = {};
   const currentIds = new Set(jobs.map((j) => j.id));
