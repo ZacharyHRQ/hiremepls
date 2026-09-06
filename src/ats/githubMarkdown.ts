@@ -52,7 +52,7 @@ function getCell(
   return "";
 }
 
-function parseMarkdownListings(markdown: string): MarkdownListing[] {
+export function parseMarkdownListings(markdown: string): MarkdownListing[] {
   const rows: MarkdownListing[] = [];
   let headers: string[] | null = null;
 
@@ -74,7 +74,7 @@ function parseMarkdownListings(markdown: string): MarkdownListing[] {
     const company = stripMarkdown(getCell(row, ["company", "company name"]));
     const title = stripMarkdown(getCell(row, ["role", "title", "position", "job"]));
     const location = stripMarkdown(getCell(row, ["location", "locations"]));
-    const url = parseLink(getCell(row, ["link", "apply", "application"]));
+    const url = parseLink(getCell(row, ["link", "apply", "application", "posting"]));
 
     if (!company || !title || !url.startsWith("http")) continue;
     rows.push({ company, title, location, url });

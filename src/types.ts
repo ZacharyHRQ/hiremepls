@@ -14,6 +14,7 @@ export type AtsKind =
   | "recruitee"
   | "personio"
   | "webview"
+  | "xAccount"
   | "manual";
 
 export interface Company {
@@ -24,6 +25,7 @@ export interface Company {
   site?: string;
   tenant?: string;
   sourceUrl?: string;
+  handle?: string;
 }
 
 export interface Job {
