@@ -1433,7 +1433,6 @@
     "github-json:zshah101-summer-2027-fall-2026:workday:aero:/job/El-Segundo-CA/XMLNAME-2027-Aerospace-Software-Engineer-Undergraduate-Intern_R016605",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:brevium:4713683006",
     "github-json:zshah101-summer-2027-fall-2026:oracle:hdjq.fa.us2.oraclecloud.com:26010928",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:andurilindustries:5239083007",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:singlestore:8205514",
     "github-json:zshah101-summer-2027-fall-2026:oracle:hdhl.fa.us6.oraclecloud.com:1007774",
     "github-json:zshah101-summer-2027-fall-2026:oracle:hdhl.fa.us6.oraclecloud.com:1007776",
@@ -1588,7 +1587,6 @@
     "github-json:zshah101-summer-2027-fall-2026:smartrecruiters:M3USA:744000148244649",
     "github-json:zshah101-summer-2027-fall-2026:workday:bah:/job/McLean-VA/University--Applied-AI-Software-Development-Intern_R0248854",
     "github-json:zshah101-summer-2027-fall-2026:workday:bah:/job/Washington-DC/University--Applied-AI-Intern_R0248853",
-    "github-json:zshah101-summer-2027-fall-2026:workday:chrobinson:/job/Eden-Prairie-MN-United-States-of-America/Software-Engineering-Internship-2027_R49323",
     "github-json:zshah101-summer-2027-fall-2026:workday:globalhr:/job/US-IA-CEDAR-RAPIDS-179--855-35Th-St-NE--BLDG-179/Software-Engineering-Intern--Summer-Fall-2027-_01873006",
     "github-json:zshah101-summer-2027-fall-2026:workday:motorolasolutions:/job/Chicago-IL/Software-Engineering-Intern---Summer-2027_R68388",
     "github-json:zshah101-summer-2027-fall-2026:workday:slihrms:/job/USGAAtlanta2018-Powers-Ferry-Rd/Water-Infrastructure-Engineering-Intern---Summer-2027_R-163480-1",
@@ -1913,7 +1911,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:quantiq:4287936009",
     "github-json:zshah101-summer-2027-fall-2026:lever:solopulseco:00fbde18-a387-4c9f-97d4-77059aec7b56",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:voloridgeinvestmentmanagement:4224862009",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:andurilindustries:5148079007",
     "github-json:zshah101-summer-2027-fall-2026:ashby:beaconsoftware:2452d342-a069-4eda-adbe-9df296808ca1",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:walleyecapital-external-students:4679168006",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10412530",
@@ -2979,6 +2976,7 @@
     "simplify:278d3954-0ea8-40bb-8e67-e70da625aec4",
     "simplify:c3266d6e-c488-4eef-899d-7b513296dd3b",
     "simplify:3eae4ee9-4f81-4e22-acf9-eb51f6155f3a",
+    "simplify:86109c63-191c-484b-838b-4448f2812c98",
     "simplify:62b070f3-36f8-45af-8694-3c1417f363aa",
     "simplify:1d106df7-acfd-4514-9ccd-c00e9d70d3d9",
     "simplify:d9dfbdc8-c094-4676-99ce-4f1cb9346b62",
@@ -3073,13 +3071,6 @@
     "simplify:1ea4c927-ae9b-4c03-a0ae-cb2af5e5a8cb",
     "simplify:8301a1da-b9e0-469a-9cb1-ed1913e214ed",
     "simplify:27f622fc-a5e9-4b35-bfb1-ac371473556a",
-    "simplify:5a49d74c-fa9f-4dd4-a66b-24fc3d9c1def",
-    "simplify:8f346a45-4490-4243-933e-264e3916e701",
-    "simplify:5bdec003-2a02-42a4-a602-467541840552",
-    "simplify:06098497-6840-4802-8838-81e0dbdec164",
-    "simplify:1949c912-65b2-42ac-9836-c110baed0ef6",
-    "simplify:b2b3a7df-bea1-4290-b988-4c3e567814b8",
-    "simplify:792220f4-3ba1-4cf8-843e-e23208ba8d24",
     "simplify:d3f54d58-9f89-4689-b91d-f9e03013c3ca",
     "simplify:640267ea-75f8-4809-867d-5b98a529ed1e",
     "simplify:d0242b0d-eda0-4a81-b130-d0719520e546",
@@ -4878,6 +4869,7 @@
     "simplify:278d3954-0ea8-40bb-8e67-e70da625aec4",
     "simplify:c3266d6e-c488-4eef-899d-7b513296dd3b",
     "simplify:3eae4ee9-4f81-4e22-acf9-eb51f6155f3a",
+    "simplify:86109c63-191c-484b-838b-4448f2812c98",
     "simplify:62b070f3-36f8-45af-8694-3c1417f363aa",
     "simplify:1d106df7-acfd-4514-9ccd-c00e9d70d3d9",
     "simplify:d9dfbdc8-c094-4676-99ce-4f1cb9346b62",
@@ -4972,13 +4964,6 @@
     "simplify:1ea4c927-ae9b-4c03-a0ae-cb2af5e5a8cb",
     "simplify:8301a1da-b9e0-469a-9cb1-ed1913e214ed",
     "simplify:27f622fc-a5e9-4b35-bfb1-ac371473556a",
-    "simplify:5a49d74c-fa9f-4dd4-a66b-24fc3d9c1def",
-    "simplify:8f346a45-4490-4243-933e-264e3916e701",
-    "simplify:5bdec003-2a02-42a4-a602-467541840552",
-    "simplify:06098497-6840-4802-8838-81e0dbdec164",
-    "simplify:1949c912-65b2-42ac-9836-c110baed0ef6",
-    "simplify:b2b3a7df-bea1-4290-b988-4c3e567814b8",
-    "simplify:792220f4-3ba1-4cf8-843e-e23208ba8d24",
     "simplify:d3f54d58-9f89-4689-b91d-f9e03013c3ca",
     "simplify:640267ea-75f8-4809-867d-5b98a529ed1e",
     "simplify:d0242b0d-eda0-4a81-b130-d0719520e546",
@@ -6654,7 +6639,6 @@
     "simplify:13e63ccc-9879-4a3a-a29a-f10688ec7ba6",
     "simplify:880f2a36-5a43-4a08-ba33-5d4e5a77f266",
     "simplify:2ddddf54-3c3b-4af6-b8c2-5b755d594dc1",
-    "simplify:43a5374e-0e70-4dc9-82b0-687b54e8c5da",
     "simplify:00e9ac82-474b-46a0-bc46-aa9e240f3efd",
     "simplify:2e2c0e4f-cc59-4c29-a9fb-d9908fcc7e06",
     "simplify:632238a5-1d61-4694-a8d0-c8d596b89c37",
@@ -7171,6 +7155,7 @@
     "simplify:7458ceb8-c0db-44e7-ae5e-41fb157b2104",
     "simplify:281fb399-0f01-46dc-9b50-d761b69e53ab",
     "simplify:2be642c8-518a-4951-9ab2-d57bec820c2b",
+    "simplify:60bf5735-7aca-4f7f-a89d-fec901bb12bf",
     "simplify:12a00259-3086-4a8d-9bba-402215f06ec3",
     "simplify:2bc0f412-6c26-4576-9437-c70b0e34157c",
     "simplify:a022f5c9-0487-4af6-b1a5-2923cb1bebae",
@@ -7507,7 +7492,8 @@
     "simplify:11510869-ac93-4ce2-85d4-2787fe2b2cb2",
     "simplify:acfd75f6-b373-4747-aa03-88912b01fa48",
     "simplify:0bef063c-0252-40bc-a594-e3c26379865e",
-    "simplify:5bc6041b-141f-4df8-ba11-388fc1eae726"
+    "simplify:5bc6041b-141f-4df8-ba11-388fc1eae726",
+    "simplify:9d8d8df4-5b75-448a-9eab-cda823f1a532"
   ],
   "vanshb03 New Grad": [
     "vansh:5dac35b2-b148-49f8-b3f5-828ba68da99c",
@@ -8095,8 +8081,8 @@
   "Susquehanna (SIG)": [],
   "Millennium Management": [],
   "Netflix": [
-    "790317916733",
-    "790317917022"
+    "790317917022",
+    "790317916733"
   ],
   "Grab": [
     "744000148399141",
@@ -8108,6 +8094,7 @@
     "J02044564"
   ],
   "Nvidia": [
+    "/job/Taiwan-Taipei/Software-Engineer--Simulation-and-Virtualization--RDSS-Intern-_JR2025783",
     "/job/China-Shanghai/Software-Engineering-Intern--DLFW-Comms---2027_JR2025701"
   ],
   "Character.AI": [],
