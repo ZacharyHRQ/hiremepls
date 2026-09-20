@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-09-20T19:25:51.953Z",
+  "generatedAt": "2026-09-20T21:42:21.743Z",
   "companyCount": 212,
   "okCount": 207,
-  "jobCount": 3969,
+  "jobCount": 3952,
   "firstSeen": {
     "canonical:13cbc9dfd9f78b7b": "2026-05-06T06:42:07.596Z",
     "canonical:19a13c3b45c2096e": "2026-05-06T06:42:07.596Z",
@@ -502,7 +502,6 @@
     "canonical:d1561a9bc2032e11": "2026-08-14T19:54:56.748Z",
     "canonical:aee6db1fb5f1c1ec": "2026-08-14T19:54:56.748Z",
     "canonical:45958a3aab2a7874": "2026-08-14T22:38:27.992Z",
-    "canonical:054a6ad4d0b8930f": "2026-08-14T22:57:06.363Z",
     "canonical:9a0b9db97fbe5f08": "2026-08-15T01:15:49.054Z",
     "canonical:cf9b365633987d1b": "2026-08-15T01:15:49.054Z",
     "canonical:7bb1a6b6e928634c": "2026-08-15T01:15:49.054Z",
@@ -1622,8 +1621,6 @@
     "canonical:8e3cd7d52ef739df": "2026-08-20T14:06:16.720Z",
     "canonical:69407ebd4e6d37de": "2026-08-20T15:23:38.471Z",
     "canonical:936c5f9bc9374d6c": "2026-08-20T15:55:35.841Z",
-    "canonical:c303e9f41e5bf7a8": "2026-08-20T18:22:23.089Z",
-    "canonical:d3e4c9ff2c085de6": "2026-08-20T18:22:23.089Z",
     "canonical:7349c9e50c7848f2": "2026-08-20T19:42:41.892Z",
     "canonical:8ea56f75f67db291": "2026-08-20T22:54:52.406Z",
     "canonical:aece5767880597dd": "2026-08-20T22:54:52.406Z",
@@ -1676,7 +1673,6 @@
     "canonical:f7891827aaf55a36": "2026-08-21T18:21:28.013Z",
     "canonical:90e2560668c9e059": "2026-08-21T18:21:28.013Z",
     "canonical:5bfb92c396922287": "2026-08-21T18:21:28.013Z",
-    "canonical:0b6eaab294ae2e88": "2026-08-21T19:54:37.646Z",
     "canonical:160de77e26a3b197": "2026-08-21T20:13:32.090Z",
     "canonical:302496ad9fc477ab": "2026-08-21T20:13:32.090Z",
     "canonical:9a2b190bbd75844d": "2026-08-21T20:40:41.753Z",
@@ -1755,7 +1751,6 @@
     "canonical:14f21457058d1e11": "2026-08-25T00:41:17.940Z",
     "canonical:2e5fcbe61f674322": "2026-08-25T02:07:25.113Z",
     "canonical:189cb4c1cea62326": "2026-08-25T03:56:35.527Z",
-    "canonical:29c26ce07ef7176c": "2026-08-25T05:54:10.274Z",
     "canonical:1c7f590a1b0639e9": "2026-08-25T09:29:00.973Z",
     "canonical:9872667a0b013708": "2026-08-25T10:00:19.795Z",
     "canonical:29d9ebb325962f0e": "2026-08-25T10:00:19.795Z",
@@ -2480,9 +2475,6 @@
     "canonical:d21cf9ba0c920e83": "2026-09-04T01:49:31.643Z",
     "canonical:e3f15e3a434342d8": "2026-09-04T01:49:31.643Z",
     "canonical:99f1b7bed637872e": "2026-09-04T01:49:31.643Z",
-    "canonical:71de0f4e32023431": "2026-09-04T01:49:31.643Z",
-    "canonical:3e5ec42e64f2bac6": "2026-09-04T01:49:31.643Z",
-    "canonical:c3f7ebccb0cd621e": "2026-09-04T01:49:31.643Z",
     "canonical:028e1919fff315e7": "2026-09-04T01:49:31.643Z",
     "canonical:50d4ad7efceca771": "2026-09-04T01:49:31.643Z",
     "canonical:7fe123c67e2d5b02": "2026-09-04T01:49:31.643Z",
@@ -2633,7 +2625,6 @@
     "canonical:ffd5439036994bb2": "2026-09-05T05:02:35.358Z",
     "canonical:5a22339ba09c78c7": "2026-09-05T05:02:35.358Z",
     "canonical:18bc2363ada4d345": "2026-09-05T05:02:35.358Z",
-    "canonical:ab37578552659d1e": "2026-09-05T09:00:40.399Z",
     "canonical:a356ac432d4a0c77": "2026-09-05T12:38:47.988Z",
     "canonical:83b4718a5f6f5a7d": "2026-09-05T12:38:47.988Z",
     "canonical:59d1715331e43f2b": "2026-09-05T12:38:47.988Z",
@@ -2644,7 +2635,6 @@
     "canonical:6ecf4a525c2ca5cb": "2026-09-05T23:06:44.865Z",
     "canonical:d66d5106894dc0e8": "2026-09-06T05:17:31.696Z",
     "canonical:02991317159a1099": "2026-09-06T13:06:23.078Z",
-    "canonical:f9dde452d1919c43": "2026-09-06T16:13:11.894Z",
     "canonical:b34d3eac64ac05fa": "2026-09-07T04:31:57.150Z",
     "canonical:191ff26e2f4d15ac": "2026-09-07T04:31:57.150Z",
     "canonical:bdbb5902ea3b3b7e": "2026-09-07T09:41:50.464Z",
@@ -2818,14 +2808,7 @@
     "canonical:16799f6f6b2cfff4": "2026-09-09T17:24:47.204Z",
     "canonical:4c09d0d61c095536": "2026-09-09T17:24:47.204Z",
     "canonical:b631106a88b52307": "2026-09-09T17:24:47.204Z",
-    "canonical:38694cd21f784898": "2026-09-09T17:24:47.204Z",
     "canonical:e0ce9547f4c3878b": "2026-09-09T17:24:47.204Z",
-    "canonical:abf9f6e58248c98f": "2026-09-09T17:24:47.204Z",
-    "canonical:7da39c3fa8c17f99": "2026-09-09T17:24:47.204Z",
-    "canonical:350657909699f268": "2026-09-09T17:24:47.204Z",
-    "canonical:07353f606eef5e76": "2026-09-09T17:24:47.204Z",
-    "canonical:fb799f8e8ee03bab": "2026-09-09T17:24:47.204Z",
-    "canonical:ccaa8f2b9e9ff703": "2026-09-09T17:24:47.204Z",
     "canonical:b94384d3824ea448": "2026-09-09T17:24:47.204Z",
     "canonical:c663ac01d18bdb73": "2026-09-09T22:05:49.845Z",
     "canonical:9b94df438c2c3ff1": "2026-09-09T22:05:49.845Z",
@@ -3409,7 +3392,6 @@
     "canonical:caad6c7460aacf0f": "2026-09-16T02:18:09.178Z",
     "canonical:5318bfeb5610db87": "2026-09-16T02:18:09.178Z",
     "canonical:923b82a7e56db549": "2026-09-16T02:18:09.178Z",
-    "canonical:d2ef8f57a8eba168": "2026-09-16T02:18:09.178Z",
     "canonical:e7311dc0347c7ff2": "2026-09-16T07:47:43.865Z",
     "canonical:889de29b7c60a895": "2026-09-16T07:47:43.865Z",
     "canonical:317cd70e480f4e1f": "2026-09-16T07:47:43.865Z",
@@ -3972,7 +3954,8 @@
     "canonical:acfaf554876e56cb": "2026-09-20T17:06:38.207Z",
     "canonical:c6ec15da7fab7b1f": "2026-09-20T17:06:38.207Z",
     "canonical:43b553d57a43dbbb": "2026-09-20T17:06:38.207Z",
-    "canonical:982b85ba82860b4f": "2026-09-20T19:25:51.953Z"
+    "canonical:982b85ba82860b4f": "2026-09-20T19:25:51.953Z",
+    "canonical:831d35c33f8e4c0e": "2026-09-20T21:42:21.743Z"
   },
   "jobs": [
     {
@@ -7913,6 +7896,20 @@
       "location": "SF",
       "department": "Software",
       "company": "Vercel",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:831d35c33f8e4c0e",
+      "title": "Software Engineer Intern (January 12th start, 23 weeks) ",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8190887",
+      "location": "Remote - India",
+      "department": "",
+      "company": "Twilio",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -56587,20 +56584,6 @@
       ]
     },
     {
-      "id": "canonical:38694cd21f784898",
-      "title": "Software Developer Intern – Document Shared Services (Part-Time)",
-      "url": "https://myhrhome.wd1.myworkdayjobs.com/OneMainCareers/job/Evansville-IN/Software-Developer-Intern---Document-Shared-Services--Part-Time-_R2608-52284",
-      "location": "Evansville, IN",
-      "department": "Software / Not stated",
-      "company": "OneMain Financial",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:25188650c638527b",
       "title": "Verizon Consumer Group: AI/ML Engineering Summer 2027 Internship",
       "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--AI-ML-Engineering-Summer-2027-Internship_R-1100605",
@@ -56621,90 +56604,6 @@
       "location": "San Diego, California",
       "department": "Software / Summer 2027",
       "company": "Shield AI",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:07353f606eef5e76",
-      "title": "Software Engineering Intern - Summer 2027 (Atlanta, GA)",
-      "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Software-Engineering-Intern---Summer-2027--Atlanta--GA-_R202682166",
-      "location": "Atlanta GA",
-      "department": "Software / Summer 2027",
-      "company": "Cox",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:350657909699f268",
-      "title": "Software Engineering Intern - Summer 2027 (Austin, TX)",
-      "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Austin-TX/Software-Engineering-Intern---Summer-2027--Austin--TX-_R202682168",
-      "location": "Austin TX",
-      "department": "Software / Summer 2027",
-      "company": "Cox",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:fb799f8e8ee03bab",
-      "title": "Software Engineering Intern - Summer 2027 (Burlington, VT)",
-      "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Burlington-VT/Software-Engineering-Intern---Summer-2027--Burlington--VT-_R202682172-1",
-      "location": "Burlington VT",
-      "department": "Software / Summer 2027",
-      "company": "Cox",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:7da39c3fa8c17f99",
-      "title": "Software Engineering Intern - Summer 2027 (Draper UT)",
-      "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Draper-UT/Software-Engineering-Intern---Summer-2027--Draper-UT-_R202682169",
-      "location": "Draper UT",
-      "department": "Software / Summer 2027",
-      "company": "Cox",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:abf9f6e58248c98f",
-      "title": "Software Engineering Intern - Summer 2027 (Irvine, CA)",
-      "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Irvine-CA/Software-Engineering-Intern---Summer-2027--Irvine--CA-_R202682173",
-      "location": "Irvine CA",
-      "department": "Software / Summer 2027",
-      "company": "Cox",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:ccaa8f2b9e9ff703",
-      "title": "Software Engineering Intern - Summer 2027 (North Hills, NY)",
-      "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Long-Island-NY/Software-Engineering-Intern---Summer-2027--North-Hills--NY-_R202682171-1",
-      "location": "Long Island NY",
-      "department": "Software / Summer 2027",
-      "company": "Cox",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -56811,20 +56710,6 @@
       ]
     },
     {
-      "id": "canonical:d2ef8f57a8eba168",
-      "title": "Intern - Software Engineer",
-      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Software-Engineer_JR108550",
-      "location": "Boise, ID - Main Site",
-      "department": "Software / Not stated",
-      "company": "Micron Technology",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:a965f1a8e5f8db65",
       "title": "Software Product Security Engineer Intern",
       "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Software-Product-Security-Engineer-Intern_UNI4740-1",
@@ -56845,34 +56730,6 @@
       "location": "Reston, VA",
       "department": "Software / Summer 2027",
       "company": "ICF",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:f9dde452d1919c43",
-      "title": "University - 2027 Summer Games Data Scientist Intern - Ft. Walton Beach, FL",
-      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Data-Scientist-Intern---Ft-Walton-Beach--FL_R0248409",
-      "location": "Fort Walton Beach, FL",
-      "department": "Data & ML/AI / Summer 2027",
-      "company": "Booz Allen",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:ab37578552659d1e",
-      "title": "Technology Internship Program (AI Engineering)",
-      "url": "https://cna.wd1.myworkdayjobs.com/CNA_Careers/job/Chicago-IL-USA/Technology-Internship-Program--AI-Engineering-_R-8126",
-      "location": "Chicago, IL, USA",
-      "department": "Data & ML/AI / Not stated",
-      "company": "CNA Insurance",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -56941,48 +56798,6 @@
       "location": "San Mateo, California, United States",
       "department": "Data & ML/AI / Summer 2027",
       "company": "Skydio",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:3e5ec42e64f2bac6",
-      "title": "Database Engineering Intern (Summer 2027)",
-      "url": "https://drivetime.wd1.myworkdayjobs.com/drivetime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Engineer-Intern--Summer-2027-_R16300",
-      "location": "1720 W Rio Salado Pkwy Tempe, AZ 85281",
-      "department": "Software / Summer 2027",
-      "company": "DriveTime",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:71de0f4e32023431",
-      "title": "Software Engineering Intern (Summer 2027)",
-      "url": "https://drivetime.wd1.myworkdayjobs.com/drivetime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Software-Engineer-Intern--Summer-2027-_R16294",
-      "location": "1720 W Rio Salado Pkwy Tempe, AZ 85281",
-      "department": "Software / Summer 2027",
-      "company": "DriveTime",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:c3f7ebccb0cd621e",
-      "title": "Site Reliability Engineering Intern, Summer 2027 – St. Louis, MO, US",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/OFallon-Missouri/Site-Reliability-Engineering-Intern--Summer-2027---St-Louis--MO--US_R-287654",
-      "location": "O'Fallon, Missouri",
-      "department": "Software / Summer 2027",
-      "company": "Mastercard",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -57793,20 +57608,6 @@
       ]
     },
     {
-      "id": "canonical:29c26ce07ef7176c",
-      "title": "Software Engineering Intern",
-      "url": "https://brunswick.wd1.myworkdayjobs.com/search/job/Champaign-IL/Software-Engineering-Intern_JR-051316",
-      "location": "Champaign, IL",
-      "department": "Software / Not stated",
-      "company": "Brunswick",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:cb51126b67bbc525",
       "title": "Python Software Engineer Graduate Co-op",
       "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968485003",
@@ -57909,20 +57710,6 @@
       ]
     },
     {
-      "id": "canonical:0b6eaab294ae2e88",
-      "title": "Software Engineering Intern",
-      "url": "https://brunswick.wd1.myworkdayjobs.com/search/job/Tulsa-OK/Software-Engineering-Intern_JR-051321",
-      "location": "Tulsa, OK",
-      "department": "Software / Not stated",
-      "company": "Brunswick",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:40007bce3129233b",
       "title": "Software Engineering Intern",
       "url": "https://jobs.ashbyhq.com/phoebe-work/1ffe3e63-2163-447e-a8b0-1fff8b87e0ca",
@@ -57947,36 +57734,6 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:c303e9f41e5bf7a8",
-      "title": "Software Engineer Graduate Intern",
-      "url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Arizona-Phoenix/Software-Engineer-Graduate-Intern_JR0286489",
-      "location": "US, Arizona, Phoenix",
-      "department": "Software / Not stated",
-      "company": "Intel",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:d3e4c9ff2c085de6",
-      "title": "Software Engineer Graduate Intern",
-      "url": "https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/Software-Engineer-Graduate-Intern_JR0286491",
-      "location": "US, Oregon, Hillsboro",
-      "department": "Software / Not stated",
-      "company": "Intel",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
         "direct ATS"
       ]
     },
@@ -58014,20 +57771,6 @@
       "location": "Berkeley, CA",
       "department": "Software / Summer 2027",
       "company": "The Voleon Group",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:054a6ad4d0b8930f",
-      "title": "Software Engineering Intern",
-      "url": "https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/USA-California-Remote/Software-Engineering-Intern_R058260",
-      "location": "USA, California, Remote",
-      "department": "Software / Not stated",
-      "company": "First American",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
