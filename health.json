@@ -1,36 +1,36 @@
 {
   "Microsoft": {
-    "consecutiveFailures": 133,
+    "consecutiveFailures": 134,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 113,
+    "consecutiveFailures": 114,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
+  "Lattice": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 20000ms",
+    "alerted": false
+  },
   "Postman": {
-    "consecutiveFailures": 41,
+    "consecutiveFailures": 42,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "ClickHouse": {
-    "consecutiveFailures": 146,
+    "consecutiveFailures": 147,
     "lastError": "greenhouse clickhouse: HTTP 404",
     "alerted": true
   },
-  "GOAT Group": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
   "Anduril": {
-    "consecutiveFailures": 1,
+    "consecutiveFailures": 2,
     "lastError": "timed out after 20000ms",
     "alerted": false
   },
   "World Labs": {
-    "consecutiveFailures": 75,
+    "consecutiveFailures": 76,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   }
