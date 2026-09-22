@@ -157,6 +157,67 @@ describe("dedupeJobs", () => {
     expect(result).toHaveLength(1);
   });
 
+  // Jane Street (and Apple, ByteDance, Honeywell, TI, Intuit) publish the same
+  // requisition on their own career site as well as the ATS board, and word the
+  // title differently on each ("Software Engineering Intern" vs "Software
+  // Engineer Intern") — so neither the canonical hash nor a board-specific
+  // requisition parse ties them together. The number in the career-site path is
+  // the same requisition id, and scoping it to the company makes it safe to use.
+  test("merges a career-site link that repeats the requisition id in its path", () => {
+    const result = dedupeJobs([
+      job({
+        company: "Jane Street",
+        title: "Software Engineering Intern",
+        location: "NYC",
+        url: "https://job-boards.greenhouse.io/janestreet/jobs/8419303002",
+      }),
+      job({
+        company: "Jane Street",
+        title: "Software Engineer Intern",
+        location: "New York, NY",
+        url: "https://www.janestreet.com/join-jane-street/position/8419303002/",
+      }),
+    ]);
+    expect(result).toHaveLength(1);
+  });
+
+  test("scopes a bare path number to its company so unrelated boards never collide", () => {
+    const result = dedupeJobs([
+      job({ company: "Foo", url: "https://foo.example.com/careers/1234567" }),
+      job({ company: "Bar", url: "https://bar.example.com/careers/1234567" }),
+    ]);
+    expect(result).toHaveLength(2);
+  });
+
+  // Apple hangs a per-city suffix off one requisition (`200676912-3715`), so the
+  // number alone is NOT an identity there — only a segment that is *entirely*
+  // digits counts, which keeps these two cities apart.
+  test("ignores a compound path segment that only starts with a requisition id", () => {
+    const result = dedupeJobs([
+      job({
+        company: "Apple",
+        title: "Software Engineering Intern",
+        location: "Shanghai",
+        url: "https://jobs.apple.com/en-us/details/200676912-3715/software-engineering-intern",
+      }),
+      job({
+        company: "Apple",
+        title: "Software Engineering Intern",
+        location: "Shenzhen",
+        url: "https://jobs.apple.com/en-us/details/200676912-3435/software-engineering-intern",
+      }),
+    ]);
+    expect(result).toHaveLength(2);
+  });
+
+  test("ignores short path numbers that are page or category ids, not requisitions", () => {
+    const result = dedupeJobs([
+      job({ company: "Foo", title: "SWE Intern", location: "NYC", url: "https://foo.example.com/jobs/2751" }),
+      job({ company: "Foo", title: "Data Intern", location: "Austin, TX", url: "https://foo.example.com/jobs/2751/apply-now" }),
+    ]);
+    expect(result).toHaveLength(2);
+  });
+
   test("keeps distinct postings distinct", () => {
     const result = dedupeJobs([
       job({ location: "Denver, CO", url: "https://jobs.lever.co/palantir/aaa" }),

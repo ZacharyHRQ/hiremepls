@@ -198,13 +198,44 @@ export function canonicalJobId(job: Job): string {
   return `canonical:${hash}`;
 }
 
+// Plenty of employers publish a posting on their own career site as well as the
+// ATS board, with the requisition id sitting bare in the career-site path
+// (janestreet.com/join-jane-street/position/8419303002) where no board-specific
+// rule can find it. The number alone is not an identity — Apple hangs a per-city
+// suffix off one requisition (`200676912-3715`), and any site has page numbers —
+// so this only accepts a path segment that is *entirely* digits and long enough
+// to be a requisition rather than a page or category id.
+const REQUISITION_DIGITS = 6;
+
+function pathRequisitionId(url: string): string | null {
+  let parsed: URL;
+  try {
+    parsed = new URL(url);
+  } catch {
+    return null;
+  }
+  const segments = parsed.pathname.split("/").filter(Boolean);
+  for (let i = segments.length - 1; i >= 0; i--) {
+    const segment = segments[i]!;
+    if (new RegExp(`^\\d{${REQUISITION_DIGITS},}$`).test(segment)) return segment;
+  }
+  return null;
+}
+
 // Every way we know to recognize one posting. Two rows sharing *any* of these
 // are the same job, so they're matched independently rather than as a compound
 // key — a source that mangles the title still matches on its requisition id.
-function identityKeys(job: Job): string[] {
+export function identityKeys(job: Job): string[] {
   const keys = [stripTracking(job.url), canonicalJobId(job)];
   const source = sourceJobId(job.url);
   if (source) keys.push(source);
+
+  // Scoped to the company: a bare number is only trustworthy as an identity
+  // within one employer's own site, where two boards could otherwise collide on
+  // an unrelated id that happens to match.
+  const requisition = pathRequisitionId(job.url);
+  if (requisition) keys.push(`req:${normalize(job.company)}:${requisition}`);
+
   return [...new Set(keys)];
 }
 

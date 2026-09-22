@@ -134,16 +134,101 @@ describe("computeNewJobs", () => {
     expect(firstSeen["canonical:aaa"]).toBe("2026-01-01T00:00:00.000Z");
   });
 
-  test("firstSeen output only retains keys for jobs in the current run", () => {
+  // The duplicate-alert bug that survived the dedupe fix: sources flake. The
+  // Goldman board returned 7 roles, then 0, then 7 again within hours. Dropping
+  // history for anything missing from the current run meant every posting a
+  // flaky source owns re-alerted the moment the source came back.
+  test("keeps history for a job missing from this run so a flaky source cannot re-alert it", () => {
+    const first = computeNewJobs([job({})], {}, "2026-01-01T00:00:00.000Z");
+    expect(first.newJobs).toHaveLength(1);
+
+    // The source returns nothing at all this run.
+    const outage = computeNewJobs([], first.firstSeen, "2026-01-01T06:00:00.000Z", first.lastSeen);
+    expect(outage.firstSeen["canonical:aaa"]).toBe("2026-01-01T00:00:00.000Z");
+
+    // ...and comes back. The posting is not new.
+    const back = computeNewJobs([job({})], outage.firstSeen, "2026-01-01T12:00:00.000Z", outage.lastSeen);
+    expect(back.newJobs).toHaveLength(0);
+    expect(back.firstSeen["canonical:aaa"]).toBe("2026-01-01T00:00:00.000Z");
+  });
+
+  test("a posting first seen long ago but still live keeps its history", () => {
+    const previousFirstSeen = { "canonical:aaa": "2025-01-01T00:00:00.000Z" };
+    const previousLastSeen = { "canonical:aaa": "2026-01-01T00:00:00.000Z" };
+    const { newJobs, firstSeen } = computeNewJobs(
+      [job({})],
+      previousFirstSeen,
+      "2026-01-02T00:00:00.000Z",
+      previousLastSeen,
+    );
+    expect(newJobs).toHaveLength(0);
+    expect(firstSeen["canonical:aaa"]).toBe("2025-01-01T00:00:00.000Z");
+  });
+
+  // Retention is bounded so the snapshot cannot grow forever: a posting that
+  // has been gone longer than the window is forgotten, and a genuine repost
+  // months later is allowed to alert again.
+  test("forgets keys that have been absent longer than the retention window", () => {
     const previousFirstSeen = {
       "canonical:aaa": "2026-01-01T00:00:00.000Z",
-      "https://greenhouse.io/foo/jobs/1": "2026-01-01T00:00:00.000Z",
-      "canonical:stale": "2025-12-01T00:00:00.000Z",
-      "https://old.example.com/gone": "2025-12-01T00:00:00.000Z",
+      "canonical:long-gone": "2025-01-01T00:00:00.000Z",
     };
-    const { firstSeen } = computeNewJobs([job({ id: "canonical:aaa" })], previousFirstSeen, "2026-01-02T00:00:00.000Z");
-    expect(Object.keys(firstSeen).sort()).toEqual(
-      ["canonical:aaa", "https://greenhouse.io/foo/jobs/1", "greenhouse:1"].sort(),
+    const previousLastSeen = {
+      "canonical:aaa": "2026-03-01T00:00:00.000Z",
+      "canonical:long-gone": "2025-11-01T00:00:00.000Z",
+    };
+    const { firstSeen } = computeNewJobs(
+      [job({})],
+      previousFirstSeen,
+      "2026-03-02T00:00:00.000Z",
+      previousLastSeen,
     );
+    expect(firstSeen["canonical:aaa"]).toBe("2026-01-01T00:00:00.000Z");
+    expect(firstSeen["canonical:long-gone"]).toBeUndefined();
+  });
+
+  // Existing snapshots predate lastSeen. Treating those keys as last seen now
+  // gives them a full window instead of pruning them all on the upgrade run.
+  test("treats a snapshot with no lastSeen as fully current rather than expired", () => {
+    const previousFirstSeen = { "canonical:ancient": "2020-01-01T00:00:00.000Z" };
+    const { firstSeen } = computeNewJobs([job({})], previousFirstSeen, "2026-01-02T00:00:00.000Z");
+    expect(firstSeen["canonical:ancient"]).toBe("2020-01-01T00:00:00.000Z");
+  });
+
+  // lastSeen is persisted on every run, so it records only what it must: the
+  // keys *missing* from this run. Anything absent from it was current as of the
+  // run that wrote it.
+  test("records absence only, leaving keys present in this run out of lastSeen", () => {
+    const { lastSeen } = computeNewJobs([job({})], {}, "2026-01-02T00:00:00.000Z");
+    expect(lastSeen["canonical:aaa"]).toBeUndefined();
+  });
+
+  test("pins a key's absence to the run it vanished in", () => {
+    const first = computeNewJobs([job({})], {}, "2026-01-01T00:00:00.000Z");
+    const gone = computeNewJobs([], first.firstSeen, "2026-01-02T00:00:00.000Z", first.lastSeen, "2026-01-01T00:00:00.000Z");
+    expect(gone.lastSeen["canonical:aaa"]).toBe("2026-01-01T00:00:00.000Z");
+  });
+
+  // The trap in recording absence only: if each run re-defaulted a missing key
+  // to "current", it would be renewed forever and never expire.
+  test("expires a key that stays absent run after run", () => {
+    let firstSeen: Record<string, string> = {};
+    let lastSeen: Record<string, string> = {};
+    let previousAt = "2026-01-01T00:00:00.000Z";
+
+    const seed = computeNewJobs([job({})], {}, previousAt);
+    firstSeen = seed.firstSeen;
+    lastSeen = seed.lastSeen;
+
+    for (let day = 1; day <= 40; day++) {
+      const at = new Date(Date.parse("2026-01-01T00:00:00.000Z") + day * 86_400_000).toISOString();
+      const r = computeNewJobs([], firstSeen, at, lastSeen, previousAt);
+      firstSeen = r.firstSeen;
+      lastSeen = r.lastSeen;
+      previousAt = at;
+    }
+
+    expect(firstSeen["canonical:aaa"]).toBeUndefined();
+    expect(Object.keys(lastSeen)).toHaveLength(0);
   });
 });
