@@ -267,7 +267,13 @@ async function main() {
 
   const jobs = scoreJobs(dedupeJobs(reconcileCompanyNames(allInterns, companies)));
   const previousFirstSeen = expandFirstSeen(previousSnapshot);
-  const { newJobs, firstSeen } = computeNewJobs(jobs, previousFirstSeen, generatedAt);
+  const { newJobs, firstSeen, lastSeen } = computeNewJobs(
+    jobs,
+    previousFirstSeen,
+    generatedAt,
+    previousSnapshot.lastSeen ?? {},
+    previousSnapshot.generatedAt,
+  );
 
   if (!firstRun) {
     for (const job of newJobs.sort(compareJobsByScore)) {
@@ -292,6 +298,7 @@ async function main() {
     okCount,
     jobCount: jobs.length,
     firstSeen,
+    lastSeen,
     jobs,
     errors,
   };
