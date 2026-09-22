@@ -1,4 +1,4 @@
-import { canonicalJobId, stripTracking } from "./dedupe.ts";
+import { canonicalJobId, sourceJobId, stripTracking } from "./dedupe.ts";
 import type { Job, JobsSnapshot } from "./types.ts";
 
 type FirstSeenState = Record<string, string>;
@@ -8,9 +8,15 @@ type FirstSeenState = Record<string, string>;
 // company names can change between runs (a mislabel gets corrected, an
 // upstream aggregator retitles a listing, ...). The URL is the more durable
 // anchor: the same posting keeps the same apply link even when its label
-// wobbles. Track both so a relabel never looks like a brand-new posting.
+// wobbles. The ATS requisition id is more durable still, and `aliases` carries
+// the identity of every duplicate row that dedupe merged into this one — so if
+// a later run keeps a different source's copy of the posting (because this
+// run's winner went down, or scored lower), it's still recognized as seen.
+// Track all of them so a relabel never looks like a brand-new posting.
 function jobKeys(job: Job): string[] {
-  const keys = [job.id, stripTracking(job.url)];
+  const keys = [job.id, stripTracking(job.url), ...(job.aliases ?? [])];
+  const source = sourceJobId(job.url);
+  if (source) keys.push(source);
   return [...new Set(keys)];
 }
 
@@ -46,7 +52,11 @@ export function computeNewJobs(
 
   for (const job of jobs) {
     const keys = jobKeys(job);
-    const existingTs = keys.map((k) => previousFirstSeen[k]).find(Boolean);
+    // Take the oldest timestamp any of this posting's identities carries, not
+    // just the first one found: two keys can both be known with different
+    // first-seen dates once merged rows bring their history together.
+    const timestamps = keys.map((k) => previousFirstSeen[k]).filter(Boolean).sort();
+    const existingTs = timestamps[0];
     const ts = existingTs ?? generatedAt;
     if (!existingTs) newJobs.push(job);
     for (const key of keys) firstSeen[key] = ts;
