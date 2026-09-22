@@ -14,6 +14,7 @@ export type AtsKind =
   | "recruitee"
   | "personio"
   | "webview"
+  | "xAccount"
   | "manual";
 
 export interface Company {
@@ -24,6 +25,7 @@ export interface Company {
   site?: string;
   tenant?: string;
   sourceUrl?: string;
+  handle?: string;
 }
 
 export interface Job {
@@ -33,6 +35,11 @@ export interface Job {
   location: string;
   department: string;
   company: string;
+  // Extra identity keys (URLs, requisition ids, canonical hashes) this posting
+  // was also seen under before duplicate rows were merged away. Persisted in
+  // the snapshot so notify state can recognize it no matter which source wins
+  // the merge next run.
+  aliases?: string[];
   score?: number;
   scoreReasons?: string[];
 }
@@ -41,6 +48,11 @@ export type SeenState = Record<string, string[]>;
 
 export interface SnapshotError {
   company: string;
+  // Extra identity keys (URLs, requisition ids, canonical hashes) this posting
+  // was also seen under before duplicate rows were merged away. Persisted in
+  // the snapshot so notify state can recognize it no matter which source wins
+  // the merge next run.
+  aliases?: string[];
   message: string;
 }
 

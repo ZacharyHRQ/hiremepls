@@ -32,6 +32,9 @@ jobs:
 
       - run: npm install --no-audit --no-fund
 
+      - name: Run tests
+        run: bun test
+
       - name: Run scraper
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

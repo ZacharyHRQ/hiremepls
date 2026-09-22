@@ -10,7 +10,8 @@
     "build:dashboard": "bun scripts/build-dashboard.ts",
     "test:dashboard": "bun test dashboard/model.test.js",
     "chat-id": "tsx scripts/get-chat-id.ts",
-    "discover:yc": "tsx scripts/discover-yc.ts"
+    "discover:yc": "tsx scripts/discover-yc.ts",
+    "test": "bun test"
   },
   "devDependencies": {
     "@types/bun": "^1.4.0",

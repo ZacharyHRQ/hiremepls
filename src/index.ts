@@ -14,13 +14,16 @@ import { fetchAmazon } from "./ats/amazon.ts";
 import { fetchRecruitee } from "./ats/recruitee.ts";
 import { fetchPersonio } from "./ats/personio.ts";
 import { fetchWebview } from "./ats/webview.ts";
+import { fetchXFeed } from "./ats/xFeed.ts";
 import {
   isEarlyCareer,
   isSoftwareEngineering,
   passesLocation,
   parseLocationFilter,
 } from "./filter.ts";
-import { canonicalJobId, dedupeJobs } from "./dedupe.ts";
+import { dedupeJobs } from "./dedupe.ts";
+import { reconcileCompanyNames } from "./reconcileCompany.ts";
+import { computeNewJobs, expandFirstSeen } from "./notifyState.ts";
 import { compareJobsByScore, scoreJobs } from "./rank.ts";
 import { sendJob, sendText } from "./notifier.ts";
 import { renderMarkdown } from "./render/markdown.ts";
@@ -48,7 +51,7 @@ const LIVENESS_PATH = "liveness.json";
 // need an extra liveness probe before we trust them. Direct-board kinds
 // (greenhouse, ashby, lever, ...) are already guaranteed live by the fetch
 // itself.
-const AGGREGATOR_ATS = new Set(["vanshb03", "simplify", "githubMarkdown", "githubJson"]);
+const AGGREGATOR_ATS = new Set(["vanshb03", "simplify", "githubMarkdown", "githubJson", "xAccount"]);
 
 // These sources are dedicated new-grad job boards (or, for Google, a
 // listing pre-filtered to target_level=EARLY,INTERN via query params) —
@@ -140,6 +143,7 @@ async function fetchCompany(c: Company): Promise<Job[]> {
   if (c.ats === "recruitee") return fetchRecruitee(c);
   if (c.ats === "personio") return fetchPersonio(c);
   if (c.ats === "webview") return fetchWebview(c);
+  if (c.ats === "xAccount") return fetchXFeed(c);
   if (c.ats === "manual") return [];
   throw new Error(`unknown ats: ${c.ats}`);
 }
@@ -156,23 +160,6 @@ function emptySnapshot(): JobsSnapshot {
   };
 }
 
-function buildPreviousFirstSeen(snapshot: JobsSnapshot): Record<string, string> {
-  const firstSeen: Record<string, string> = {};
-
-  for (const [id, ts] of Object.entries(snapshot.firstSeen ?? {})) {
-    firstSeen[id] = ts;
-  }
-
-  for (const job of snapshot.jobs ?? []) {
-    const canonicalId = canonicalJobId(job);
-    const ts = snapshot.firstSeen[job.id];
-    if (ts && (!firstSeen[canonicalId] || ts < firstSeen[canonicalId])) {
-      firstSeen[canonicalId] = ts;
-    }
-  }
-
-  return firstSeen;
-}
 
 async function main() {
   const token = process.env.TELEGRAM_BOT_TOKEN;
@@ -278,18 +265,9 @@ async function main() {
     }
   }
 
-  const jobs = scoreJobs(dedupeJobs(allInterns));
-  const previousFirstSeen = buildPreviousFirstSeen(previousSnapshot);
-  const firstSeen: Record<string, string> = {};
-  const currentIds = new Set(jobs.map((j) => j.id));
-  for (const [id, ts] of Object.entries(previousFirstSeen)) {
-    if (currentIds.has(id)) firstSeen[id] = ts;
-  }
-  const newJobs: Job[] = [];
-  for (const job of jobs) {
-    if (!firstSeen[job.id]) newJobs.push(job);
-    if (!firstSeen[job.id]) firstSeen[job.id] = generatedAt;
-  }
+  const jobs = scoreJobs(dedupeJobs(reconcileCompanyNames(allInterns, companies)));
+  const previousFirstSeen = expandFirstSeen(previousSnapshot);
+  const { newJobs, firstSeen } = computeNewJobs(jobs, previousFirstSeen, generatedAt);
 
   if (!firstRun) {
     for (const job of newJobs.sort(compareJobsByScore)) {

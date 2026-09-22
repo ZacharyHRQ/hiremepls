@@ -22,6 +22,7 @@
   { "name": "Walleye Capital", "ats": "greenhouse", "slug": "walleyecapital" },
   { "name": "Engineers Gate", "ats": "greenhouse", "slug": "engineersgate" },
   { "name": "Winton", "ats": "greenhouse", "slug": "winton" },
+  { "name": "Aquatic Capital Management", "ats": "greenhouse", "slug": "aquaticcapitalmanagement" },
   { "name": "Belvedere Trading", "ats": "lever", "slug": "belvederetrading" },
   { "name": "Citadel", "ats": "webview", "slug": "citadel" },
   { "name": "Citadel Securities", "ats": "webview", "slug": "citadelsecurities" },
@@ -245,6 +246,16 @@
     "slug": "rethinkjobs-summer-2026",
     "sourceUrl": "https://raw.githubusercontent.com/summer2026internships/Summer2026-Internships/main/README.md"
   },
+  {
+    "name": "SpeedyApply",
+    "ats": "githubMarkdown",
+    "slug": "speedyapply",
+    "sourceUrl": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md"
+  },
+  { "name": "SpeedyApply (X)", "ats": "xAccount", "slug": "speedyapply-x", "handle": "speedyapply" },
+  { "name": "Full Stack Jobs (X)", "ats": "xAccount", "slug": "fullstackjob-x", "handle": "fullstackjob" },
+  { "name": "X Careers", "ats": "xAccount", "slug": "xcareers-x", "handle": "XCareers" },
+  { "name": "The Consensus (X)", "ats": "xAccount", "slug": "theconsensusdev-x", "handle": "theconsensusdev" },
   {
     "name": "zshah101 Summer 2027/Fall 2026",
     "ats": "githubJson",

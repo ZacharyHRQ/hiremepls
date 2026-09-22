@@ -62,6 +62,8 @@ scripts/
                     API (e.g. google.ts), invoked as a subprocess by
                     src/ats/webview.ts via Bun.WebView (requires Bun 1.4+
                     on PATH; CI installs it via oven-sh/setup-bun)
+  x-poll.ts        Scrapes ats: "xAccount" companies' X posts into
+                    data/x-jobs.json — run locally only, see below
 companies.json     The tracked company list (~190 companies)
 ```
 
@@ -102,5 +104,16 @@ Environment variables:
 | `TELEGRAM_BOT_TOKEN` / `TELEGRAM_CHAT_ID` | Telegram delivery (comma-separated chat IDs supported); omitted → dry-run |
 | `SWE_ONLY` | `true` to restrict results to software-engineering-flavored roles |
 | `LOCATION_FILTER` | comma-separated location substrings to filter on |
+
+### X (Twitter) sources
+
+`ats: "xAccount"` companies (recruiting/job-posting X accounts) are the one source that doesn't refresh on the normal 15-minute GitHub Actions cron. X permanently blocks datacenter IP ranges, which is exactly what GitHub Actions runners use — so scraping has to run from an ordinary residential connection instead:
+
+```bash
+bun run scripts/x-poll.ts
+git add data/x-jobs.json && git commit -m "chore: poll X sources" && git push
+```
+
+Run this on your own schedule (cron/launchd) from a machine on a normal home connection. `src/ats/xFeed.ts` just reads whatever `data/x-jobs.json` last contained, so these sources go stale between polls rather than failing the run.
 
 In production this runs on a schedule via [`.github/workflows/check.yml`](.github/workflows/check.yml), with no server to maintain.
