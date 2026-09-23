@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { computeNewJobs, expandFirstSeen } from "./notifyState.ts";
+import { computeNewJobs, expandFirstSeen, groupByRole, mergeBackfill } from "./notifyState.ts";
 import type { Job, JobsSnapshot } from "./types.ts";
 
 function job(overrides: Partial<Job>): Job {
@@ -230,5 +230,69 @@ describe("computeNewJobs", () => {
 
     expect(firstSeen["canonical:aaa"]).toBeUndefined();
     expect(Object.keys(lastSeen)).toHaveLength(0);
+  });
+});
+
+describe("one alert per role", () => {
+  const t0 = "2026-01-01T00:00:00.000Z";
+  const t1 = "2026-01-02T00:00:00.000Z";
+
+  test("a known role opening in another city does not alert again", () => {
+    const nyc = job({ url: "https://higher.gs.com/roles/171564", location: "NYC" });
+    const dallas = job({ id: "canonical:bbb", url: "https://higher.gs.com/roles/171553", location: "Dallas, TX" });
+    const first = computeNewJobs([nyc], {}, t0);
+    const { newJobs } = computeNewJobs([nyc, dallas], first.firstSeen, t1);
+    expect(newJobs).toHaveLength(0);
+  });
+
+  test("a different role at the same company still alerts", () => {
+    const first = computeNewJobs([job({})], {}, t0);
+    const other = job({ id: "canonical:ccc", title: "Data Scientist Intern", url: "https://greenhouse.io/foo/jobs/9" });
+    expect(computeNewJobs([job({}), other], first.firstSeen, t1).newJobs).toEqual([other]);
+  });
+
+  test("groups a brand-new role's city postings into one alert listing every city", () => {
+    const grouped = groupByRole([
+      job({ url: "https://x/1", location: "NYC" }),
+      job({ url: "https://x/2", location: "Dallas, TX" }),
+      job({ url: "https://x/3", location: "NYC" }),
+      job({ url: "https://x/4", title: "Data Scientist Intern", location: "NYC" }),
+    ]);
+    expect(grouped).toHaveLength(2);
+    expect(grouped[0]!.url).toBe("https://x/1");
+    expect(grouped[0]!.location).toBe("NYC / Dallas, TX");
+    expect(grouped[1]!.title).toBe("Data Scientist Intern");
+  });
+});
+
+describe("mergeBackfill", () => {
+  const history = {
+    firstSeen: { "https://old/1": "2026-01-01T00:00:00.000Z" },
+    lastSeen: { "https://old/1": "2026-01-05T00:00:00.000Z" },
+  };
+
+  test("remembers a posting the live state forgot, so its return does not alert", () => {
+    const merged = mergeBackfill({}, {}, history);
+    const back = job({ url: "https://old/1" });
+    const { newJobs } = computeNewJobs([back], merged.firstSeen, "2026-01-10T00:00:00.000Z", merged.lastSeen);
+    expect(newJobs).toHaveLength(0);
+  });
+
+  test("backfilled history still expires on its real last-seen date", () => {
+    const merged = mergeBackfill({}, {}, history);
+    const { firstSeen } = computeNewJobs([], merged.firstSeen, "2026-02-10T00:00:00.000Z", merged.lastSeen, "2026-02-09T00:00:00.000Z");
+    expect(firstSeen["https://old/1"]).toBeUndefined();
+  });
+
+  test("never overrides what the live state already knows about a key", () => {
+    const merged = mergeBackfill(
+      { "https://old/1": "2025-12-01T00:00:00.000Z" },
+      {},
+      history,
+    );
+    expect(merged.firstSeen["https://old/1"]).toBe("2025-12-01T00:00:00.000Z");
+    // Absent from lastSeen means present last run; the older backfill date must
+    // not make a live posting look stale.
+    expect(merged.lastSeen["https://old/1"]).toBeUndefined();
   });
 });
