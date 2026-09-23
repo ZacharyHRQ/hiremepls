@@ -1,36 +1,26 @@
 {
-  "Engineers Gate": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
   "Microsoft": {
-    "consecutiveFailures": 136,
+    "consecutiveFailures": 137,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 116,
+    "consecutiveFailures": 117,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
-  "Airbnb": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
   "Postman": {
-    "consecutiveFailures": 44,
+    "consecutiveFailures": 45,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "ClickHouse": {
-    "consecutiveFailures": 149,
+    "consecutiveFailures": 150,
     "lastError": "greenhouse clickhouse: HTTP 404",
     "alerted": true
   },
   "World Labs": {
-    "consecutiveFailures": 78,
+    "consecutiveFailures": 79,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   }
