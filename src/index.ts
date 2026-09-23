@@ -23,7 +23,13 @@ import {
 } from "./filter.ts";
 import { dedupeJobs } from "./dedupe.ts";
 import { reconcileCompanyNames } from "./reconcileCompany.ts";
-import { computeNewJobs, expandFirstSeen } from "./notifyState.ts";
+import {
+  computeNewJobs,
+  expandFirstSeen,
+  groupByRole,
+  mergeBackfill,
+  type NotifyHistory,
+} from "./notifyState.ts";
 import { compareJobsByScore, scoreJobs } from "./rank.ts";
 import { sendJob, sendText } from "./notifier.ts";
 import { renderMarkdown } from "./render/markdown.ts";
@@ -38,6 +44,7 @@ import type {
 } from "./types.ts";
 
 const SEEN_PATH = "seen.json";
+const HISTORY_PATH = "history.json";
 const COMPANIES_PATH = "companies.json";
 const JOBS_PATH = "jobs.json";
 const MARKDOWN_PATH = "JOBS.md";
@@ -266,17 +273,22 @@ async function main() {
   }
 
   const jobs = scoreJobs(dedupeJobs(reconcileCompanyNames(allInterns, companies)));
-  const previousFirstSeen = expandFirstSeen(previousSnapshot);
+  const history = await loadJson<NotifyHistory>(HISTORY_PATH, { firstSeen: {}, lastSeen: {} });
+  const previous = mergeBackfill(
+    expandFirstSeen(previousSnapshot),
+    previousSnapshot.lastSeen ?? {},
+    history,
+  );
   const { newJobs, firstSeen, lastSeen } = computeNewJobs(
     jobs,
-    previousFirstSeen,
+    previous.firstSeen,
     generatedAt,
-    previousSnapshot.lastSeen ?? {},
+    previous.lastSeen,
     previousSnapshot.generatedAt,
   );
 
   if (!firstRun) {
-    for (const job of newJobs.sort(compareJobsByScore)) {
+    for (const job of groupByRole(newJobs.sort(compareJobsByScore))) {
       if (dryRun) {
         console.log(`  [dry-run] would notify: ${job.title} — ${job.url}`);
         continue;

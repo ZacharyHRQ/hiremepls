@@ -170,8 +170,16 @@ export function sourceJobId(url: string): string | null {
   if (host === "jobs.smartrecruiters.com" && (match = path.match(/^\/[^/]+\/(\d+)/))) {
     return `smartrecruiters:${match[1]}`;
   }
-  if (host.includes("myworkdayjobs.com") && (match = path.match(/_((?:JR|R|REQ)[-_]?\d+)\/?$/i))) {
-    return `workday:${match[1]!.toUpperCase()}`;
+  // Workday ends the slug in the requisition: `_R6557`, `_JR340771`, `_RP1038826`, bare
+  // `_2641392`, or year-prefixed `_2026-01714`. Publishing one requisition on a
+  // second career site appends `-1`, `-2`, ... — the same posting, so the
+  // suffix is dropped. Tenants number independently and small `R` ids repeat
+  // across them, so the tenant is part of the identity.
+  if (
+    host.includes("myworkdayjobs.com") &&
+    (match = path.match(/_([A-Z]{0,4}[-_]?\d{3,}(?:-\d{3,})?)(?:-\d{1,2})?\/?$/i))
+  ) {
+    return `workday:${host.split(".")[0]}:${match[1]!.toUpperCase()}`;
   }
   if (host === "apply.workable.com" && (match = path.match(/\/j\/([0-9A-Z]+)/i))) {
     return `workable:${match[1]!.toUpperCase()}`;
@@ -233,10 +241,29 @@ export function identityKeys(job: Job): string[] {
   // Scoped to the company: a bare number is only trustworthy as an identity
   // within one employer's own site, where two boards could otherwise collide on
   // an unrelated id that happens to match.
-  const requisition = pathRequisitionId(job.url);
-  if (requisition) keys.push(`req:${normalize(job.company)}:${requisition}`);
+  // The ATS's own id counts too when it is a long bare number, so a career-site
+  // copy (careers.cisco.com/.../2025313) meets its Workday original (`_2025313`).
+  const requisitions = [pathRequisitionId(job.url), source?.slice(source.lastIndexOf(":") + 1)];
+  for (const requisition of requisitions) {
+    if (requisition && new RegExp(`^\\d{${REQUISITION_DIGITS},}$`).test(requisition)) {
+      keys.push(`req:${normalize(job.company)}:${requisition}`);
+    }
+  }
 
   return [...new Set(keys)];
+}
+
+// One role, as distinct from one posting. Employers like Goldman open a separate
+// requisition per city for the same role, so every posting identity differs and
+// each city used to alert on its own. This is deliberately looser than any
+// identity key — word order, season and engineer/engineering are ignored — and
+// is only used to decide what to *notify*, never to merge rows in the snapshot.
+export function roleKey(job: Job): string {
+  const words = normalizeTitle(job.title)
+    .replace(/\bengineering\b/g, "engineer")
+    .split(" ")
+    .filter(Boolean);
+  return `role:${normalize(job.company)}:${[...new Set(words)].sort().join(" ")}`;
 }
 
 function score(job: Job): number {

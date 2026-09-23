@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { canonicalJobId, dedupeJobs, normalizeLocation, sourceJobId } from "./dedupe.ts";
+import { canonicalJobId, dedupeJobs, normalizeLocation, roleKey, sourceJobId } from "./dedupe.ts";
 import type { Job } from "./types.ts";
 
 function job(overrides: Partial<Job>): Job {
@@ -31,6 +31,33 @@ describe("sourceJobId", () => {
   test("distinguishes different requisitions on the same board", () => {
     expect(sourceJobId("https://jobs.smartrecruiters.com/Foo/102104667")).not.toBe(
       sourceJobId("https://jobs.smartrecruiters.com/Foo/102105305"),
+    );
+  });
+
+  test("reads a workday requisition through the -N suffix a second career site adds", () => {
+    const base = "https://emcins.wd5.myworkdayjobs.com";
+    expect(sourceJobId(`${base}/EMC_Careers/job/Iowa/Intern---Software-Engineering_R6557-1`)).toBe(
+      sourceJobId(`${base}/EMC_Internships/job/Iowa/Intern---Software-Engineering_R6557`),
+    );
+  });
+
+  test("reads numeric workday requisitions, which the R-prefix rule used to miss", () => {
+    const base = "https://kla.wd1.myworkdayjobs.com";
+    const a = sourceJobId(`${base}/UR/job/Milpitas-CA/Algorithm-Engineering-Intern_2641392-1`);
+    expect(a).not.toBeNull();
+    expect(a).toBe(sourceJobId(`${base}/Search/job/Milpitas-CA/Algorithm-Engineering-Intern_2641392-2`));
+  });
+
+  test("keeps year-prefixed workday requisitions distinct from their neighbours", () => {
+    const base = "https://fnb.wd5.myworkdayjobs.com/FNBCORP/job/Hermitage-PA";
+    const a = sourceJobId(`${base}/Summer-2027-Data-Engineering-Intern_2026-01714`);
+    expect(a).not.toBeNull();
+    expect(a).not.toBe(sourceJobId(`${base}/Summer-2027-Data-Engineering-Intern_2026-01713`));
+  });
+
+  test("scopes a workday requisition to its tenant, whose small R numbers collide", () => {
+    expect(sourceJobId("https://foo.wd1.myworkdayjobs.com/ext/job/X/Intern_R1234")).not.toBe(
+      sourceJobId("https://bar.wd5.myworkdayjobs.com/ext/job/X/Intern_R1234"),
     );
   });
 
@@ -181,6 +208,24 @@ describe("dedupeJobs", () => {
     expect(result).toHaveLength(1);
   });
 
+  test("matches a career-site number against the same requisition on workday", () => {
+    const result = dedupeJobs([
+      job({
+        company: "Cisco",
+        title: "Compiler Software Engineer 1 - Core Platform Software and Toolchains",
+        location: "Austin, TX",
+        url: "https://careers.cisco.com/global/en/job/2025313",
+      }),
+      job({
+        company: "Cisco",
+        title: "Software Engineer Compiler 1",
+        location: "Austin, TX",
+        url: "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Austin-Texas-US/Software-Engineer-Complier-I_2025313",
+      }),
+    ]);
+    expect(result).toHaveLength(1);
+  });
+
   test("scopes a bare path number to its company so unrelated boards never collide", () => {
     const result = dedupeJobs([
       job({ company: "Foo", url: "https://foo.example.com/careers/1234567" }),
@@ -264,5 +309,29 @@ describe("dedupeJobs", () => {
   test("leaves aliases off a job that never merged with anything", () => {
     const [only] = dedupeJobs([job({})]);
     expect(only!.aliases).toBeUndefined();
+  });
+});
+
+describe("roleKey", () => {
+  test("is shared by one role posted separately for each city", () => {
+    const nyc = job({ title: "Summer Analyst Intern - Engineering", location: "NYC", company: "Goldman Sachs" });
+    const dallas = job({ ...nyc, location: "Dallas, TX", url: "https://higher.gs.com/roles/171553" });
+    expect(roleKey(nyc)).toBe(roleKey(dallas));
+  });
+
+  test("ignores word order, season, and engineer/engineering wording", () => {
+    expect(roleKey(job({ title: "Software Engineer Intern" }))).toBe(
+      roleKey(job({ title: "Intern - Software Engineering (Summer 2027)" })),
+    );
+  });
+
+  test("keeps different roles and different companies apart", () => {
+    expect(roleKey(job({ title: "Software Engineer Intern" }))).not.toBe(
+      roleKey(job({ title: "Data Scientist Intern" })),
+    );
+    expect(roleKey(job({ company: "Foo" }))).not.toBe(roleKey(job({ company: "Bar" })));
+    expect(roleKey(job({ title: "Software Engineer Intern" }))).not.toBe(
+      roleKey(job({ title: "Software Engineer" })),
+    );
   });
 });

@@ -1,4 +1,4 @@
-import { canonicalJobId, identityKeys } from "./dedupe.ts";
+import { canonicalJobId, identityKeys, roleKey } from "./dedupe.ts";
 import type { Job, JobsSnapshot } from "./types.ts";
 
 type FirstSeenState = Record<string, string>;
@@ -13,8 +13,52 @@ type FirstSeenState = Record<string, string>;
 // a later run keeps a different source's copy of the posting (because this
 // run's winner went down, or scored lower), it's still recognized as seen.
 // Track all of them so a relabel never looks like a brand-new posting.
+//
+// The role key rides along so a role already alerted for one city stays quiet
+// when the employer opens the same role in another city under a fresh
+// requisition.
 function jobKeys(job: Job): string[] {
-  return [...new Set([job.id, ...identityKeys(job), ...(job.aliases ?? [])])];
+  return [...new Set([job.id, ...identityKeys(job), ...(job.aliases ?? []), roleKey(job)])];
+}
+
+// A brand-new role usually lands in several cities in the same run. Send it once:
+// the first posting (callers pass them best-first) carries the alert, with every
+// city listed.
+export function groupByRole(jobs: Job[]): Job[] {
+  const groups = new Map<string, Job[]>();
+  for (const job of jobs) {
+    const key = roleKey(job);
+    groups.set(key, [...(groups.get(key) ?? []), job]);
+  }
+  return [...groups.values()].map(([lead, ...rest]) => {
+    const locations = [...new Set([lead!, ...rest].map((j) => j.location).filter(Boolean))];
+    return rest.length === 0 ? lead! : { ...lead!, location: locations.join(" / ") };
+  });
+}
+
+export interface NotifyHistory {
+  firstSeen: FirstSeenState;
+  lastSeen: FirstSeenState;
+}
+
+// Postings that disappeared before retention existed had their history
+// deleted, so they alerted again on their return. `history.json` rebuilds that
+// history from past snapshots in git (see scripts/backfill-history.ts). Live
+// state always wins: the backfill only fills in keys it has never heard of, and
+// once carried forward by one run it has nothing left to add.
+export function mergeBackfill(
+  firstSeen: FirstSeenState,
+  lastSeen: FirstSeenState,
+  history: NotifyHistory,
+): NotifyHistory {
+  const merged: NotifyHistory = { firstSeen: { ...firstSeen }, lastSeen: { ...lastSeen } };
+  for (const [key, ts] of Object.entries(history.firstSeen)) {
+    if (merged.firstSeen[key]) continue;
+    merged.firstSeen[key] = ts;
+    const seen = history.lastSeen[key];
+    if (seen) merged.lastSeen[key] = seen;
+  }
+  return merged;
 }
 
 export function expandFirstSeen(snapshot: JobsSnapshot): FirstSeenState {
