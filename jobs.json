@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-09-23T09:44:48.338Z",
+  "generatedAt": "2026-09-23T14:26:59.524Z",
   "companyCount": 218,
   "okCount": 213,
-  "jobCount": 3862,
+  "jobCount": 3854,
   "firstSeen": {
     "canonical:37665850921afcbe": "2026-09-22T11:32:18.603Z",
     "https://www.google.com/about/careers/applications/jobs/results/137787779495928518-software-engineer-ii-gti-threat-intelligence?target_level=EARLY&target_level=INTERN": "2026-09-22T11:32:18.603Z",
@@ -13122,10 +13122,19 @@
     "https://greenhouse.io/embed/job_app?token=8209424": "2026-09-23T09:44:48.338Z",
     "greenhouse:8209424": "2026-09-23T09:44:48.338Z",
     "canonical:846b7958043b015a": "2026-09-23T09:44:48.338Z",
-    "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2": "2026-09-23T09:44:48.338Z"
+    "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2": "2026-09-23T09:44:48.338Z",
+    "canonical:8f389182a13422c4": "2026-09-23T14:26:59.524Z",
+    "https://www.google.com/about/careers/applications/jobs/results/136350752158163654-web-solutions-engineer-google-technical-services-tools-development-and-automation?target_level=EARLY&target_level=INTERN&page=2": "2026-09-23T14:26:59.524Z",
+    "canonical:54bd08feb83ea44b": "2026-09-22T11:32:18.603Z",
+    "canonical:413ea1a6ebb758cd": "2026-09-23T14:26:59.524Z",
+    "https://apply.workable.com/grayce/j/1789116104/apply": "2026-09-23T14:26:59.524Z",
+    "workable:1789116104": "2026-09-23T14:26:59.524Z",
+    "req:grayce:1789116104": "2026-09-23T14:26:59.524Z"
   },
   "lastSeen": {
     "https://www.google.com/about/careers/applications/jobs/results/120188596949787334-research-data-scientist-ii-waze?target_level=EARLY&target_level=INTERN&page=2": "2026-09-23T04:58:30.403Z",
+    "canonical:895195f845491c72": "2026-09-23T09:44:48.338Z",
+    "https://jobs.apple.com/en-us/details/200682229-1731/phy-cellular-firmware-engineer-internship?team=STDNT": "2026-09-23T09:44:48.338Z",
     "canonical:782755adb1c9c8a6": "2026-09-23T00:27:47.619Z",
     "https://greenhouse.io/aquaticcapitalmanagement/jobs/8489226002": "2026-09-23T00:27:47.619Z",
     "greenhouse:8489226002": "2026-09-23T00:27:47.619Z",
@@ -13146,8 +13155,6 @@
     "canonical:ec23121dc644d031": "2026-09-23T00:27:47.619Z",
     "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/San-Diego/Software-Engineer-Intern_JR-119282": "2026-09-23T00:27:47.619Z",
     "workday:JR-119282": "2026-09-23T00:27:47.619Z",
-    "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011594": "2026-09-23T04:58:30.403Z",
-    "workday:JR-011594": "2026-09-23T04:58:30.403Z",
     "canonical:1098fd2568a157c1": "2026-09-23T00:27:47.619Z",
     "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10239275": "2026-09-23T00:27:47.619Z",
     "canonical:c37760602da77ea9": "2026-09-22T19:08:45.590Z",
@@ -13168,32 +13175,38 @@
     "https://jobs.ashbyhq.com/rivet/4e02461a-9f6c-4d3c-a511-6d54f31999bc/application?embed=true": "2026-09-22T22:04:27.855Z",
     "https://jobs.ashbyhq.com/rivet/4e02461a-9f6c-4d3c-a511-6d54f31999bc": "2026-09-23T04:58:30.403Z",
     "ashby:4e02461a-9f6c-4d3c-a511-6d54f31999bc": "2026-09-23T04:58:30.403Z",
+    "canonical:cd5cbe707ad621aa": "2026-09-23T09:44:48.338Z",
     "canonical:eae8c3d9d2006147": "2026-09-23T00:27:47.619Z",
     "https://greenhouse.io/hpiq/jobs/6140119004": "2026-09-23T00:27:47.619Z",
     "canonical:951f75d187d5e9c7": "2026-09-23T00:27:47.619Z",
     "greenhouse:6140119004": "2026-09-23T00:27:47.619Z",
+    "canonical:780d31d373f4778d": "2026-09-23T09:44:48.338Z",
+    "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Software-Engineering-Intern--Summer-2027-_01870410": "2026-09-23T09:44:48.338Z",
     "canonical:384018ef9fafd329": "2026-09-23T04:58:30.403Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-904--2551-Riva-Rd--BLDG-904/Software-Engineering-Intern--Summer-2027-_01870699": "2026-09-23T04:58:30.403Z",
-    "canonical:fea293744975d99e": "2026-09-23T04:58:30.403Z",
-    "https://jobs.jobvite.com/aarete/job/otGLAfwe?nl=1&nl=1&fr=false": "2026-09-23T04:58:30.403Z",
-    "canonical:389cf01851a5036f": "2026-09-23T04:58:30.403Z",
-    "https://greenhouse.io/axontalentcommunity/jobs/7993376003": "2026-09-23T04:58:30.403Z",
-    "greenhouse:7993376003": "2026-09-23T04:58:30.403Z",
+    "canonical:5813af666ebb941e": "2026-09-23T09:44:48.338Z",
+    "https://higher.gs.com/roles/171564?type=students": "2026-09-23T09:44:48.338Z",
+    "canonical:583e0ab3c91b3f9c": "2026-09-23T09:44:48.338Z",
+    "https://higher.gs.com/roles/171565?type=students": "2026-09-23T09:44:48.338Z",
+    "canonical:33516ccb1ec2842f": "2026-09-23T09:44:48.338Z",
+    "https://higher.gs.com/roles/170637?type=students": "2026-09-23T09:44:48.338Z",
+    "canonical:ae37713f2e83b31b": "2026-09-23T09:44:48.338Z",
+    "https://higher.gs.com/roles/171553?type=students": "2026-09-23T09:44:48.338Z",
     "canonical:31f0c6f9e2aa6a8b": "2026-09-22T22:04:27.855Z",
     "canonical:d682e703112660fa": "2026-09-22T15:40:41.893Z",
     "https://cai.wd5.myworkdayjobs.com/computer_aid/job/PA-CLIENT-STATE/Data-Engineering-Intern_R8481": "2026-09-22T15:40:41.893Z",
     "workday:R8481": "2026-09-22T15:40:41.893Z",
-    "canonical:5550a7c9e85aa305": "2026-09-23T04:58:30.403Z",
-    "https://relx.wd3.myworkdayjobs.com/en-US/LexisNexisLegal/job/Raleigh-NC/Software-Engineer-Internship_R118692": "2026-09-23T04:58:30.403Z",
-    "workday:R118692": "2026-09-23T04:58:30.403Z",
     "canonical:62d7ed390ef9b19e": "2026-09-23T04:58:30.403Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-Intern--Summer-2027-_01875743": "2026-09-23T04:58:30.403Z",
     "canonical:b27df42b2c620160": "2026-09-23T04:58:30.403Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Software-Engineering-Intern--Summer-2027-_01872775": "2026-09-23T04:58:30.403Z",
-    "canonical:e654783b50a3af44": "2026-09-23T04:58:30.403Z",
-    "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Intern_R-00192446-1": "2026-09-23T04:58:30.403Z",
+    "canonical:00cce227258184d2": "2026-09-23T09:44:48.338Z",
+    "https://careers.garmin.com/jobs/20177?icims=1": "2026-09-23T09:44:48.338Z",
     "canonical:d0f13a397f56710f": "2026-09-23T04:58:30.403Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--Summer-2027-_01875780": "2026-09-23T04:58:30.403Z",
+    "canonical:17a65bf77dd373da": "2026-09-23T09:44:48.338Z",
+    "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Software-Engineering_JR-202620546": "2026-09-23T09:44:48.338Z",
+    "workday:JR-202620546": "2026-09-23T09:44:48.338Z",
     "canonical:7606dc6cc6768370": "2026-09-23T04:58:30.403Z",
     "https://bostonscientific.eightfold.ai/careers/job/563602813600504": "2026-09-23T04:58:30.403Z",
     "canonical:742f0fe395f8c2b0": "2026-09-23T00:27:47.619Z",
@@ -13224,6 +13237,8 @@
     "canonical:85f8ecfd4be07f2e": "2026-09-22T19:08:45.590Z",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/Photoshop-Developer--GPU-Imaging_R171014": "2026-09-22T19:08:45.590Z",
     "workday:R171014": "2026-09-22T19:08:45.590Z",
+    "canonical:d1da7b2ac572df8f": "2026-09-23T09:44:48.338Z",
+    "https://higher.gs.com/roles/171570?type=students": "2026-09-23T09:44:48.338Z",
     "canonical:8c4d8f63998ec90a": "2026-09-22T19:08:45.590Z",
     "https://careers-lmi.icims.com/jobs/14418/job?mobile=true&needsRedirect=false": "2026-09-22T19:08:45.590Z",
     "icims:14418": "2026-09-22T19:08:45.590Z",
@@ -13243,6 +13258,7 @@
     "canonical:c31f8c0cabaf4e20": "2026-09-23T00:27:47.619Z",
     "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Sunrise-FL/Software-Engineer-I_8682": "2026-09-23T00:27:47.619Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-WOBURN-WB1--235-Presidential-Way--SPENCER-BLDG/Software-Engineer-I_01875564": "2026-09-23T04:58:30.403Z",
+    "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-I--Onsite-_01875565": "2026-09-23T09:44:48.338Z",
     "canonical:1718c8d2283b6878": "2026-09-22T15:40:41.893Z",
     "https://selectorsoftware.bamboohr.com/careers/198/": "2026-09-22T15:40:41.893Z",
     "canonical:e7d7355733147adb": "2026-09-22T19:08:45.590Z",
@@ -13257,9 +13273,16 @@
     "canonical:52736af998c54d8b": "2026-09-23T00:27:47.619Z",
     "https://guidestone.wd1.myworkdayjobs.com/guidestone/job/Dallas-TX/Associate-Software-Developer_R1989": "2026-09-23T00:27:47.619Z",
     "workday:R1989": "2026-09-23T00:27:47.619Z",
+    "canonical:d9f22370b9562918": "2026-09-23T09:44:48.338Z",
+    "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/AI-Materials-Research-Engineer_R2628482-1": "2026-09-23T09:44:48.338Z",
+    "canonical:7873df356ac0c168": "2026-09-23T09:44:48.338Z",
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Networking-Research---PhD-New-College-Grad-2026_JR2024900-1": "2026-09-23T09:44:48.338Z",
     "canonical:8f97e5a90b05e0fa": "2026-09-23T00:27:47.619Z",
     "https://bb.wd3.myworkdayjobs.com/QNX/job/Ottawa-Ontario/QNX--Graduate-Systems-Software-Developer--Sensor-Framework-_20260300": "2026-09-22T19:08:45.590Z",
     "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/QNX--Graduate-Systems-Software-Developer--Sensor-Framework-_20260300-1": "2026-09-23T00:27:47.619Z",
+    "canonical:a2b001191829fcde": "2026-09-23T09:44:48.338Z",
+    "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/AI-and-ML-Engineer_R0250044": "2026-09-23T09:44:48.338Z",
+    "workday:R0250044": "2026-09-23T09:44:48.338Z",
     "canonical:0cb1a02bdc8278a4": "2026-09-23T00:27:47.619Z",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Compiler-Engineer--Agentic-Compilation-Systems---New-College-Grad-2027_JR2026218": "2026-09-23T00:27:47.619Z",
     "workday:JR2026218": "2026-09-23T00:27:47.619Z",
@@ -13271,12 +13294,20 @@
     "canonical:152923ef20d8e02c": "2026-09-22T15:40:41.893Z",
     "https://careers-gannettfleming.icims.com/jobs/14760/job?mobile=true&needsRedirect=false": "2026-09-22T15:40:41.893Z",
     "icims:14760": "2026-09-22T15:40:41.893Z",
+    "canonical:81c9019dc796e405": "2026-09-23T09:44:48.338Z",
+    "https://corporate.trustpilot.com/careers/job/8081169?gh_jid=8081169": "2026-09-23T09:44:48.338Z",
+    "greenhouse:8081169": "2026-09-23T09:44:48.338Z",
     "req:aquatic capital management:8489226002": "2026-09-23T00:27:47.619Z",
     "req:hp iq:6140119004": "2026-09-23T00:27:47.619Z",
-    "req:axon:7993376003": "2026-09-23T04:58:30.403Z",
+    "req:goldman sachs:171564": "2026-09-23T09:44:48.338Z",
+    "req:goldman sachs:171565": "2026-09-23T09:44:48.338Z",
+    "req:goldman sachs:170637": "2026-09-23T09:44:48.338Z",
+    "req:goldman sachs:171553": "2026-09-23T09:44:48.338Z",
     "req:boston scientific:563602813600504": "2026-09-23T04:58:30.403Z",
     "req:singlestore:8221924": "2026-09-22T22:04:27.855Z",
     "req:universal health services:362176": "2026-09-22T19:08:45.590Z",
+    "req:goldman sachs:171570": "2026-09-23T09:44:48.338Z",
+    "req:trustpilot:8081169": "2026-09-23T09:44:48.338Z",
     "canonical:1ae22981c8ef9f13": "2026-09-23T00:27:47.619Z",
     "https://greenhouse.io/digs/jobs/4663939006": "2026-09-23T00:27:47.619Z",
     "greenhouse:4663939006": "2026-09-23T00:27:47.619Z",
@@ -13304,7 +13335,10 @@
     "req:coalition:4560711005": "2026-09-23T00:27:47.619Z",
     "canonical:b92798e1f823a61d": "2026-09-23T00:27:47.619Z",
     "https://higher.gs.com/roles/170644?type=students": "2026-09-23T00:27:47.619Z",
-    "req:goldman sachs:170644": "2026-09-23T00:27:47.619Z"
+    "req:goldman sachs:170644": "2026-09-23T00:27:47.619Z",
+    "canonical:f41d151d8aff4ec4": "2026-09-23T09:44:48.338Z",
+    "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Database-Application-Development-Engineer_JR0286744": "2026-09-23T09:44:48.338Z",
+    "workday:JR0286744": "2026-09-23T09:44:48.338Z"
   },
   "jobs": [
     {
@@ -13373,6 +13407,18 @@
       ]
     },
     {
+      "id": "canonical:8f389182a13422c4",
+      "title": "Web Solutions Engineer, Google Technical Services, Tools Development and Automation",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/136350752158163654-web-solutions-engineer-google-technical-services-tools-development-and-automation?target_level=EARLY&target_level=INTERN&page=2",
+      "location": "Hyderabad, Telangana, India",
+      "department": "",
+      "company": "Google",
+      "score": 75,
+      "scoreReasons": [
+        "SWE-aligned"
+      ]
+    },
+    {
       "id": "canonical:b2ccd8fee74bab29",
       "title": "Software Engineer, Network Security",
       "url": "https://www.google.com/about/careers/applications/jobs/results/107810269274481350-software-engineer-network-security?target_level=EARLY&target_level=INTERN&page=3",
@@ -13436,18 +13482,6 @@
       ]
     },
     {
-      "id": "canonical:fb7ea1742d538459",
-      "title": "Systems Development Engineer",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/104556982945358534-systems-development-engineer?target_level=EARLY&target_level=INTERN&page=4",
-      "location": "Hyderabad, Telangana, India",
-      "department": "",
-      "company": "Google",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
       "id": "canonical:0d08afd49b24abe7",
       "title": "Software Engineer, Google Wallet, Physical Access",
       "url": "https://www.google.com/about/careers/applications/jobs/results/115350445139862214-software-engineer-google-wallet-physical-access?target_level=EARLY&target_level=INTERN&page=4",
@@ -13458,6 +13492,18 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:fb7ea1742d538459",
+      "title": "Systems Development Engineer",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/104556982945358534-systems-development-engineer?target_level=EARLY&target_level=INTERN&page=4",
+      "location": "Hyderabad, Telangana, India",
+      "department": "",
+      "company": "Google",
+      "score": 75,
+      "scoreReasons": [
+        "SWE-aligned"
       ]
     },
     {
@@ -13506,18 +13552,6 @@
       "location": "Stillwater, OK, USA",
       "department": "",
       "company": "Google",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:895195f845491c72",
-      "title": "PHY Cellular Firmware Engineer Internship",
-      "url": "https://jobs.apple.com/en-us/details/200682229-1731/phy-cellular-firmware-engineer-internship?team=STDNT",
-      "location": "Munich",
-      "department": "",
-      "company": "Apple",
       "score": 75,
       "scoreReasons": [
         "SWE-aligned"
@@ -14116,6 +14150,19 @@
       ]
     },
     {
+      "id": "canonical:bf170be0bb1ad317",
+      "title": "Campus Quantitative Researcher (Intern)",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027900",
+      "location": "Hong Kong; Shanghai",
+      "department": "",
+      "company": "Jump Trading",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:f573ba7c8582d943",
       "title": "Campus Quantitative Researcher Intern",
       "url": "https://boards.greenhouse.io/embed/job_app?token=8010307",
@@ -14131,19 +14178,6 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:bf170be0bb1ad317",
-      "title": "Campus Quantitative Researcher (Intern)",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027900",
-      "location": "Hong Kong; Shanghai",
-      "department": "",
-      "company": "Jump Trading",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
       ]
     },
     {
@@ -14214,23 +14248,6 @@
       ]
     },
     {
-      "id": "canonical:5f4502ddb3d68d0e",
-      "title": "Campus Software Engineer Intern",
-      "url": "https://boards.greenhouse.io/embed/job_app?token=7975026",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Jump Trading",
-      "aliases": [
-        "https://www.jumptrading.com/hr/job?gh_jid=7975026"
-      ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:c37aec1249538c48",
       "title": "Campus Software Engineer Intern",
       "url": "https://boards.greenhouse.io/embed/job_app?token=8002989",
@@ -14240,6 +14257,23 @@
       "aliases": [
         "canonical:a73b08d5abf1444b",
         "https://www.jumptrading.com/hr/job?gh_jid=8002989"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:5f4502ddb3d68d0e",
+      "title": "Campus Software Engineer Intern",
+      "url": "https://boards.greenhouse.io/embed/job_app?token=7975026",
+      "location": "London, UK",
+      "department": "Software",
+      "company": "Jump Trading",
+      "aliases": [
+        "https://www.jumptrading.com/hr/job?gh_jid=7975026"
       ],
       "score": 93,
       "scoreReasons": [
@@ -14285,23 +14319,6 @@
       ]
     },
     {
-      "id": "canonical:d7f4d0fccfb1c39a",
-      "title": "Campus UI Software Engineer Intern",
-      "url": "https://boards.greenhouse.io/embed/job_app?token=7974943",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Jump Trading",
-      "aliases": [
-        "https://www.jumptrading.com/hr/job?gh_jid=7974943"
-      ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:907e0eb62b4d94cf",
       "title": "Campus UI Software Engineer Intern",
       "url": "https://boards.greenhouse.io/embed/job_app?token=8003019",
@@ -14320,14 +14337,14 @@
       ]
     },
     {
-      "id": "canonical:db5b3bdd4a0ea0e1",
-      "title": "Platform Engineer Intern",
-      "url": "https://job-boards.greenhouse.io/drweng/jobs/7997729",
-      "location": "Chicago",
-      "department": "",
-      "company": "DRW",
+      "id": "canonical:d7f4d0fccfb1c39a",
+      "title": "Campus UI Software Engineer Intern",
+      "url": "https://boards.greenhouse.io/embed/job_app?token=7974943",
+      "location": "London, UK",
+      "department": "Software",
+      "company": "Jump Trading",
       "aliases": [
-        "https://www.drw.com/work-at-drw/listings/platform-engineer-intern-3468737"
+        "https://www.jumptrading.com/hr/job?gh_jid=7974943"
       ],
       "score": 93,
       "scoreReasons": [
@@ -14337,12 +14354,15 @@
       ]
     },
     {
-      "id": "canonical:75d93cb6dc467034",
-      "title": "Software Developer Intern",
-      "url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
-      "location": "Amsterdam",
+      "id": "canonical:db5b3bdd4a0ea0e1",
+      "title": "Platform Engineer Intern",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/7997729",
+      "location": "Chicago",
       "department": "",
       "company": "DRW",
+      "aliases": [
+        "https://www.drw.com/work-at-drw/listings/platform-engineer-intern-3468737"
+      ],
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -14390,6 +14410,20 @@
       "url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
       "location": "London, UK",
       "department": "Software",
+      "company": "DRW",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:75d93cb6dc467034",
+      "title": "Software Developer Intern",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
+      "location": "Amsterdam",
+      "department": "",
       "company": "DRW",
       "score": 93,
       "scoreReasons": [
@@ -14549,10 +14583,10 @@
       ]
     },
     {
-      "id": "canonical:2b4e192524dcd4a5",
+      "id": "canonical:7577f6a08a7d58a0",
       "title": "Quantitative Developer Intern",
-      "url": "https://www.tower-research.com/open-positions/?gh_jid=8138524",
-      "location": "Singapore",
+      "url": "https://www.tower-research.com/open-positions/?gh_jid=7011493",
+      "location": "Paris",
       "department": "",
       "company": "Tower Research Capital",
       "score": 85,
@@ -14562,10 +14596,10 @@
       ]
     },
     {
-      "id": "canonical:7577f6a08a7d58a0",
+      "id": "canonical:2b4e192524dcd4a5",
       "title": "Quantitative Developer Intern",
-      "url": "https://www.tower-research.com/open-positions/?gh_jid=7011493",
-      "location": "Paris",
+      "url": "https://www.tower-research.com/open-positions/?gh_jid=8138524",
+      "location": "Singapore",
       "department": "",
       "company": "Tower Research Capital",
       "score": 85,
@@ -14662,19 +14696,6 @@
       ]
     },
     {
-      "id": "canonical:dbaeb0c0087c5522",
-      "title": "Software Engineer Intern - Summer 2027",
-      "url": "https://www.tower-research.com/open-positions/?gh_jid=8212158",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Tower Research Capital",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
       "id": "canonical:416d408eb770fd45",
       "title": "Software Developer Intern",
       "url": "https://www.tower-research.com/open-positions/?gh_jid=8212179",
@@ -14691,10 +14712,10 @@
       ]
     },
     {
-      "id": "canonical:19a13c3b45c2096e",
+      "id": "canonical:01712d03354e6437",
       "title": "Cubist Quantitative Researcher Intern",
-      "url": "https://boards.greenhouse.io/point72/jobs/7297611002?gh_jid=7297611002",
-      "location": "Hong Kong",
+      "url": "https://boards.greenhouse.io/point72/jobs/7297598002?gh_jid=7297598002",
+      "location": "Singapore",
       "department": "",
       "company": "Point72",
       "score": 93,
@@ -14705,10 +14726,10 @@
       ]
     },
     {
-      "id": "canonical:01712d03354e6437",
+      "id": "canonical:19a13c3b45c2096e",
       "title": "Cubist Quantitative Researcher Intern",
-      "url": "https://boards.greenhouse.io/point72/jobs/7297598002?gh_jid=7297598002",
-      "location": "Singapore",
+      "url": "https://boards.greenhouse.io/point72/jobs/7297611002?gh_jid=7297611002",
+      "location": "Hong Kong",
       "department": "",
       "company": "Point72",
       "score": 93,
@@ -15120,6 +15141,19 @@
       ]
     },
     {
+      "id": "canonical:bdc4c085bd1d62db",
+      "title": "Machine Learning/AI Infrastructure Engineering Intern (AI Platform) PhD, Winter 2027",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317917022",
+      "location": "Los Gatos,California,United States of America",
+      "department": "Engineering",
+      "company": "Netflix",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:5bdbbb6114c04263",
       "title": "Machine Learning/AI Scientist PhD Intern, Winter 2027",
       "url": "https://explore.jobs.netflix.net/careers/job/790317916733",
@@ -15129,19 +15163,6 @@
       "aliases": [
         "canonical:0f5dd33f1ad7d208"
       ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:bdc4c085bd1d62db",
-      "title": "Machine Learning/AI Infrastructure Engineering Intern (AI Platform) PhD, Winter 2027",
-      "url": "https://explore.jobs.netflix.net/careers/job/790317917022",
-      "location": "Los Gatos,California,United States of America",
-      "department": "Engineering",
-      "company": "Netflix",
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -15208,6 +15229,21 @@
       ]
     },
     {
+      "id": "canonical:d19545db62bdc3b4",
+      "title": "PhD Graduate Quantitative Researcher",
+      "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8213037",
+      "location": "Hong Kong",
+      "department": "",
+      "company": "Flow Traders",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:5826a425d15d5c11",
       "title": "Quantitative Researcher",
       "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8156203",
@@ -15221,21 +15257,6 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:d19545db62bdc3b4",
-      "title": "PhD Graduate Quantitative Researcher",
-      "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8213037",
-      "location": "Hong Kong",
-      "department": "",
-      "company": "Flow Traders",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
         "direct ATS"
       ]
     },
@@ -15319,15 +15340,12 @@
       ]
     },
     {
-      "id": "canonical:ffadb843c21bd341",
-      "title": "Software Engineer Intern - Summer 2027",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
-      "location": "SF",
-      "department": "Software",
+      "id": "canonical:1b33b491fc7263cf",
+      "title": "Software Engineering Intern (Summer 2027) ",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
+      "location": "Doha, Qatar ",
+      "department": "",
       "company": "Scale AI",
-      "aliases": [
-        "canonical:77fe08ffc47bcf55"
-      ],
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -15353,12 +15371,15 @@
       ]
     },
     {
-      "id": "canonical:1b33b491fc7263cf",
-      "title": "Software Engineering Intern (Summer 2027) ",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
-      "location": "Doha, Qatar ",
-      "department": "",
+      "id": "canonical:ffadb843c21bd341",
+      "title": "Software Engineer Intern - Summer 2027",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
+      "location": "SF",
+      "department": "Software",
       "company": "Scale AI",
+      "aliases": [
+        "canonical:77fe08ffc47bcf55"
+      ],
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -15367,10 +15388,10 @@
       ]
     },
     {
-      "id": "canonical:fc2dab6d3dbb22fc",
+      "id": "canonical:f72ac2c518d6964f",
       "title": "Software Engineer New Grad",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
-      "location": "SF",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
+      "location": "London, UK",
       "department": "Software",
       "company": "Scale AI",
       "score": 99,
@@ -15397,10 +15418,10 @@
       ]
     },
     {
-      "id": "canonical:f72ac2c518d6964f",
+      "id": "canonical:fc2dab6d3dbb22fc",
       "title": "Software Engineer New Grad",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
-      "location": "London, UK",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
+      "location": "SF",
       "department": "Software",
       "company": "Scale AI",
       "score": 99,
@@ -16352,6 +16373,19 @@
       ]
     },
     {
+      "id": "canonical:af99f3ab2ee8cd47",
+      "title": "2027 Software Dev Engineer Intern - Spain",
+      "url": "https://amazon.jobs/en/jobs/10555855/2027-software-dev-engineer-intern-spain",
+      "location": "Madrid",
+      "department": "Software Development",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:5e11e69c696c8a0a",
       "title": "Security Engineer Internship – 2027 (US)",
       "url": "https://amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us",
@@ -16398,19 +16432,6 @@
       "title": "2027 Software Dev Engineer Intern - France",
       "url": "https://amazon.jobs/en/jobs/10555863/2027-software-dev-engineer-intern-france",
       "location": "Clichy",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:af99f3ab2ee8cd47",
-      "title": "2027 Software Dev Engineer Intern - Spain",
-      "url": "https://amazon.jobs/en/jobs/10555855/2027-software-dev-engineer-intern-spain",
-      "location": "Madrid",
       "department": "Software Development",
       "company": "Amazon",
       "score": 85,
@@ -17434,22 +17455,6 @@
       ]
     },
     {
-      "id": "canonical:caf5e25513e7b970",
-      "title": "Software Engineer",
-      "url": "https://stripe.com/jobs/search?gh_jid=8212517",
-      "location": "Toronto, ON, Canada",
-      "department": "Software",
-      "company": "Stripe",
-      "aliases": [
-        "canonical:128ea6e33dce55c2"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
       "id": "canonical:df7294fbd93455be",
       "title": "Software Engineer - Early Career - Immediate Start",
       "url": "https://stripe.com/jobs/search?gh_jid=8212508",
@@ -17466,10 +17471,26 @@
       ]
     },
     {
-      "id": "canonical:b225a0af94850a24",
+      "id": "canonical:caf5e25513e7b970",
+      "title": "Software Engineer",
+      "url": "https://stripe.com/jobs/search?gh_jid=8212517",
+      "location": "Toronto, ON, Canada",
+      "department": "Software",
+      "company": "Stripe",
+      "aliases": [
+        "canonical:128ea6e33dce55c2"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:e8a5b9fc6e1a4de2",
       "title": "Software Engineer, Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130883",
-      "location": "Singapore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8031833",
+      "location": "Bengaluru",
       "department": "",
       "company": "Stripe",
       "score": 85,
@@ -17492,10 +17513,10 @@
       ]
     },
     {
-      "id": "canonical:e8a5b9fc6e1a4de2",
+      "id": "canonical:b225a0af94850a24",
       "title": "Software Engineer, Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8031833",
-      "location": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+      "location": "Singapore",
       "department": "",
       "company": "Stripe",
       "score": 85,
@@ -17509,6 +17530,19 @@
       "title": "Software Engineer, Intern ",
       "url": "https://stripe.com/jobs/search?gh_jid=8130807",
       "location": "Bucharest",
+      "department": "",
+      "company": "Stripe",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:11201074643ce9db",
+      "title": "Software Engineer, Intern (Summer or Winter)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8097801",
+      "location": "Dublin",
       "department": "",
       "company": "Stripe",
       "score": 85,
@@ -17535,19 +17569,6 @@
       ]
     },
     {
-      "id": "canonical:11201074643ce9db",
-      "title": "Software Engineer, Intern (Summer or Winter)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8097801",
-      "location": "Dublin",
-      "department": "",
-      "company": "Stripe",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
       "id": "canonical:dcdffbf0f5d02936",
       "title": "Software Engineer Intern - Summer or Winter",
       "url": "https://stripe.com/jobs/search?gh_jid=8130805",
@@ -17561,10 +17582,38 @@
       ]
     },
     {
-      "id": "canonical:d2da0508b4983912",
+      "id": "canonical:813e5792c4ee4443",
       "title": "Software Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8160776",
-      "location": "Singapore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
+      "location": "Dublin",
+      "department": "",
+      "company": "Stripe",
+      "score": 91,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad"
+      ]
+    },
+    {
+      "id": "canonical:f1b7875beb4816bc",
+      "title": "Software Engineer New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130930",
+      "location": "London, UK",
+      "department": "Software",
+      "company": "Stripe",
+      "score": 91,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad"
+      ]
+    },
+    {
+      "id": "canonical:43b3c96fb5cd3ef7",
+      "title": "Software Engineer, New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130922",
+      "location": "Bucharest",
       "department": "",
       "company": "Stripe",
       "score": 91,
@@ -17592,20 +17641,6 @@
       ]
     },
     {
-      "id": "canonical:813e5792c4ee4443",
-      "title": "Software Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
-      "location": "Dublin",
-      "department": "",
-      "company": "Stripe",
-      "score": 91,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad"
-      ]
-    },
-    {
       "id": "canonical:393d4afb3f9ec25c",
       "title": "Software Engineer New Grad",
       "url": "https://stripe.com/jobs/search?gh_jid=8157838",
@@ -17624,24 +17659,10 @@
       ]
     },
     {
-      "id": "canonical:f1b7875beb4816bc",
-      "title": "Software Engineer New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130930",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Stripe",
-      "score": 91,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad"
-      ]
-    },
-    {
-      "id": "canonical:43b3c96fb5cd3ef7",
+      "id": "canonical:d2da0508b4983912",
       "title": "Software Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130922",
-      "location": "Bucharest",
+      "url": "https://stripe.com/jobs/search?gh_jid=8160776",
+      "location": "Singapore",
       "department": "",
       "company": "Stripe",
       "score": 91,
@@ -18731,15 +18752,15 @@
       ]
     },
     {
-      "id": "canonical:6f052f41bfe12eb1",
-      "title": "Software Engineer New Grad - Software",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696058002",
-      "location": "Redmond, WA",
+      "id": "canonical:1659145d5a3bb946",
+      "title": "Software Engineer New Grad - Software - Starlink",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696080002",
+      "location": "Palo Alto, CA",
       "department": "Hardware",
       "company": "SpaceX",
       "aliases": [
-        "canonical:ff94ce3e3a61871d",
-        "https://greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002"
+        "canonical:65b7744d39e701da",
+        "https://greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002"
       ],
       "score": 99,
       "scoreReasons": [
@@ -18750,15 +18771,15 @@
       ]
     },
     {
-      "id": "canonical:1659145d5a3bb946",
-      "title": "Software Engineer New Grad - Software - Starlink",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696080002",
-      "location": "Palo Alto, CA",
+      "id": "canonical:6f052f41bfe12eb1",
+      "title": "Software Engineer New Grad - Software",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696058002",
+      "location": "Redmond, WA",
       "department": "Hardware",
       "company": "SpaceX",
       "aliases": [
-        "canonical:65b7744d39e701da",
-        "https://greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002"
+        "canonical:ff94ce3e3a61871d",
+        "https://greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002"
       ],
       "score": 99,
       "scoreReasons": [
@@ -18779,21 +18800,6 @@
         "canonical:fb01bf97eeabc1a1",
         "https://greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002"
       ],
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:5c783175efb2d21d",
-      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002",
-      "location": "Bastrop, TX",
-      "department": "",
-      "company": "SpaceX",
       "score": 99,
       "scoreReasons": [
         "SWE-aligned",
@@ -18833,10 +18839,10 @@
       ]
     },
     {
-      "id": "canonical:84beb60eb4400bde",
+      "id": "canonical:5c783175efb2d21d",
       "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
-      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002",
+      "location": "Bastrop, TX",
       "department": "",
       "company": "SpaceX",
       "score": 99,
@@ -18848,16 +18854,12 @@
       ]
     },
     {
-      "id": "canonical:f2d1867fa59bed95",
-      "title": "Software Engineer New Grad - Software - Starship",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8743362002",
-      "location": "Hawthorne, CA",
-      "department": "Software",
+      "id": "canonical:84beb60eb4400bde",
+      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
+      "location": "Palo Alto, CA",
+      "department": "",
       "company": "SpaceX",
-      "aliases": [
-        "canonical:59a779057245b873",
-        "https://greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002"
-      ],
       "score": 99,
       "scoreReasons": [
         "SWE-aligned",
@@ -18876,6 +18878,25 @@
       "aliases": [
         "canonical:add981c52fbf5a78",
         "https://greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:f2d1867fa59bed95",
+      "title": "Software Engineer New Grad - Software - Starship",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8743362002",
+      "location": "Hawthorne, CA",
+      "department": "Software",
+      "company": "SpaceX",
+      "aliases": [
+        "canonical:59a779057245b873",
+        "https://greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002"
       ],
       "score": 99,
       "scoreReasons": [
@@ -18953,10 +18974,10 @@
       ]
     },
     {
-      "id": "canonical:5a9fbac785ef8508",
+      "id": "canonical:7a93e07cc06c9e7e",
       "title": "Web Engineer Intern",
-      "url": "https://epicgames.com/careers/jobs/6163851004?gh_jid=6163851004",
-      "location": "London,England,United Kingdom",
+      "url": "https://epicgames.com/careers/jobs/6174265004?gh_jid=6174265004",
+      "location": "Novi Sad,Vojvodina,Serbia",
       "department": "",
       "company": "Epic Games",
       "score": 75,
@@ -18965,10 +18986,10 @@
       ]
     },
     {
-      "id": "canonical:7a93e07cc06c9e7e",
+      "id": "canonical:5a9fbac785ef8508",
       "title": "Web Engineer Intern",
-      "url": "https://epicgames.com/careers/jobs/6174265004?gh_jid=6174265004",
-      "location": "Novi Sad,Vojvodina,Serbia",
+      "url": "https://epicgames.com/careers/jobs/6163851004?gh_jid=6163851004",
+      "location": "London,England,United Kingdom",
       "department": "",
       "company": "Epic Games",
       "score": 75,
@@ -20536,10 +20557,12 @@
       "aliases": [
         "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011589",
         "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011590",
+        "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011594",
         "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011595",
         "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011598",
         "workday:JR-011589",
         "workday:JR-011590",
+        "workday:JR-011594",
         "workday:JR-011595",
         "workday:JR-011598"
       ],
@@ -27568,23 +27591,6 @@
       ]
     },
     {
-      "id": "canonical:cd5cbe707ad621aa",
-      "title": "Software Engineer Intern",
-      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/Software-Engineering-Intern---Summer-2027_331359",
-      "location": "Sarasota, FL",
-      "department": "Software",
-      "company": "CACI",
-      "aliases": [
-        "canonical:0a2d85e27b451bef"
-      ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:1a66436edbd81a79",
       "title": "AI Systems and Infrastructure Engineering Intern",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Austin-TX/Intern---AI-Systems-and-Infrastructure-Engineering_JR109990",
@@ -27807,20 +27813,6 @@
       "location": "Seattle, WA / SF / Austin, TX / San Jose, CA / NYC / Lehi, UT",
       "department": "AI/ML/Data",
       "company": "Adobe",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:780d31d373f4778d",
-      "title": "Software Engineer Intern",
-      "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Software-Engineering-Intern--Summer-2027-_01870410",
-      "location": "Aurora, CO",
-      "department": "Software",
-      "company": "RTX",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -30512,62 +30504,10 @@
       ]
     },
     {
-      "id": "canonical:5813af666ebb941e",
-      "title": "Summer Analyst Intern - Americas - Engineering",
-      "url": "https://higher.gs.com/roles/171564?type=students",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Goldman Sachs",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:583e0ab3c91b3f9c",
-      "title": "Summer Analyst Intern - Americas - Engineering",
-      "url": "https://higher.gs.com/roles/171565?type=students",
-      "location": "Salt Lake City, UT",
-      "department": "Software",
-      "company": "Goldman Sachs",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
       "id": "canonical:b8a29a1ae0d517dc",
       "title": "Summer Analyst Intern - Engineering",
       "url": "https://higher.gs.com/roles/177808?type=students",
       "location": "Seattle, WA",
-      "department": "Software",
-      "company": "Goldman Sachs",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:33516ccb1ec2842f",
-      "title": "Summer Analyst Intern - Engineering",
-      "url": "https://higher.gs.com/roles/170637?type=students",
-      "location": "Birmingham, UK",
-      "department": "Software",
-      "company": "Goldman Sachs",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:ae37713f2e83b31b",
-      "title": "Summer Analyst Intern - Engineering",
-      "url": "https://higher.gs.com/roles/171553?type=students",
-      "location": "Dallas, TX",
       "department": "Software",
       "company": "Goldman Sachs",
       "score": 85,
@@ -32263,6 +32203,19 @@
       ]
     },
     {
+      "id": "canonical:fea293744975d99e",
+      "title": "Data Architecture & Engineering Intern",
+      "url": "https://jobs.jobvite.com/aarete/job/otGLAfwe?nl=1&nl=1&fr=false",
+      "location": "Chicago, IL",
+      "department": "AI/ML/Data",
+      "company": "AArete",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:dd330df63152542e",
       "title": "Software Engineer Intern",
       "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-Intern---Summer-2027-_01870613",
@@ -33175,6 +33128,22 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:54bd08feb83ea44b",
+      "title": "Software Engineer Intern - Web Applications - Summer 2027",
+      "url": "https://ats.rippling.com/collieraerospace/jobs/4981b0ba-5b6f-4ebe-95c0-9d1cda036b77",
+      "location": "Newport News, VA",
+      "department": "Software",
+      "company": "Collier Aerospace",
+      "aliases": [
+        "canonical:d00855cead8c7be5"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
       ]
     },
     {
@@ -35086,6 +35055,20 @@
       ]
     },
     {
+      "id": "canonical:389cf01851a5036f",
+      "title": "Software Engineer Intern - R&D Program",
+      "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7993376003",
+      "location": "Seattle, WA",
+      "department": "Software",
+      "company": "Axon",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:7ce49b49d984b6e0",
       "title": "Engineering Intern",
       "url": "https://energytransfer.taleo.net/careersection/etp_ext/jobdetail.ftl?job=2610003366",
@@ -36318,6 +36301,20 @@
       ]
     },
     {
+      "id": "canonical:5550a7c9e85aa305",
+      "title": "Software Engineer Intern",
+      "url": "https://relx.wd3.myworkdayjobs.com/en-US/LexisNexisLegal/job/Raleigh-NC/Software-Engineer-Internship_R118692",
+      "location": "Raleigh, NC",
+      "department": "Software",
+      "company": "LexisNexis Legal & Professional",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:35b774417ae5e3e5",
       "title": "Software Engineer Intern",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556991773",
@@ -37447,25 +37444,26 @@
       ]
     },
     {
-      "id": "canonical:00cce227258184d2",
-      "title": "Software Engineer Intern",
-      "url": "https://careers.garmin.com/jobs/20177?icims=1",
-      "location": "Manhattan, KS",
-      "department": "Hardware",
-      "company": "Garmin",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
       "id": "canonical:6b23b235accef262",
       "title": "Software Engineer Intern",
       "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4323651009",
       "location": "SF",
       "department": "Software",
       "company": "Emergent Labs",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:e654783b50a3af44",
+      "title": "Data Pipeline Engineer Intern - Splunk Engineering",
+      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Intern_R-00192446-1",
+      "location": "Remote in USA",
+      "department": "AI/ML/Data",
+      "company": "Leidos",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -37954,6 +37952,19 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:dbaeb0c0087c5522",
+      "title": "Software Engineer Intern - Summer 2027",
+      "url": "https://www.tower-research.com/open-positions/?gh_jid=8212158",
+      "location": "NYC",
+      "department": "Software",
+      "company": "Tower Research Capital",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
       ]
     },
     {
@@ -39028,20 +39039,6 @@
       "score": 83,
       "scoreReasons": [
         "SWE-aligned",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:17a65bf77dd373da",
-      "title": "Software Engineer Intern - Digital Product: Software Engineering",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Software-Engineering_JR-202620546",
-      "location": "Austin, TX / Milford, MI / Mountain View, CA / Warren, MI",
-      "department": "Software",
-      "company": "General Motors",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
         "direct ATS"
       ]
     },
@@ -51866,19 +51863,6 @@
       ]
     },
     {
-      "id": "canonical:d1da7b2ac572df8f",
-      "title": "Engineering New Analyst - Engineering",
-      "url": "https://higher.gs.com/roles/171570?type=students",
-      "location": "Salt Lake City, UT",
-      "department": "Software",
-      "company": "Goldman Sachs",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
       "id": "canonical:760df593b758dd84",
       "title": "Software Engineer TS",
       "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer_R175644-1",
@@ -55657,20 +55641,6 @@
       ]
     },
     {
-      "id": "canonical:f41d151d8aff4ec4",
-      "title": "Database Application Development Engineer - Foundry Automation",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Database-Application-Development-Engineer_JR0286744",
-      "location": "Hillsboro, OR / Phoenix, AZ",
-      "department": "Software",
-      "company": "Intel",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:bdc217542b054c96",
       "title": "Software Engineer 2",
       "url": "https://jobs.smartrecruiters.com/Versant3/744000146840259",
@@ -58824,8 +58794,7 @@
       "company": "RTX",
       "aliases": [
         "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-I---Onsite-_01872452",
-        "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-I--Onsite-_01873222",
-        "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-I--Onsite-_01875565"
+        "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-I--Onsite-_01873222"
       ],
       "score": 93,
       "scoreReasons": [
@@ -61316,20 +61285,6 @@
       ]
     },
     {
-      "id": "canonical:d9f22370b9562918",
-      "title": "AI Materials Research Engineer",
-      "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/AI-Materials-Research-Engineer_R2628482-1",
-      "location": "Santa Clara, CA",
-      "department": "AI/ML/Data",
-      "company": "Applied Materials",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:d74eee06a705708e",
       "title": "Software Engineer 1",
       "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA/Software-Engineer-1_R117973",
@@ -62035,20 +61990,6 @@
       ]
     },
     {
-      "id": "canonical:7873df356ac0c168",
-      "title": "Research Scientist - Networking Research",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Networking-Research---PhD-New-College-Grad-2026_JR2024900-1",
-      "location": "Santa Clara, CA",
-      "department": "AI/ML/Data",
-      "company": "NVIDIA",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:919b3a921c8a4d7d",
       "title": "Data & AI Solutions Engineering Analyst - Consultative Offerings",
       "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Analyst-Data-AI-Solutions-Engineering/361306",
@@ -62251,20 +62192,6 @@
       "location": "Remote in USA",
       "department": "Software",
       "company": "FiscalNote",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:a2b001191829fcde",
-      "title": "AI and ML Engineer",
-      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/AI-and-ML-Engineer_R0250044",
-      "location": "Chantilly, VA / McLean, VA",
-      "department": "AI/ML/Data",
-      "company": "Booz Allen",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -62570,19 +62497,6 @@
       "location": "Tulsa, OK",
       "department": "AI/ML/Data",
       "company": "L3Harris Technologies",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:81c9019dc796e405",
-      "title": "Software Engineer 1 - Trust Tech",
-      "url": "https://corporate.trustpilot.com/careers/job/8081169?gh_jid=8081169",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Trustpilot",
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -62976,6 +62890,21 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:413ea1a6ebb758cd",
+      "title": "Graduate Software Engineer - Bridgend",
+      "url": "https://apply.workable.com/grayce/j/1789116104/apply",
+      "location": "Bridgend, UK",
+      "department": "Software",
+      "company": "Grayce",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
         "direct ATS"
       ]
     },
@@ -68393,6 +68322,20 @@
       ]
     },
     {
+      "id": "canonical:0a2d85e27b451bef",
+      "title": "Software Engineering Intern – Summer 2027",
+      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/Software-Engineering-Intern---Summer-2027_331359",
+      "location": "Sarasota, FL, US",
+      "department": "Software / Summer 2027",
+      "company": "CACI",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:9df2fedbd1c4dace",
       "title": "Engineering Intern (Electrical / Mechanical / GNC / Software)",
       "url": "https://job-boards.greenhouse.io/katalyst/jobs/6176711004",
@@ -69060,19 +69003,6 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:d00855cead8c7be5",
-      "title": "Software Engineering Intern - Web Applications (Summer 2027)",
-      "url": "https://ats.rippling.com/collieraerospace/jobs/4981b0ba-5b6f-4ebe-95c0-9d1cda036b77",
-      "location": "Newport News, VA",
-      "department": "Software / Summer 2027",
-      "company": "Collier Aerospace",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
       ]
     }
   ],
