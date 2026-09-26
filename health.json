@@ -1,26 +1,41 @@
 {
   "Microsoft": {
-    "consecutiveFailures": 154,
+    "consecutiveFailures": 155,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 134,
+    "consecutiveFailures": 135,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
+  "Nvidia": {
+    "consecutiveFailures": 1,
+    "lastError": "workday nvidia: expected JSON, got text/html: <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n    <meta http-equiv=\"Content-",
+    "alerted": false
+  },
+  "Snap": {
+    "consecutiveFailures": 1,
+    "lastError": "workday snap: expected JSON, got text/html: <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n    <meta http-equiv=\"Content-",
+    "alerted": false
+  },
   "Postman": {
-    "consecutiveFailures": 62,
+    "consecutiveFailures": 63,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "ClickHouse": {
-    "consecutiveFailures": 167,
+    "consecutiveFailures": 168,
     "lastError": "greenhouse clickhouse: HTTP 404",
     "alerted": true
   },
+  "BlackRock": {
+    "consecutiveFailures": 1,
+    "lastError": "workday blackrock: expected JSON, got text/html: <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n    <meta http-equiv=\"Content-",
+    "alerted": false
+  },
   "World Labs": {
-    "consecutiveFailures": 96,
+    "consecutiveFailures": 97,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   }
