@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-09-27T19:07:52.906Z",
+  "generatedAt": "2026-09-27T22:05:54.611Z",
   "companyCount": 297,
   "okCount": 292,
-  "jobCount": 3849,
+  "jobCount": 3848,
   "firstSeen": {
     "canonical:37665850921afcbe": "2026-09-22T11:32:18.603Z",
     "https://www.google.com/about/careers/applications/jobs/results/137787779495928518-software-engineer-ii-gti-threat-intelligence?target_level=EARLY&target_level=INTERN": "2026-09-22T11:32:18.603Z",
@@ -26673,6 +26673,9 @@
     "canonical:1fec9a604b3bd7c5": "2026-09-25T20:35:24.501Z",
     "https://jobs.ashbyhq.com/junior/23ee686b-d305-4ac9-860d-16c99ddb4891": "2026-09-25T20:35:24.501Z",
     "ashby:23ee686b-d305-4ac9-860d-16c99ddb4891": "2026-09-25T20:35:24.501Z",
+    "canonical:8fa19e59aa634156": "2026-09-27T19:07:52.906Z",
+    "https://jobs.ashbyhq.com/dexmate/eac26b6f-1a53-441f-8e52-ee0a0b1bc119/application?embed=true": "2026-09-27T19:07:52.906Z",
+    "ashby:eac26b6f-1a53-441f-8e52-ee0a0b1bc119": "2026-09-27T19:07:52.906Z",
     "workday:JR1001434": "2026-09-23T14:26:59.524Z",
     "workday:R73630": "2026-09-23T14:26:59.524Z",
     "canonical:dfebe5919a290031": "2026-09-23T18:29:44.298Z",
@@ -26795,7 +26798,9 @@
     "workday:R0248132": "2026-09-23T14:26:59.524Z",
     "workday:R0248115": "2026-09-23T14:26:59.524Z",
     "workday:R0248130": "2026-09-23T14:26:59.524Z",
+    "canonical:33837715d0442ad3": "2026-09-27T19:07:52.906Z",
     "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Menomonee-Falls-WI/Software-Engineer-Intern_JR-051426-1": "2026-09-27T10:46:50.487Z",
+    "https://brunswick.wd1.myworkdayjobs.com/search/job/Menomonee-Falls-WI/Software-Engineer-Intern_JR-051426-1": "2026-09-27T19:07:52.906Z",
     "workday:R0248137": "2026-09-23T14:26:59.524Z",
     "workday:R0248141": "2026-09-23T14:26:59.524Z",
     "workday:R0248140": "2026-09-23T14:26:59.524Z",
@@ -26935,8 +26940,6 @@
     "canonical:1c00ae49905c02d7": "2026-09-26T01:57:58.411Z",
     "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Software-Developer--Reston--VA-_R2603002": "2026-09-26T01:57:58.411Z",
     "workday:R2603002": "2026-09-23T14:26:59.524Z",
-    "canonical:b2545381d8cad329": "2026-09-27T15:27:10.172Z",
-    "https://tel.wd3.myworkdayjobs.com/tel-careers/job/Austin-RiverSouth/Data-Platforms-Engineer-Summer-2027-Intern_R26-01498": "2026-09-27T15:27:10.172Z",
     "canonical:836c7e9421c2cc03": "2026-09-24T13:03:59.684Z",
     "https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Austin-Oakhill-Office/Microcontrollers-System-Engineering-Intern---Summer-2027_R-10066400-1": "2026-09-24T13:03:59.684Z",
     "workday:R-10065538": "2026-09-23T14:26:59.524Z",
@@ -28181,6 +28184,7 @@
     "req:hudson river trading:8052083": "2026-09-24T13:03:59.684Z",
     "role:hudson river trading:c engineer intern or python software": "2026-09-24T13:03:59.684Z",
     "role:junior ai:engineer intern software": "2026-09-25T17:22:53.399Z",
+    "role:dexmate:engineer frontend intern": "2026-09-27T19:07:52.906Z",
     "role:obsidian solutions group:3d developer intern unity": "2026-09-23T18:29:44.298Z",
     "role:axon:engineer firmware intern platform": "2026-09-24T20:55:38.329Z",
     "role:deloitte:and cyber engineer government intern public scholar services software": "2026-09-24T02:47:46.931Z",
@@ -28204,6 +28208,7 @@
     "workday:mastercard:R-284901": "2026-09-23T14:26:59.524Z",
     "role:mastercard:data engineer intern": "2026-09-23T14:26:59.524Z",
     "workday:mastercard:R-284869": "2026-09-23T21:40:36.971Z",
+    "workday:brunswick:JR-051426": "2026-09-27T19:07:52.906Z",
     "workday:geaerospace:R5039302": "2026-09-26T07:03:01.651Z",
     "role:ge aerospace:ai applied intern": "2026-09-26T07:03:01.651Z",
     "workday:igsenergy:R6263": "2026-09-24T17:51:04.764Z",
@@ -28217,7 +28222,6 @@
     "workday:ag:JR10429196": "2026-09-27T00:32:32.456Z",
     "role:airbus:engineer intern software": "2026-09-27T00:32:32.456Z",
     "role:icf international:developer intern software": "2026-09-26T01:57:58.411Z",
-    "role:tokyo electron:data engineer intern platforms": "2026-09-27T15:27:10.172Z",
     "workday:nxp:R-10066400": "2026-09-24T13:03:59.684Z",
     "role:nxp semiconductors:engineer intern microcontrollers system": "2026-09-24T13:03:59.684Z",
     "workday:td:R_1509223": "2026-09-25T01:53:43.021Z",
@@ -44785,20 +44789,6 @@
       ]
     },
     {
-      "id": "canonical:8fa19e59aa634156",
-      "title": "Frontend Engineer Intern",
-      "url": "https://jobs.ashbyhq.com/dexmate/eac26b6f-1a53-441f-8e52-ee0a0b1bc119/application?embed=true",
-      "location": "Fremont, CA",
-      "department": "Software",
-      "company": "Dexmate",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:5beb63ad5b91a27f",
       "title": "Software Engineer Intern",
       "url": "https://jobs.ashbyhq.com/spacial/67b76194-6cc0-4d37-a3e3-c21a14ff4a26/application?embed=true",
@@ -54388,6 +54378,20 @@
       "location": "Minneapolis, MN / Denver, CO",
       "department": "AI/ML/Data",
       "company": "Xcel Energy",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:b2545381d8cad329",
+      "title": "Data Platforms Engineer Intern",
+      "url": "https://tel.wd3.myworkdayjobs.com/tel-careers/job/Austin-RiverSouth/Data-Platforms-Engineer-Summer-2027-Intern_R26-01498",
+      "location": "Austin, TX",
+      "department": "AI/ML/Data",
+      "company": "Tokyo Electron",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -91254,20 +91258,6 @@
       "location": "Atlanta, GA",
       "department": "Software / Summer 2027",
       "company": "Booz Allen",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:33837715d0442ad3",
-      "title": "Software Engineer Intern",
-      "url": "https://brunswick.wd1.myworkdayjobs.com/search/job/Menomonee-Falls-WI/Software-Engineer-Intern_JR-051426-1",
-      "location": "Menomonee Falls, WI",
-      "department": "Software / Not stated",
-      "company": "Brunswick",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
