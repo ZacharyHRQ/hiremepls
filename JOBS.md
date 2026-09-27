@@ -1,6 +1,6 @@
 # Open Internships
 
-**3857** internships across **291/297** companies — last updated 2026-09-27.
+**3855** internships across **291/297** companies — last updated 2026-09-27.
 
 ## Companies
 
@@ -37,7 +37,7 @@
 - [AHEAD](#ahead) (2)
 - [AI Security Institute](#ai-security-institute) (1)
 - [AIG](#aig) (2)
-- [Airbus](#airbus) (5)
+- [Airbus](#airbus) (3)
 - [Akuna Capital](#akuna-capital) (1)
 - [Akuna Capital University](#akuna-capital-university) (8)
 - [Al Warren Oil Company](#al-warren-oil-company) (1)
@@ -185,7 +185,7 @@
 - [Boeing](#boeing) (4)
 - [Boerboel](#boerboel) (1)
 - [Boom Supersonic](#boom-supersonic) (1)
-- [Booz Allen](#booz-allen) (47)
+- [Booz Allen](#booz-allen) (46)
 - [Bosch Home Comfort](#bosch-home-comfort) (4)
 - [Boston Consulting Group](#boston-consulting-group) (2)
 - [Boston Scientific](#boston-scientific) (4)
@@ -354,7 +354,6 @@
 - [Dick's Sporting Goods](#dick-s-sporting-goods) (1)
 - [DiDi Global](#didi-global) (2)
 - [Diesel Laptops](#diesel-laptops) (1)
-- [Digs](#digs) (1)
 - [DiligenceVault](#diligencevault) (1)
 - [DimeHealth AI](#dimehealth-ai) (1)
 - [Dimensional Fund Advisors](#dimensional-fund-advisors) (3)
@@ -490,7 +489,7 @@
 - [General Dynamics Information Technology](#general-dynamics-information-technology) (8)
 - [General Dynamics Mission Systems](#general-dynamics-mission-systems) (25)
 - [General Matter](#general-matter) (3)
-- [General Motors](#general-motors) (10)
+- [General Motors](#general-motors) (8)
 - [Genetec](#genetec) (4)
 - [Geneva Trading](#geneva-trading) (3)
 - [GenMD](#genmd) (1)
@@ -510,7 +509,7 @@
 - [GlobalFoundries](#globalfoundries) (2)
 - [Globus Medical](#globus-medical) (1)
 - [GM financial](#gm-financial) (5)
-- [Goldman Sachs](#goldman-sachs) (1)
+- [Goldman Sachs](#goldman-sachs) (8)
 - [Google](#google) (33)
 - [Gordon Food Service](#gordon-food-service) (4)
 - [GoTo Group](#goto-group) (1)
@@ -538,7 +537,6 @@
 - [HarmonyTech](#harmonytech) (1)
 - [Harris Computer](#harris-computer) (1)
 - [Harvey](#harvey) (1)
-- [Hastings Direct](#hastings-direct) (1)
 - [Hatch IT](#hatch-it) (2)
 - [HCompany](#hcompany) (1)
 - [Headlands Tech Holdings](#headlands-tech-holdings) (2)
@@ -642,7 +640,7 @@
 - [Jobsbridge](#jobsbridge) (10)
 - [John Deere](#john-deere) (1)
 - [John Gore Organization](#john-gore-organization) (1)
-- [Johns Hopkins Applied Physics Laboratory](#johns-hopkins-applied-physics-laboratory) (48)
+- [Johns Hopkins Applied Physics Laboratory](#johns-hopkins-applied-physics-laboratory) (47)
 - [Johnson & Johnson](#johnson-johnson) (2)
 - [Johnson Controls](#johnson-controls) (3)
 - [JP Morgan Chase](#jp-morgan-chase) (4)
@@ -674,7 +672,7 @@
 - [kos.ai](#kos-ai) (1)
 - [KOSTAL Group](#kostal-group) (1)
 - [Kyndryl](#kyndryl) (1)
-- [L3Harris Technologies](#l3harris-technologies) (33)
+- [L3Harris Technologies](#l3harris-technologies) (32)
 - [LabCorp](#labcorp) (2)
 - [Lambda](#lambda) (1)
 - [Lazard](#lazard) (2)
@@ -852,7 +850,7 @@
 - [Optimove](#optimove) (1)
 - [Optiver](#optiver) (12)
 - [Optum](#optum) (1)
-- [Oracle](#oracle) (8)
+- [Oracle](#oracle) (7)
 - [Oratomic](#oratomic) (2)
 - [Oshkosh](#oshkosh) (10)
 - [Pace](#pace) (2)
@@ -970,6 +968,7 @@
 - [Remodel Health](#remodel-health) (1)
 - [Renaissance Technologies](#renaissance-technologies) (1)
 - [Rendezvous Robotics](#rendezvous-robotics) (1)
+- [Rentvision](#rentvision) (1)
 - [Replit](#replit) (2)
 - [Repsol](#repsol) (3)
 - [Resonetics](#resonetics) (1)
@@ -1079,7 +1078,6 @@
 - [SOSi](#sosi) (1)
 - [SOTI](#soti) (1)
 - [SourceDirect Talent](#sourcedirect-talent) (1)
-- [Southwest Airlines](#southwest-airlines) (1)
 - [SpaceX](#spacex) (28)
 - [Spacial AI](#spacial-ai) (1)
 - [SPAICE Technology](#spaice-technology) (1)
@@ -1120,7 +1118,7 @@
 - [Surge AI](#surge-ai) (1)
 - [Susquehanna](#susquehanna) (1)
 - [Susquehanna International Group](#susquehanna-international-group) (8)
-- [Susquehanna International Group (SIG)](#susquehanna-international-group-sig) (7)
+- [Susquehanna International Group (SIG)](#susquehanna-international-group-sig) (8)
 - [Susquehanna Investment Group](#susquehanna-investment-group) (1)
 - [Swarm Aero](#swarm-aero) (1)
 - [SWBC](#swbc) (1)
@@ -1571,8 +1569,6 @@
 | --- | --- | --- | --- | --- |
 | [Associate Embedded Software Engineer](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bingen-WA/Associate-Embedded-Software-Engineer_JR10443985) | 93 | Bingen, WA | Hardware | 2026-09-23 |
 | [HMI/Desktop Applications Software Engineer](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bingen-WA/HMI-Desktop-Applications-Software-Engineer_JR10439506) | 93 | Bingen, WA | Software | 2026-09-16 |
-| [Full-Stack Software Developer Intern](https://ag.wd3.myworkdayjobs.com/Airbus/job/Portsmouth/Software-Developer--Full-Stack--Placement--13-months-_JR10426667) | 93 | Portsmouth, UK | Software | 2026-09-07 |
-| [Software Engineering Intern](https://ag.wd3.myworkdayjobs.com/Airbus/job/Filton/Software-Engineering-Placement--125-months-_JR10429196) | 93 | Filton, Bristol, UK | Software | 2026-09-07 |
 | [Graduate Airframe Automation Engineer](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bristol-Area/AGGP2027---Graduate-Airframe-Automation-Engineer_JR10428292) | 99 | Bristol, UK | Software | 2026-09-04 |
 
 ## Akuna Capital
@@ -2785,7 +2781,6 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [University - 2027 Summer Games Data Scientist Intern - Ft. Walton Beach, FL](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Data-Scientist-Intern---Ft-Walton-Beach--FL_R0248409) | 93 | Fort Walton Beach, FL | Data & ML/AI / Summer 2027 | 2026-09-20 |
-| [AI RAN Telecommunications Engineer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/AI-RAN-Telecommunications-Engineer-Intern_R0246869) | 93 | McLean, VA | Data & ML/AI / Not stated | 2026-09-20 |
 | [University - 2027 Summer Games Software Developer Intern - Atlanta, GA](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Atlanta-GA/University---2027-Summer-Games-Software-Developer-Intern---Atlanta--GA_R0248138) | 93 | Atlanta, GA | Software / Summer 2027 | 2026-09-20 |
 | [Software Engineer Intern - Summer 2027](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fayetteville-NC/University---Summer-2027--Software-Engineer-Intern_R0249225) | 93 | Fayetteville, NC | Software | 2026-09-11 |
 | [Applied AI Intern](https://bah.wd1.myworkdayjobs.com/Confidential/job/Washington-DC/University--Applied-AI-Intern_R0248853) | 93 | Washington, DC | Software | 2026-09-09 |
@@ -4206,12 +4201,6 @@
 | --- | --- | --- | --- | --- |
 | [Software Engineer](https://jobs.smartrecruiters.com/DieselLaptops/743999719953833) | 93 | Dallas, TX | Software | 2026-08-18 |
 
-## Digs
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineering Intern - Test Automation](https://job-boards.greenhouse.io/digs/jobs/4663939006) | 93 | Vancouver, WA | Software Engineering | 2026-08-25 |
-
 ## DiligenceVault
 
 | Title | Score | Location | Department | First seen |
@@ -5233,8 +5222,6 @@
 | [Software Engineer - AV Frameworks](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Frameworks---Early-Career_JR-202619943) | 93 | Sunnyvale, CA | Software | 2026-09-10 |
 | [Machine Learning Systems Engineer - Data Labeling Engineering](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939) | 93 | Sunnyvale, CA | Software | 2026-09-10 |
 | [Software Engineer Early Career - AV Launch](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/oftware-Engineer--AV-Launch---Early-Career_JR-202619888) | 93 | Sunnyvale, CA | Hardware | 2026-09-10 |
-| [Entry Level Software Design Release Engineer](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/GM-Global-Technical-Center---Cole-Engineering-Center-Tower/Entry-Level-Software-Design-Release-Engineer_JR-202618509) | 93 | Milford, MI / Warren, MI | Hardware | 2026-09-08 |
-| [Entry Level Hardware Design and Validation - Vehicle Software and Electronics Engineering](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Milford-Michigan-United-States-of-America/Entry-Level-Hardware-Design-and-Validation_JR-202618739) | 93 | Milford, MI / Warren, MI | Hardware | 2026-09-01 |
 
 ## Genetec
 
@@ -5379,7 +5366,14 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Summer Analyst Intern - Engineering](https://higher.gs.com/roles/170644?type=students) | 85 | London, UK | Software | 2026-09-22 |
+| [Summer Analyst Intern - Engineering](https://higher.gs.com/roles/177808?type=students) | 85 | Seattle, WA | Software | 2026-09-22 |
+| [Summer Analyst Intern - Engineering](https://higher.gs.com/roles/170637?type=students) | 85 | Birmingham, UK | Software | 2026-09-22 |
+| [Summer Analyst Intern - Engineering](https://higher.gs.com/roles/171553?type=students) | 85 | Dallas, TX | Software | 2026-09-22 |
 | [Software Engineer - Data](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/169292) | 85 | London, UK | Software | 2026-09-12 |
+| [Summer Analyst Intern - Americas - Engineering](https://higher.gs.com/roles/171564?type=students) | 85 | NYC | Software | 2026-09-04 |
+| [Summer Analyst Intern - Americas - Engineering](https://higher.gs.com/roles/171565?type=students) | 85 | Salt Lake City, UT | Software | 2026-09-04 |
+| [Engineering New Analyst - Engineering](https://higher.gs.com/roles/171570?type=students) | 85 | Salt Lake City, UT | Software | 2026-08-24 |
 
 ## Google
 
@@ -5589,12 +5583,6 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [New Grad: Software Engineer](https://jobs.ashbyhq.com/harvey/fe8e594b-f2e1-453b-8a0d-e0b0bfdf745b) | 99 | San Francisco, CA | — | 2026-08-17 |
-
-## Hastings Direct
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Pricing Automation Engineer](https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/London/Pricing-Automation-Engineer_60014016-1) | 93 | London, UK / Cardiff, UK / Leicester, UK / Belfast, UK / Bexhill, Bexhill-on-Sea, UK | Software | 2026-09-10 |
 
 ## Hatch IT
 
@@ -6339,7 +6327,6 @@
 | [Developer Cyber-Physical Systems New Grad](https://careers.jhuapl.edu/jobs/60022?icims=1) | 81 | Laurel, MD | Hardware | 2026-09-14 |
 | [Engineering/Science Intern - Tailored Autonomous Systems](https://careers.jhuapl.edu/jobs/59968?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-09-12 |
 | [Decision Science Intern - Software Engineer](https://careers.jhuapl.edu/jobs/60040?icims=1) | 85 | Laurel, MD | Software | 2026-09-11 |
-| [Software Engineer New Grad - Multiple Teams](https://careers.jhuapl.edu/jobs/59817?icims=1) | 91 | Laurel, MD | Software | 2026-09-10 |
 | [Robotics & Autonomous Systems Engineer - Tailored Autonomous Systems](https://careers.jhuapl.edu/jobs/59984?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-09-10 |
 | [Software Engineer/Data Scientist/Ontologist Intern - Threat Analytic Systems](https://careers.jhuapl.edu/jobs/59997?icims=1) | 85 | Laurel, MD | Software | 2026-09-10 |
 | [Autonomous Systems Computer Engineer - 2027 Graduate](https://careers.jhuapl.edu/jobs/59762?icims=1) | 81 | Laurel, MD | Hardware | 2026-09-10 |
@@ -6665,7 +6652,6 @@
 | [Associate Software Engineer](https://jobs.l3harris.com/job/Richardson-Associate,-Software-Engineer-TX-75080/1427668800/?ats=successfactors) | 85 | Richardson, TX | Hardware | 2026-08-17 |
 | [Associate Software Engineer](https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1429205000/?ats=successfactors) | 85 | Salt Lake City, UT | Hardware | 2026-08-17 |
 | [Associate Software Engineer](https://jobs.l3harris.com/job/San-Diego-Associate,-Software-Engineer-CA-92123/1429222700/?ats=successfactors) | 85 | San Diego, CA | Hardware | 2026-08-17 |
-| [Associate Software Engineering](https://jobs.l3harris.com/job/Greenville-Associate,-Software-Engineering-TX-75402/1431958600/?ats=successfactors) | 85 | Greenville, TX | Hardware | 2026-08-17 |
 | [Software Engineering Associate](https://jobs.l3harris.com/job/Herndon-Associate,-Software-Engineering-VA-20171/1414531300/?ats=successfactors) | 85 | Reston, VA | — | 2026-08-17 |
 | [Software Engineering Associate](https://jobs.l3harris.com/job/Colorado-Springs-Associate,-Software-Engineering-CO-80925/1414513700/?ats=successfactors) | 85 | Colorado Springs, CO | — | 2026-08-17 |
 | [Software Engineering Associate](https://jobs.l3harris.com/job/Palm-Bay-Associate,-Software-Engineeriing-FL-32905/1414475800/?ats=successfactors) | 85 | Palm Bay, FL | — | 2026-08-17 |
@@ -7969,7 +7955,6 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Platform Software Engineer 1 - Full-time Intern Conversion](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342415) | 85 | United States | Software / Not stated | 2026-08-28 |
 | [Software Developer - Rotational Program - NetSuite](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/264377) | 85 | Kitchiner, Canada | — | 2026-08-20 |
 | [Application Software Engineer 2 - CDeX](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340958) | 85 | United States | Software | 2026-08-17 |
 | [Principal Applied Scientist](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/340897) | 85 | United States | AI/ML/Data | 2026-08-17 |
@@ -8884,6 +8869,12 @@
 | --- | --- | --- | --- | --- |
 | [Software Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4408590009) | 93 | Golden, CO | Software / Summer 2027 | 2026-09-22 |
 
+## Rentvision
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Software Engineering Intern](https://apply.workable.com/rentvision/j/0F1C7992BF/) | 93 | Lincoln, Nebraska, United States | Software / Summer 2027 | 2026-09-27 |
+
 ## Replit
 
 | Title | Score | Location | Department | First seen |
@@ -9681,12 +9672,6 @@
 | --- | --- | --- | --- | --- |
 | [Senior Full Stack Software Engineer](https://jobs.smartrecruiters.com/SourceDirectTalent/743999890004030) | 93 | Long Beach, CA | Software | 2026-08-17 |
 
-## Southwest Airlines
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Associate Software Engineer - Direct College Hire](https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/Associate-Software-Engineer---Direct-College-Hire_R-2026-72886) | 93 | Dallas, TX | Software | 2026-09-23 |
-
 ## SpaceX
 
 | Title | Score | Location | Department | First seen |
@@ -10012,6 +9997,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [New Grad: Software Developer, Sprc](https://careers-sig.icims.com/jobs/9716/job?mobile=true&needsRedirect=false) | 91 | Ardmore, PA | — | 2026-09-26 |
 | [Quantitative Researcher](https://careers-sig.icims.com/jobs/11016/job?mobile=true&needsRedirect=false) | 85 | Ardmore, PA | Quant | 2026-08-17 |
 | [Quantitative Researcher](https://careers-sig.icims.com/jobs/11018/job?mobile=true&needsRedirect=false) | 85 | Philadelphia, PA / NYC | Quant | 2026-08-17 |
 | [Quantitative Researcher](https://careers-sig.icims.com/jobs/11033/job?mobile=true&needsRedirect=false) | 85 | London, UK | Quant | 2026-08-17 |
