@@ -1,6 +1,6 @@
 # Open Internships
 
-**3848** internships across **292/297** companies — last updated 2026-09-27.
+**3839** internships across **291/297** companies — last updated 2026-09-28.
 
 ## Companies
 
@@ -509,7 +509,7 @@
 - [GlobalFoundries](#globalfoundries) (2)
 - [Globus Medical](#globus-medical) (1)
 - [GM financial](#gm-financial) (5)
-- [Goldman Sachs](#goldman-sachs) (8)
+- [Goldman Sachs](#goldman-sachs) (1)
 - [Google](#google) (33)
 - [Gordon Food Service](#gordon-food-service) (4)
 - [GoTo Group](#goto-group) (1)
@@ -1022,7 +1022,6 @@
 - [Schweitzer Engineering Laboratories](#schweitzer-engineering-laboratories) (2)
 - [Sciemo](#sciemo) (1)
 - [SDSU Research Foundation](#sdsu-research-foundation) (1)
-- [Sea Limited](#sea-limited) (2)
 - [Seeq](#seeq) (1)
 - [Self Financial](#self-financial) (1)
 - [Semgrep](#semgrep) (1)
@@ -5361,14 +5360,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Summer Analyst Intern - Engineering](https://higher.gs.com/roles/170644?type=students) | 85 | London, UK | Software | 2026-09-22 |
-| [Summer Analyst Intern - Engineering](https://higher.gs.com/roles/177808?type=students) | 85 | Seattle, WA | Software | 2026-09-22 |
-| [Summer Analyst Intern - Engineering](https://higher.gs.com/roles/170637?type=students) | 85 | Birmingham, UK | Software | 2026-09-22 |
-| [Summer Analyst Intern - Engineering](https://higher.gs.com/roles/171553?type=students) | 85 | Dallas, TX | Software | 2026-09-22 |
 | [Software Engineer - Data](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/169292) | 85 | London, UK | Software | 2026-09-12 |
-| [Summer Analyst Intern - Americas - Engineering](https://higher.gs.com/roles/171564?type=students) | 85 | NYC | Software | 2026-09-04 |
-| [Summer Analyst Intern - Americas - Engineering](https://higher.gs.com/roles/171565?type=students) | 85 | Salt Lake City, UT | Software | 2026-09-04 |
-| [Engineering New Analyst - Engineering](https://higher.gs.com/roles/171570?type=students) | 85 | Salt Lake City, UT | Software | 2026-08-24 |
 
 ## Google
 
@@ -6327,7 +6319,6 @@
 | [Autonomous Systems Computer Engineer - 2027 Graduate](https://careers.jhuapl.edu/jobs/59762?icims=1) | 81 | Laurel, MD | Hardware | 2026-09-10 |
 | [PhD Graduate - Artificial Intelligence and Machine Learning - Research Scientist](https://careers.jhuapl.edu/jobs/60018?icims=1) | 91 | Laurel, MD | AI/ML/Data | 2026-09-10 |
 | [Graduate Software Engineer - Multiple Teams](https://careers.jhuapl.edu/jobs/59653?icims=1) | 91 | Laurel, MD | AI/ML/Data | 2026-09-09 |
-| [Synthetic Aperture Radar Machine Learning Engineer - Imaging Systems](https://careers.jhuapl.edu/jobs/59994?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-09-09 |
 | [Software Developer / RF Systems Engineer](https://careers.jhuapl.edu/jobs/59975?icims=1) | 85 | Laurel, MD | Software | 2026-09-08 |
 | [Data Scientist New Grad - Computer Scientist - Decision Systems](https://careers.jhuapl.edu/jobs/59918?icims=1) | 91 | Laurel, MD | AI/ML/Data | 2026-09-04 |
 | [Systems & Software Engineer New Grad - Multi-Domain Mission Planning Development](https://careers.jhuapl.edu/jobs/59974?icims=1) | 91 | Laurel, MD | Software | 2026-09-04 |
@@ -6359,6 +6350,7 @@
 | [Applied Algorithms Engineer New Grad](https://careers.jhuapl.edu/jobs/59887?icims=1) | 91 | Huntsville, AL | AI/ML/Data | 2026-08-17 |
 | [Intelligent Systems Development Engineer - Intelligent Combat Platforms Group](https://careers.jhuapl.edu/jobs/58080?icims=1) | 85 | Laurel, MD | Software | 2026-08-17 |
 | [Senior Engineer-Analyst - ISR Scientific Applications](https://careers.jhuapl.edu/jobs/59911?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-08-17 |
+| [Synthetic Aperture Radar Machine Learning Engineer - Imaging Systems](https://careers.jhuapl.edu/jobs/58971?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-08-17 |
 
 ## Johnson & Johnson
 
@@ -9287,13 +9279,6 @@
 | --- | --- | --- | --- | --- |
 | [Graduate Student ISR Department Lead Systems Engineer - Task](https://careers-sdsurf.icims.com/jobs/20015/job?mobile=true&needsRedirect=false) | 81 | San Diego, CA | Hardware | 2026-09-04 |
 
-## Sea Limited
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Backend Engineer Intern](https://career.sea.com/position/J02044564) | 85 | Singapore | Engineering and Technology | 2026-09-19 |
-| [Security Engineering Intern](https://career.sea.com/position/J02180598) | 85 | Singapore | Engineering and Technology | 2026-09-19 |
-
 ## Seeq
 
 | Title | Score | Location | Department | First seen |
@@ -11752,6 +11737,7 @@
 ## Errors this run
 
 - **Microsoft**: timed out after 90000ms
+- **Sea Limited**: timed out after 90000ms
 - **DeepMind**: greenhouse deepmind: HTTP 404
 - **Postman**: greenhouse postman: HTTP 404
 - **ClickHouse**: greenhouse clickhouse: HTTP 404
