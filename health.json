@@ -1,32 +1,47 @@
 {
   "Microsoft": {
-    "consecutiveFailures": 172,
-    "lastError": "timed out after 90000ms",
-    "alerted": true
-  },
-  "Sea Limited": {
-    "consecutiveFailures": 3,
+    "consecutiveFailures": 173,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 152,
+    "consecutiveFailures": 153,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
+  "Databricks": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 20000ms",
+    "alerted": false
+  },
+  "Twilio": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 20000ms",
+    "alerted": false
+  },
+  "Dropbox": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 20000ms",
+    "alerted": false
+  },
   "Postman": {
-    "consecutiveFailures": 80,
+    "consecutiveFailures": 81,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "ClickHouse": {
-    "consecutiveFailures": 185,
+    "consecutiveFailures": 186,
     "lastError": "greenhouse clickhouse: HTTP 404",
     "alerted": true
   },
   "World Labs": {
-    "consecutiveFailures": 114,
+    "consecutiveFailures": 115,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
+  },
+  "Gemini": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 20000ms",
+    "alerted": false
   }
 }
