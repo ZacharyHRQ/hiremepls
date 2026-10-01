@@ -8,6 +8,8 @@ const companies: Company[] = [
   { name: "Anthropic", ats: "greenhouse", slug: "anthropic" },
   { name: "Rippling", ats: "lever", slug: "rippling" },
   { name: "Ramp", ats: "ashby", slug: "ramp" },
+  { name: "Unify", ats: "ashby", slug: "unify" },
+  { name: "HappyRobot", ats: "ashby", slug: "happyrobot.ai" },
 ];
 
 function job(overrides: Partial<Job>): Job {
@@ -98,5 +100,27 @@ describe("reconcileCompanyNames", () => {
     ];
     const [result] = reconcileCompanyNames(jobs, companies);
     expect(result.company).toBe("Ramp");
+  });
+
+  test("resolves an ashby slug containing a dot", () => {
+    const jobs = [
+      job({
+        company: "Wrong Name",
+        url: "https://jobs.ashbyhq.com/happyrobot.ai/abcd-1234-efgh",
+      }),
+    ];
+    const [result] = reconcileCompanyNames(jobs, companies);
+    expect(result.company).toBe("HappyRobot");
+  });
+
+  test("leaves a job untouched when its slug is tracked only on a different ATS", () => {
+    const jobs = [
+      job({
+        company: "Unify Consulting",
+        url: "https://jobs.lever.co/unify/abcd-1234-efgh",
+      }),
+    ];
+    const [result] = reconcileCompanyNames(jobs, companies);
+    expect(result.company).toBe("Unify Consulting");
   });
 });

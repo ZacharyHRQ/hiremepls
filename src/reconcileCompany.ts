@@ -16,17 +16,20 @@ const SLUG_ATS_KINDS = new Set([
   "personio",
 ]);
 
-const SLUG_PATTERNS: RegExp[] = [
-  /greenhouse\.io\/embed\/job_app\?[^#]*\bfor=([a-z0-9-]+)/i,
-  /(?:job-boards\.)?greenhouse\.io\/([a-z0-9-]+)/i,
-  /jobs\.lever\.co\/([a-z0-9-]+)/i,
-  /jobs\.ashbyhq\.com\/([a-z0-9-]+)/i,
+// Keyed by ATS as well as slug: slugs are only unique within one ATS, and a
+// generic one (`unify`, `warp`) tracked on Ashby can belong to an unrelated
+// employer on Lever.
+const SLUG_PATTERNS: [ats: string, pattern: RegExp][] = [
+  ["greenhouse", /greenhouse\.io\/embed\/job_app\?[^#]*\bfor=([a-z0-9-]+)/i],
+  ["greenhouse", /(?:job-boards\.)?greenhouse\.io\/([a-z0-9-]+)/i],
+  ["lever", /jobs\.lever\.co\/([a-z0-9-]+)/i],
+  ["ashby", /jobs\.ashbyhq\.com\/([a-z0-9.-]+)/i],
 ];
 
-function extractSlug(url: string): string | null {
-  for (const pattern of SLUG_PATTERNS) {
+function extractSlugKey(url: string): string | null {
+  for (const [ats, pattern] of SLUG_PATTERNS) {
     const match = url.match(pattern);
-    if (match?.[1]) return match[1].toLowerCase();
+    if (match?.[1]) return `${ats}:${match[1].toLowerCase()}`;
   }
   return null;
 }
@@ -35,7 +38,7 @@ function buildSlugToName(companies: Company[]): Map<string, string> {
   const map = new Map<string, string>();
   for (const company of companies) {
     if (SLUG_ATS_KINDS.has(company.ats) && company.slug) {
-      map.set(company.slug.toLowerCase(), company.name);
+      map.set(`${company.ats}:${company.slug.toLowerCase()}`, company.name);
     }
   }
   return map;
@@ -45,7 +48,7 @@ export function reconcileCompanyNames(jobs: Job[], companies: Company[]): Job[] 
   const slugToName = buildSlugToName(companies);
 
   return jobs.map((job) => {
-    const slug = extractSlug(job.url);
+    const slug = extractSlugKey(job.url);
     if (!slug) return job;
 
     const trackedName = slugToName.get(slug);
