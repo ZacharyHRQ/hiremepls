@@ -202,6 +202,12 @@
   { "name": "Convex", "ats": "ashby", "slug": "convex-dev" },
   { "name": "Starburst", "ats": "greenhouse", "slug": "starburst" },
   { "name": "Yugabyte", "ats": "greenhouse", "slug": "yugabyte" },
+  {
+    "name": "VAST Data",
+    "ats": "comeet",
+    "slug": "vastdata",
+    "sourceUrl": "https://www.comeet.co/careers-api/2.0/company/43.001/positions?token=34110453411D4968234168209C31D49"
+  },
   { "name": "PingCAP", "ats": "greenhouse", "slug": "pingcap" },
   { "name": "Zilliz", "ats": "lever", "slug": "zilliz" },
   { "name": "Vanta", "ats": "ashby", "slug": "vanta" },

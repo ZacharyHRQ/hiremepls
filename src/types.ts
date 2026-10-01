@@ -8,6 +8,7 @@ export type AtsKind =
   | "githubMarkdown"
   | "githubJson"
   | "careersGovSg"
+  | "comeet"
   | "ripplingAlgolia"
   | "smartrecruiters"
   | "workable"

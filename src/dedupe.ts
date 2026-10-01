@@ -190,6 +190,9 @@ export function sourceJobId(url: string): string | null {
   if (host === "ats.rippling.com" && (match = path.match(new RegExp(`/jobs/(${UUID})`, "i")))) {
     return `rippling:${match[1]!.toLowerCase()}`;
   }
+  if (host === "comeet.com" && (match = path.match(/^\/jobs\/[^/]+\/([^/]+)\/[^/]+\/([0-9A-F]+\.[0-9A-F]+)/i))) {
+    return `comeet:${match[1]}:${match[2]!.toUpperCase()}`;
+  }
   if (host.endsWith("icims.com") && (match = path.match(/\/jobs\/(\d+)/))) {
     return `icims:${match[1]}`;
   }

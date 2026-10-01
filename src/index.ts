@@ -8,6 +8,7 @@ import { fetchVanshb03 } from "./ats/vanshb03.ts";
 import { fetchGithubMarkdown } from "./ats/githubMarkdown.ts";
 import { fetchGithubJson } from "./ats/githubJson.ts";
 import { fetchCareersGovSg } from "./ats/careersGovSg.ts";
+import { fetchComeet } from "./ats/comeet.ts";
 import { fetchRipplingAlgolia } from "./ats/ripplingAlgolia.ts";
 import { fetchSmartRecruiters } from "./ats/smartrecruiters.ts";
 import { fetchWorkable } from "./ats/workable.ts";
@@ -150,6 +151,7 @@ async function fetchCompany(c: Company): Promise<Job[]> {
   if (c.ats === "githubMarkdown") return fetchGithubMarkdown(c);
   if (c.ats === "githubJson") return fetchGithubJson(c);
   if (c.ats === "careersGovSg") return fetchCareersGovSg(c);
+  if (c.ats === "comeet") return fetchComeet(c);
   if (c.ats === "ripplingAlgolia") return fetchRipplingAlgolia(c);
   if (c.ats === "smartrecruiters") return fetchSmartRecruiters(c);
   if (c.ats === "workable") return fetchWorkable(c);

@@ -23,6 +23,12 @@ describe("sourceJobId", () => {
     expect(sourceJobId("https://stripe.com/jobs/search?gh_jid=8002998")).toBe(expected);
   });
 
+  test("reads the position uid out of a comeet job link", () => {
+    expect(sourceJobId("https://www.comeet.com/jobs/vastdata/43.001/account-executive---austin-tx/6D.76F")).toBe(
+      "comeet:43.001:6D.76F",
+    );
+  });
+
   test("treats a lever apply link as the posting it applies to", () => {
     const bare = "https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728";
     expect(sourceJobId(`${bare}/apply`)).toBe(sourceJobId(bare));
