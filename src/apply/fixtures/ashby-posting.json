@@ -1,0 +1,209 @@
+{
+ "data": {
+  "jobPosting": {
+   "id": "64088355-5fe7-44b2-86d8-0cfba391f052",
+   "title": "Founding Product Manager",
+   "applicationForm": {
+    "sections": [
+     {
+      "title": null,
+      "fieldEntries": [
+       {
+        "id": "c79b18eb-1f8f-40a0-92f0-0da0e997f4d5__systemfield_name",
+        "field": {
+         "id": "7d7d5779-8123-4ffe-b40a-2a20806c12ad",
+         "path": "_systemfield_name",
+         "humanReadablePath": "Name",
+         "title": "Name",
+         "isNullable": false,
+         "isPrivate": false,
+         "isDeactivated": false,
+         "isMany": false,
+         "metadata": {},
+         "type": "String",
+         "__autoSerializationID": "StringField"
+        },
+        "isRequired": true
+       },
+       {
+        "id": "c79b18eb-1f8f-40a0-92f0-0da0e997f4d5__systemfield_email",
+        "field": {
+         "id": "946e461b-de64-4375-9ce5-e59587026d07",
+         "path": "_systemfield_email",
+         "humanReadablePath": "Email",
+         "title": "Email",
+         "isNullable": false,
+         "isPrivate": false,
+         "isDeactivated": false,
+         "isMany": false,
+         "metadata": {},
+         "type": "Email",
+         "__autoSerializationID": "EmailField"
+        },
+        "isRequired": true
+       },
+       {
+        "id": "c79b18eb-1f8f-40a0-92f0-0da0e997f4d5_0d03df81-4e86-4607-986e-99db54d35917",
+        "field": {
+         "id": "1a94b857-3b57-4363-83eb-1784b5cd7405",
+         "path": "0d03df81-4e86-4607-986e-99db54d35917",
+         "humanReadablePath": "",
+         "title": "Phone Number",
+         "isNullable": false,
+         "isPrivate": false,
+         "isDeactivated": false,
+         "isMany": false,
+         "metadata": {},
+         "type": "Phone",
+         "__autoSerializationID": "PhoneField"
+        },
+        "isRequired": true
+       },
+       {
+        "id": "c79b18eb-1f8f-40a0-92f0-0da0e997f4d5__systemfield_location",
+        "field": {
+         "id": "4c86e3e5-6678-4d4a-8079-a970299c7e1a",
+         "path": "_systemfield_location",
+         "humanReadablePath": "Location",
+         "title": "Location",
+         "isNullable": false,
+         "isPrivate": false,
+         "isDeactivated": false,
+         "isMany": false,
+         "metadata": {},
+         "type": "Location",
+         "locationTypes": [
+          "Country",
+          "Region",
+          "City"
+         ],
+         "__autoSerializationID": "LocationField"
+        },
+        "isRequired": true
+       },
+       {
+        "id": "c79b18eb-1f8f-40a0-92f0-0da0e997f4d5_d6dce285-6ed7-4a45-a056-fae67690cff0",
+        "field": {
+         "id": "5b000331-e3dd-4714-9b11-7bb0e0bdf536",
+         "path": "d6dce285-6ed7-4a45-a056-fae67690cff0",
+         "humanReadablePath": "",
+         "title": "Pronouns",
+         "isNullable": false,
+         "isPrivate": false,
+         "isDeactivated": false,
+         "isMany": false,
+         "metadata": {},
+         "type": "String",
+         "__autoSerializationID": "StringField"
+        },
+        "isRequired": false
+       },
+       {
+        "id": "c79b18eb-1f8f-40a0-92f0-0da0e997f4d5_d60d6d31-aa94-4223-9f5c-1936f833f6a2",
+        "field": {
+         "id": "80408a3e-cf15-44eb-8cd1-042de4df34f3",
+         "path": "d60d6d31-aa94-4223-9f5c-1936f833f6a2",
+         "humanReadablePath": "",
+         "title": "LinkedIn",
+         "isNullable": false,
+         "isPrivate": false,
+         "isDeactivated": false,
+         "isMany": false,
+         "metadata": {},
+         "type": "LongText",
+         "__autoSerializationID": "LongTextField"
+        },
+        "isRequired": true
+       },
+       {
+        "id": "c79b18eb-1f8f-40a0-92f0-0da0e997f4d5_3c036661-f6a1-44ca-814b-fc7d8680b05d",
+        "field": {
+         "id": "dc6ed923-5a14-4abd-88a6-2be220ca9f77",
+         "path": "3c036661-f6a1-44ca-814b-fc7d8680b05d",
+         "humanReadablePath": "",
+         "title": "Are you open to working 5 days a week onsite in San Francisco?",
+         "isNullable": false,
+         "isPrivate": false,
+         "isDeactivated": false,
+         "isMany": false,
+         "metadata": {},
+         "type": "Boolean",
+         "__autoSerializationID": "BooleanField"
+        },
+        "isRequired": true
+       },
+       {
+        "id": "c79b18eb-1f8f-40a0-92f0-0da0e997f4d5_aebc5597-72ea-4d5e-8872-c3fb8bbbb1a5",
+        "field": {
+         "id": "63c9e799-8b45-49fc-84b1-4cd4d7b568c8",
+         "path": "aebc5597-72ea-4d5e-8872-c3fb8bbbb1a5",
+         "humanReadablePath": "",
+         "title": "If you have a college degree, what institution(s) did you graduate from?",
+         "isNullable": false,
+         "isPrivate": false,
+         "isDeactivated": false,
+         "isMany": false,
+         "metadata": {},
+         "type": "String",
+         "__autoSerializationID": "StringField"
+        },
+        "isRequired": true
+       },
+       {
+        "id": "c79b18eb-1f8f-40a0-92f0-0da0e997f4d5_168ca2b4-0547-46e7-8ff2-b5ce837225bd",
+        "field": {
+         "id": "7d7fc758-2b0a-416d-b0ec-cfbd3ea76438",
+         "path": "168ca2b4-0547-46e7-8ff2-b5ce837225bd",
+         "humanReadablePath": "",
+         "title": "Have you worked at a startup?",
+         "isNullable": false,
+         "isPrivate": false,
+         "isDeactivated": false,
+         "isMany": false,
+         "metadata": {},
+         "type": "Boolean",
+         "__autoSerializationID": "BooleanField"
+        },
+        "isRequired": true
+       },
+       {
+        "id": "c79b18eb-1f8f-40a0-92f0-0da0e997f4d5_a35bd22c-95ba-4169-a2cb-c88939894696",
+        "field": {
+         "id": "16ac383d-d50a-40e6-9d27-6cbadfee4651",
+         "path": "a35bd22c-95ba-4169-a2cb-c88939894696",
+         "humanReadablePath": "",
+         "title": "Will you now or in the future require Reducto to commence or sponsor an immigration case in order to employ you (for example H1-B or other employment based immigration) in the United States?",
+         "isNullable": false,
+         "isPrivate": false,
+         "isDeactivated": false,
+         "isMany": false,
+         "metadata": {},
+         "type": "Boolean",
+         "__autoSerializationID": "BooleanField"
+        },
+        "isRequired": true
+       },
+       {
+        "id": "c79b18eb-1f8f-40a0-92f0-0da0e997f4d5__systemfield_resume",
+        "field": {
+         "id": "292c66e5-99d3-4cee-a632-bfaebb792e58",
+         "path": "_systemfield_resume",
+         "humanReadablePath": "Resume",
+         "title": "Resume",
+         "isNullable": false,
+         "isPrivate": false,
+         "isDeactivated": false,
+         "isMany": false,
+         "metadata": {},
+         "type": "File",
+         "__autoSerializationID": "FileField"
+        },
+        "isRequired": true
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

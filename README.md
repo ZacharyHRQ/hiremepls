@@ -117,3 +117,19 @@ git add data/x-jobs.json && git commit -m "chore: poll X sources" && git push
 Run this on your own schedule (cron/launchd) from a machine on a normal home connection. `src/ats/xFeed.ts` just reads whatever `data/x-jobs.json` last contained, so these sources go stale between polls rather than failing the run.
 
 In production this runs on a schedule via [`.github/workflows/check.yml`](.github/workflows/check.yml), with no server to maintain.
+
+## Auto-apply (local, approve-in-Telegram)
+
+Alerts for Greenhouse and Ashby jobs carry a **🚀 Apply** button. A small bot running on your own machine picks up the tap, fills in the application, and waits for your approval before anything is sent.
+
+1. `cp apply-profile.example.json apply-profile.json` and fill it in; put your resume at the `resumePath` it names (both are gitignored).
+2. Add `ANTHROPIC_API_KEY` to `.env` alongside the Telegram settings.
+3. `npm run apply-bot` and leave it running.
+
+For each tap (or a Greenhouse/Ashby job link pasted into the chat) the bot:
+
+- reads the form from the ATS's public API and fills standard fields from your profile,
+- has Claude draft the rest from your resume and the job description — it never invents facts; anything only you can answer is flagged ❗,
+- fills the real form in a headless browser **without submitting** and sends you a screenshot plus a numbered summary.
+
+Reply `N: answer` to change field N. Tap **✅ Submit** to send it, or **❌ Cancel**. The bot won't submit a form it couldn't fill completely, won't apply to the same job twice, and tells you when a CAPTCHA blocks it so you can finish by hand.

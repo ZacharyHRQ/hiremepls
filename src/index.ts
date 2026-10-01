@@ -33,6 +33,7 @@ import {
 } from "./notifyState.ts";
 import { compareJobsByScore, scoreJobs } from "./rank.ts";
 import { sendJob, sendText } from "./notifier.ts";
+import { applyTargetForJob, encodeApplyTarget } from "./apply/form.ts";
 import { renderMarkdown } from "./render/markdown.ts";
 import { filterLive, type LivenessCache } from "./liveness.ts";
 import type {
@@ -295,15 +296,18 @@ async function main() {
     previousSnapshot.generatedAt,
   );
 
+  const applyButtons = process.env.APPLY_BUTTONS === "true";
   if (!firstRun) {
     for (const job of groupByRole(newJobs.sort(compareJobsByScore))) {
+      const target = applyButtons ? applyTargetForJob(job, companies) : null;
+      const applyData = target ? encodeApplyTarget(target) : null;
       if (dryRun) {
         console.log(`  [dry-run] would notify: ${job.title} — ${job.url}`);
         continue;
       }
       for (const chatId of chatIds) {
         try {
-          await sendJob(token!, chatId, job);
+          await sendJob(token!, chatId, job, applyData);
           await new Promise((r) => setTimeout(r, 500));
         } catch (e) {
           console.warn(`  ✗ notify failed (${chatId}): ${(e as Error).message}`);

@@ -15,10 +15,13 @@ function formatJob(job: Job): string {
   return `🆕 <b>${company}</b>\n<a href="${job.url}">${title}</a>${score}${loc}${dept}`;
 }
 
+// `applyData` adds a 🚀 Apply button whose tap the local apply bot
+// (scripts/apply-bot.ts) picks up.
 export async function sendJob(
   token: string,
   chatId: string,
   job: Job,
+  applyData?: string | null,
 ): Promise<void> {
   const res = await fetch(`${TG_API}/bot${token}/sendMessage`, {
     method: "POST",
@@ -28,6 +31,7 @@ export async function sendJob(
       text: formatJob(job),
       parse_mode: "HTML",
       disable_web_page_preview: false,
+      ...(applyData ? { reply_markup: { inline_keyboard: [[{ text: "🚀 Apply", callback_data: applyData }]] } } : {}),
     }),
   });
   if (!res.ok) {

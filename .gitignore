@@ -5,3 +5,8 @@ dist
 .DS_Store
 *.log
 .serena/
+
+# auto-apply: personal data and local bot state
+apply-profile.json
+.apply/
+private/

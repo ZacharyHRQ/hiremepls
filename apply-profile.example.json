@@ -1,0 +1,28 @@
+{
+  "firstName": "Alex",
+  "lastName": "Tan",
+  "preferredName": "Alex",
+  "email": "alex@example.com",
+  "phone": "+1 415 555 0100",
+  "location": "San Francisco, CA",
+  "country": "United States",
+  "linkedin": "https://www.linkedin.com/in/your-handle",
+  "github": "https://github.com/your-handle",
+  "website": "",
+  "pronouns": "",
+  "resumePath": "private/resume.pdf",
+  "school": "Your University",
+  "degree": "Bachelor of Computing",
+  "major": "Computer Science",
+  "graduation": "May 2027",
+  "workAuthorization": {
+    "authorizedUS": false,
+    "requiresSponsorship": true
+  },
+  "eeo": {},
+  "answers": [
+    { "match": "how did you hear", "answer": "LinkedIn" },
+    { "match": "start date", "answer": "May 2027" }
+  ],
+  "about": "A few sentences Claude can draw on when drafting answers: what you've built, what you want to work on, why these companies. Facts only — Claude won't claim anything that isn't here or in your resume."
+}
