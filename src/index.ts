@@ -69,6 +69,10 @@ const AGGREGATOR_ATS = new Set(["vanshb03", "simplify", "githubMarkdown", "githu
 // "intern" qualifier. Skip the keyword-based early-career check for their
 // listings so those don't get dropped.
 const ASSUME_EARLY_CAREER = new Set(["SimplifyJobs New Grad", "vanshb03 New Grad", "Google", "Quantedge"]);
+
+// Sources whose roles are wanted even when the title doesn't read as SWE —
+// Quantedge's technology intake is titled "Analyst Recruitment - Technology".
+const SKIP_SWE_FILTER = new Set(["Quantedge"]);
 // A single run every 15 min can fail for transient reasons (rate limits, network
 // blips). Only alert once a source has been broken for this many consecutive
 // runs (~45 min), and only once per outage — re-alerting resumes if it heals
@@ -201,9 +205,9 @@ async function main() {
     );
   }
 
-  const matchesAll = (j: Job, assumeEarlyCareer: boolean): boolean => {
+  const matchesAll = (j: Job, assumeEarlyCareer: boolean, skipSweFilter: boolean): boolean => {
     if (!assumeEarlyCareer && !isEarlyCareer(j)) return false;
-    if (sweOnly && !isSoftwareEngineering(j)) return false;
+    if (sweOnly && !skipSweFilter && !isSoftwareEngineering(j)) return false;
     if (locationFilter && !passesLocation(j, locationFilter)) return false;
     return true;
   };
@@ -218,7 +222,8 @@ async function main() {
     okCount++;
 
     const assumeEarlyCareer = ASSUME_EARLY_CAREER.has(company.name);
-    const interns = jobs.filter((j) => matchesAll(j, assumeEarlyCareer));
+    const skipSweFilter = SKIP_SWE_FILTER.has(company.name);
+    const interns = jobs.filter((j) => matchesAll(j, assumeEarlyCareer, skipSweFilter));
     if (AGGREGATOR_ATS.has(company.ats)) {
       aggregatorInterns.push(...interns);
     } else {
