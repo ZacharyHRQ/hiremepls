@@ -4,6 +4,7 @@ interface AshbyJob {
   id: string;
   title: string;
   jobUrl: string;
+  location?: string;
   locationName?: string;
   department?: string;
   departmentName?: string;
@@ -22,7 +23,7 @@ export async function fetchAshby(company: Company): Promise<Job[]> {
     id: j.id,
     title: j.title,
     url: j.jobUrl,
-    location: j.locationName ?? "",
+    location: j.location ?? j.locationName ?? "",
     department: j.departmentName ?? j.department ?? j.team ?? "",
     company: company.name,
   }));
