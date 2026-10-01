@@ -7,6 +7,7 @@ import { fetchSimplify } from "./ats/simplify.ts";
 import { fetchVanshb03 } from "./ats/vanshb03.ts";
 import { fetchGithubMarkdown } from "./ats/githubMarkdown.ts";
 import { fetchGithubJson } from "./ats/githubJson.ts";
+import { fetchCareersGovSg } from "./ats/careersGovSg.ts";
 import { fetchRipplingAlgolia } from "./ats/ripplingAlgolia.ts";
 import { fetchSmartRecruiters } from "./ats/smartrecruiters.ts";
 import { fetchWorkable } from "./ats/workable.ts";
@@ -61,12 +62,13 @@ const LIVENESS_PATH = "liveness.json";
 const AGGREGATOR_ATS = new Set(["vanshb03", "simplify", "githubMarkdown", "githubJson", "xAccount"]);
 
 // These sources are dedicated new-grad job boards (or, for Google, a
-// listing pre-filtered to target_level=EARLY,INTERN via query params) —
-// every listing in them is already early-career by construction, even when
+// listing pre-filtered to target_level=EARLY,INTERN via query params; for
+// Quantedge, a careers page that only lists campus "Analyst Recruitment"
+// intakes) — every listing in them is already early-career by construction, even when
 // the title itself is a plain "Software Engineer" with no "new grad"/
 // "intern" qualifier. Skip the keyword-based early-career check for their
 // listings so those don't get dropped.
-const ASSUME_EARLY_CAREER = new Set(["SimplifyJobs New Grad", "vanshb03 New Grad", "Google"]);
+const ASSUME_EARLY_CAREER = new Set(["SimplifyJobs New Grad", "vanshb03 New Grad", "Google", "Quantedge"]);
 // A single run every 15 min can fail for transient reasons (rate limits, network
 // blips). Only alert once a source has been broken for this many consecutive
 // runs (~45 min), and only once per outage — re-alerting resumes if it heals
@@ -143,6 +145,7 @@ async function fetchCompany(c: Company): Promise<Job[]> {
   if (c.ats === "vanshb03") return fetchVanshb03(c);
   if (c.ats === "githubMarkdown") return fetchGithubMarkdown(c);
   if (c.ats === "githubJson") return fetchGithubJson(c);
+  if (c.ats === "careersGovSg") return fetchCareersGovSg(c);
   if (c.ats === "ripplingAlgolia") return fetchRipplingAlgolia(c);
   if (c.ats === "smartrecruiters") return fetchSmartRecruiters(c);
   if (c.ats === "workable") return fetchWorkable(c);
