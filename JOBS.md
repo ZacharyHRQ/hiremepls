@@ -1,6 +1,6 @@
 # Open Internships
 
-**3929** internships across **342/349** companies — last updated 2026-10-03.
+**3930** internships across **341/349** companies — last updated 2026-10-03.
 
 ## Companies
 
@@ -71,6 +71,7 @@
 - [AmNet Services](#amnet-services) (1)
 - [Amperesand](#amperesand) (1)
 - [Analog Devices](#analog-devices) (9)
+- [Andrew Morgan](#andrew-morgan) (1)
 - [Anduril](#anduril) (14)
 - [Anima](#anima) (2)
 - [Antares Nuclear](#antares-nuclear) (1)
@@ -106,6 +107,7 @@
 - [Argmax](#argmax) (1)
 - [Arista Networks](#arista-networks) (1)
 - [Arlo](#arlo) (2)
+- [Arm](#arm) (1)
 - [Armadin](#armadin) (2)
 - [Arondite](#arondite) (2)
 - [Arrowstreet Capital](#arrowstreet-capital) (2)
@@ -321,6 +323,7 @@
 - [D2L](#d2l) (1)
 - [D3](#d3) (2)
 - [D3 Global Inc](#d3-global-inc) (1)
+- [Da Vinci](#da-vinci) (1)
 - [Dallas Fort Worth International Airport](#dallas-fort-worth-international-airport) (1)
 - [Danaher](#danaher) (1)
 - [Dark Wolf Solutions](#dark-wolf-solutions) (2)
@@ -538,7 +541,7 @@
 - [Hearst](#hearst) (1)
 - [Heliux](#heliux) (1)
 - [HELLBENDER](#hellbender) (1)
-- [Hermeus](#hermeus) (5)
+- [Hermeus](#hermeus) (4)
 - [Hewlett Packard](#hewlett-packard) (4)
 - [Hewlett Packard (HP)](#hewlett-packard-hp) (3)
 - [Hewlett Packard Enterprise](#hewlett-packard-enterprise) (5)
@@ -792,7 +795,7 @@
 - [Nelnet](#nelnet) (4)
 - [NeoSigma](#neosigma) (1)
 - [Nerdio](#nerdio) (1)
-- [Netflix](#netflix) (3)
+- [Netflix](#netflix) (2)
 - [Netsmart](#netsmart) (3)
 - [Neuralink](#neuralink) (3)
 - [Newrez](#newrez) (3)
@@ -1927,6 +1930,12 @@
 | [Product Engineer - Product Development](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Product-Engineer--Product-Development-_R265304) | 93 | Wilmington, MA / Durham, NC | Software | 2026-08-21 |
 | [Product Engineer - Design Evaluation](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Product-Engineer---RF-System_R263805) | 93 | Wilmington, MA | Software | 2026-08-17 |
 
+## Andrew Morgan
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [OneStream Developer](https://andrew-morgan.com/current-openings/?gh_jid=5389586008) | 85 | Remote in USA | AI/ML/Data | 2026-09-23 |
+
 ## Anduril
 
 | Title | Score | Location | Department | First seen |
@@ -2211,6 +2220,12 @@
 | --- | --- | --- | --- | --- |
 | [SW Engineer Intern, Android (AI-Assisted Development)](https://arlo.wd12.myworkdayjobs.com/en-US/external_careers/job/Milpitas-CA/SW-Engineer-Intern--Android--AI-Assisted-Development-_JR100300) | 93 | Milpitas, CA | Software Engineering | 2026-05-09 |
 | [SW Engineer Intern, iOS (AI-Assisted Development)](https://arlo.wd12.myworkdayjobs.com/en-US/external_careers/job/Milpitas-CA/SW-Engineer-Intern--iOS--AI-Assisted-Development-_JR100299) | 93 | Milpitas, CA | Software Engineering | 2026-05-09 |
+
+## Arm
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [New Grad 2025: Software Applications Engineer](https://careers.arm.com/job/austin/graduate-software-applications-engineer/33099/85831486416) | 91 | Austin, TX | — | 2026-10-01 |
 
 ## Armadin
 
@@ -3958,6 +3973,12 @@
 | --- | --- | --- | --- | --- |
 | [New Grad: Backend Engineer](https://d3.com/careers#jobs-listing) | 91 | Los Angeles, CA | — | 2026-08-17 |
 
+## Da Vinci
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Graduate C++ Software Engineer](https://davincitrading.com/job/graduate-c-software-engineer-2/) | 91 | Miami, FL | — | 2026-09-23 |
+
 ## Dallas Fort Worth International Airport
 
 | Title | Score | Location | Department | First seen |
@@ -5602,7 +5623,6 @@
 | [Software Engineering Intern (HIL) - Spring/Summer 2027](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b) | 93 | Atlanta, GA | Software / Summer 2027 | 2026-09-01 |
 | [Software Engineer Intern - Modeling & Simulation - Multiple Teams](https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936/apply) | 93 | LA | Software | 2026-09-01 |
 | [Software Engineer Intern - Command & Control](https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796/apply) | 93 | Atlanta, GA | Software | 2026-08-04 |
-| [Flight Software Engineering Intern](https://jobs.lever.co/hermeus/51378fa0-0327-45fd-9420-b6e7d8b56440) | 93 | Atlanta, GA | Hardware Engineering | 2026-05-09 |
 
 ## Hewlett Packard
 
@@ -7535,8 +7555,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Machine Learning/AI Infrastructure Engineering Intern (AI Platform) PhD, Winter 2027](https://explore.jobs.netflix.net/careers/job/790317917022) | 85 | Los Gatos,California,United States of America | Engineering | 2026-09-15 |
-| [Machine Learning/AI Scientist PhD Intern, Winter 2027](https://explore.jobs.netflix.net/careers/job/790317916733) | 85 | Los Gatos,California,United States of America | Engineering | 2026-08-26 |
+| [Machine Learning Scientist Intern - AI](https://explore.jobs.netflix.net/careers/job/790317916733) | 85 | Los Gatos, CA | AI/ML/Data | 2026-08-26 |
 | [AI/ML Scientist Intern - AIMS AI Foundations](https://explore.jobs.netflix.net/careers/job/790316547536) | 85 | Los Gatos, CA | AI/ML/Data | 2026-08-01 |
 
 ## Netsmart
@@ -11772,6 +11791,7 @@
 
 ## Errors this run
 
+- **Netflix**: webview netflix: netflix: start 0 — 10 of 121 netflix: start 10 — 10 of 121 31 \|  32 \| async function fetchPage(start: number): Promise<EightfoldResponse> { 33 \|   const params = new URLSearchParams({ domain: DOMAIN, start: String(start), num: String(PAGE_SIZE), sort_by: "relevance" }); 34 \|   for (const t of TEAMS) params.append("Teams", t); 35 \|   const res = await fetch(`${HOST}/api/apply/v2/jobs?${params}`, { headers: { Accept: "application/json" } }); 36 \|   if (!res.ok) throw new Error(`netflix: HTTP ${res.status} at start=${start}`);                               ^ error: netflix: HTTP 429 at start=20       at fetchPage (/home/runner/work/hiremepls/hiremepls/scripts/webview/netflix.ts:36:26)       at async main (/home/runner/work/hiremepls/hiremepls/scripts/webview/netflix.ts:47:24)
 - **Microsoft**: timed out after 90000ms
 - **DeepMind**: greenhouse deepmind: HTTP 404
 - **Wayve**: greenhouse wayve: HTTP 404
