@@ -1,36 +1,41 @@
 {
   "Microsoft": {
-    "consecutiveFailures": 190,
+    "consecutiveFailures": 191,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 170,
+    "consecutiveFailures": 171,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 7,
+    "consecutiveFailures": 8,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
+  "Nvidia": {
+    "consecutiveFailures": 1,
+    "lastError": "workday nvidia: expected JSON, got text/html; charset=UTF-8: <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />",
+    "alerted": false
+  },
   "Postman": {
-    "consecutiveFailures": 98,
+    "consecutiveFailures": 99,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "World Labs": {
-    "consecutiveFailures": 132,
+    "consecutiveFailures": 133,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Hex": {
-    "consecutiveFailures": 3,
+    "consecutiveFailures": 4,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 8,
+    "consecutiveFailures": 9,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   }
