@@ -2342,6 +2342,7 @@
     "simplify:01a5ff88-29a2-4b09-9814-582b4e1fe212",
     "simplify:9d506d4e-91ee-4f46-bda5-4ab9b5dddf55",
     "simplify:c76dbe61-c0f6-47a8-b05e-b219b4e28fb7",
+    "simplify:28286b52-4c99-4d00-a870-d919c13d68c6",
     "simplify:5e40a228-3721-4f88-96d5-3f59b73be6c4",
     "simplify:767f1b1b-9676-407d-99db-e3582821b87a",
     "simplify:626bb7ad-7fc6-4fd0-99cd-31a7fb23cef3",
@@ -3087,6 +3088,8 @@
     "simplify:a62e77a9-988b-42c6-abf2-5885839a948c",
     "simplify:1ea4c927-ae9b-4c03-a0ae-cb2af5e5a8cb",
     "simplify:8301a1da-b9e0-469a-9cb1-ed1913e214ed",
+    "simplify:5bdec003-2a02-42a4-a602-467541840552",
+    "simplify:1949c912-65b2-42ac-9836-c110baed0ef6",
     "simplify:d3f54d58-9f89-4689-b91d-f9e03013c3ca",
     "simplify:640267ea-75f8-4809-867d-5b98a529ed1e",
     "simplify:d0242b0d-eda0-4a81-b130-d0719520e546",
@@ -4020,7 +4023,8 @@
     "simplify:4430d739-ddf1-4b1c-966a-d5e29f89a980",
     "simplify:5d072195-d69d-4732-970a-f50cd73fa1eb",
     "simplify:5ddbfe13-7f29-4916-9a2f-cc4c3f47069f",
-    "simplify:3318c591-4135-42fd-aee3-50ae988fc30f"
+    "simplify:3318c591-4135-42fd-aee3-50ae988fc30f",
+    "simplify:bf2b1b62-c87b-4491-b5c6-ea8a6220c718"
   ],
   "DoorDash": [
     "8171041"
@@ -4333,6 +4337,7 @@
     "simplify:01a5ff88-29a2-4b09-9814-582b4e1fe212",
     "simplify:9d506d4e-91ee-4f46-bda5-4ab9b5dddf55",
     "simplify:c76dbe61-c0f6-47a8-b05e-b219b4e28fb7",
+    "simplify:28286b52-4c99-4d00-a870-d919c13d68c6",
     "simplify:5e40a228-3721-4f88-96d5-3f59b73be6c4",
     "simplify:767f1b1b-9676-407d-99db-e3582821b87a",
     "simplify:626bb7ad-7fc6-4fd0-99cd-31a7fb23cef3",
@@ -5078,6 +5083,8 @@
     "simplify:a62e77a9-988b-42c6-abf2-5885839a948c",
     "simplify:1ea4c927-ae9b-4c03-a0ae-cb2af5e5a8cb",
     "simplify:8301a1da-b9e0-469a-9cb1-ed1913e214ed",
+    "simplify:5bdec003-2a02-42a4-a602-467541840552",
+    "simplify:1949c912-65b2-42ac-9836-c110baed0ef6",
     "simplify:d3f54d58-9f89-4689-b91d-f9e03013c3ca",
     "simplify:640267ea-75f8-4809-867d-5b98a529ed1e",
     "simplify:d0242b0d-eda0-4a81-b130-d0719520e546",
@@ -6011,7 +6018,8 @@
     "simplify:4430d739-ddf1-4b1c-966a-d5e29f89a980",
     "simplify:5d072195-d69d-4732-970a-f50cd73fa1eb",
     "simplify:5ddbfe13-7f29-4916-9a2f-cc4c3f47069f",
-    "simplify:3318c591-4135-42fd-aee3-50ae988fc30f"
+    "simplify:3318c591-4135-42fd-aee3-50ae988fc30f",
+    "simplify:bf2b1b62-c87b-4491-b5c6-ea8a6220c718"
   ],
   "Wintermute": [],
   "QCP": [
@@ -6354,6 +6362,7 @@
     "simplify:90b92c02-68ac-4402-b8f2-91494bc89e19",
     "simplify:7e134007-3fa8-4732-84ca-e7119c8f4116",
     "simplify:9f197d2d-9e2c-4c85-96a0-2d38644a115e",
+    "simplify:410b28b6-b357-4b72-9480-bad83701b4cb",
     "simplify:495929ef-4f6f-4cdb-9c26-6156e4966b6b",
     "simplify:51ca28a3-5501-448a-a399-6a1d14a4fcda",
     "simplify:c4af7370-f86a-400a-b34e-5235aa8c49d8",
@@ -6395,6 +6404,7 @@
     "simplify:8968648b-8085-4e3b-91b6-bf4581101da8",
     "simplify:de413639-c1d4-4d67-91c6-800f92bfe49b",
     "simplify:c7a6ce05-131f-4bb4-acbc-7a68ccd537b7",
+    "simplify:703ca800-7739-4af0-ac22-fe5aa240bd03",
     "simplify:8e8910ff-d27c-4f3c-871e-d348e505c0c5",
     "simplify:840954cd-3ba5-456f-a6cf-c4788e41762e",
     "simplify:b13b8faa-739e-4b2b-85aa-0656c14a4b88",
@@ -6873,6 +6883,7 @@
     "simplify:880f2a36-5a43-4a08-ba33-5d4e5a77f266",
     "simplify:2ddddf54-3c3b-4af6-b8c2-5b755d594dc1",
     "simplify:00e9ac82-474b-46a0-bc46-aa9e240f3efd",
+    "simplify:a84b5ca0-5e89-4893-97cb-4be5aead281c",
     "simplify:2e2c0e4f-cc59-4c29-a9fb-d9908fcc7e06",
     "simplify:632238a5-1d61-4694-a8d0-c8d596b89c37",
     "simplify:a4647510-ce85-43c7-af8c-50d890fbd299",
@@ -7665,7 +7676,6 @@
     "simplify:7b85c484-0905-481a-81b4-29a6322549c4",
     "simplify:f611f1d0-d34a-4790-828f-5c7a4839aaf8",
     "simplify:4b8da7bf-da9e-457a-9c7f-e77628d1066e",
-    "simplify:eff98609-6d2a-4e7a-8b80-9c0f39ea9e99",
     "simplify:87a2b795-2c66-490a-880d-84caf597bf5e",
     "simplify:67237975-8891-4de6-b5a1-d4fce1c74c8e",
     "simplify:e60e9a94-ba50-4649-b502-e7203a9eb65f",
@@ -7880,7 +7890,8 @@
     "simplify:3ce5cf64-9204-4e5e-87ed-5aa0a82b0181",
     "simplify:caaee00c-197e-430a-b95b-f3d01ae0fb6a",
     "simplify:e3e6cba6-497c-46bc-8d93-7d966963bb06",
-    "simplify:ca920373-6255-46b3-8083-3db9533be2df"
+    "simplify:ca920373-6255-46b3-8083-3db9533be2df",
+    "simplify:32cdce62-6a21-42ca-84ec-34847bb88240"
   ],
   "vanshb03 New Grad": [
     "vansh:5dac35b2-b148-49f8-b3f5-828ba68da99c",
@@ -8476,7 +8487,9 @@
     "J02195534",
     "J02180598"
   ],
-  "Nvidia": [],
+  "Nvidia": [
+    "/job/Germany-Munich/Data-Processing-Developer-Technology-Intern---2027_JR2024708"
+  ],
   "Character.AI": [],
   "Mercor": [
     "11516609-e54b-4087-87c2-e84a8bafbb5a",
@@ -8492,20 +8505,20 @@
   "Kalshi": [],
   "Carta": [],
   "SpaceX": [
-    "8802882002",
     "8802897002",
+    "8802882002",
     "8493079002",
     "8696097002",
-    "8696058002",
     "8696080002",
+    "8696058002",
     "8730567002",
-    "8696143002",
     "8696156002",
     "8696158002",
+    "8696143002",
     "8724316002",
     "8854394002",
-    "8729121002",
     "8743362002",
+    "8729121002",
     "8621756002",
     "8621757002"
   ],
