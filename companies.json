@@ -446,5 +446,7 @@
   { "name": "Uplane", "ats": "ashby", "slug": "uplane" },
   { "name": "AgentMail", "ats": "ashby", "slug": "agentmail" },
   { "name": "Hyperspell", "ats": "ashby", "slug": "hyperspell" },
-  { "name": "F2", "ats": "ashby", "slug": "f2-ai" }
+  { "name": "F2", "ats": "ashby", "slug": "f2-ai" },
+  { "name": "Whatnot", "ats": "ashby", "slug": "whatnot" },
+  { "name": "Go1", "ats": "greenhouse", "slug": "go1us" }
 ]
