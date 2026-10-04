@@ -23,13 +23,23 @@ const SLUG_PATTERNS: [ats: string, pattern: RegExp][] = [
   ["greenhouse", /greenhouse\.io\/embed\/job_app\?[^#]*\bfor=([a-z0-9-]+)/i],
   ["greenhouse", /(?:job-boards\.)?greenhouse\.io\/([a-z0-9-]+)/i],
   ["lever", /jobs\.lever\.co\/([a-z0-9-]+)/i],
-  ["ashby", /jobs\.ashbyhq\.com\/([a-z0-9.-]+)/i],
+  // Ashby board names can contain spaces (`Flock%20Safety`), so take the whole
+  // path segment and decode it.
+  ["ashby", /jobs\.ashbyhq\.com\/([^/?#]+)/i],
 ];
+
+function decodeSlug(slug: string): string {
+  try {
+    return decodeURIComponent(slug);
+  } catch {
+    return slug;
+  }
+}
 
 function extractSlugKey(url: string): string | null {
   for (const [ats, pattern] of SLUG_PATTERNS) {
     const match = url.match(pattern);
-    if (match?.[1]) return `${ats}:${match[1].toLowerCase()}`;
+    if (match?.[1]) return `${ats}:${decodeSlug(match[1]).toLowerCase()}`;
   }
   return null;
 }

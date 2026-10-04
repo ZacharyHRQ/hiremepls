@@ -113,6 +113,14 @@ describe("reconcileCompanyNames", () => {
     expect(result.company).toBe("HappyRobot");
   });
 
+  test("resolves a percent-encoded ashby slug containing a space", () => {
+    const [result] = reconcileCompanyNames(
+      [job({ company: "Flock", url: "https://jobs.ashbyhq.com/Flock%20Safety/417830d1-e891-44aa-bbfb-82f6e19841de" })],
+      [...companies, { name: "Flock", ats: "ashby", slug: "flock" }, { name: "Flock Safety", ats: "ashby", slug: "Flock Safety" }],
+    );
+    expect(result.company).toBe("Flock Safety");
+  });
+
   test("leaves a job untouched when its slug is tracked only on a different ATS", () => {
     const jobs = [
       job({
