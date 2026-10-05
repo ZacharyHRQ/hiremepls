@@ -40,6 +40,12 @@ const SWE_EXPLICIT_PATTERNS = [
   /\bquant(itative)?\s+dev(eloper)?\b/i,
   /\bmember\s+of\s+technical\s+staff\b/i,
   /\bmts\b/i,
+  // Titles that name a tech discipline without a role noun ("DevOps/SRE Intern",
+  // "Data Science Internship"), common at trading firms.
+  /\b(devops|sre|site\s+reliability)\b/i,
+  /\bcyber\s*security\b/i,
+  /\b(data\s+science|machine[- ]learning)\b/i,
+  /\binformation\s+(&|and)\s+digital\s+technology\b/i,
 ];
 
 const NON_SWE_PATTERNS = [

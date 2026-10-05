@@ -84,7 +84,9 @@ export async function fetchWorkday(company: Company): Promise<Job[]> {
   const base = isShared
     ? `https://${company.cluster}.myworkdaysite.com`
     : `https://${company.slug}.${company.cluster}.myworkdayjobs.com`;
-  const tenant = company.tenant ?? company.slug;
+  // Subdomains can't contain underscores, so a tenant like `osv_cci` is served
+  // from `osv-cci.wd1.myworkdayjobs.com`.
+  const tenant = company.tenant ?? company.slug.replace(/-/g, "_");
   const apiUrl = `${base}/wday/cxs/${tenant}/${company.site}/jobs`;
   const viewBase = isShared
     ? `${base}/recruiting/${tenant}/${company.site}`
@@ -92,12 +94,15 @@ export async function fetchWorkday(company: Company): Promise<Job[]> {
 
   const all: WdJobPosting[] = [];
   let offset = 0;
+  // Only the first page reports the real total; later pages say 0.
+  let total = Infinity;
   for (let page = 0; page < MAX_PAGES; page++) {
     const data = await fetchWorkdayPage(company, apiUrl, viewBase, offset);
+    if (page === 0) total = data.total;
     all.push(...data.jobPostings);
     if (data.jobPostings.length < PAGE_LIMIT) break;
     offset += PAGE_LIMIT;
-    if (offset >= data.total) break;
+    if (offset >= total) break;
   }
 
   return all.map((p) => {

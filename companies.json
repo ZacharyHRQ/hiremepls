@@ -448,5 +448,17 @@
   { "name": "Hyperspell", "ats": "ashby", "slug": "hyperspell" },
   { "name": "F2", "ats": "ashby", "slug": "f2-ai" },
   { "name": "Whatnot", "ats": "ashby", "slug": "whatnot" },
-  { "name": "Go1", "ats": "greenhouse", "slug": "go1us" }
+  { "name": "Go1", "ats": "greenhouse", "slug": "go1us" },
+  { "name": "Vitol", "ats": "smartrecruiters", "slug": "Vitol" },
+  { "name": "Louis Dreyfus Company", "ats": "smartrecruiters", "slug": "LouisDreyfusCompany" },
+  { "name": "Trafigura", "ats": "workday", "slug": "trafigura", "cluster": "wd3", "site": "TrafiguraCareerSite" },
+  { "name": "Gunvor", "ats": "workday", "slug": "gunvor", "cluster": "wd3", "site": "Gunvor_Careers" },
+  { "name": "Freepoint Commodities", "ats": "workday", "slug": "freepoint", "cluster": "wd12", "site": "Freepoint_Commodities" },
+  { "name": "Castleton Commodities", "ats": "workday", "slug": "osv-cci", "cluster": "wd1", "site": "CCICareers" },
+  { "name": "Shell", "ats": "workday", "slug": "shell", "cluster": "wd3", "site": "ShellCareers" },
+  { "name": "Trayport", "ats": "workday", "slug": "tmx", "cluster": "wd3", "site": "Trayport_Careers" },
+  { "name": "Engelhart", "ats": "greenhouse", "slug": "engelhart" },
+  { "name": "Gelber Group", "ats": "greenhouse", "slug": "gelbergroup" },
+  { "name": "Kpler", "ats": "lever", "slug": "kpler" },
+  { "name": "Vortexa", "ats": "workable", "slug": "vortexa" }
 ]
