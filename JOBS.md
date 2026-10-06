@@ -1,6 +1,6 @@
 # Open Internships
 
-**3930** internships across **402/411** companies — last updated 2026-10-06.
+**4079** internships across **400/411** companies — last updated 2026-10-06.
 
 ## Companies
 
@@ -13,13 +13,15 @@
 - [ABEC](#abec) (3)
 - [Abridge](#abridge) (2)
 - [Abundant](#abundant) (1)
-- [Accenture](#accenture) (2)
+- [Accenture](#accenture) (5)
 - [Acron Aviation](#acron-aviation) (1)
 - [Acuity](#acuity) (3)
+- [Acuity International](#acuity-international) (1)
 - [Acxiom](#acxiom) (1)
 - [Adidev Technologies Inc](#adidev-technologies-inc) (3)
 - [Adobe](#adobe) (7)
 - [Advanced Energy](#advanced-energy) (2)
+- [Advocate Health Care](#advocate-health-care) (1)
 - [AECOM](#aecom) (1)
 - [Aerotech](#aerotech) (4)
 - [AeroVect](#aerovect) (1)
@@ -31,29 +33,30 @@
 - [AfterQuery](#afterquery) (1)
 - [Agile Defense](#agile-defense) (1)
 - [AHEAD](#ahead) (2)
-- [AIG](#aig) (2)
+- [AIG](#aig) (3)
 - [AiPrise](#aiprise) (1)
-- [Airbnb](#airbnb) (1)
+- [Airbnb](#airbnb) (2)
 - [Airbus](#airbus) (3)
 - [Akuna Capital](#akuna-capital) (1)
 - [Akuna Capital University](#akuna-capital-university) (8)
 - [Al Warren Oil Company](#al-warren-oil-company) (1)
 - [Alation](#alation) (1)
 - [Allegion](#allegion) (8)
-- [Allegro MicroSystems](#allegro-microsystems) (1)
+- [Allegro MicroSystems](#allegro-microsystems) (2)
 - [Allen Control Systems](#allen-control-systems) (4)
-- [AllianceBernstein](#alliancebernstein) (1)
+- [AllianceBernstein](#alliancebernstein) (2)
+- [Allstate Insurance Company](#allstate-insurance-company) (1)
 - [Alpha Nexus Group](#alpha-nexus-group) (1)
+- [Alston & Bird Law Firm](#alston-bird-law-firm) (1)
 - [Altera](#altera) (1)
 - [Altice USA](#altice-usa) (3)
-- [Amazon](#amazon) (63)
+- [Amazon](#amazon) (64)
 - [Ambarella](#ambarella) (3)
 - [Ambral](#ambral) (1)
 - [Ambrook](#ambrook) (1)
-- [AMCA](#amca) (1)
 - [Amcor](#amcor) (1)
-- [AMD](#amd) (23)
-- [Amentum](#amentum) (5)
+- [AMD](#amd) (22)
+- [Amentum](#amentum) (6)
 - [Ameren](#ameren) (1)
 - [American Bureau of Shipping](#american-bureau-of-shipping) (1)
 - [American Century Investments](#american-century-investments) (4)
@@ -62,12 +65,10 @@
 - [American Family Insurance Group](#american-family-insurance-group) (3)
 - [American Heart Association](#american-heart-association) (1)
 - [Amerisure](#amerisure) (1)
-- [Amgen](#amgen) (3)
+- [Amgen](#amgen) (11)
 - [AMI](#ami) (1)
 - [AmNet Services](#amnet-services) (1)
-- [Amperesand](#amperesand) (1)
 - [Analog Devices](#analog-devices) (9)
-- [Andrew Morgan](#andrew-morgan) (1)
 - [Anduril](#anduril) (8)
 - [Anima](#anima) (2)
 - [Antares Nuclear](#antares-nuclear) (1)
@@ -81,9 +82,9 @@
 - [Apogee Engineering](#apogee-engineering) (2)
 - [Apollo Mission Critical Engineering](#apollo-mission-critical-engineering) (1)
 - [Appian](#appian) (1)
-- [Apple](#apple) (38)
+- [Apple](#apple) (40)
 - [Applied Intuition](#applied-intuition) (5)
-- [Applied Materials](#applied-materials) (8)
+- [Applied Materials](#applied-materials) (10)
 - [Applied Systems, Inc.](#applied-systems-inc) (1)
 - [Aptean](#aptean) (1)
 - [Apten](#apten) (1)
@@ -91,7 +92,6 @@
 - [AQR Capital Management](#aqr-capital-management) (3)
 - [Aquatic Capital Management](#aquatic-capital-management) (3)
 - [Aramco Americas](#aramco-americas) (1)
-- [Arc](#arc) (1)
 - [Arcfield](#arcfield) (4)
 - [Architect Labs](#architect-labs) (1)
 - [Arconic](#arconic) (2)
@@ -110,28 +110,27 @@
 - [AssetMark](#assetmark) (1)
 - [Assurant](#assurant) (1)
 - [Astera](#astera) (1)
-- [Astera Labs](#astera-labs) (9)
-- [Astranis](#astranis) (3)
+- [Astera Labs](#astera-labs) (1)
 - [Astrion](#astrion) (2)
 - [Astro Mechanica](#astro-mechanica) (1)
 - [Asure](#asure) (2)
 - [ATC](#atc) (1)
 - [Athene](#athene) (1)
 - [AtkinsRéalis](#atkinsr-alis) (3)
-- [Atlassian](#atlassian) (10)
+- [Atlassian](#atlassian) (11)
 - [Atomic Semi](#atomic-semi) (4)
-- [Atoms](#atoms) (2)
+- [Atoms](#atoms) (1)
 - [Atria Group](#atria-group) (3)
 - [Auctor](#auctor) (1)
 - [Augusta National Golf Club](#augusta-national-golf-club) (1)
 - [Aurora](#aurora) (1)
 - [Aurora Innovation](#aurora-innovation) (3)
-- [Auto-Owners Insurance](#auto-owners-insurance) (7)
-- [Autodesk](#autodesk) (10)
+- [Auto-Owners Insurance](#auto-owners-insurance) (9)
+- [Autodesk](#autodesk) (11)
 - [Automat](#automat) (1)
 - [Autostore](#autostore) (1)
 - [AutoZone](#autozone) (1)
-- [Avalore](#avalore) (9)
+- [Avalore](#avalore) (10)
 - [Avathon](#avathon) (1)
 - [AVEVA](#aveva) (1)
 - [Avis Budget Group](#avis-budget-group) (3)
@@ -141,18 +140,18 @@
 - [Backbone Systems](#backbone-systems) (1)
 - [Baidu USA](#baidu-usa) (1)
 - [Baird](#baird) (1)
-- [Baker Tilly](#baker-tilly) (1)
 - [Balyasny Asset Management](#balyasny-asset-management) (1)
 - [Barclays](#barclays) (2)
 - [Barrios](#barrios) (4)
 - [Barry-Wehmiller](#barry-wehmiller) (1)
 - [Base Power](#base-power) (3)
 - [Base-2 Solutions](#base-2-solutions) (1)
-- [Bass Pro Shops](#bass-pro-shops) (1)
+- [Bass Pro Shops](#bass-pro-shops) (2)
 - [Baton Corporation](#baton-corporation) (1)
 - [Beacon Software](#beacon-software) (1)
 - [Bedrock Robotics](#bedrock-robotics) (5)
 - [Belvedere Trading](#belvedere-trading) (2)
+- [Bentley](#bentley) (1)
 - [Berkshire Hathaway Energy](#berkshire-hathaway-energy) (1)
 - [Berkshire Hathaway GUARD Insurance Companies](#berkshire-hathaway-guard-insurance-companies) (1)
 - [Biamp](#biamp) (1)
@@ -161,14 +160,14 @@
 - [Black Cape](#black-cape) (1)
 - [BlackEdge Capital](#blackedge-capital) (1)
 - [BlackRock](#blackrock) (1)
-- [Blackstone](#blackstone) (1)
+- [Blackstone](#blackstone) (2)
 - [Blissway](#blissway) (1)
 - [Block](#block) (1)
 - [Bloxd](#bloxd) (1)
 - [blp](#blp) (1)
 - [Blue Cross and Blue Shield of Kansas](#blue-cross-and-blue-shield-of-kansas) (1)
 - [Blue Cross Blue Shield of Michigan](#blue-cross-blue-shield-of-michigan) (1)
-- [Blue Origin](#blue-origin) (6)
+- [Blue Origin](#blue-origin) (8)
 - [BlueCross BlueShield of Nebraska](#bluecross-blueshield-of-nebraska) (1)
 - [Bluehawk](#bluehawk) (1)
 - [BNY](#bny) (16)
@@ -177,13 +176,13 @@
 - [Boerboel](#boerboel) (1)
 - [Book of the Month](#book-of-the-month) (1)
 - [Boom Supersonic](#boom-supersonic) (1)
-- [Booz Allen](#booz-allen) (46)
+- [Booz Allen](#booz-allen) (62)
 - [BorgWarner](#borgwarner) (1)
 - [Bosch](#bosch) (1)
 - [Bosch Home Comfort](#bosch-home-comfort) (3)
 - [Boston Consulting Group](#boston-consulting-group) (2)
-- [Boston Scientific](#boston-scientific) (2)
-- [Bot Auto](#bot-auto) (2)
+- [Boston Scientific](#boston-scientific) (3)
+- [Bot Auto](#bot-auto) (1)
 - [Boyne Resorts](#boyne-resorts) (1)
 - [Bracco](#bracco) (2)
 - [Bracket Bot](#bracket-bot) (1)
@@ -196,14 +195,15 @@
 - [Brightstar.AI](#brightstar-ai) (1)
 - [BRM](#brm) (1)
 - [Broadcom Limited](#broadcom-limited) (1)
+- [Broadridge](#broadridge) (1)
 - [Bruno Independent Living Aids](#bruno-independent-living-aids) (1)
-- [Brunswick](#brunswick) (2)
+- [Brunswick](#brunswick) (3)
 - [BTI Solutions](#bti-solutions) (1)
 - [Businessolver](#businessolver) (1)
 - [ByteDance](#bytedance) (173)
-- [C.H. Robinson](#c-h-robinson) (2)
+- [C.H. Robinson](#c-h-robinson) (1)
 - [C3.ai](#c3-ai) (4)
-- [CACI](#caci) (21)
+- [CACI](#caci) (30)
 - [Cadence Design Systems](#cadence-design-systems) (7)
 - [CAE](#cae) (7)
 - [CAI](#cai) (1)
@@ -213,7 +213,7 @@
 - [Candid Health](#candid-health) (2)
 - [Canva](#canva) (1)
 - [Cape](#cape) (1)
-- [Capgemini](#capgemini) (5)
+- [Capgemini](#capgemini) (6)
 - [Capital Health](#capital-health) (1)
 - [Capital One](#capital-one) (11)
 - [Caris](#caris) (1)
@@ -237,11 +237,11 @@
 - [Church & Dwight](#church-dwight) (1)
 - [CIBC](#cibc) (1)
 - [Ciena](#ciena) (5)
-- [Cigna Group](#cigna-group) (6)
+- [Cigna Group](#cigna-group) (7)
 - [Circleback](#circleback) (1)
 - [Cirrus Logic](#cirrus-logic) (2)
-- [Cisco](#cisco) (2)
-- [Citi](#citi) (1)
+- [Cisco](#cisco) (3)
+- [Citi](#citi) (2)
 - [Citizen Health](#citizen-health) (1)
 - [Citizens Financial Group](#citizens-financial-group) (5)
 - [Clarios](#clarios) (2)
@@ -270,6 +270,7 @@
 - [Commure](#commure) (2)
 - [Compeer Financial](#compeer-financial) (3)
 - [Composio](#composio) (3)
+- [Conagra Brands](#conagra-brands) (1)
 - [ConductorAI](#conductorai) (1)
 - [Cone Health](#cone-health) (1)
 - [Constellation Energy](#constellation-energy) (1)
@@ -283,11 +284,10 @@
 - [Corning](#corning) (3)
 - [Corteva](#corteva) (3)
 - [CoServe Global Solutions](#coserve-global-solutions) (1)
-- [CoStar Group](#costar-group) (5)
+- [CoStar Group](#costar-group) (7)
 - [Cotiviti](#cotiviti) (2)
-- [CoVar](#covar) (1)
 - [Cowboy Space](#cowboy-space) (1)
-- [Cox](#cox) (2)
+- [Cox](#cox) (8)
 - [CPI Card Group](#cpi-card-group) (1)
 - [Creatify Lab ](#creatify-lab) (1)
 - [Credit Genie](#credit-genie) (1)
@@ -299,6 +299,7 @@
 - [CSC Generation](#csc-generation) (2)
 - [CSX](#csx) (1)
 - [CTC Group](#ctc-group) (1)
+- [CTG](#ctg) (1)
 - [CTGT](#ctgt) (1)
 - [Cummins](#cummins) (5)
 - [Cursor](#cursor) (1)
@@ -314,11 +315,9 @@
 - [D2L](#d2l) (1)
 - [D3](#d3) (2)
 - [D3 Global Inc](#d3-global-inc) (1)
-- [Da Vinci](#da-vinci) (1)
 - [Dallas Fort Worth International Airport](#dallas-fort-worth-international-airport) (1)
-- [Danaher](#danaher) (1)
+- [Danaher](#danaher) (2)
 - [Databricks](#databricks) (7)
-- [Datacor](#datacor) (1)
 - [Datadog](#datadog) (3)
 - [Datalab USA](#datalab-usa) (2)
 - [Dayton Freight Lines](#dayton-freight-lines) (1)
@@ -352,7 +351,7 @@
 - [DoorDash](#doordash) (4)
 - [Doppel](#doppel) (1)
 - [Dow Chemical Company](#dow-chemical-company) (1)
-- [DraftKings](#draftkings) (2)
+- [DraftKings](#draftkings) (3)
 - [Draper](#draper) (1)
 - [DriveTime](#drivetime) (3)
 - [Droyd Robotics](#droyd-robotics) (2)
@@ -382,7 +381,6 @@
 - [Embedding VC](#embedding-vc) (1)
 - [EMC Insurance](#emc-insurance) (1)
 - [Emerald AI](#emerald-ai) (1)
-- [Emergent Labs](#emergent-labs) (1)
 - [Emerson](#emerson) (1)
 - [Emerson Electric](#emerson-electric) (14)
 - [eMoney Advisor, LLC](#emoney-advisor-llc) (1)
@@ -391,17 +389,16 @@
 - [endeavorai.com](#endeavorai-com) (1)
 - [Energy Transfer Partners](#energy-transfer-partners) (1)
 - [ENFOS](#enfos) (1)
-- [Enova](#enova) (1)
 - [Enovation Controls LLC](#enovation-controls-llc) (1)
 - [Ensemble Health Partners](#ensemble-health-partners) (2)
 - [Entergy](#entergy) (1)
 - [Enterprise Holdings](#enterprise-holdings) (2)
 - [Entrust](#entrust) (1)
 - [Envoy](#envoy) (1)
-- [Epic Games](#epic-games) (9)
+- [Epic Games](#epic-games) (8)
 - [Epos Now Group](#epos-now-group) (1)
 - [EQT Corporation](#eqt-corporation) (1)
-- [Equifax](#equifax) (1)
+- [Equifax](#equifax) (2)
 - [EquipmentShare](#equipmentshare) (3)
 - [Equitable Bank](#equitable-bank) (3)
 - [Eragon](#eragon) (1)
@@ -432,7 +429,7 @@
 - [FHLBank Chicago](#fhlbank-chicago) (1)
 - [Fidelity Investments](#fidelity-investments) (4)
 - [Field AI](#field-ai) (4)
-- [Figma](#figma) (5)
+- [Figma](#figma) (6)
 - [Financeit](#financeit) (1)
 - [Firetiger](#firetiger) (2)
 - [Fireworks AI](#fireworks-ai) (3)
@@ -459,11 +456,11 @@
 - [G-Research](#g-research) (4)
 - [Galaxy Digital](#galaxy-digital) (1)
 - [Gallup](#gallup) (3)
+- [Gannett Fleming](#gannett-fleming) (1)
 - [Garda Capital Partners](#garda-capital-partners) (1)
-- [Garmin](#garmin) (22)
+- [Garmin](#garmin) (23)
 - [Garner Health](#garner-health) (1)
 - [Gartner](#gartner) (1)
-- [Gas South](#gas-south) (1)
 - [GE Aerospace](#ge-aerospace) (2)
 - [GE Healthcare](#ge-healthcare) (4)
 - [GE Vernova](#ge-vernova) (5)
@@ -472,34 +469,32 @@
 - [Genentech](#genentech) (1)
 - [Generac](#generac) (2)
 - [General Dynamics](#general-dynamics) (2)
-- [General Dynamics Information Technology](#general-dynamics-information-technology) (6)
-- [General Dynamics Mission Systems](#general-dynamics-mission-systems) (28)
+- [General Dynamics Information Technology](#general-dynamics-information-technology) (7)
+- [General Dynamics Mission Systems](#general-dynamics-mission-systems) (27)
 - [General Matter](#general-matter) (2)
 - [General Motors](#general-motors) (21)
 - [Genetec](#genetec) (4)
-- [Geneva Trading](#geneva-trading) (2)
+- [Geneva Trading](#geneva-trading) (1)
 - [Gentex Corporation](#gentex-corporation) (1)
-- [Genuine Parts Company](#genuine-parts-company) (3)
+- [Genuine Parts Company](#genuine-parts-company) (7)
 - [Georgian Partners Growth](#georgian-partners-growth) (1)
 - [Geotab](#geotab) (5)
-- [Gilead Sciences](#gilead-sciences) (2)
-- [GITAI](#gitai) (1)
+- [Gilead Sciences](#gilead-sciences) (3)
 - [Glean](#glean) (1)
 - [GliaCell Technologies](#gliacell-technologies) (3)
 - [Global Lending Services](#global-lending-services) (3)
+- [Global Payments](#global-payments) (1)
 - [Global Relay](#global-relay) (1)
-- [GlobalFoundries](#globalfoundries) (2)
+- [GlobalFoundries](#globalfoundries) (3)
 - [Globus Medical](#globus-medical) (1)
 - [GM financial](#gm-financial) (7)
-- [Goldman Sachs](#goldman-sachs) (2)
-- [Google](#google) (27)
+- [Google](#google) (28)
 - [Gordon Food Service](#gordon-food-service) (5)
 - [GoTo Group](#goto-group) (1)
 - [GovSignals](#govsignals) (1)
 - [Grab](#grab) (2)
 - [Graco](#graco) (4)
 - [Gradient Robotics](#gradient-robotics) (1)
-- [Graphcore](#graphcore) (2)
 - [Graviton Research Capital](#graviton-research-capital) (2)
 - [GrayMatter Robotics](#graymatter-robotics) (1)
 - [GreatAmerica Financial Services](#greatamerica-financial-services) (2)
@@ -523,12 +518,13 @@
 - [Hatch IT](#hatch-it) (2)
 - [HCompany](#hcompany) (1)
 - [HCSC](#hcsc) (2)
+- [HD Supply](#hd-supply) (1)
 - [Hearst](#hearst) (1)
 - [Heliux](#heliux) (1)
 - [Hermeus](#hermeus) (4)
 - [Hewlett Packard](#hewlett-packard) (4)
-- [Hewlett Packard (HP)](#hewlett-packard-hp) (1)
-- [Hewlett Packard Enterprise](#hewlett-packard-enterprise) (12)
+- [Hewlett Packard (HP)](#hewlett-packard-hp) (3)
+- [Hewlett Packard Enterprise](#hewlett-packard-enterprise) (16)
 - [Hexagon AB ](#hexagon-ab) (1)
 - [HEXAWARE](#hexaware) (1)
 - [HF Sinclair](#hf-sinclair) (2)
@@ -537,6 +533,7 @@
 - [Highlight AI](#highlight-ai) (1)
 - [Hilton Worldwide](#hilton-worldwide) (1)
 - [Hipp Health](#hipp-health) (1)
+- [Hitachi Energy](#hitachi-energy) (1)
 - [Hiverge](#hiverge) (1)
 - [HMH](#hmh) (1)
 - [HNTB](#hntb) (1)
@@ -548,30 +545,30 @@
 - [Howmet Aerospace](#howmet-aerospace) (1)
 - [HP IQ](#hp-iq) (5)
 - [HPR (Hyannis Port Research)](#hpr-hyannis-port-research) (1)
-- [HubSpot](#hubspot) (2)
+- [HubSpot](#hubspot) (1)
 - [Human Computer Lab](#human-computer-lab) (2)
 - [Humana](#humana) (1)
 - [Hunt Oil Company](#hunt-oil-company) (1)
 - [Huntington Ingalls Industries](#huntington-ingalls-industries) (1)
-- [Hy-Vee](#hy-vee) (1)
+- [Hy-Vee](#hy-vee) (2)
 - [Hypercubic](#hypercubic) (1)
 - [HyperLight](#hyperlight) (1)
 - [Hypertherm](#hypertherm) (2)
 - [Iambic Therapeutics](#iambic-therapeutics) (2)
+- [IAT Insurance Group](#iat-insurance-group) (1)
 - [IBM](#ibm) (1)
 - [iboss](#iboss) (1)
 - [ibotta](#ibotta) (2)
+- [ICF](#icf) (1)
 - [ICF International](#icf-international) (2)
 - [ID.me](#id-me) (1)
 - [Ideagen](#ideagen) (1)
 - [IDeaS](#ideas) (1)
-- [IDEMIA](#idemia) (1)
+- [IDEMIA](#idemia) (2)
 - [Idler](#idler) (1)
-- [IEX](#iex) (1)
 - [iFLIP4](#iflip4) (1)
 - [IGS Energy](#igs-energy) (1)
 - [Illinois Tool Works](#illinois-tool-works) (4)
-- [Illumio](#illumio) (1)
 - [IMA Financial Group](#ima-financial-group) (1)
 - [iManage](#imanage) (1)
 - [IMC](#imc) (1)
@@ -596,10 +593,11 @@
 - [Integra FEC](#integra-fec) (2)
 - [Integration Innovation (i3)](#integration-innovation-i3) (1)
 - [Integrity](#integrity) (1)
-- [Intel](#intel) (14)
+- [Intel](#intel) (17)
 - [Intelliforce-IT Solutions Group](#intelliforce-it-solutions-group) (1)
 - [IntelliGenesis](#intelligenesis) (2)
 - [Interaction](#interaction) (1)
+- [Interdigital](#interdigital) (1)
 - [InterImage](#interimage) (2)
 - [International](#international) (1)
 - [Internet Brands](#internet-brands) (1)
@@ -613,9 +611,8 @@
 - [Itron](#itron) (2)
 - [Ivo](#ivo) (2)
 - [IXL Learning](#ixl-learning) (6)
-- [Jabil](#jabil) (1)
 - [Jacobs](#jacobs) (1)
-- [Jain Global](#jain-global) (1)
+- [Jain Global](#jain-global) (2)
 - [Jane Street](#jane-street) (9)
 - [Javelin Global Commodities](#javelin-global-commodities) (1)
 - [JD.com](#jd-com) (1)
@@ -623,13 +620,13 @@
 - [Jobsbridge](#jobsbridge) (10)
 - [John Deere](#john-deere) (2)
 - [John Gore Organization](#john-gore-organization) (1)
-- [Johns Hopkins Applied Physics Laboratory](#johns-hopkins-applied-physics-laboratory) (47)
+- [Johns Hopkins Applied Physics Laboratory](#johns-hopkins-applied-physics-laboratory) (51)
 - [Johnson & Johnson](#johnson-johnson) (2)
 - [Johnson Controls](#johnson-controls) (3)
 - [JP Morgan Chase](#jp-morgan-chase) (5)
 - [JPMorganChase](#jpmorganchase) (1)
 - [Julius AI](#julius-ai) (1)
-- [Jump Trading](#jump-trading) (26)
+- [Jump Trading](#jump-trading) (25)
 - [k-ID](#k-id) (1)
 - [K1](#k1) (1)
 - [K2 Space](#k2-space) (2)
@@ -642,13 +639,13 @@
 - [Kepler Communications](#kepler-communications) (1)
 - [Ketjen](#ketjen) (1)
 - [Keysight Technologies](#keysight-technologies) (16)
-- [Khan Academy](#khan-academy) (1)
 - [Kinaxis](#kinaxis) (4)
-- [Kitware](#kitware) (2)
-- [KLA](#kla) (6)
-- [KLA Corporation](#kla-corporation) (2)
+- [Kitware](#kitware) (1)
+- [KKR](#kkr) (1)
+- [KLA](#kla) (8)
+- [KLA Corporation](#kla-corporation) (3)
 - [Klarity](#klarity) (2)
-- [Klaviyo](#klaviyo) (3)
+- [Klaviyo](#klaviyo) (1)
 - [Koah](#koah) (1)
 - [Kodiak Robotics](#kodiak-robotics) (1)
 - [Kognitos](#kognitos) (1)
@@ -657,16 +654,16 @@
 - [Krew](#krew) (1)
 - [Kyndryl](#kyndryl) (1)
 - [L3Harris Technologies](#l3harris-technologies) (38)
-- [LabCorp](#labcorp) (1)
+- [LabCorp](#labcorp) (3)
 - [Lambda](#lambda) (1)
 - [Laminar](#laminar) (2)
 - [Lawrence Livermore National Laboratory (LLNL)](#lawrence-livermore-national-laboratory-llnl) (3)
 - [Lazard](#lazard) (2)
 - [Lean TECHniques](#lean-techniques) (1)
 - [Leggett & Platt](#leggett-platt) (1)
-- [Leidos](#leidos) (12)
+- [Leidos](#leidos) (21)
 - [Lennox International](#lennox-international) (2)
-- [Leviton](#leviton) (1)
+- [Leviton](#leviton) (2)
 - [Lexical Intelligence](#lexical-intelligence) (1)
 - [LexisNexis Legal & Professional](#lexisnexis-legal-professional) (1)
 - [LexisNexis Risk Solutions](#lexisnexis-risk-solutions) (3)
@@ -675,6 +672,7 @@
 - [LinkSquares](#linksquares) (1)
 - [Liquid](#liquid) (1)
 - [LiveFlow](#liveflow) (1)
+- [Living Spaces](#living-spaces) (1)
 - [LMI](#lmi) (1)
 - [Lockheed Martin](#lockheed-martin) (1)
 - [Longshot Systems](#longshot-systems) (1)
@@ -692,6 +690,7 @@
 - [Lyft](#lyft) (15)
 - [Lynker](#lynker) (1)
 - [Lyte AI](#lyte-ai) (1)
+- [M&T Bank](#m-t-bank) (1)
 - [M3USA](#m3usa) (1)
 - [Mach9](#mach9) (1)
 - [Magical](#magical) (1)
@@ -710,8 +709,8 @@
 - [Marlabs](#marlabs) (2)
 - [Marmon Holdings](#marmon-holdings) (1)
 - [Marvell](#marvell) (9)
-- [Mastercard](#mastercard) (2)
-- [MasterControl](#mastercontrol) (1)
+- [Mastercard](#mastercard) (5)
+- [MasterControl](#mastercontrol) (2)
 - [Match Group](#match-group) (1)
 - [Mathtech](#mathtech) (2)
 - [Maven Securities](#maven-securities) (1)
@@ -740,8 +739,8 @@
 - [MFS](#mfs) (1)
 - [Michelin](#michelin) (1)
 - [Microchip Technology](#microchip-technology) (3)
-- [Micron Technology](#micron-technology) (7)
-- [Microsoft](#microsoft) (24)
+- [Micron Technology](#micron-technology) (9)
+- [Microsoft](#microsoft) (23)
 - [Midland States Bank](#midland-states-bank) (2)
 - [Mill](#mill) (1)
 - [Millennium](#millennium) (3)
@@ -760,22 +759,21 @@
 - [Monolithic Power Systems](#monolithic-power-systems) (1)
 - [Montreal Institute for Learning Algorithms](#montreal-institute-for-learning-algorithms) (1)
 - [Monzo](#monzo) (2)
-- [Moog](#moog) (1)
+- [Moog](#moog) (3)
 - [Moon](#moon) (1)
 - [Motional](#motional) (1)
-- [Motorola](#motorola) (12)
+- [Motorola](#motorola) (15)
 - [MSA Safety](#msa-safety) (1)
-- [Muon Space](#muon-space) (1)
 - [N1](#n1) (3)
 - [NASCO](#nasco) (1)
-- [Nasdaq](#nasdaq) (1)
+- [Nasdaq](#nasdaq) (2)
 - [National Information Solutions Cooperative](#national-information-solutions-cooperative) (2)
 - [National Laboratory of the Rockies](#national-laboratory-of-the-rockies) (4)
 - [Nationwide](#nationwide) (1)
 - [Navy Federal](#navy-federal) (10)
 - [NBCUniversal](#nbcuniversal) (2)
 - [NCR Atleos](#ncr-atleos) (1)
-- [NCR Voyix](#ncr-voyix) (1)
+- [NCR Voyix](#ncr-voyix) (2)
 - [Nebius](#nebius) (1)
 - [Nebo](#nebo) (2)
 - [Nebraska Medicine](#nebraska-medicine) (1)
@@ -784,7 +782,7 @@
 - [NeoSigma](#neosigma) (1)
 - [Nerdio](#nerdio) (1)
 - [Netflix](#netflix) (3)
-- [Netsmart](#netsmart) (3)
+- [Netsmart](#netsmart) (4)
 - [Neuralink](#neuralink) (2)
 - [New York Mets](#new-york-mets) (1)
 - [Newrez](#newrez) (3)
@@ -805,22 +803,23 @@
 - [Nordson](#nordson) (3)
 - [North Atlantic Industries](#north-atlantic-industries) (2)
 - [North Star Staffing Solutions](#north-star-staffing-solutions) (2)
+- [Northern Trust](#northern-trust) (2)
 - [Northrop Grumman](#northrop-grumman) (11)
 - [Northwestern Mutual](#northwestern-mutual) (1)
 - [Northwood Space](#northwood-space) (3)
 - [Notion](#notion) (12)
 - [NOV](#nov) (3)
 - [Nova Talent](#nova-talent) (1)
-- [NTT DATA AIVista](#ntt-data-aivista) (1)
 - [Nu Quantum](#nu-quantum) (1)
 - [Nuclear Promise X](#nuclear-promise-x) (1)
 - [Nuro](#nuro) (5)
-- [Nutanix](#nutanix) (3)
-- [NVIDIA](#nvidia) (16)
+- [Nutanix](#nutanix) (4)
+- [NVIDIA](#nvidia) (17)
 - [NXP Semiconductors](#nxp-semiconductors) (3)
 - [OCC](#occ) (1)
 - [Occidental Petroleum](#occidental-petroleum) (1)
 - [OceanComm](#oceancomm) (1)
+- [Oklahoma State Government](#oklahoma-state-government) (1)
 - [Old Mission](#old-mission) (5)
 - [Oligo Space](#oligo-space) (1)
 - [Omnicell](#omnicell) (1)
@@ -828,7 +827,7 @@
 - [Omnis](#omnis) (1)
 - [One Brief](#one-brief) (1)
 - [ONE Finance](#one-finance) (1)
-- [OneMain Financial](#onemain-financial) (1)
+- [OneMain Financial](#onemain-financial) (2)
 - [ONEOK](#oneok) (1)
 - [Ontic](#ontic) (1)
 - [Onto Innovation](#onto-innovation) (2)
@@ -837,14 +836,14 @@
 - [Optiver](#optiver) (10)
 - [Optum](#optum) (1)
 - [Oracle](#oracle) (8)
-- [Oshkosh](#oshkosh) (9)
+- [Oshkosh](#oshkosh) (11)
 - [Output Biosciences](#output-biosciences) (1)
 - [Pace](#pace) (2)
 - [Pacific Fusion](#pacific-fusion) (1)
 - [Pacific Life](#pacific-life) (2)
 - [Pacific Northwest National Laboratory](#pacific-northwest-national-laboratory) (1)
 - [Palantir](#palantir) (59)
-- [Palo Alto Networks](#palo-alto-networks) (2)
+- [Palo Alto Networks](#palo-alto-networks) (3)
 - [PAM Health](#pam-health) (1)
 - [Panasonic Holdings](#panasonic-holdings) (2)
 - [Pangram Labs](#pangram-labs) (1)
@@ -858,14 +857,15 @@
 - [Peak Energy](#peak-energy) (1)
 - [Pella](#pella) (1)
 - [PennState University](#pennstate-university) (1)
-- [Pennsylvania State University](#pennsylvania-state-university) (16)
+- [Pennsylvania State University](#pennsylvania-state-university) (17)
 - [Pentair](#pentair) (1)
 - [People Culture Talent](#people-culture-talent) (1)
 - [PeopleTec](#peopletec) (1)
 - [PepsiCo](#pepsico) (1)
 - [Peraton](#peraton) (10)
 - [Perchwell](#perchwell) (2)
-- [Perpay](#perpay) (3)
+- [PerkinElmer](#perkinelmer) (1)
+- [Perpay](#perpay) (2)
 - [Perplexity](#perplexity) (5)
 - [Perseus Group](#perseus-group) (2)
 - [Persona](#persona) (1)
@@ -890,6 +890,7 @@
 - [pony.ai](#pony-ai) (1)
 - [Porter](#porter) (1)
 - [Poshmark](#poshmark) (1)
+- [Power Design](#power-design) (1)
 - [PowerSchool Group](#powerschool-group) (1)
 - [PPL](#ppl) (1)
 - [PPLSI](#pplsi) (1)
@@ -903,7 +904,6 @@
 - [Primetals Technologies](#primetals-technologies) (1)
 - [PrizePicks](#prizepicks) (3)
 - [Procter & Gamble](#procter-gamble) (10)
-- [Profluent](#profluent) (1)
 - [Profound](#profound) (1)
 - [Promise Robotics](#promise-robotics) (1)
 - [Proofpoint](#proofpoint) (1)
@@ -968,7 +968,7 @@
 - [Reverb](#reverb) (1)
 - [Revionics](#revionics) (1)
 - [RF-SMART](#rf-smart) (1)
-- [Rhoda AI](#rhoda-ai) (2)
+- [Rhoda AI](#rhoda-ai) (1)
 - [Rilla](#rilla) (1)
 - [Riot Games](#riot-games) (1)
 - [Rippling](#rippling) (4)
@@ -992,7 +992,7 @@
 - [RoviSys](#rovisys) (1)
 - [Royal Bank of Canada](#royal-bank-of-canada) (1)
 - [Royal Caribbean Group](#royal-caribbean-group) (1)
-- [RTX](#rtx) (44)
+- [RTX](#rtx) (64)
 - [Rubrik](#rubrik) (3)
 - [Ryan](#ryan) (1)
 - [S&P Global](#s-p-global) (2)
@@ -1016,6 +1016,7 @@
 - [Securian Financial Group](#securian-financial-group) (1)
 - [Semgrep](#semgrep) (1)
 - [Sentry](#sentry) (1)
+- [Sentry Insurance](#sentry-insurance) (1)
 - [SEP](#sep) (2)
 - [Sequence Holdings](#sequence-holdings) (1)
 - [Serval](#serval) (1)
@@ -1034,7 +1035,6 @@
 - [SightCall](#sightcall) (1)
 - [Sigla](#sigla) (1)
 - [Sigma](#sigma) (1)
-- [Signifyd](#signifyd) (1)
 - [Silicon Laboratories](#silicon-laboratories) (1)
 - [Sim (sim.ai)](#sim-sim-ai) (3)
 - [Simile](#simile) (1)
@@ -1042,7 +1042,7 @@
 - [Simon Property Group](#simon-property-group) (2)
 - [SimonComputing](#simoncomputing) (1)
 - [Sinclair](#sinclair) (2)
-- [SingleStore](#singlestore) (5)
+- [SingleStore](#singlestore) (7)
 - [Skydio](#skydio) (2)
 - [Skyward](#skyward) (1)
 - [Slice (slicelife.com)](#slice-slicelife-com) (1)
@@ -1050,6 +1050,7 @@
 - [Smith+Nephew](#smith-nephew) (2)
 - [Smiths Detection](#smiths-detection) (1)
 - [SMX](#smx) (1)
+- [Snap Finance](#snap-finance) (1)
 - [Snowflake](#snowflake) (4)
 - [SOCOTEC Global](#socotec-global) (1)
 - [SoFi](#sofi) (1)
@@ -1065,7 +1066,9 @@
 - [SOTI](#soti) (2)
 - [SourceDirect Talent](#sourcedirect-talent) (1)
 - [Southern Company](#southern-company) (2)
+- [Southern Star Central Gas Pipeline](#southern-star-central-gas-pipeline) (1)
 - [Southwest Airlines](#southwest-airlines) (3)
+- [Space Dynamics Laboratory](#space-dynamics-laboratory) (2)
 - [SpaceX](#spacex) (15)
 - [Spacial AI](#spacial-ai) (1)
 - [SPAICE Technology](#spaice-technology) (1)
@@ -1076,14 +1079,17 @@
 - [Spirit AeroSystems](#spirit-aerosystems) (2)
 - [Spot & Tango](#spot-tango) (1)
 - [Spotify](#spotify) (1)
+- [SpreeAI](#spreeai) (1)
+- [SPREEAI](#spreeai) (1)
 - [Springs Window Fashions](#springs-window-fashions) (2)
-- [Squarepoint Capital](#squarepoint-capital) (6)
+- [Squarepoint Capital](#squarepoint-capital) (7)
 - [SquareTrade](#squaretrade) (1)
 - [SRI International](#sri-international) (2)
 - [Stafford Gray](#stafford-gray) (1)
 - [Stanley Black & Decker](#stanley-black-decker) (3)
 - [Stantec](#stantec) (11)
 - [Starbucks](#starbucks) (2)
+- [State Employees' Credit Union](#state-employees-credit-union) (1)
 - [State Farm](#state-farm) (3)
 - [State of Nebraska](#state-of-nebraska) (1)
 - [State of North Carolina](#state-of-north-carolina) (2)
@@ -1108,7 +1114,7 @@
 - [Susquehanna International Group](#susquehanna-international-group) (8)
 - [Susquehanna International Group (SIG)](#susquehanna-international-group-sig) (8)
 - [Susquehanna Investment Group](#susquehanna-investment-group) (1)
-- [SWBC](#swbc) (1)
+- [SWBC](#swbc) (2)
 - [Symphony](#symphony) (1)
 - [Synergy ECP](#synergy-ecp) (1)
 - [Synhawk](#synhawk) (1)
@@ -1123,16 +1129,20 @@
 - [Talos](#talos) (4)
 - [Talroo](#talroo) (1)
 - [Tanium](#tanium) (1)
+- [Target](#target) (1)
 - [Taro](#taro) (1)
+- [Tarrant Regional Water District](#tarrant-regional-water-district) (1)
 - [Tavern Research](#tavern-research) (2)
 - [TD Bank](#td-bank) (5)
 - [Teledyne](#teledyne) (5)
 - [TELUS Digital](#telus-digital) (1)
-- [Tencent](#tencent) (4)
+- [Tencent](#tencent) (5)
 - [TensorWave](#tensorwave) (3)
 - [Terranova](#terranova) (1)
+- [Teserac](#teserac) (1)
 - [Testing Xperts](#testing-xperts) (4)
 - [TETRAMEM](#tetramem) (1)
+- [Texas A&M University System](#texas-a-m-university-system) (1)
 - [Texas Instruments](#texas-instruments) (9)
 - [Textron](#textron) (7)
 - [Thales](#thales) (10)
@@ -1141,7 +1151,7 @@
 - [The Exploration Company](#the-exploration-company) (1)
 - [The Federal Reserve System](#the-federal-reserve-system) (5)
 - [The Harris Poll](#the-harris-poll) (1)
-- [The Hartford](#the-hartford) (3)
+- [The Hartford](#the-hartford) (8)
 - [The Home Depot](#the-home-depot) (8)
 - [The Nuclear Company](#the-nuclear-company) (5)
 - [The Toro Company](#the-toro-company) (3)
@@ -1152,9 +1162,10 @@
 - [think-cell](#think-cell) (1)
 - [Thor Solutions](#thor-solutions) (1)
 - [Thorlabs](#thorlabs) (1)
-- [Thrivent](#thrivent) (2)
+- [Thrivent](#thrivent) (3)
 - [TickPick](#tickpick) (1)
 - [TIFIN](#tifin) (1)
+- [Tihinsurance](#tihinsurance) (1)
 - [TikTok](#tiktok) (325)
 - [Tilde Research](#tilde-research) (2)
 - [TMEIC](#tmeic) (1)
@@ -1184,8 +1195,8 @@
 - [UBDS Group](#ubds-group) (1)
 - [Udig](#udig) (2)
 - [Uncountable](#uncountable) (1)
+- [Underwriters Laboratories](#underwriters-laboratories) (1)
 - [Uneekor](#uneekor) (1)
-- [Unisys](#unisys) (1)
 - [United Launch Alliance](#united-launch-alliance) (2)
 - [United Parcel Service](#united-parcel-service) (1)
 - [Unity Technologies](#unity-technologies) (1)
@@ -1194,7 +1205,7 @@
 - [Upbound Group](#upbound-group) (2)
 - [Upstart](#upstart) (2)
 - [URBN](#urbn) (2)
-- [US Foods](#us-foods) (3)
+- [US Foods](#us-foods) (5)
 - [UTHealth Houston](#uthealth-houston) (1)
 - [V2X](#v2x) (3)
 - [Valency](#valency) (1)
@@ -1215,21 +1226,19 @@
 - [Verne Robotics](#verne-robotics) (1)
 - [Versant](#versant) (1)
 - [Verse Medical](#verse-medical) (1)
-- [Vertiv](#vertiv) (3)
+- [Vertiv](#vertiv) (4)
 - [Veterans United](#veterans-united) (1)
 - [VetsEZ](#vetsez) (1)
 - [Viam](#viam) (1)
 - [ViaSat](#viasat) (2)
 - [Viavi Solutions](#viavi-solutions) (5)
 - [Vigil Labs](#vigil-labs) (1)
-- [Viking Global](#viking-global) (1)
 - [Viridien](#viridien) (2)
 - [Virtu Financial](#virtu-financial) (7)
 - [Virtual Technologies Group](#virtual-technologies-group) (1)
-- [Visa](#visa) (15)
+- [Visa](#visa) (16)
 - [Vital Lyfe](#vital-lyfe) (1)
 - [VITAL LYFE](#vital-lyfe) (1)
-- [Vizient ](#vizient) (1)
 - [Voloridge](#voloridge) (1)
 - [VTG](#vtg) (3)
 - [Vusion](#vusion) (1)
@@ -1237,7 +1246,7 @@
 - [W.W. Grainger](#w-w-grainger) (2)
 - [Wabtec](#wabtec) (1)
 - [Walgreens](#walgreens) (1)
-- [Walleye Capital](#walleye-capital) (4)
+- [Walleye Capital](#walleye-capital) (3)
 - [WallStreetQuants](#wallstreetquants) (2)
 - [Walmart](#walmart) (3)
 - [Wanderlog](#wanderlog) (1)
@@ -1248,7 +1257,7 @@
 - [WeRide](#weride) (2)
 - [West Bend Insurance](#west-bend-insurance) (3)
 - [West Monroe](#west-monroe) (6)
-- [Western & Southern Financial Group](#western-southern-financial-group) (4)
+- [Western & Southern Financial Group](#western-southern-financial-group) (3)
 - [Western Digital](#western-digital) (3)
 - [Western National Insurance](#western-national-insurance) (1)
 - [Westinghouse Electric Company](#westinghouse-electric-company) (11)
@@ -1266,7 +1275,6 @@
 - [Workshop](#workshop) (1)
 - [WSP](#wsp) (1)
 - [WTW](#wtw) (2)
-- [Wurl](#wurl) (1)
 - [Wyetech](#wyetech) (2)
 - [X Development](#x-development) (1)
 - [xAI](#xai) (1)
@@ -1282,7 +1290,6 @@
 - [Zions Bank](#zions-bank) (2)
 - [Zip](#zip) (3)
 - [Zipline](#zipline) (2)
-- [ZipRecruiter](#ziprecruiter) (1)
 - [Zoox](#zoox) (1)
 - [Zoro](#zoro) (1)
 - [ZS](#zs) (1)
@@ -1363,6 +1370,9 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Data & AI Engineer](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Leeds/Data---AI-Engineer_R00355262) | 93 | Leeds, UK | AI/ML/Data | 2026-10-06 |
+| [Data & AI Engineer](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Glasgow/Data---AI-Engineer_R00355319) | 93 | Glasgow, UK | AI/ML/Data | 2026-10-06 |
+| [Data & AI Engineer](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bristol/Data---AI-Engineer_R00355282) | 93 | Bristol, UK | AI/ML/Data | 2026-10-06 |
 | [Entry Level Java Developer Associate](https://jobs.smartrecruiters.com/AccentureFederalServices/78366121) | 93 | San Antonio, TX | Software | 2026-08-17 |
 | [Software Engineering Associate](https://jobs.smartrecruiters.com/AccentureFederalServices/78253961) | 93 | Arlington County, Arlington, VA | Software | 2026-08-17 |
 
@@ -1379,6 +1389,12 @@
 | [Software Engineering Specialist - BUILD Leadership Program](https://careers.acuityinc.com/job/Conyers-Specialist-Software-Engineering-BUILD-Leadership-Program-GA-30012/1429302100/?ats=successfactors) | 85 | Conyers, GA | Software | 2026-09-12 |
 | [Software Engineering Specialist - Growth & Transformation - BUILD Leadership Program](https://careers.acuityinc.com/job/Atlanta-Specialist-Growth-&-Transformation-Software-Engineering-BUILD-Leadership-Program-GA-30309/1429282700/?ats=successfactors) | 85 | Atlanta, GA | Software | 2026-09-12 |
 | [Firmware Engineer Specialist - BUILD Leadership Program](https://careers.acuityinc.com/job/Atlanta-Specialist-Firmware-Engineering-BUILD-Leadership-Program-GA-30309/1428876800/?ats=successfactors) | 75 | Atlanta, GA | Hardware | 2026-09-11 |
+
+## Acuity International
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Software/Application Developer](https://acuityinternational.wd5.myworkdayjobs.com/external/job/Remote-WA/Software-Application-Developer_JR9606) | 93 | Washington | Software | 2026-10-01 |
 
 ## Acxiom
 
@@ -1413,6 +1429,12 @@
 | [Firmware Engineer Intern - Undergraduate](https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer,-Undergraduate-MN-55344/1432967000/?ats=successfactors) | 75 | Eden Prairie, MN | Hardware | 2026-09-23 |
 | [Firmware Engineer Intern - Fall 2026](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Fall-2026-CO-80525/1418389400/?ats=successfactors) | 75 | Fort Collins, CO | Hardware | 2026-09-23 |
 
+## Advocate Health Care
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Data Solutions Developer - Associate](https://aah.wd5.myworkdayjobs.com/External/job/Milwaukee-WI---7800-N-113th-St/Data-Solutions-Developer---Associate_R249061) | 93 | Milwaukee, WI | AI/ML/Data | 2026-10-06 |
+
 ## AECOM
 
 | Title | Score | Location | Department | First seen |
@@ -1439,6 +1461,7 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Machine Learning Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Minneapolis-MN/Summer-2027-Machine-Learning-Intern_8389) | 93 | Centreville, VA / Minneapolis, MN | AI/ML/Data | 2026-10-05 |
+| [Junior Software Engineer](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/420-National-Business-Parkway-Jessup-MD/Junior-Software-Engineer_8322) | 93 | Jessup, MD | Software | 2026-10-04 |
 | [Autonomy & Robotics Engineer Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551) | 93 | Moorpark, CA | AI/ML/Data | 2026-09-22 |
 | [Embedded Software Engineer Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Embedded-Software-Engineering-Intern_8388) | 93 | Dayton, OH / Annapolis Junction, MD / Pottstown, PA / Albuquerque, NM / Sunrise, FL / Arlington County, Arlington, VA / Melbourne, FL / Petaluma, CA / Centreville, VA / Lawrence, KS / Minneapolis, MN / San Luis Obispo, CA / Huntsville, AL / San Diego, CA / Moorpark, CA / Simi Valley, CA | Hardware | 2026-09-02 |
 | [Embedded Software Engineer Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Embedded-Software-Engineering-Intern_8549) | 93 | Simi Valley, CA | Hardware | 2026-09-02 |
@@ -1448,7 +1471,6 @@
 | [Software Engineer Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Software-Engineering-Intern_8813) | 93 | Simi Valley, CA | Hardware | 2026-09-02 |
 | [Software Engineer Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Sunrise-FL/Software-Engineering-Intern_8797) | 93 | Sunrise, FL | Software | 2026-09-02 |
 | [Software Engineer Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Leesburg-VA/Titan-SV-Software-Engineer-Intern_8901) | 93 | Leesburg, VA | Software | 2026-09-02 |
-| [Computer Network Operations Developer](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/420-National-Business-Parkway-Jessup-MD/CNO-Developer_6358) | 93 | Jessup, MD | Software | 2026-08-20 |
 
 ## AES
 
@@ -1466,8 +1488,8 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Software Engineer Intern - Machine Learning](https://job-boards.greenhouse.io/affirm/jobs/8008645003) | 93 | SF | Software | 2026-10-02 |
-| [Software Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/affirm/jobs/8011590003) | 93 | SF | Software | 2026-10-02 |
+| [Software Engineer (Machine Learning) Intern (Summer 2027)](https://job-boards.greenhouse.io/affirm/jobs/8008645003) | 93 | San Francisco, California, United States | — | 2026-10-02 |
+| [Software Engineer Intern (Summer 2027)](https://job-boards.greenhouse.io/affirm/jobs/8011590003) | 93 | San Francisco, California, United States | — | 2026-10-02 |
 
 ## Aflac
 
@@ -1498,6 +1520,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Early Careers Analyst - Data Office: Data Engineering](https://aig.wd1.myworkdayjobs.com/aig/job/200-South-College-Street-Charlotte-NC-USA/XMLNAME-2027-Early-Careers--Analyst--Data-Office--Data-Engineering---United-States--Multiple-Locations_JR2604249-1) | 93 | Charlotte, NC / Jersey City, NJ / NYC / Atlanta, GA | AI/ML/Data | 2026-10-01 |
 | [Gen AI Engineering Analyst](https://aig.wd1.myworkdayjobs.com/aig/job/GA-Atlanta/XMLNAME-2027-Early-Careers--Analyst--Gen-AI-Data-Engineering---United-States--Atlanta--GA_JR2603744-1) | 93 | Atlanta, GA | AI/ML/Data | 2026-09-19 |
 | [Data Scientist Analyst - Generative AI - Data Science](https://aig.wd1.myworkdayjobs.com/aig/job/GA-Atlanta/XMLNAME-2027-Early-Careers--Analyst--Gen-AI---Data-Science---United-States--Atlanta--GA_JR2603656-1) | 93 | Atlanta, GA | AI/ML/Data | 2026-09-01 |
 
@@ -1511,6 +1534,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Early Career Mobile Software Engineer, Quality Platform](https://careers.airbnb.com/positions/8257855?gh_jid=8257855) | 85 | São Paulo, Brazil | — | 2026-10-06 |
 | [Early Career Software Engineer, Quality Engineering](https://careers.airbnb.com/positions/8154749?gh_jid=8154749) | 85 | Sao Paulo - Brazil | — | 2026-09-18 |
 
 ## Airbus
@@ -1569,6 +1593,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Systems Engineer](https://allegromicro.wd5.myworkdayjobs.com/allegrocareers/job/Manchester-NH/Systems-Engineer_R6918) | 83 | Manchester, NH | Hardware | 2026-10-01 |
 | [Systems Engineer - Robotics](https://allegromicro.wd5.myworkdayjobs.com/allegrocareers/job/Manchester-NH/Senior-Systems-Engineer---Robotics_R6647) | 93 | Manchester, NH / Milan, Metropolitan City of Milan, Italy / Annecy, France | AI/ML/Data | 2026-09-03 |
 
 ## Allen Control Systems
@@ -1584,13 +1609,26 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Infrastructure Engineering Summer Intern](https://abglobal.wd1.myworkdayjobs.com/abcampuscareers/job/Nashville-Tennessee/Infrastructure-Engineering-Summer-Intern_R0019749) | 93 | Nashville, Tennessee | Software / Not stated | 2026-09-11 |
 | [Developer - Wealth Planning Tools - Wealth Forecasting System](https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/Nashville-Tennessee/Developer_R0019142-2) | 93 | Nashville, TN | Software | 2026-08-17 |
+
+## Allstate Insurance Company
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Graduate Product Engineer](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Belfast-10-Mays-Meadow/Graduate-Product-Engineer-Opportunities-2027_R35761) | 99 | Belfast, UK / Londonderry, UK | Software | 2026-10-02 |
 
 ## Alpha Nexus Group
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [C++ Software Engineer](https://jobs.smartrecruiters.com/AlphaNexusGroup/90016777) | 93 | Chicago, IL | Software | 2026-08-18 |
+
+## Alston & Bird Law Firm
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Developer Intern](https://alston.wd1.myworkdayjobs.com/ExternalCareer/job/Atlanta/Developer-Intern_JR100986) | 93 | Atlanta, GA | Software | 2026-10-06 |
 
 ## Altera
 
@@ -1668,6 +1706,7 @@
 | [软件开发工程师, (New graduate or Entry-level Engineer, 0-2 Years)](https://amazon.jobs/en/jobs/10399403/new-graduate-or-entry-level-engineer-0-2-years) | 91 | Beijing | Software Development | 2026-07-20 |
 | [软件开发工程师, 上海, (New graduate or Entry-level Engineer, 0-2 Years)](https://amazon.jobs/en/jobs/10510140/new-graduate-or-entry-level-engineer-0-2-years) | 91 | Shanghai | Software Development | 2026-07-20 |
 | [2027 Software Dev Engineer Intern](https://amazon.jobs/en/jobs/10418355/2027-software-dev-engineer-intern) | 85 | Dublin | Software Development | 2026-07-20 |
+| [2027 Software Dev Engineer Intern - Germany](https://amazon.jobs/en/jobs/10554717/2027-software-dev-engineer-intern-germany) | 85 | Berlin | Software Development | 2026-07-20 |
 | [Software Dev Engineer internship - Embedded Development](https://amazon.jobs/en/jobs/3134271/software-dev-engineer-internship-embedded-development) | 85 | Berlin | Software Development | 2026-07-20 |
 | [Software Dev Engineer Internship - Embedded Development (Linux)](https://amazon.jobs/en/jobs/3130528/software-dev-engineer-internship-embedded-development-linux) | 85 | Dresden | Software Development | 2026-07-20 |
 | [Software Development Engineer Internship - Vaga para mulheres, IES- LATECH](https://amazon.jobs/en/jobs/3139827/software-development-engineer-internship-vaga-para-mulheres-ies-latech) | 85 | Virtual | Administrative Support | 2026-07-20 |
@@ -1694,12 +1733,6 @@
 | --- | --- | --- | --- | --- |
 | [Software Engineer Intern](https://jobs.ashbyhq.com/ambrook/e458b046-aa7f-4022-bca5-63cdfd495456/application?embed=true) | 93 | NYC | Software | 2026-08-21 |
 
-## AMCA
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/amca/jobs/4425120009) | 93 | El Segundo, CA | Software | 2026-09-30 |
-
 ## Amcor
 
 | Title | Score | Location | Department | First seen |
@@ -1725,7 +1758,6 @@
 | [Compiler Engineer Intern/Co-op](https://careers.amd.com/jobs/91866?icims=1) | 85 | San Jose, CA / Santa Clara, CA | Software | 2026-09-01 |
 | [Compiler Engineer Intern/Co-op - Masters](https://careers.amd.com/jobs/91867?icims=1) | 85 | Austin, TX / Longmont, CO / Fishkill, NY / Fort Collins, CO / Boxborough, MA | Software | 2026-09-01 |
 | [Firmware Engineering Intern Co-op - Undergrad](https://careers.amd.com/jobs/90807?icims=1) | 75 | San Jose, CA / Santa Clara, CA | Hardware | 2026-08-25 |
-| [Product Development Engineer Intern/Co-op](https://careers.amd.com/jobs/91227?icims=1) | 85 | San Jose, CA / Santa Clara, CA | AI/ML/Data | 2026-08-21 |
 | [Software Engineer Intern/Co-op](https://careers.amd.com/jobs/90891?icims=1) | 85 | San Jose, CA / Santa Clara, CA | Software | 2026-08-21 |
 | [Software Engineer Intern/Co-op](https://careers.amd.com/jobs/91180?icims=1) | 85 | Rochester, NY / Austin, TX / Longmont, CO / Fishkill, NY / Fort Collins, CO / Boxborough, MA | Software | 2026-08-21 |
 | [Firmware Engineer Co-op/Intern](https://careers.amd.com/jobs/90809?icims=1) | 75 | San Jose, CA / Santa Clara, CA | Hardware | 2026-08-21 |
@@ -1738,6 +1770,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [C or C++ Junior Developer](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/C-or-C---Junior-Developer_R0165501) | 93 | Dahlgren, VA | Software | 2026-10-04 |
 | [Entry Level Software Engineer](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Dahlgren/Entry-Level-Software-Engineer_R0171030) | 93 | Dahlgren, VA | Software | 2026-09-22 |
 | [Software Programmer Intern](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-TN-Tullahoma/Software-Programmer-Intern_R0169775) | 93 | Tullahoma, TN | Software | 2026-09-09 |
 | [Software Programmer Intern](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MI-Detroit/Software-Programmer-Intern_R0169773) | 93 | Detroit, MI | Software | 2026-09-09 |
@@ -1846,7 +1879,15 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Full Stack Software Engineer](https://amgen.wd1.myworkdayjobs.com/careers/job/US---California---Thousand-Oaks/Full-Stack-Software-Engineer_R-216946) | 93 | Tampa, FL / Thousand Oaks, CA | Software | 2026-10-04 |
+| [Software Engineer](https://amgen.wd1.myworkdayjobs.com/careers/job/US---California---Thousand-Oaks/Software-Engineer_R-251398) | 93 | Tampa, FL / Thousand Oaks, CA | Software | 2026-10-04 |
+| [Grad Intern – Data Scientist – Technology, AI & Data (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---Data-Scientist---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255722) | 93 | United States - Remote | Data & ML/AI / Summer 2027 | 2026-09-15 |
+| [Grad Intern – Software Engineer – Technology, AI & Data (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---Software-Engineer---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255745) | 93 | United States - Remote | Data & ML/AI / Summer 2027 | 2026-09-15 |
+| [Undergrad Intern – Data Engineer – Technology, AI & Data (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---Data-Engineer---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255708) | 93 | United States - Remote | Data & ML/AI / Summer 2027 | 2026-09-15 |
+| [Undergrad Intern – Machine Learning Engineer – Technology, AI & Data (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---Machine-Learning-Engineer---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255709) | 93 | United States - Remote | Data & ML/AI / Summer 2027 | 2026-09-15 |
+| [Undergrad Intern – Software Engineer – Technology, AI & Data (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---Software-Engineer---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255719) | 93 | United States - Remote | Data & ML/AI / Summer 2027 | 2026-09-15 |
 | [Data Scientist Intern](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---Data-Scientist---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255704) | 93 | Remote in USA | AI/ML/Data | 2026-09-11 |
+| [Grad Intern – Data Engineer – Technology, AI & Data (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---Data-Engineer---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255742) | 93 | United States - Remote | Data & ML/AI / Summer 2027 | 2026-09-11 |
 | [Machine Learning Engineer Intern](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---Machine-Learning-Engineer---Amgen-s-Technology---Medical-Organizations--Summer-2027-_R-255743) | 93 | Remote in USA | AI/ML/Data | 2026-09-11 |
 | [Software Engineer Intern](https://amgen.wd1.myworkdayjobs.com/careers/job/Canada---Burnaby/Undergraduate--Co-op-Student---Software-Engineer---Large-Molecule-Discovery---Technology_R-249424) | 93 | Burnaby, Canada | — | 2026-08-17 |
 
@@ -1862,12 +1903,6 @@
 | --- | --- | --- | --- | --- |
 | [Software Systems Engineer 3](https://jobs.smartrecruiters.com/AmNetServicesInc/743999652095708) | 93 | Warren, NJ | Software | 2026-08-17 |
 
-## Amperesand
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/amperesand/jobs/4409254009) | 93 | Reno, NV | Software | 2026-09-17 |
-
 ## Analog Devices
 
 | Title | Score | Location | Department | First seen |
@@ -1881,12 +1916,6 @@
 | [Systems Integration Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/System-Integration-Engineer-Intern_R265305) | 83 | Wilmington, MA / Durham, NC | Hardware | 2026-08-22 |
 | [Product Engineer - Product Development](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Product-Engineer--Product-Development-_R265304) | 93 | Wilmington, MA / Durham, NC | Software | 2026-08-21 |
 | [Product Engineer - Design Evaluation](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Product-Engineer---RF-System_R263805) | 93 | Wilmington, MA | Software | 2026-08-17 |
-
-## Andrew Morgan
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [OneStream Developer](https://andrew-morgan.com/current-openings/?gh_jid=5389586008) | 85 | Remote in USA | AI/ML/Data | 2026-09-23 |
 
 ## Anduril
 
@@ -1982,6 +2011,8 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Internship - Software Engineering - AI-Augmented Static Code Analysis](https://jobs.apple.com/en-us/details/200687209-1731/internship-software-engineering-ai-augmented-static-code-analysis?team=STDNT) | 85 | Munich | — | 2026-10-06 |
+| [Internship - Software Engineering - Wireless Data Science](https://jobs.apple.com/en-us/details/200686958-1731/internship-software-engineering-wireless-data-science?team=STDNT) | 85 | Munich | — | 2026-10-06 |
 | [AIML Resident - Machine Learning Research](https://jobs.apple.com/en-us/details/200630783-3337/aiml-resident-machine-learning-research) | 85 | Seattle, WA | — | 2026-10-05 |
 | [Internship - Machine Learning (Foundation Models)](https://jobs.apple.com/en-us/details/200685035-4170/internship-machine-learning-foundation-models?team=STDNT) | 85 | Zurich | — | 2026-10-05 |
 | [Internship - Machine Learning Research](https://jobs.apple.com/en-us/details/200683768-2911/internship-machine-learning-research?team=STDNT) | 85 | Paris | — | 2026-10-05 |
@@ -2035,6 +2066,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Physicist/Scientist New Grad - 2027 Summer Cohort](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/New-College-Grad---Physicist-Scientist-III---PhD--2027-Summer-Cohort-_R2627969) | 99 | Santa Clara, CA | AI/ML/Data | 2026-09-29 |
 | [Systems Engineer 3 Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer-III--E3-_R2629158) | 83 | Santa Clara, CA | Hardware | 2026-09-29 |
 | [Data Scientist New Grad - Bachelor's/Master's](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Data-Scientist-New-College-Grad--Bachelor-s-Master-s--Austin--TX-_R2627684) | 99 | Austin, TX | AI/ML/Data | 2026-09-24 |
 | [Software Engineer New Grad](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Software-Engineer-New-College-Grad--Bachelor-s----Gloucester--MA_R2625914) | 99 | Gloucester, MA | Software | 2026-09-21 |
@@ -2042,6 +2074,7 @@
 | [Software Engineering Intern - Masters](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Software-Engineering-Intern--Masters---Santa-Clara--CA-_R2628265) | 93 | Santa Clara, CA | Hardware | 2026-09-09 |
 | [Systems Engineer 1 New Grad - Fusion](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Engineer-Development-Rotation-Program---Systems-Engineer-I-New-College-Grad---BS-or-MS--Gloucester--MA-_R2625758-1) | 89 | Gloucester, MA | Hardware | 2026-09-03 |
 | [Computer Vision/Machine Learning/Deep Learning Algorithm Developer](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/CV-ML-DL-Algorithm-Developer_R2622877-1) | 93 | Santa Clara, CA | Software | 2026-08-17 |
+| [Machine Learning Engineer - Generative AI](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/AI-Research-Scientist--Generative-Models-for-Scientific-Discovery-_R2611980-1) | 93 | Santa Clara, CA | AI/ML/Data | 2026-08-17 |
 | [Intern - Physics & AI modeling Engineering](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2026-Summer-Intern---Physics---AI-modeling-Engineering_R2616095) | 93 | Santa Clara, CA | AI/ML/Data | 2026-07-21 |
 
 ## Applied Systems, Inc.
@@ -2090,12 +2123,6 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [AI/ML Engineering Intern - Summer Student Program](https://aramcoservices.applytojob.com/apply/MdhantU1bV/Information-Technology-2027-Summer-Student-Program) | 85 | Houston, TX | Software | 2026-09-09 |
-
-## Arc
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/arcboatcompany/jobs/5442881008) | 93 | Torrance, CA | Software | 2026-10-02 |
 
 ## Arcfield
 
@@ -2223,23 +2250,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Applied AI Engineer Intern - Silicon Engineering](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005) | 93 | San Jose, CA | Software | 2026-10-06 |
-| [Packaging Automation & Data Engineering Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738127005) | 93 | San Jose, CA | AI/ML/Data | 2026-10-06 |
-| [Platform Applications Engineer Intern Co-op - Tools Development Engineer - COSMOS Platform Software](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4733856005) | 93 | Vancouver, BC, Canada | Software | 2026-10-06 |
-| [Firmware Engineer Intern - Optical](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738565005) | 83 | San Jose, CA | Hardware | 2026-10-06 |
-| [Firmware Engineer Intern - Retimer](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731593005) | 83 | San Jose, CA | Hardware | 2026-10-06 |
-| [System Validation Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724488005) | 83 | San Jose, CA | Hardware | 2026-10-06 |
-| [System Validation Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729021005) | 83 | Vancouver, BC, Canada | Hardware | 2026-10-06 |
 | [Firmware Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2026/jobs/4609356005) | 83 | Vancouver, BC, Canada | Hardware | 2026-06-25 |
-| [Firmware Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724489005) | 83 | San Jose, CA | Hardware | 2026-06-25 |
-
-## Astranis
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Developer – Network Software Intern](https://job-boards.greenhouse.io/astranis/jobs/4705599006) | 93 | SF | Software | 2026-09-24 |
-| [Backend Software Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/astranis/jobs/4705214006) | 93 | SF | Software | 2026-09-23 |
-| [Software Engineer Enterprise Systems Intern - Summer 2027](https://job-boards.greenhouse.io/astranis/jobs/4705610006) | 93 | SF | Software | 2026-09-22 |
 
 ## Astrion
 
@@ -2285,6 +2296,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [New Grad 2026: Software Engineer](https://join.atlassian.com/atlassian-talent-community/jobs/20908?lang=en-us) | 91 | Canada | — | 2026-10-06 |
 | [Data Engineer New Grad](https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job) | 91 | Seattle, WA | AI/ML/Data | 2026-10-05 |
 | [Data Engineer Intern](https://campus-americas.icims.com/jobs/26272/data-engineer-intern%2c-2027-summer-u.s./job) | 85 | Seattle, WA | AI/ML/Data | 2026-10-05 |
 | [Machine Learning Intern](https://campus-americas.icims.com/jobs/26268/machine-learning-intern%2c-2027-summer-u.s./job) | 85 | Seattle, WA / SF | AI/ML/Data | 2026-10-05 |
@@ -2309,7 +2321,6 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8869106002) | 93 | SF | AI/ML/Data | 2026-10-05 |
 | [Machine Learning PhD Software Engineer Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8693034002) | 93 | Seattle, WA / LA / NYC / Mountain View, CA | Software | 2026-08-10 |
 
 ## Atria Group
@@ -2350,8 +2361,10 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [COBOL Software Developer](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/COBOL-Software-Developer_R_14568) | 93 | Lansing, MI | Software | 2026-10-05 |
 | [Intelligent Automation Developer Intern](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Intelligent-Automation-Developer-Internship---Summer-2027_R_14474) | 93 | Lansing, MI | Software | 2026-09-09 |
 | [IT Document Automation Developer Intern](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/IT-Document-Automation-Developer-Internship---Summer-2027_R_14471) | 93 | Lansing, MI | Software | 2026-09-09 |
+| [IT Security Engineer Internship - Summer 2027](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/IT-Security-Engineer-Internship---Summer-2027_R_14477) | 93 | Lansing, MI | Security / Summer 2027 | 2026-09-09 |
 | [Business Intelligence Developer Intern - Summer 2027](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Business-Intelligence-Developer-Internship---Summer-2027_R_14417) | 93 | Lansing, MI | AI/ML/Data | 2026-09-02 |
 | [Software Developer Intern - Summer 2027](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Software-Developer-Internship_R_2121) | 93 | Lansing, MI | Software | 2026-08-26 |
 | [Analytics Web Systems Developer Intern](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Intern---Analytics-Web-Systems-Developer_R_14272) | 93 | Lansing, MI | Software | 2026-08-26 |
@@ -2364,6 +2377,7 @@
 | --- | --- | --- | --- | --- |
 | [PhD Researcher Intern - Machine Learning for Construction](https://autodesk.wd1.myworkdayjobs.com/uni/job/Boston-MA-USA/Phd-Researcher--Machine-Learning-for-Construction_26WD101430) | 93 | Boston, MA | AI/ML/Data | 2026-10-05 |
 | [Researcher Intern - Machine Learning for Construction](https://autodesk.wd1.myworkdayjobs.com/Ext/job/Boston-MA-USA/Phd-Researcher--Machine-Learning-for-Construction_26WD101430-1) | 93 | Boston, MA | AI/ML/Data | 2026-10-05 |
+| [Model Context Protocol/AI Developer](https://autodesk.wd1.myworkdayjobs.com/Ext/job/Toronto-ON-CAN/MCP-AI-Developer_26WD99785-1) | 93 | Toronto, ON, Canada | Software | 2026-10-04 |
 | [AI Data Developer Intern - Winter](https://autodesk.wd1.myworkdayjobs.com/Ext/job/Toronto-ON-CAN/Intern--AI-Data-Developer--Winter-_26WD101082-1) | 93 | Toronto, ON, Canada | AI/ML/Data | 2026-10-01 |
 | [AI Developer Intern - Creative Technology](https://autodesk.wd1.myworkdayjobs.com/Ext/job/Montreal-QC-CAN/Intern--AI-Developer--Stagiaire-en-dveloppement-IA_26WD100523-2) | 93 | Montreal, QC, Canada | AI/ML/Data | 2026-08-19 |
 | [AI Developer Intern](https://autodesk.wd1.myworkdayjobs.com/uni/job/Montreal-QC-CAN/Intern--AI-Developer--Stagiaire-en-dveloppement-IA_26WD100523-1) | 93 | Montreal, QC, Canada | AI/ML/Data | 2026-08-19 |
@@ -2395,6 +2409,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [API Architect](https://apply.workable.com/avalore/j/A1FB722C18/apply) | 93 | Arlington County, Arlington, VA | Software | 2026-10-06 |
 | [Chief Data/AI Engineer](https://apply.workable.com/avalore/j/C992566C5E/apply) | 93 | Arlington County, Arlington, VA | AI/ML/Data | 2026-10-04 |
 | [Data Architect](https://apply.workable.com/avalore/j/40FFAC46DD/apply) | 93 | Arlington County, Arlington, VA | AI/ML/Data | 2026-10-04 |
 | [Data Engineer](https://apply.workable.com/avalore/j/B542E4DD72/apply) | 93 | Arlington County, Arlington, VA | AI/ML/Data | 2026-10-04 |
@@ -2463,12 +2478,6 @@
 | --- | --- | --- | --- | --- |
 | [Software Developer Intern](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Software-Developer--Year-Round-_R20261024-1) | 93 | Madison, WI / Milwaukee, WI | Software | 2026-09-14 |
 
-## Baker Tilly
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Associate Data Engineer](https://bakertilly.wd5.myworkdayjobs.com/BTCareers/job/USA-TX-Frisco/Associate-Data-Engineer_JR106581) | 93 | Frisco, TX / Madison, WI / Tampa, FL / Milwaukee, WI | AI/ML/Data | 2026-09-03 |
-
 ## Balyasny Asset Management
 
 | Title | Score | Location | Department | First seen |
@@ -2515,6 +2524,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Cybersecurity Intern Summer 2027](https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/Cybersecurity-Intern-Summer-2027_R267444) | 93 | Springfield, MO (Bass Pro Shops Base Camp) | Security / Summer 2027 | 2026-10-05 |
 | [IT Developer Intern](https://basspro.wd1.myworkdayjobs.com/careers/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/IT-Developer-Intern-Summer-2027_R267441-1) | 93 | Springfield, MO | Software | 2026-09-16 |
 
 ## Baton Corporation
@@ -2545,6 +2555,12 @@
 | --- | --- | --- | --- | --- |
 | [Software Engineer](https://jobs.lever.co/belvederetrading/2f6480e5-7bf1-4c41-b3b5-3c7404d95b5f/apply) | 93 | Chicago, IL | Software | 2026-08-17 |
 | [Software Engineer Intern - Summer 2027](https://jobs.lever.co/belvederetrading/10746b3d-1760-4573-9b63-b93f5a5e4fc0) | 93 | Chicago, Illinois | Technology | 2026-08-07 |
+
+## Bentley
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Software Engineer](https://jobs.bentley.com/job/Exton-Software-Engineer-PA-19341/1281097600) | 85 | Exton, PA | — | 2026-08-17 |
 
 ## Berkshire Hathaway Energy
 
@@ -2598,6 +2614,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Software Engineer Analyst](https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Technology---Innovation-Software-Engineer-Analyst--London-_45667) | 93 | London, UK | Software | 2026-10-03 |
 | [Software Engineer Summer Analyst - Technology and Innovations](https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Technology---Innovations---Software-Engineer-Summer-Analyst_45358) | 93 | London, UK | Software | 2026-09-07 |
 
 ## Blissway
@@ -2640,10 +2657,12 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Aerospace Software Applications Engineer 1 Intern - Aerospace Software Apps](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Aerospace-Software-Apps-Engineer-I_R70306) | 93 | Seattle, WA / LA / Space Coast, FL / Longmont, CO / Arlington County, Arlington, VA / Reston, VA / Denver, CO / Huntsville, AL / Van Horn, TX | Software | 2026-09-03 |
 | [Software Developer Intern - Avionics Software](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Graduate_R71434) | 93 | Washington / LA / Longmont, CO / Denver, CO | Hardware | 2026-09-01 |
 | [Software Developer Intern - Undergraduate](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Undergraduate_R71425) | 93 | Seattle, WA / LA / Denver, CO | Hardware | 2026-09-01 |
 | [Avionics / Embedded Software Engineer 1 - 2027 Starts](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Avionics---Embedded-Software-Engineer-I---Early-Career--2027-Starts-_R71324) | 93 | Seattle, WA / LA / Cape Canaveral, FL / Kent, WA / Denver, CO / Huntsville, AL / Van Horn, TX | Hardware | 2026-09-01 |
 | [Software Development Engineer 1 - Early Career - 2027 Starts](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2027-Starts-_R71326) | 93 | Seattle, WA / LA / Cape Canaveral, FL / Kent, WA / Denver, CO / Huntsville, AL | Software | 2026-09-01 |
+| [Software Development Engineer 1 Intern](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Software-Development-Engineer-I_R70275) | 93 | Seattle, WA / LA / Space Coast, FL / Longmont, CO / Arlington County, Arlington, VA / Reston, VA / Denver, CO / Huntsville, AL / Van Horn, TX | Software | 2026-08-20 |
 | [Avionics / Embedded Software Engineer 1 - Early Career](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Avionics---Embedded-Software-Engineer-I---Early-Career--2026-Starts-_R70055) | 93 | LA / Kent, WA | Hardware | 2026-08-17 |
 | [Software Development Engineer 1 - Early Career](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2026-Starts-_R70051) | 93 | Seattle, WA | Software | 2026-08-17 |
 
@@ -2715,15 +2734,32 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Enterprise Cybersecurity Data Loss Prevention Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Enterprise-Cybersecurity-Data-Loss-Prevention-Intern_R0249131-1) | 93 | McLean, VA | Data & ML/AI / Not stated | 2026-10-05 |
+| [Enterprise Cybersecurity Education and Execution Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Enterprise-Cybersecurity-Education-and-Execution-Intern_R0249071) | 93 | McLean, VA | Security / Not stated | 2026-10-05 |
+| [University - 2027 Summer Games Cyber Security Intern - Annapolis Junction, MD](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Cyber-Security-Intern---Annapolis-Junction--MD_R0248414) | 93 | Annapolis Junction, MD | Security / Summer 2027 | 2026-10-05 |
+| [University - 2027 Summer Games Cyber Security Intern - Atlanta, GA](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Atlanta-GA/University---2027-Summer-Games-Cyber-Security-Intern---Atlanta--GA_R0248139) | 93 | Atlanta, GA | Security / Summer 2027 | 2026-10-05 |
+| [University - 2027 Summer Games Cyber Security Intern - Charleston, SC](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Charleston-SC/University---2027-Summer-Games-Cyber-Security-Intern---Charleston--SC_R0248136) | 93 | Charleston, SC | Security / Summer 2027 | 2026-10-05 |
+| [University - 2027 Summer Games Cyber Security Intern - El Segundo, CA](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/El-Segundo-CA/University---2027-Summer-Games-Cyber-Security-Intern---El-Segundo--CA_R0248047) | 93 | El Segundo, CA | Security / Summer 2027 | 2026-10-05 |
+| [University - 2027 Summer Games Cyber Security Intern - Ft. Walton Beach, FL](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Cyber-Security-Intern---Ft-Walton-Beach--FL_R0248416) | 93 | Fort Walton Beach, FL | Security / Summer 2027 | 2026-10-05 |
+| [University - 2027 Summer Games Cyber Security Intern - Honolulu, HI](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University---2027-Summer-Games-Cyber-Security-Intern---Honolulu--HI_R0248411) | 93 | Honolulu, HI | Security / Summer 2027 | 2026-10-05 |
+| [University - 2027 Summer Games Cyber Security Intern - Huntsville, AL](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---2027-Summer-Games-Cyber-Security-Intern---Huntsville--AL_R0248412) | 93 | Huntsville, AL | Security / Summer 2027 | 2026-10-05 |
 | [University - 2027 Summer Games Cyber Security Intern - McLean, VA](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University---2027-Summer-Games-Cyber-Security-Intern---McLean--VA_R0249832) | 93 | McLean, VA | Security / Summer 2027 | 2026-10-05 |
+| [University – Summer 27, Enterprise Cybersecurity Data Loss Prevention Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-Data-Loss-Prevention-Intern_R0249083) | 93 | McLean, VA | Data & ML/AI / Not stated | 2026-10-05 |
+| [University – Summer 27, Enterprise Cybersecurity Vulnerability Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University---Summer-27--Enterprise-Cybersecurity-Vulnerability-Intern_R0249085) | 93 | McLean, VA | Security / Not stated | 2026-10-05 |
+| [University, 2027 Summer Games Cyber Security Intern - Colorado Springs, CO](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Colorado-Springs-CO/University--2027-Summer-Games-Cybersecurity-Intern_R0248131) | 93 | Colorado Springs, CO | Security / Summer 2027 | 2026-10-05 |
+| [University, 2027 Summer Games Cyber Security Intern - Rome, NY](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/University--2027-Summer-Games-Cyber-Security-Intern_R0248142) | 93 | Rome, NY | Security / Summer 2027 | 2026-10-05 |
+| [University, 2027 Summer Games Cyber Security Intern - San Diego, CA](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/University--2027-Summer-Games-Cyber-Security-Intern_R0248043) | 93 | San Diego, CA | Security / Summer 2027 | 2026-10-05 |
 | [Product Engineer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Product-Engineering-Intern_R0250655) | 93 | McLean, VA | Software | 2026-10-01 |
 | [AI and ML Engineer](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/AI-and-ML-Engineer_R0250044) | 93 | Chantilly, VA / McLean, VA | AI/ML/Data | 2026-09-21 |
+| [University - 2027 Summer Games Data Scientist Intern - Ft. Walton Beach, FL](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Data-Scientist-Intern---Ft-Walton-Beach--FL_R0248409) | 93 | Fort Walton Beach, FL | Data & ML/AI / Summer 2027 | 2026-09-20 |
 | [AI RAN Telecommunications Engineer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/AI-RAN-Telecommunications-Engineer-Intern_R0246869) | 93 | McLean, VA | Data & ML/AI / Not stated | 2026-09-20 |
+| [University - 2027 Summer Games Software Developer Intern - Atlanta, GA](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Atlanta-GA/University---2027-Summer-Games-Software-Developer-Intern---Atlanta--GA_R0248138) | 93 | Atlanta, GA | Software / Summer 2027 | 2026-09-20 |
 | [Software Engineer Intern - Summer 2027](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fayetteville-NC/University---Summer-2027--Software-Engineer-Intern_R0249225) | 93 | Fayetteville, NC | Software | 2026-09-11 |
 | [Applied AI Intern](https://bah.wd1.myworkdayjobs.com/Confidential/job/Washington-DC/University--Applied-AI-Intern_R0248853) | 93 | Washington, DC | Software | 2026-09-09 |
 | [Applied AI Software Development Intern](https://bah.wd1.myworkdayjobs.com/Confidential/job/McLean-VA/University--Applied-AI-Software-Development-Intern_R0248854) | 93 | McLean, VA | AI/ML/Data | 2026-09-09 |
 | [Systems Engineer](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Beavercreek-OH/Systems-Engineer_R0247648) | 93 | Beavercreek, OH | Software | 2026-09-06 |
 | [Software Developer](https://bah.wd1.myworkdayjobs.com/Confidential/job/McLean-VA/University--Software-Developer_R0247713) | 93 | Honolulu, HI / Annapolis Junction, MD / Colorado Springs, CO / McLean, VA / Rome, NY / Panama City, FL / Charleston, SC / Atlanta, GA / Huntsville, AL / San Diego, CA / El Segundo, CA | Software | 2026-09-04 |
+| [Software Developer](https://bah.wd1.myworkdayjobs.com/Confidential/job/McLean-VA/University--Software-Developer_R0250368) | 93 | Crane, IN / McLean, VA | Software | 2026-09-04 |
 | [Software Developer Intern - University - 2027 Summer Games](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Colorado-Springs-CO/University--2027-Summer-Games-Software-Developer-Intern_R0248130) | 93 | Colorado Springs, CO | Software | 2026-09-04 |
 | [Systems Engineer Intern - University - 2027 Summer Games](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Systems-Engineer-Intern---Annapolis-Junction--MD_R0248384) | 93 | Annapolis Junction, MD | Software | 2026-09-03 |
 | [Data Scientist Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---2027-Summer-Games-Data-Scientist-Intern---Huntsville--AL_R0248407) | 93 | Huntsville, AL | AI/ML/Data | 2026-09-01 |
@@ -2743,7 +2779,6 @@
 | [Data Scientist Intern - 2027 Summer Games](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University---2027-Summer-Games--Data-Scientist-Intern---Honolulu--HI_R0248406) | 93 | Honolulu, HI | AI/ML/Data | 2026-08-28 |
 | [Data Scientist Intern - Summer Games](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/University--2027-Summer-Games-Data-Scientist-Intern_R0248143) | 93 | Rome, NY | AI/ML/Data | 2026-08-28 |
 | [Data Scientist Intern - Summer Games](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Colorado-Springs-CO/University--2027-Summer-Games-Data-Scientist-Intern_R0248132) | 93 | Colorado Springs, CO | AI/ML/Data | 2026-08-28 |
-| [Applied AI Software Developer](https://bah.wd1.myworkdayjobs.com/Confidential/job/McLean-VA/University---Applied-AI-Software-Developer_R0248109) | 93 | McLean, VA | Software | 2026-08-28 |
 | [Data Engineer](https://bah.wd1.myworkdayjobs.com/Confidential/job/Atlanta-GA/University--Data-Engineer_R0248107) | 93 | Atlanta, GA | AI/ML/Data | 2026-08-28 |
 | [Data Engineer](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Huntsville-AL/University---Data-Engineer_R0248336) | 93 | Huntsville, AL | AI/ML/Data | 2026-08-28 |
 | [Data Scientist Intern - University](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/University---2027-Summer-Games-Data-Scientist-Intern---San-Diego--CA_R0248045) | 93 | San Diego, CA | AI/ML/Data | 2026-08-28 |
@@ -2793,6 +2828,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Equipment Engineering AI Vision Engineer Intern](https://bostonscientific.eightfold.ai/careers/job/563602813584308) | 85 | Maple Grove, MN | AI/ML/Data | 2026-10-06 |
 | [Equipment Engineering Software Engineer Intern](https://bostonscientific.eightfold.ai/careers/job/563602813584306) | 85 | Maple Grove, MN | Software | 2026-10-06 |
 | [Software Engineer I - Engineering - Development](https://bostonscientific.eightfold.ai/careers/job/563602803047194) | 85 | Roseville, MN | — | 2026-08-17 |
 
@@ -2800,7 +2836,6 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Software Engineer Intern - AI Agents](https://job-boards.greenhouse.io/botauto/jobs/5429357008) | 93 | Houston, TX | Software | 2026-09-22 |
 | [Deep Learning Engineer Intern](https://job-boards.greenhouse.io/botauto/jobs/5289440008) | 93 | Houston, TX | AI/ML/Data | 2026-07-02 |
 
 ## Boyne Resorts
@@ -2876,6 +2911,12 @@
 | --- | --- | --- | --- | --- |
 | [Support Engineer - Mainframe](https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-IL-Lisle-Warrenville-Road/Support-Engineer---Mainframe_R026779) | 93 | Lisle, IL | Software | 2026-08-17 |
 
+## Broadridge
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Junior Full Stack Software Engineer](https://broadridge.wd5.myworkdayjobs.com/careers/job/Newark-NJ/Full-Stack-Software-Engineer--Hybrid-_JR1086388) | 93 | Newark, NJ | Software | 2026-10-02 |
+
 ## Bruno Independent Living Aids
 
 | Title | Score | Location | Department | First seen |
@@ -2888,6 +2929,7 @@
 | --- | --- | --- | --- | --- |
 | [Data Science Intern](https://brunswick.wd1.myworkdayjobs.com/search/job/Champaign-IL/Data-Science-Intern_JR-051760) | 93 | Champaign, IL | Data & ML/AI / Not stated | 2026-10-05 |
 | [Software Engineer Intern](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Tulsa-OK/Software-Engineering-Intern_JR-051321) | 93 | Tulsa, OK | Hardware | 2026-08-21 |
+| [Software Engineering Intern](https://brunswick.wd1.myworkdayjobs.com/search/job/Champaign-IL/Software-Engineering-Intern_JR-051316) | 93 | Champaign, IL | Software / Not stated | 2026-08-21 |
 
 ## BTI Solutions
 
@@ -3083,7 +3125,6 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Cyber Security Internship 2027](https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Eden-Prairie-MN-United-States-of-America/Security-Internship-2027_R49322) | 93 | Eden Prairie, MN United States of America | Security / Summer 2027 | 2026-10-06 |
 | [Software Engineer Intern](https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Eden-Prairie-MN-United-States-of-America/Software-Engineering-Internship-2027_R49323) | 93 | Eden Prairie, MN | Software | 2026-09-08 |
 
 ## C3.ai
@@ -3101,17 +3142,25 @@
 | --- | --- | --- | --- | --- |
 | [Cyber Security Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Springfield-VA-US/Cyber-Security-Intern---Summer-2027_333046) | 93 | Springfield, VA, US | Security / Summer 2027 | 2026-10-05 |
 | [Network / Cybersecurity Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/High-Point-NC-US/Network---Cybersecurity-Intern---Summer-2027_333001) | 93 | High Point, NC, US | Security / Summer 2027 | 2026-10-05 |
+| [Early Career Flight Software Development Engineer](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Space-Reactor---1-Freedom-Flight-Software-Development-Engineer_333050) | 93 | Houston, TX | Hardware | 2026-10-02 |
 | [AI Prompt Engineer Intern](https://caci.wd1.myworkdayjobs.com/external/job/Ashburn-VA-US/AI-Prompt-Engineer-High-School-Intern---Summer-2027_332816-1) | 93 | Ashburn, VA | Software | 2026-10-01 |
 | [Software Development/Engineer Intern](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_332894-1) | 93 | Remote in USA | Software | 2026-10-01 |
 | [Software/Network Engineering Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Florham-Park-NJ-US/Software-Network-Engineering-Intern---Summer-2027_332895) | 93 | Florham Park, NJ, US | Software / Summer 2027 | 2026-09-30 |
 | [Software Engineer Early Career - Cloud](https://caci.wd1.myworkdayjobs.com/external/job/Hanover-MD-US/Software-Engineer---Early-Career---Cloud_330679) | 93 | Remote in USA / Hanover, MD | Software | 2026-09-24 |
+| [AWS Cloud Engineering Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/AWS-Cloud-Engineering-Intern---Summer-2027_331437) | 93 | Sarasota, FL, US | Software / Summer 2027 | 2026-09-20 |
+| [Software Test Engineer Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Colorado-Springs-CO-US/Software-Test-Engineer-Intern---Summer-2027_332003) | 93 | Colorado Springs, CO, US | Software / Summer 2027 | 2026-09-18 |
 | [Software Developer](https://caci.wd1.myworkdayjobs.com/external/job/San-Antonio-TX-US/Software-Developer_332051) | 93 | San Antonio, TX | Software | 2026-09-14 |
+| [DevOps/Software Engineering Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Denver-CO-US/DevOps-Software-Engineering-Intern---Summer-2027_331798) | 93 | Denver, CO, US | Software / Summer 2027 | 2026-09-10 |
+| [DevOps/Software Engineering Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Sterling-VA-US/DevOps-Software-Engineering-Intern---Summer-2027_331466) | 93 | Sterling, VA, US | Software / Summer 2027 | 2026-09-10 |
 | [Software Safety Developer/Analyst](https://caci.wd1.myworkdayjobs.com/external/job/Lorton-VA-US/Software-Safety-Developer-Analyst_332049) | 93 | Lorton, VA | Software | 2026-09-03 |
 | [Software Engineer Intern](https://caci.wd1.myworkdayjobs.com/external/job/Ypsilanti-MI-US/Software-Engineer-Intern---Summer-2027_331648) | 93 | Ypsilanti, MI | Software | 2026-08-31 |
 | [Software Engineer Intern](https://caci.wd1.myworkdayjobs.com/external/job/Reston-VA-US/Software-Engineering-Intern---Summer-2027_332041) | 93 | Reston, VA | Software | 2026-08-31 |
 | [Software Engineer Intern](https://caci.wd1.myworkdayjobs.com/external/job/Omaha-NE-US/Software-Engineer-Intern---Summer-2027_332776) | 93 | Omaha, NE | Software | 2026-08-31 |
 | [Software Engineer Intern](https://caci.wd1.myworkdayjobs.com/external/job/Austin-TX-US/Software-Engineer-Intern---Summer-2027_333037) | 93 | Austin, TX | Software | 2026-08-31 |
 | [Software Engineering Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Sterling-VA-US/Software-Engineering-Intern---Summer-2027_332372) | 93 | Sterling, VA, US | Software / Summer 2027 | 2026-08-31 |
+| [Software Engineering Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Denver-CO-US/Software-Engineering-Intern---Summer-2027_331543-1) | 93 | Denver, CO, US | Software / Summer 2027 | 2026-08-31 |
+| [Software Engineering Intern – Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Lisle-IL-US/Software-Engineering-Intern---Summer-2027_331742) | 93 | Lisle, IL, US | Software / Summer 2027 | 2026-08-31 |
+| [Software Engineering Intern – Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/Sarasota-FL-US/Software-Engineering-Intern---Summer-2027_331359) | 93 | Sarasota, FL, US | Software / Summer 2027 | 2026-08-31 |
 | [AI Prompt Engineer](https://caci.wd1.myworkdayjobs.com/external/job/Ashburn-VA-US/AI-Prompt-Engineer_328834) | 93 | Ashburn, VA | Software | 2026-08-19 |
 | [Entry Level Software Engineer](https://jobs.smartrecruiters.com/NextCenturyCorporation/106031601) | 93 | Annapolis Junction, MD | Software | 2026-08-18 |
 | [C# Software Engineer - Engineering](https://caci.wd1.myworkdayjobs.com/external/job/Everett-WA-US/C--Software-Engineer_330694) | 93 | Everett, WA | Software | 2026-08-17 |
@@ -3119,6 +3168,7 @@
 | [Junior C# Software Engineer](https://caci.wd1.myworkdayjobs.com/en-US/external/job/US-MD-Bethesda/Junior-C--Software-Engineer_324627) | 93 | Bethesda, MD | Software Engineering | 2026-08-17 |
 | [Software Engineer](https://caci.wd1.myworkdayjobs.com/external/job/US-MD-Annapolis-Junction/Software-Engineer-Skill-Level-0_323580) | 93 | Annapolis Junction, MD | Software | 2026-08-17 |
 | [Software Engineer](https://caci.wd1.myworkdayjobs.com/external/job/Lisle-IL-US/Software-Engineer_331374) | 93 | Lisle, IL | Hardware | 2026-08-17 |
+| [Software Engineer](https://caci.wd1.myworkdayjobs.com/external/job/Ypsilanti-MI-US/Software-Engineer_324349) | 93 | Ypsilanti, MI | Software | 2026-08-17 |
 | [Software Engineer - Engineering](https://caci.wd1.myworkdayjobs.com/external/job/Ypsilanti-MI-US/Software-Engineer_330837-1) | 93 | Ypsilanti, MI / Chantilly, VA | Software | 2026-08-17 |
 
 ## Cadence Design Systems
@@ -3192,6 +3242,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Graduate Software Developer](https://careers.capgemini.com/job/London-Graduate-Software-Developer-2027/1444710733/?ats=successfactors) | 91 | London, UK / Cardiff, UK / Birmingham, UK / Inverness, UK / Woking, UK / Manchester, UK | Software | 2026-10-06 |
 | [Associate Software Engineer](https://careers.capgemini.com/job/Nashville,-TN-Associate-Software-Engineer-TN-37201/1444508633/?ats=successfactors) | 85 | Nashville, TN | Software | 2026-10-05 |
 | [Junior Frontend Developer](https://careers.capgemini.com/job/Atlanta,-GA-Junior-Frontend-Developer-GA-30301/1435951433/?ats=successfactors) | 85 | Atlanta, GA | Software | 2026-10-04 |
 | [Graduate Software Engineer Programme](https://careers.capgemini.com/job/Telford-Graduate-Software-Engineering-Programme-2027/1443168333/?ats=successfactors) | 91 | Telford, UK / Hove, Brighton and Hove, UK | Software | 2026-10-01 |
@@ -3370,6 +3421,7 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Data Scientist Intern](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Morris-Plains-NJ/Data-Scientist-Intern--Master-s-Program--Hybrid--NJ--TX--or-MO-_26010876) | 93 | Austin, TX / Morris Plains, NJ / St. Louis, MO | AI/ML/Data | 2026-09-19 |
+| [The Cigna Group's Technology Development Program  -  Infrastructure & Cloud Engineering Track Summer Internship](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/CT-Bloomfield-900-Cottage-Grove-Rd-Wilde-Bldg/The-Cigna-Group-s-Technology-Development-Program-----Infrastructure---Cloud-Engineering-Track_26009529) | 93 | CT, Bloomfield, 900 Cottage Grove Rd Wilde Bldg | Software / Summer 2027 | 2026-09-11 |
 | [AI Engineer Intern](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/TX-Austin-11501-Alterra-Pkwy-STE-500/The-Cigna-Group-s-Technology-Development-Program---AI-Engineering-Track-Summer-Internship_26009535) | 93 | Austin, TX | AI/ML/Data | 2026-09-10 |
 | [Data & Analytics Engineering Intern - Technology Development Program](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/The-Cigna-Group-s-Technology-Development-Program---Data---Analytics-Engineering-Track-Summer-Internship_26009533) | 93 | Bloomington, MN / Morris Plains, NJ / St. Louis, MO / Bloomfield, CT | AI/ML/Data | 2026-09-10 |
 | [Software Engineer Program - Software Engineering Track](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/NJ-Morris-Plains-115-Tabor-Rd/Technology-Development-Program--TECDP----Software-Engineering-Track---Start-Date--July-12--2027_26010470) | 93 | Bloomington, MN / Morris Plains, NJ | Software | 2026-09-10 |
@@ -3395,11 +3447,13 @@
 | --- | --- | --- | --- | --- |
 | [Security Engineer I (Intern) - United States](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Security-Engineer-I--Intern----United-States_2025885) | 93 | RTP, North Carolina, US | Security / Not stated | 2026-09-17 |
 | [Software Engineer I (Intern) - United States](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/RTP-North-Carolina-US/Software-Engineer-I--Intern----United-States_2025890) | 93 | RTP, North Carolina, US | Software / Not stated | 2026-09-17 |
+| [Software Consulting Engineer I (Intern) United States](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/USA-RESEARCH-TRIANGLE-PARK/Software-Consulting-Engineer-I--Intern--United-States_2025180) | 93 | USA-RESEARCH TRIANGLE PARK | Software / Not stated | 2026-09-09 |
 
 ## Citi
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Junior Solution Architect](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Junior-Solution-Architect_26993769) | 93 | NYC | AI/ML/Data | 2026-10-04 |
 | [Junior Generative AI Application Developer](https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Junior-Generative-AI-Application-Developer_26962476) | 93 | Irving, TX | AI/ML/Data | 2026-08-17 |
 
 ## Citizen Health
@@ -3475,9 +3529,9 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [People Analytics Data Engineer Intern](https://boards.greenhouse.io/cloudflare/jobs/8241790) | 93 | Austin, TX | AI/ML/Data | 2026-10-05 |
-| [Software Engineer Intern](https://boards.greenhouse.io/cloudflare/jobs/8199958) | 93 | Austin, TX | Software | 2026-07-20 |
+| [People Analytics Data Engineering Intern (Winter/Spring 2027)](https://boards.greenhouse.io/cloudflare/jobs/8241790?gh_jid=8241790) | 83 | Hybrid | — | 2026-10-05 |
 | [Software Engineer Intern (2027)](https://boards.greenhouse.io/cloudflare/jobs/8245211?gh_jid=8245211) | 93 | In-Office | — | 2026-07-20 |
+| [Software Engineer Intern (2027) - Austin, TX](https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958) | 93 | In-Office | — | 2026-07-20 |
 
 ## CME Group
 
@@ -3597,6 +3651,12 @@
 | [Forward Deployed Engineer Intern](https://jobs.ashbyhq.com/composio/6b742321-a1e6-46d7-88d1-103bae44df23/application?embed=true) | 93 | SF | AI/ML/Data | 2026-09-03 |
 | [Fullstack Engineer New Grad - Product Team](https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491/application?embed=true) | 99 | SF | Software | 2026-08-17 |
 
+## Conagra Brands
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Cybersecurity Internship - Summer 2027](https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Omaha-Nebraska/Cybersecurity-Internship---Summer-2027_Req-039965) | 93 | Omaha, Nebraska | Security / Summer 2027 | 2026-10-05 |
+
 ## ConductorAI
 
 | Title | Score | Location | Department | First seen |
@@ -3687,10 +3747,12 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Associate Embedded Software Engineer](https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Embedded-Software-Engineer_R39949) | 93 | Sunnyvale, CA | Hardware | 2026-10-01 |
 | [Embedded Software Engineer Intern](https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Embedded-Software-Engineering-Intern_R39950) | 93 | Sunnyvale, CA | AI/ML/Data | 2026-10-01 |
 | [Associate Software Engineer](https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Irvine-US/Associate-Software-Engineer---Irvine--CA_R39736) | 93 | Irvine, CA | Software | 2026-09-14 |
 | [Associate Software Engineer Intern](https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/US-CA-San-Diego/Associate-Software-Engineer---San-Diego--CA_R39674) | 93 | San Diego, CA | Software | 2026-09-14 |
 | [Associate Software Engineer Intern](https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Software-Engineer---Sunnyvale--CA_R39942) | 93 | Sunnyvale, CA | Software | 2026-09-14 |
+| [Security Engineer Intern - Richmond, VA](https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/US-VA-Richmond/Security-Engineer-Intern---Richmond--VA_R39726) | 93 | US-VA Richmond | Security / Summer 2027 | 2026-09-14 |
 | [Associate Android Engineer](https://costar.wd1.myworkdayjobs.com/en-US/CoStarCareers/job/Orange-County---CA/Homescom---Associate-Android-Engineer_R39719) | 93 | Irvine, CA | Software | 2026-09-10 |
 
 ## Cotiviti
@@ -3699,12 +3761,6 @@
 | --- | --- | --- | --- | --- |
 | [Generative AI Research Engineer Intern](https://careers-cotiviti.icims.com/jobs/20183/job?mobile=true&needsRedirect=false) | 85 | Remote in USA | AI/ML/Data | 2026-09-19 |
 | [AI Engineer Intern](https://careers-cotiviti.icims.com/jobs/19531/job?mobile=true&needsRedirect=false) | 85 | Remote in USA | AI/ML/Data | 2026-08-28 |
-
-## CoVar
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Machine Learning Intern](https://job-boards.greenhouse.io/covar/jobs/5240360007) | 93 | Durham, NC | AI/ML/Data | 2026-10-05 |
 
 ## Cowboy Space
 
@@ -3717,6 +3773,12 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Cybersecurity Intern - Summer 2027](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Cybersecurity-Intern---Summer-2027_R202682365) | 93 | Atlanta GA | Security / Summer 2027 | 2026-10-05 |
+| [Software Engineering Intern - Summer 2027 (Atlanta, GA)](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Software-Engineering-Intern---Summer-2027--Atlanta--GA-_R202682166) | 93 | Atlanta GA | Software / Summer 2027 | 2026-09-20 |
+| [Software Engineering Intern - Summer 2027 (Austin, TX)](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Austin-TX/Software-Engineering-Intern---Summer-2027--Austin--TX-_R202682168) | 93 | Austin TX | Software / Summer 2027 | 2026-09-20 |
+| [Software Engineering Intern - Summer 2027 (Burlington, VT)](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Burlington-VT/Software-Engineering-Intern---Summer-2027--Burlington--VT-_R202682172-1) | 93 | Burlington VT | Software / Summer 2027 | 2026-09-20 |
+| [Software Engineering Intern - Summer 2027 (Draper UT)](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Draper-UT/Software-Engineering-Intern---Summer-2027--Draper-UT-_R202682169) | 93 | Draper UT | Software / Summer 2027 | 2026-09-20 |
+| [Software Engineering Intern - Summer 2027 (Irvine, CA)](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Irvine-CA/Software-Engineering-Intern---Summer-2027--Irvine--CA-_R202682173) | 93 | Irvine CA | Software / Summer 2027 | 2026-09-20 |
+| [Software Engineering Intern - Summer 2027 (North Hills, NY)](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Long-Island-NY/Software-Engineering-Intern---Summer-2027--North-Hills--NY-_R202682171-1) | 93 | Long Island NY | Software / Summer 2027 | 2026-09-20 |
 | [Data Scientist Intern](https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Data-Scientist-Intern---Summer-2027--Atlanta--GA-_R202682164) | 93 | Atlanta, GA | AI/ML/Data | 2026-09-08 |
 
 ## CPI Card Group
@@ -3789,6 +3851,12 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Software Engineer](https://ctcgroup.applytojob.com/apply/hY7mtkP4Eq/Software-Engineer) | 85 | Fort Meade, MD | Software | 2026-10-01 |
+
+## CTG
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Software Engineer 1](https://careers.ctg.com/jobs/17557?icims=1) | 85 | Painted Post, NY | Software | 2026-09-09 |
 
 ## CTGT
 
@@ -3893,12 +3961,6 @@
 | --- | --- | --- | --- | --- |
 | [New Grad: Backend Engineer](https://d3.com/careers#jobs-listing) | 91 | Los Angeles, CA | — | 2026-08-17 |
 
-## Da Vinci
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Graduate C++ Software Engineer](https://davincitrading.com/job/graduate-c-software-engineer-2/) | 91 | Miami, FL | — | 2026-09-23 |
-
 ## Dallas Fort Worth International Airport
 
 | Title | Score | Location | Department | First seen |
@@ -3909,6 +3971,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Desktop Software Engineer](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Engineer--Desktop-Software_R1320349) | 93 | Irvine, CA | Software | 2026-10-04 |
 | [Software Engineer Intern - ICE Software Platform](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Chaska-Minnesota-United-States/Software-Engineering-Intern_R1316911) | 93 | Chaska, MN | Software | 2026-09-08 |
 
 ## Databricks
@@ -3919,15 +3982,9 @@
 | [Software Engineering Intern (2027 Start) - Amsterdam](https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002) | 85 | Amsterdam, Netherlands | — | 2026-10-02 |
 | [Software Engineering Intern (2027 Start) - Belgrade](https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002) | 85 | Belgrade, Serbia | — | 2026-10-02 |
 | [Software Engineering Intern (2027 Start) - Berlin](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002) | 85 | Berlin, Germany | — | 2026-10-02 |
-| [Software Engineer Intern](https://boards.greenhouse.io/embed/job_app?token=8847738002) | 93 | London, UK | Software | 2026-08-20 |
 | [Software Engineer Intern](https://boards.greenhouse.io/embed/job_app?token=8732364002) | 93 | SF / Bellevue, WA / Mountain View, CA | Software | 2026-08-20 |
+| [Software Engineering Intern (2027 Start) - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002) | 85 | London, United Kingdom | — | 2026-08-20 |
 | [PhD GenAI Research Scientist Intern](https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002) | 75 | San Francisco, California | — | 2026-05-06 |
-
-## Datacor
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Data Science Intern - Summer 2027 - Program](https://job-boards.greenhouse.io/datacor/jobs/5242412007) | 93 | Remote in USA | AI/ML/Data | 2026-10-05 |
 
 ## Datadog
 
@@ -4153,8 +4210,8 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Machine Learning Intern - PhD](https://job-boards.greenhouse.io/doordashusa/jobs/8233953) | 93 | Seattle, WA / SF / NYC / Sunnyvale, CA | AI/ML/Data | 2026-10-05 |
-| [Machine Learning Engineer Intern - Masters](https://job-boards.greenhouse.io/doordashusa/jobs/8204111) | 93 | Seattle, WA / SF / NYC / Sunnyvale, CA | AI/ML/Data | 2026-09-25 |
+| [Machine Learning Intern (PhD) - Summer 2027](https://job-boards.greenhouse.io/doordashusa/jobs/8233953) | 93 | San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA | — | 2026-10-05 |
+| [Machine Learning Intern (Masters) - Summer 2027](https://job-boards.greenhouse.io/doordashusa/jobs/8204111) | 93 | San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA | — | 2026-09-25 |
 | [Software Engineer Intern](https://job-boards.greenhouse.io/doordashcanada/jobs/8170944) | 93 | Toronto, ON, Canada | Software | 2026-09-15 |
 | [Software Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) | 93 | Seattle, WA / SF / LA / NYC / Sunnyvale, CA | Software | 2026-09-15 |
 
@@ -4175,6 +4232,7 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Data Science Intern](https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/Boston-MA/Data-Science-Intern-Referral--Summer-2027-_JR14960) | 93 | Boston, MA | AI/ML/Data | 2026-10-05 |
+| [Software Engineer Intern-Referral (Summer 2027)](https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/Boston-MA/Software-Engineer-Intern-Referral--Summer-2027-_JR14932) | 93 | Boston, MA | Software / Summer 2027 | 2026-09-20 |
 | [Software Engineer Intern](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Software-Engineer-Intern--Summer-2027-_JR14929) | 93 | Boston, MA | Software | 2026-08-31 |
 
 ## Draper
@@ -4210,9 +4268,9 @@
 | --- | --- | --- | --- | --- |
 | [Software Engineer Intern (Data Engineering)](https://job-boards.greenhouse.io/drweng/jobs/8127242) | 93 | Singapore | — | 2026-08-14 |
 | [Platform Engineer Intern](https://job-boards.greenhouse.io/drweng/jobs/7997729) | 93 | Chicago | — | 2026-07-30 |
-| [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/7942281) | 93 | London, UK | Software | 2026-07-13 |
-| [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/8020364) | 93 | Amsterdam | — | 2026-07-13 |
 | [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/7992936) | 93 | Chicago, IL | Software | 2026-07-13 |
+| [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/8020364) | 93 | Amsterdam | — | 2026-07-13 |
+| [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/7942281) | 93 | London, UK | Software | 2026-07-13 |
 | [Software Developer Intern](https://job-boards.greenhouse.io/drweng/jobs/7991196) | 93 | Montreal, QC, Canada | Software | 2026-07-13 |
 | [Software Developer Intern (C++)](https://job-boards.greenhouse.io/drweng/jobs/8014910) | 93 | Singapore | — | 2026-07-13 |
 | [Software Developer Intern (Python)](https://job-boards.greenhouse.io/drweng/jobs/7981754) | 93 | Singapore | — | 2026-07-13 |
@@ -4401,12 +4459,6 @@
 | --- | --- | --- | --- | --- |
 | [Distributed Systems Engineer - Backend/Distributed Systems](https://jobs.ashbyhq.com/emerald-ai/ca65afd7-4b42-45ac-9e17-ea88f07240af/application?embed=true) | 93 | Boston, MA / Washington, DC / SF / Oakland, CA | Software | 2026-08-17 |
 
-## Emergent Labs
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/emergentlabsinc/jobs/4323651009) | 93 | SF | Software | 2026-09-17 |
-
 ## Emerson
 
 | Title | Score | Location | Department | First seen |
@@ -4468,12 +4520,6 @@
 | --- | --- | --- | --- | --- |
 | [Software Engineer Intern - Summer 2027](https://apply.workable.com/enfos-inc/j/CA15908E0A/apply) | 93 | Durham, NC | Software | 2026-09-04 |
 
-## Enova
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/enova/jobs/8239619) | 93 | Chicago, IL | Software | 2026-09-29 |
-
 ## Enovation Controls LLC
 
 | Title | Score | Location | Department | First seen |
@@ -4516,9 +4562,8 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Machine Learning Intern](https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004) | 85 | London,England,United Kingdom | — | 2026-10-05 |
 | [Machine Learning Intern](https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004) | 85 | BLANK,BLANK,Multiple Locations | — | 2026-10-05 |
-| [Machine Learning Intern](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) | 85 | Montreal,Quebec,Canada | — | 2026-10-05 |
+| [Machine Learning Intern](https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004) | 85 | London,England,United Kingdom | — | 2026-10-05 |
 | [Data Science Intern](https://epicgames.com/careers/jobs/6202675004?gh_jid=6202675004) | 75 | Cary,North Carolina,United States | — | 2026-10-05 |
 | [Backend Services Programmer Intern](https://epicgames.com/careers/jobs/6183293004?gh_jid=6183293004) | 85 | Cary,North Carolina,United States | — | 2026-09-10 |
 | [Frontend Programmer Intern](https://epicgames.com/careers/jobs/6173862004?gh_jid=6173862004) | 85 | Cary,North Carolina,United States | — | 2026-09-03 |
@@ -4543,6 +4588,7 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Technology Intern - Software Development - Site Reliability Engineering](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/USIS-Technology-Intern_J00178784) | 93 | Alpharetta, GA | Software | 2026-08-31 |
+| [Site Reliability Engineer Intern](https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Missouri---St-Louis---Lackland/Site-Reliability-Engineer-Intern_J00178674) | 93 | USA - Missouri - St. Louis - Lackland | Software / Summer 2027 | 2026-08-31 |
 
 ## EquipmentShare
 
@@ -4761,9 +4807,10 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [AI Applied Scientist Intern](https://boards.greenhouse.io/figma/jobs/6207801004) | 93 | SF / NYC | AI/ML/Data | 2026-10-05 |
+| [PhD Intern, AI Applied Scientist (2027)](https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004) | 83 | San Francisco, CA • New York, NY | — | 2026-10-05 |
 | [Data Science Intern](https://boards.greenhouse.io/figma/jobs/6178857004) | 93 | SF / NYC | AI/ML/Data | 2026-10-05 |
-| [Data Engineer Intern](https://boards.greenhouse.io/figma/jobs/6178851004) | 93 | SF / NYC | AI/ML/Data | 2026-09-23 |
+| [PhD Intern, Data Science (2027)](https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004) | 83 | San Francisco, CA • New York, NY | — | 2026-10-05 |
+| [Data Engineer Intern (2027)](https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004) | 93 | San Francisco, CA • New York, NY | — | 2026-09-23 |
 | [Software Engineer Intern - Multiple Teams](https://boards.greenhouse.io/figma/jobs/6152695004) | 93 | London, UK | Software | 2026-09-14 |
 | [Software Engineer Intern - Winter 2027](https://boards.greenhouse.io/figma/jobs/6131089004) | 93 | SF / NYC | Software | 2026-08-10 |
 
@@ -4839,8 +4886,8 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [PhD Graduate Quantitative Researcher](https://job-boards.greenhouse.io/flowtraders/jobs/8213037) | 99 | Hong Kong | — | 2026-09-21 |
 | [PhD Graduate Quantitative Researcher](https://job-boards.greenhouse.io/flowtraders/jobs/8156203) | 99 | New York | — | 2026-09-21 |
+| [PhD Graduate Quantitative Researcher](https://job-boards.greenhouse.io/flowtraders/jobs/8213037) | 99 | Hong Kong | — | 2026-09-21 |
 | [PhD Graduate Quantitative Researcher](https://job-boards.greenhouse.io/flowtraders/jobs/6492219) | 99 | Amsterdam | — | 2026-09-21 |
 
 ## Formlabs
@@ -4886,7 +4933,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Software Engineer](https://jobs.ashbyhq.com/foundationhealthcareers/e5a46260-f26d-4c62-a641-defcc04db137/application?embed=true) | 93 | Orlando, FL / Remote in USA | Software | 2026-08-25 |
+| [Software Engineer](https://jobs.ashbyhq.com/foundationhealthcareers/cb0b5a3f-de52-40bd-b485-4f2b243bdee1/application?embed=true) | 93 | Orlando, FL | Software | 2026-08-25 |
 
 ## Framatome
 
@@ -4949,6 +4996,12 @@
 | [Data Engineering Intern](https://job-boards.greenhouse.io/gallup/jobs/4395454009) | 93 | Omaha, NE | AI/ML/Data | 2026-09-09 |
 | [Software Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/gallup/jobs/4395897009) | 93 | SF | Software | 2026-09-09 |
 
+## Gannett Fleming
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Entry Level Software Developer](https://careers-gannettfleming.icims.com/jobs/12404/entry-level-software-developer/job) | 85 | San Diego, CA / Chicago, IL | — | 2026-09-19 |
+
 ## Garda Capital Partners
 
 | Title | Score | Location | Department | First seen |
@@ -4959,6 +5012,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Software Engineer I, Aviation Web Development](https://careers.garmin.com/jobs/16774) | 85 | Chandler, AZ / Olathe, KS | — | 2026-10-06 |
 | [Software Engineer 1 - Aviation Database](https://careers.garmin.com/jobs/17162?icims=1) | 85 | Olathe, KS | Software | 2026-10-04 |
 | [Data Engineering Intern](https://careers.garmin.com/jobs/20188?icims=1) | 85 | Olathe, KS | AI/ML/Data | 2026-09-18 |
 | [Data Scientist Intern](https://careers.garmin.com/jobs/19926?icims=1) | 85 | Olathe, KS | AI/ML/Data | 2026-09-11 |
@@ -4993,12 +5047,6 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Associate Data Scientist](https://gartner.wd5.myworkdayjobs.com/EXT/job/Irving-TX/Associate-Data-Scientist---Spring-2027-Master-s-level-graduates_113311) | 93 | Stamford, CT / Irving, TX | AI/ML/Data | 2026-08-17 |
-
-## Gas South
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/gassouth/jobs/8247622) | 93 | Atlanta, GA | Software | 2026-10-01 |
 
 ## GE Aerospace
 
@@ -5039,7 +5087,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://boards.greenhouse.io/embed/job_app?for=gemini&token=8214272&gh_jid=8214272) | 93 | NYC | Software | 2026-09-22 |
+| [Software Engineering Intern (Winter 2027)](https://boards.greenhouse.io/embed/job_app?for=gemini&token=8214272&gh_jid=8214272) | 93 | New York, New York | — | 2026-09-22 |
 
 ## Genentech
 
@@ -5065,6 +5113,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Software Developer Associate](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Chantilly/Software-Developer-Associate---TS-SCI-with-Polygraph_RQ229852-1) | 93 | Chantilly, VA | Software | 2026-10-06 |
 | [GDIT Summer Internship Program – Summer 2027 Cybersecurity Associate Internship](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Cybersecurity-Associate-Internship_RQ228929-2) | 93 | USA LA Bossier City | Security / Summer 2027 | 2026-10-05 |
 | [PTOC  AI/Machine Learning Internship -DC Metro Area](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2027-AI-Machine-Learning-Internship--DC-Metro-Area_RQ225912) | 93 | USA VA Falls Church | Data & ML/AI / Summer 2027 | 2026-10-05 |
 | [GDIT Summer Internship Program – Summer 2027 AI/ML Data Science and Engineering Internship](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Data-Science-and-Engineering-Internship_RQ228936) | 93 | USA LA Bossier City | Data & ML/AI / Summer 2027 | 2026-09-26 |
@@ -5076,7 +5125,6 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Software Engineer Intern - CWL](https://careers-gdms.icims.com/jobs/75346/job?mobile=true&needsRedirect=false) | 85 | Manassas, VA | Software | 2026-10-05 |
 | [Embedded Software Engineer](https://careers-gdms.icims.com/jobs/75011/job?mobile=true&needsRedirect=false) | 85 | Salt Lake City, UT / Boise, ID | Hardware | 2026-09-18 |
 | [Embedded Software Engineer Intern](https://careers-gdms.icims.com/jobs/75013/job?mobile=true&needsRedirect=false) | 85 | Salt Lake City, UT / Boise, ID | Hardware | 2026-09-18 |
 | [Systems Engineer Intern - Autonomous Maritime Platforms](https://careers-gdms.icims.com/jobs/74840/job?mobile=true&needsRedirect=false) | 85 | Quincy, MA | AI/ML/Data | 2026-09-17 |
@@ -5151,8 +5199,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [C++ Developer Intern](https://job-boards.greenhouse.io/genevatrading/jobs/5242063007) | 93 | Chicago, IL | Software | 2026-09-22 |
-| [Data Engineer Intern - PMO](https://job-boards.greenhouse.io/genevatrading/jobs/5242180007) | 93 | Chicago, IL | AI/ML/Data | 2026-09-22 |
+| [PMO Data Engineering Intern](https://job-boards.greenhouse.io/genevatrading/jobs/5242180007) | 83 | Chicago Office | — | 2026-09-22 |
 
 ## Gentex Corporation
 
@@ -5164,7 +5211,11 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Cloud SRE Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Cloud-SRE-Intern_R26_0000029134) | 93 | Birmingham, AL, USA | Software / Not stated | 2026-10-05 |
+| [GRC/Cybersecurity Analyst Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/GRC-Cybersecurity-Analyst-Intern_R26_0000029137) | 93 | Birmingham, AL, USA | Security / Not stated | 2026-10-05 |
+| [Platform Engineering Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Platform-Engineering-Intern_R26_0000029141) | 93 | Birmingham, AL, USA | Software / Not stated | 2026-09-20 |
 | [Cloud Developer Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Cloud-Developer-Intern_R26_0000029133) | 93 | Birmingham, AL | Software | 2026-09-03 |
+| [Software Engineer - QA Analyst Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029235) | 93 | Birmingham, AL, USA | Software / Not stated | 2026-09-02 |
 | [Web Developer Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Web-Developer-Intern_R26_0000029238) | 93 | Birmingham, AL | Software | 2026-09-02 |
 | [Software Developer Intern](https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Developer-Intern_R26_0000029140) | 93 | Birmingham, AL | Software | 2026-09-02 |
 
@@ -5188,20 +5239,15 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Intern - Development - DevOps Business Strategy](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Intern---Development---DevOps-Business-Strategy-Leader_R0054772) | 93 | United States - California - Foster City | Software / Not stated | 2026-10-05 |
 | [Intern - Research - Protein Therapeutics, Computational Biologics Engineering - AI](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---California---Foster-City/Intern---Research---Protein-Therapeutics--Computational-Biologics-Engineering_R0054739) | 93 | United States - California - Foster City | Data & ML/AI / Not stated | 2026-09-29 |
 | [AI Engineer Intern - IT](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/United-States---North-Carolina---Raleigh/Intern---CFO---IT--AI-Engineer-_R0054744) | 93 | Raleigh, NC | Software | 2026-09-08 |
-
-## GITAI
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/gitai/jobs/5437128008) | 93 | LA | Hardware | 2026-09-29 |
 
 ## Glean
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/gleanwork/jobs/4595665005) | 93 | Mountain View, CA | Software | 2026-10-01 |
+| [Software Engineer, Intern (Summer 2027)](https://job-boards.greenhouse.io/gleanwork/jobs/4595665005) | 93 | Mountain View, CA | — | 2026-10-01 |
 
 ## GliaCell Technologies
 
@@ -5219,6 +5265,12 @@
 | [Data Scientist - December 2026](https://jobs.lever.co/glsllc/d81bfc16-2ba1-41ca-ab21-7d8cffac9e07/apply) | 93 | Greenville, SC | AI/ML/Data | 2026-08-28 |
 | [Software Developer](https://jobs.lever.co/glsllc/6fe04362-4ef7-46f2-acc7-4a72355ed90c/apply) | 93 | Greenville, SC | Software | 2026-08-28 |
 
+## Global Payments
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Payments Data Scientist 1](https://tsys.wd1.myworkdayjobs.com/tsys/job/CINCINNATI-OHIO/Payments-Data-Scientist_R0075515-1) | 93 | Denver, CO / Atlanta, GA / Cincinnati, OH | AI/ML/Data | 2026-10-04 |
+
 ## Global Relay
 
 | Title | Score | Location | Department | First seen |
@@ -5229,6 +5281,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Cybersecurity Intern (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Cybersecurity-Intern--Summer-2027-_JR-2604459) | 93 | USA - New York - Malta | Security / Summer 2027 | 2026-10-05 |
 | [Global Tapeout and Mask Operations New College Graduate - Biz App and Data Engineer](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Global-Tapeout-and-Mask-Operations--Biz-App-and-Data-Engineer--2026-New-College-Graduate-_JR-2502471-1) | 99 | Austin, TX | AI/ML/Data | 2026-08-17 |
 | [Tapeout Engineer New Grad](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineer--2026-New-College-Graduate_JR-2602561) | 99 | Austin, TX | AI/ML/Data | 2026-08-17 |
 
@@ -5250,17 +5303,11 @@
 | [Software Engineer Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260831) | 85 | Arlington, TX | Software | 2026-09-18 |
 | [Intern - Oracle Application Developer](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260804) | 85 | Irving, TX, United States | Software / Summer 2027 | 2026-09-17 |
 
-## Goldman Sachs
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Summer Analyst Intern - Americas - Engineering](https://higher.gs.com/roles/171565?type=students) | 85 | Salt Lake City, UT | Software | 2026-09-04 |
-| [Engineering New Analyst](https://higher.gs.com/roles/171568?type=students) | 85 | Dallas, TX | Software | 2026-08-24 |
-
 ## Google
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Data Center Technician, System Engineer](https://www.google.com/about/careers/applications/jobs/results/72140799956918982-data-center-technician-system-engineer?target_level=EARLY&target_level=INTERN) | 75 | Nong Yai, Nong Yai District, Chon Buri, Thailand | — | 2026-10-06 |
 | [Data Science PhD Intern](https://www.google.com/about/careers/applications/jobs/results/73321728058499782) | 85 | London, UK | AI/ML/Data | 2026-10-05 |
 | [Student Researcher Intern](https://www.google.com/about/careers/applications/jobs/results/86733690079453894) | 85 | Grenoble, France / London, UK / Paris, France / Berlin, Germany / Munich, Germany | AI/ML/Data | 2026-10-05 |
 | [Forward Deployed Engineer Intern](https://www.google.com/about/careers/applications/jobs/results/135156989620560582) | 85 | London, UK | Software | 2026-10-02 |
@@ -5332,13 +5379,6 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Software Engineer](https://jobs.ashbyhq.com/gradientrobotics/7c995dbf-5434-46e8-81b4-d845734029b6/application?embed=true) | 93 | SF | Hardware | 2026-08-17 |
-
-## Graphcore
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Firmware Engineer Intern](https://job-boards.greenhouse.io/graphcore/jobs/8841894002) | 83 | Austin, TX | Hardware | 2026-09-24 |
-| [Systems Engineering Intern](https://job-boards.greenhouse.io/graphcore/jobs/8841978002) | 83 | Austin, TX | Hardware | 2026-09-24 |
 
 ## Graviton Research Capital
 
@@ -5491,6 +5531,12 @@
 | [Early Careers Automation Programmer Intern](https://hcsc.wd1.myworkdayjobs.com/en-US/HCSC_External/job/TX---Richardson/Early-Careers---Automation-Programmer-Intern_R0059484) | 93 | Richardson, TX | Software | 2026-10-02 |
 | [Developer Intern](https://hcsc.wd1.myworkdayjobs.com/en-US/HCSC_External/job/Richardson-Texas-HQ-1001-E-Lookout-Drive/Early-Careers---Developer-Intern--Compliance---Health-Quality-_R0059503) | 93 | Richardson, TX | Software | 2026-10-01 |
 
+## HD Supply
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Graduate Intern, Artificial Intelligence & Data Science - Summer 2027](https://hdsupply.wd1.myworkdayjobs.com/External/job/Atlanta-GA-US/Graduate-Intern--Artificial-Intelligence---Data-Science---Summer-2027_R26004952) | 99 | Atlanta-GA-US | Data & ML/AI / Summer 2027 | 2026-10-05 |
+
 ## Hearst
 
 | Title | Score | Location | Department | First seen |
@@ -5525,12 +5571,18 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Software Product Security Engineer Intern](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Software-Product-Security-Engineer-Intern_UNI4740-1) | 93 | Spring, Texas, United States of America | Security / Not stated | 2026-09-03 |
+| [Software and Engineering Intern Roles - Imaging and Print](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1) | 93 | Corvallis, Oregon, United States of America | Software / Summer 2027 | 2026-08-29 |
 | [Browser Software Engineer Intern](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Cambridge-Cambridgeshire-United-Kingdom/Browser-Software-Engineer-Intern_3160410) | 93 | Cambridge, UK | Hardware | 2026-07-21 |
 
 ## Hewlett Packard Enterprise
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [AI and Machine Learning Engineering Graduate](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Durham-North-Carolina-United-States-of-America/AI-and-Machine-Learning-Engineering-Graduate_1213475) | 99 | Durham, NC | AI/ML/Data | 2026-10-06 |
+| [Graduate Systems/Software Engineer 1](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Graduate-Systems-Software-Engineer-I_1213439) | 99 | Bloomington, MN | Software | 2026-10-06 |
+| [Systems / Software Engineer 1 Graduate](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Roseville-California-United-States-of-America/Systems---Software-Engineer-I-Graduate_1214984) | 99 | Roseville, CA | Hardware | 2026-10-06 |
+| [Research Engineer](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Research-Engineer_1206781-2) | 93 | Milpitas, CA | AI/ML/Data | 2026-10-06 |
 | [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/San-Jose-California-United-States-of-America/Cloud-Developer-Intern_1214950) | 93 | San Jose, CA | AI/ML/Data | 2026-10-06 |
 | [Data Science Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Data-Science-Intern_1213632) | 93 | Andover, MA / Bloomington, MN / San Jose, CA / Spring, TX / Durham, NC / Westford, MA / Chippewa Falls, WI / Fort Collins, CO / Sunnyvale, CA / Roseville, CA | AI/ML/Data | 2026-10-06 |
 | [Software Engineer Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bristol-Avon-United-Kingdom/Software-Engineering-Internship--Placement-Year-_1215804) | 93 | Bristol, UK | Software | 2026-10-06 |
@@ -5592,6 +5644,12 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Software Engineer New Grad](https://jobs.ashbyhq.com/hipp/ea04e914-674c-4c05-b40a-7e8a035bad14/application?embed=true) | 99 | United States | Software | 2026-08-17 |
+
+## Hitachi Energy
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Intern - Onboard Software Developer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pittsburgh-Pennsylvania-United-States/Intern---Onboard-Software-Developer_R0145042) | 93 | Pittsburgh, Pennsylvania, United States | Software / Not stated | 2026-09-15 |
 
 ## Hiverge
 
@@ -5676,7 +5734,6 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [HubSpot Software Engineer Intern - Co-op Placement & Industrial Placement Program](https://www.hubspot.com/careers/jobs/7283239?gh_jid=7283239) | 85 | Remote in UK | Software | 2026-10-05 |
 | [HubSpot Software Engineer Intern - Co-op Placement & Industrial Placement Program - UK](https://www.hubspot.com/careers/jobs/7283237?gh_jid=7283237) | 85 | London, UK | Software | 2026-10-05 |
 
 ## Human Computer Lab
@@ -5708,6 +5765,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Cyber Security Intern- Summer 2027](https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Corporate-Office-Westown-Pkwy-West-Des-Moines-IA/Cyber-Security-Intern--Summer-2027_R250153) | 93 | Corporate Office, Westown Pkwy., West Des Moines, IA | Security / Summer 2027 | 2026-10-05 |
 | [Software Engineer Intern](https://hyvee.wd1.myworkdayjobs.com/HyVeeCareers/job/Corporate-Office-Westown-Pkwy-West-Des-Moines-IA/Digital-Software-Engineering-Intern---Summer-2027_R250133) | 93 | West Des Moines, IA | Software | 2026-09-04 |
 
 ## Hypercubic
@@ -5736,6 +5794,12 @@
 | [Machine Learning Scientist - Large Multimodal Models - Post-Training](https://jobs.ashbyhq.com/iambic-therapeutics/50be2fab-54c1-4310-8cec-3fe6123b8a8f/application?embed=true) | 93 | Boston, MA | AI/ML/Data | 2026-08-28 |
 | [Machine Learning Scientist - Large Multimodal Models - Post-Training](https://jobs.ashbyhq.com/iambic-therapeutics/1232cf39-832c-494f-99b9-1b4ee7266a42/application?embed=true) | 93 | Bristol, UK | AI/ML/Data | 2026-08-28 |
 
+## IAT Insurance Group
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Cyber Security Internship](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Raleigh-NC/Cyber-Security-Internship_JR100410) | 93 | Raleigh NC | Security / Summer 2027 | 2026-10-05 |
+
 ## IBM
 
 | Title | Score | Location | Department | First seen |
@@ -5754,6 +5818,12 @@
 | --- | --- | --- | --- | --- |
 | [Data Engineer Intern](https://jobs.ashbyhq.com/ibotta/666cac72-9e06-46ee-aea0-576f766338b2/application?embed=true) | 93 | Denver, CO | AI/ML/Data | 2026-09-15 |
 | [Software Engineer Intern](https://jobs.ashbyhq.com/ibotta/3130669e-16aa-4f63-834d-b83571c8d269/application?embed=true) | 93 | Denver, CO | Software | 2026-09-12 |
+
+## ICF
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [2027 Summer Intern, Software Developer (Reston, VA)](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Software-Developer--Reston--VA-_R2603002) | 93 | Reston, VA | Software / Summer 2027 | 2026-09-07 |
 
 ## ICF International
 
@@ -5784,6 +5854,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Engineering Intern](https://uscareers-idemia.icims.com/jobs/8647/job?mobile=true&needsRedirect=false) | 85 | Reston, VA | Software | 2026-10-06 |
 | [Software Engineer Intern](https://uscareers-idemia.icims.com/jobs/8650/job?mobile=true&needsRedirect=false) | 85 | Reston, VA | Software | 2026-10-05 |
 
 ## Idler
@@ -5791,12 +5862,6 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Software Engineer](https://jobs.ashbyhq.com/idler/cce9ab39-0ab0-489d-bbf9-4df74c2baeee/application?embed=true) | 93 | SF | Software | 2026-08-26 |
-
-## IEX
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/iex-interns/jobs/8171239) | 93 | NYC | Software | 2026-10-06 |
 
 ## iFLIP4
 
@@ -5818,12 +5883,6 @@
 | [Software Engineer Intern](https://careers.itw.com/global/en/job/JR10129) | 85 | Rogers, MN | Software | 2026-08-18 |
 | [Software Engineer Intern](https://careers.itw.com/global/en/job/JR10261) | 85 | Eden Prairie, MN | Software | 2026-08-18 |
 | [Software Engineer](https://careers.itw.com/global/en/job/JR8874) | 85 | Albertville, MN | Software | 2026-08-17 |
-
-## Illumio
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Senior Full Stack Engineer](https://jobs.ashbyhq.com/illumio/8cf0360e-c52d-458b-9735-6acd10be1ac7/application?embed=true) | 93 | Sunnyvale, CA | Software | 2026-10-04 |
 
 ## IMA Financial Group
 
@@ -6010,10 +6069,13 @@
 | --- | --- | --- | --- | --- |
 | [AI Solution Architect Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/AI-Solution-Architect---Graduate-Intern_JR0287531) | 93 | Hillsboro, OR | AI/ML/Data | 2026-10-05 |
 | [AI Solution Architect Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/AI-Solution-Architect---Graduate-Intern_JR0287524) | 93 | Santa Clara, CA | AI/ML/Data | 2026-10-05 |
+| [Foundry Cloud Services Developer](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Foundry-Cloud-Services-Developer_JR0287203) | 93 | Hillsboro, OR / Phoenix, AZ | Software | 2026-10-04 |
 | [Graphics Hardware Validation Undergraduate Engineering Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Graphics-Hardware-Validation-Undergraduate-Engineering-Intern_JR0287535) | 83 | Toronto, ON, Canada | Hardware | 2026-10-02 |
 | [Research Scientist Intern - Graphics - ML](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525) | 93 | Remote in USA | AI/ML/Data | 2026-09-30 |
 | [System Software Engineer PhD Intern - Intel Foundry - LTD CMT Litho Tools](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/System-Software-Engineering---PhD-Intern_JR0287457) | 93 | Hillsboro, OR | Software | 2026-09-25 |
+| [AI Solutions Engineering Graduate Intern](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/AI-Solutions-Engineering-Graduate-Intern_JR0286546) | 99 | US, Oregon, Hillsboro | Data & ML/AI / Not stated | 2026-09-20 |
 | [Operations Research Engineering Analytics Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/Operations-Research--Engineering-Analytics-Graduate-Intern_JR0286502) | 93 | Phoenix, AZ | AI/ML/Data | 2026-09-16 |
+| [AI Solutions Engineering Undergraduate Intern](https://intel.wd1.myworkdayjobs.com/external/job/US-Oregon-Hillsboro/AI-Solutions-Engineering-Undergraduate-Intern_JR0286629) | 93 | US, Oregon, Hillsboro | Data & ML/AI / Not stated | 2026-09-15 |
 | [System Technology Research Engineer Intern - Foundry System Technology](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/System-Technology-Research-Engineer----PhD-Intern-_JR0287000) | 83 | Austin, TX / Santa Clara, CA / Hillsboro, OR | Hardware | 2026-09-14 |
 | [Compiler Engineer Intern - SYCL Runtime](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Compiler-Engineering-Undergraduate-Intern---SYCL-Runtime_JR0286849) | 93 | Toronto, ON, Canada | Software | 2026-09-10 |
 | [Software Solutions Engineer PhD Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Research-Engineering----PhD-Intern-_JR0287019) | 93 | Hillsboro, OR | Software | 2026-09-10 |
@@ -6041,6 +6103,12 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Member of Technical Staff](https://jobs.ashbyhq.com/interaction/56b66af2-bce5-4ad7-baf9-ace14eb6a29a) | 83 | San Francisco, CA | — | 2026-08-23 |
+
+## Interdigital
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Research Engineer - 6G AI-Enabled Systems and Testbeds](https://interdigital.wd5.myworkdayjobs.com/InterDigital_Career/job/Conshohocken-PA/Research-Engineer---6G-AI-Enabled-Systems-and-Testbeds_REQ26-1144) | 93 | Conshohocken, PA | AI/ML/Data | 2026-10-03 |
 
 ## InterImage
 
@@ -6133,12 +6201,6 @@
 | [Software Engineer New Grad](https://www.ixl.com/company/jobs?gh_jid=8765715002) | 91 | San Mateo, CA | Software | 2026-08-17 |
 | [Software Engineer New Grad](https://www.ixl.com/company/jobs?gh_jid=8765745002) | 91 | Raleigh, NC | Software | 2026-08-17 |
 
-## Jabil
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Data Engineer Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Data-Engineering-Intern_J2465581) | 93 | Tampa, FL / St. Petersburg, FL | AI/ML/Data | 2026-09-23 |
-
 ## Jacobs
 
 | Title | Score | Location | Department | First seen |
@@ -6150,6 +6212,7 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Data Engineer Intern](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Data-Engineer-Intern_JR100605-1) | 93 | NYC | AI/ML/Data | 2026-10-05 |
+| [Developer](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Developer_JR100255) | 93 | NYC | Quant | 2026-08-17 |
 
 ## Jane Street
 
@@ -6222,6 +6285,7 @@
 | [Software Assurance/Formal Methods Developer](https://careers.jhuapl.edu/jobs/58612?icims=1) | 85 | Laurel, MD | Software | 2026-10-05 |
 | [Optical, Electrical, and Computer Engineer New Grad - Imaging Systems](https://careers.jhuapl.edu/jobs/59995?icims=1) | 81 | Laurel, MD | Hardware | 2026-10-04 |
 | [Optical Engineer Intern - Imaging Systems](https://careers.jhuapl.edu/jobs/59996?icims=1) | 75 | Laurel, MD | Hardware | 2026-10-04 |
+| [Neural Engineer](https://careers.jhuapl.edu/jobs/60068?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-09-25 |
 | [Space Exploration Software Engineer Intern - Embedded Applications](https://careers.jhuapl.edu/jobs/60223?icims=1) | 85 | Laurel, MD | Hardware | 2026-09-25 |
 | [AI Researcher - Artificial Intelligence and Complex Systems](https://careers.jhuapl.edu/jobs/60075?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-09-15 |
 | [Neural Engineering Researcher](https://careers.jhuapl.edu/jobs/60053?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-09-15 |
@@ -6242,10 +6306,12 @@
 | [Robotics Researcher - Research and Exploratory Development Department - Robotics Group](https://careers.jhuapl.edu/jobs/59459?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-09-03 |
 | [PhD Graduate - Postdoctoral Robotics Researcher](https://careers.jhuapl.edu/jobs/59160?icims=1) | 91 | Laurel, MD | AI/ML/Data | 2026-09-03 |
 | [Subsea Robotics Engineer New Grad](https://careers.jhuapl.edu/jobs/59364?icims=1) | 91 | Laurel, MD | AI/ML/Data | 2026-09-03 |
+| [Robotics Engineer - Research and Exploratory Development](https://careers.jhuapl.edu/jobs/59458?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-09-03 |
 | [Engineer/Scientist/Analyst Sensor Systems - Sensor Systems](https://careers.jhuapl.edu/jobs/59696?icims=1) | 75 | Laurel, MD | Hardware | 2026-09-03 |
 | [Subsea Robotics Engineer](https://careers.jhuapl.edu/jobs/59822?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-09-03 |
 | [Postdoctoral Researcher in Robotics and Autonomous Systems - Tailored Autonomous Systems Group](https://careers.jhuapl.edu/jobs/59891?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-09-03 |
 | [Artificial Intelligence Engineer New Grad - Intelligent Autonomous Systems](https://careers.jhuapl.edu/jobs/59848?icims=1) | 91 | Laurel, MD | AI/ML/Data | 2026-09-01 |
+| [Graduate Engineer/Physicist/Computer Scientist - Weapon Control](https://careers.jhuapl.edu/jobs/59581?icims=1) | 91 | Laurel, MD | AI/ML/Data | 2026-09-01 |
 | [Software Developer 2027 Graduate - Tactical System Prototyping and Deployment](https://careers.jhuapl.edu/jobs/59558?icims=1) | 91 | Laurel, MD | Software | 2026-09-01 |
 | [Software Developer New Grad - Engagement Optimization](https://careers.jhuapl.edu/jobs/59510?icims=1) | 91 | Laurel, MD | Software | 2026-09-01 |
 | [Engineer/Analyst/Scientist Intern - C2 Resilience Sciences](https://careers.jhuapl.edu/jobs/59832?icims=1) | 85 | Laurel, MD | Software | 2026-09-01 |
@@ -6253,6 +6319,7 @@
 | [Software Developer - Modeling, Simulation and Analysis Tool](https://careers.jhuapl.edu/jobs/59599?icims=1) | 85 | Laurel, MD | Software | 2026-09-01 |
 | [Software Developer Intern - Tactical System Prototyping and Deployment](https://careers.jhuapl.edu/jobs/59564?icims=1) | 85 | Laurel, MD | Software | 2026-09-01 |
 | [Postdoctoral Researcher in Artificial Intelligence](https://careers.jhuapl.edu/jobs/59905?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-09-01 |
+| [AI/ML Research Engineer](https://careers.jhuapl.edu/jobs/59548?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-08-26 |
 | [Data Scientist/Engineer New Grad - Analytic Capabilities](https://careers.jhuapl.edu/jobs/59818?icims=1) | 91 | Laurel, MD | AI/ML/Data | 2026-08-26 |
 | [Software Engineering/ML/Data Scientist New Grad - Intelligence Systems](https://careers.jhuapl.edu/jobs/59654?icims=1) | 91 | Laurel, MD | AI/ML/Data | 2026-08-25 |
 | [Data Scientist Intern - Data Science - System Performance Evaluation](https://careers.jhuapl.edu/jobs/59800?icims=1) | 85 | Laurel, MD | AI/ML/Data | 2026-08-25 |
@@ -6304,32 +6371,31 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Campus Quantitative Researcher Intern - Trading Team PhD/Postdoc](https://boards.greenhouse.io/embed/job_app?token=8209424) | 93 | NYC | Quant | 2026-09-23 |
 | [Campus AI/ML Researcher (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027938) | 85 | Hong Kong; Shanghai; Singapore | — | 2026-08-28 |
 | [Campus Quantitative Researcher (Off-Cycle - Winter/Spring 2027 Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027898) | 85 | Hong Kong; Shanghai | — | 2026-08-28 |
-| [Campus C++ Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027860) | 85 | Shanghai | — | 2026-08-03 |
+| [Campus C++ Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027860) | 85 | Hong Kong; Shanghai | — | 2026-08-03 |
 | [Campus C++ Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027946) | 85 | Singapore | — | 2026-08-03 |
 | [Campus Python Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027955) | 85 | Singapore | — | 2026-08-03 |
-| [Campus Python Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027923) | 85 | Shanghai | — | 2026-08-03 |
+| [Campus Python Software Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027923) | 85 | Hong Kong; Shanghai | — | 2026-08-03 |
 | [Campus AI Researcher Intern](https://boards.greenhouse.io/embed/job_app?token=7976964) | 93 | London, UK | AI/ML/Data | 2026-07-14 |
 | [Campus ML Research Engineer Intern](https://boards.greenhouse.io/embed/job_app?token=7977145) | 93 | London, UK | AI/ML/Data | 2026-07-14 |
 | [Campus Quantitative Researcher M1/M2 Intern](https://boards.greenhouse.io/embed/job_app?token=8059384) | 93 | London, UK | Quant | 2026-07-14 |
 | [AI Research Engineer Intern](https://boards.greenhouse.io/embed/job_app?token=8052281) | 93 | Chicago, IL / NYC | AI/ML/Data | 2026-07-08 |
 | [AI Research Engineer Intern - Research Automation](https://boards.greenhouse.io/embed/job_app?token=8052351) | 93 | Chicago, IL / NYC | AI/ML/Data | 2026-07-08 |
 | [Campus AI Research Engineer Intern - Deep Learning](https://boards.greenhouse.io/embed/job_app?token=8052338) | 93 | Chicago, IL / NYC | AI/ML/Data | 2026-07-08 |
-| [Campus Data Engineer Intern](https://boards.greenhouse.io/embed/job_app?token=7975008) | 93 | London, UK | AI/ML/Data | 2026-07-08 |
 | [Campus Data Engineer Intern](https://boards.greenhouse.io/embed/job_app?token=8002998) | 93 | Chicago, IL | AI/ML/Data | 2026-07-08 |
+| [Campus Data Engineer Intern](https://boards.greenhouse.io/embed/job_app?token=7975008) | 93 | London, UK | AI/ML/Data | 2026-07-08 |
 | [Campus Quantitative Researcher Intern](https://boards.greenhouse.io/embed/job_app?token=8010307) | 93 | London, UK | Quant | 2026-07-08 |
 | [Campus Quantitative Researcher Intern](https://boards.greenhouse.io/embed/job_app?token=7982648) | 93 | Chicago, IL / NYC | Quant | 2026-07-08 |
 | [Campus Quantitative Researcher Intern - PhD](https://boards.greenhouse.io/embed/job_app?token=8049938) | 93 | Chicago, IL / NYC | Quant | 2026-07-08 |
 | [Campus Software Engineer Intern](https://boards.greenhouse.io/embed/job_app?token=8002989) | 93 | Chicago, IL | Software | 2026-07-08 |
 | [Campus UI Software Engineer Intern](https://boards.greenhouse.io/embed/job_app?token=8003019) | 93 | Chicago, IL | Software | 2026-07-08 |
 | [Campus UI Software Engineer Intern](https://boards.greenhouse.io/embed/job_app?token=7974943) | 93 | London, UK | Software | 2026-07-08 |
-| [Campus Quantitative Researcher (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027900) | 85 | Hong Kong; Shanghai | — | 2026-07-08 |
 | [Campus Quantitative Researcher (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027939) | 85 | Singapore | — | 2026-07-08 |
+| [Campus Quantitative Researcher (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027900) | 85 | Hong Kong; Shanghai | — | 2026-07-08 |
 | [Campus Systems Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8007788) | 75 | Chicago | — | 2026-07-08 |
-| [Campus Systems Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027952) | 75 | Singapore | — | 2026-07-08 |
 | [Campus Systems Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8000323) | 75 | London; Amsterdam | — | 2026-07-08 |
+| [Campus Systems Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8027952) | 75 | Singapore | — | 2026-07-08 |
 
 ## k-ID
 
@@ -6423,12 +6489,6 @@
 | [R&D Software Engineer Recent Graduate](https://jobs.keysight.com/jobs/54048?icims=1) | 91 | Santa Rosa, CA | Hardware | 2026-08-28 |
 | [Wireless Protocol Software Engineer - Layer 2 - Radio Link Control](https://jobs.keysight.com/jobs/52141?lang=en-us&icims=1) | 85 | Fleet, UK / Milan, Metropolitan City of Milan, Italy | Hardware | 2026-08-17 |
 
-## Khan Academy
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/khanacademy/jobs/8250259) | 93 | Remote in USA / Remote in Canada | Software | 2026-10-05 |
-
 ## Kinaxis
 
 | Title | Score | Location | Department | First seen |
@@ -6442,13 +6502,20 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Software Developer Internship](https://jobs.lever.co/kitware/7b6ff8f9-34c6-4338-845d-4e1bbc142906) | 93 | Clifton Park, New York | Software / Not stated | 2026-09-16 |
 | [Software Developer](https://jobs.lever.co/kitware/dbaac56b-26b2-43b9-8ae3-354b6662ea89/apply) | 93 | Clifton Park, NY | Software | 2026-09-13 |
+
+## KKR
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Summer Analyst Intern - Insurance Risk - Data Science](https://www.kkr.com/careers/student-careers/student-career-opportunities/post?gh_jid=6200944004) | 85 | NYC | AI/ML/Data | 2026-10-06 |
 
 ## KLA
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Software Engineer - AI/ML](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineer--AI-ML-_2639414) | 93 | Austin, TX | AI/ML/Data | 2026-10-04 |
+| [Software Engineer 1](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Engr--Software-1_2641480) | 93 | Ann Arbor, MI | Software | 2026-10-01 |
 | [Algorithm Engineering Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-1) | 93 | Milpitas, CA | AI/ML/Data | 2026-09-23 |
 | [Algorithm Engineering Intern](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Algorithm-Engineering-Intern_2641516) | 93 | Ann Arbor, MI | AI/ML/Data | 2026-09-23 |
 | [Software Engineer 2](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Engr--Software-2_2640145) | 93 | Ann Arbor, MI | Software | 2026-09-23 |
@@ -6460,6 +6527,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Software Engineer - Metrology Systems](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Software-Engineer--Metrology-Systems-_2641468) | 93 | Milpitas, CA | Software | 2026-10-04 |
 | [Software Engineering Intern - C++ - Unix](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1) | 93 | Milpitas, CA | Software | 2026-09-23 |
 | [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/UIUC-Next-Day-On-Campus-Interviews_2640825-1) | 93 | Ann Arbor, MI | Software | 2026-07-21 |
 
@@ -6474,8 +6542,6 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [AI Engineer Intern](https://job-boards.greenhouse.io/klaviyocampus/jobs/8003260003) | 93 | Boston, MA | Software | 2026-09-23 |
-| [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/klaviyocampus/jobs/7999274003) | 93 | Palo Alto, CA | AI/ML/Data | 2026-09-23 |
 | [Software Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/klaviyocampus/jobs/7989364003) | 93 | Boston, MA | Software | 2026-09-12 |
 
 ## Koah
@@ -6567,7 +6633,9 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Intern - Data Science - Oncology](https://labcorp.wd1.myworkdayjobs.com/external/job/Baltimore-MD/Intern---Data-Science---Oncology_2630590) | 93 | Baltimore MD | Data & ML/AI / Summer 2027 | 2026-10-05 |
 | [Intern – Network Infrastructure & Automation Engineering](https://labcorp.wd1.myworkdayjobs.com/external/job/Durham-NC/Intern---Network-Infrastructure---Automation-Engineering_2632795) | 93 | Durham NC | Software / Summer 2027 | 2026-09-17 |
+| [Intern - Software Developer](https://labcorp.wd1.myworkdayjobs.com/external/job/Durham-NC/Intern---Software-Developer_2632330) | 93 | Durham NC | Software / Summer 2027 | 2026-09-15 |
 
 ## Lambda
 
@@ -6613,6 +6681,15 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Cybersecurity Analyst Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Alexandria-VA/Cybersecurity-Analyst-Intern_R-00190671) | 93 | Alexandria, VA | Security / Summer 2027 | 2026-10-05 |
+| [Cybersecurity Analyst Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Odenton-MD/Cybersecurity-Analyst-Intern_R-00190663) | 93 | Odenton, MD | Security / Summer 2027 | 2026-10-05 |
+| [Cybersecurity Analyst Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Pearl-Harbor-HI/Cybersecurity-Analyst-Intern_R-00190665) | 93 | Pearl Harbor, HI | Security / Summer 2027 | 2026-10-05 |
+| [Cybersecurity Analyst Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Shiloh-IL/Cybersecurity-Analyst-Intern_R-00190667) | 93 | Shiloh, IL | Security / Summer 2027 | 2026-10-05 |
+| [Cybersecurity Analyst Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Sunset-UT/Cybersecurity-Analyst-Intern_R-00190664) | 93 | Sunset, UT | Security / Summer 2027 | 2026-10-05 |
+| [Cybersecurity Analyst Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Whitehall-OH/Cybersecurity-Analyst-Intern_R-00190669) | 93 | Whitehall, OH | Security / Summer 2027 | 2026-10-05 |
+| [Data Science Intern](https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Data-Science-Intern_R-00190740) | 93 | San Diego, CA | Data & ML/AI / Not stated | 2026-10-05 |
+| [Radar Modeling Engineer](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Radar-Modeling-Engineer_R-00189109) | 93 | Huntsville, AL | Software | 2026-10-04 |
+| [Software Engineer 1](https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Software-Engineer_R-00192469) | 93 | San Diego, CA | Software | 2026-10-04 |
 | [Embedded Design Engineer Intern - Firmware](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Embedded-Design-Engineering-Intern---Firmware_R-00193574) | 83 | Huntsville, AL | Hardware | 2026-10-01 |
 | [Software Development Engineer](https://leidos.wd5.myworkdayjobs.com/External/job/Gaithersburg-MD/Software-Development-Engineer_R-00186934-1) | 93 | Gaithersburg, MD | Software | 2026-09-25 |
 | [Software Engineer Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Tucson-AZ/Jr-Software-Engineer-Intern_R-00192184) | 93 | Tucson, AZ | Software | 2026-09-21 |
@@ -6637,6 +6714,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Associate Embedded Firmware Engineer](https://careers.leviton.com/jobs/5991?icims=1) | 75 | Melville, NY | Hardware | 2026-08-17 |
 | [Associate Embedded Firmware Engineer](https://careers.leviton.com/jobs/6018?icims=1) | 75 | Tualatin, OR | Hardware | 2026-08-17 |
 
 ## Lexical Intelligence
@@ -6688,6 +6766,12 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Graduate Engineer - AI Agents](https://jobs.ashbyhq.com/liveflow/93a4d132-b68c-42d7-ace0-7975661130ba/application) | 99 | SF / Mountain View, CA | Software | 2026-08-17 |
+
+## Living Spaces
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Front End Web Developer 1](https://livingspaces.wd5.myworkdayjobs.com/ls/job/La-Mirada-CA---Corporate/Front-End-Web-Developer-1_R45250) | 93 | La Mirada, CA | Software | 2026-10-04 |
 
 ## LMI
 
@@ -6792,8 +6876,8 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Data Science Intern - Algorithms](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) | 85 | NYC | AI/ML/Data | 2026-10-05 |
 | [Data Science Intern - Algorithms](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) | 85 | SF | AI/ML/Data | 2026-10-05 |
+| [Data Science Intern - Algorithms](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) | 85 | NYC | AI/ML/Data | 2026-10-05 |
 | [Data Science Intern - Algorithms](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) | 85 | Toronto, ON, Canada | AI/ML/Data | 2026-10-05 |
 | [Applied Scientist Intern](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | 85 | SF | AI/ML/Data | 2026-09-29 |
 | [Software Engineer Intern - Machine Learning](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) | 85 | Toronto, ON, Canada | AI/ML/Data | 2026-09-17 |
@@ -6819,6 +6903,12 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Optical System Integration Engineer - System Optics](https://ats.rippling.com/lyte/jobs/6136b8d2-90a9-449e-94b2-716f30cf8e3a) | 75 | Sunnyvale, CA | Hardware | 2026-09-03 |
+
+## M&T Bank
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Technology Development Program - Software Engineering](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering_R90039) | 93 | Buffalo, NY | Software | 2026-10-01 |
 
 ## M3USA
 
@@ -6933,7 +7023,7 @@
 | [Firmware Engineer Intern Co-op](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Toronto-Canada/Firmware-Engineer-Intern---BS-MS---2027-Co-Op_2604959) | 83 | Toronto, ON, Canada | Hardware | 2026-10-02 |
 | [Machine Learning Engineer Intern, BS/MS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2603860-1) | 93 | Santa Clara, CA | Data & ML/AI / Summer 2027 | 2026-09-30 |
 | [AI-Native Development Platform Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/AI-Native-Development-Platform-Engineer-Intern--MS---Summer-2027_2603848-1) | 93 | Santa Clara, CA | Software | 2026-09-29 |
-| [SRAM Software Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Burlington-VT/SRAM-Software-Engineer-Intern--BS---Summer-2027_2603760-1) | 93 | Burlington, VT | Software | 2026-09-18 |
+| [SRAM Software Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Burlington-VT/SRAM-Software-Engineer-Intern--BS---Summer-2027_2603760) | 93 | Burlington, VT | Software | 2026-09-18 |
 | [Data Center Silicon Hardware Engineering Intern - Winter 2027](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Data-Center-Silicon-Hardware-Engineering-Intern---Winter-2027_2604525) | 83 | Toronto, ON, Canada / Ottawa, ON, Canada | Hardware | 2026-09-14 |
 | [Firmware Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513) | 83 | Santa Clara, CA | Hardware | 2026-09-04 |
 | [Firmware Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CA-ON---Toronto---TOR/Firmware-Engineer-Intern_2603751) | 83 | Toronto, ON, Canada | Hardware | 2026-09-04 |
@@ -6944,6 +7034,9 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Data Engineer 1](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Arlington-Virginia/Data-Engineer-I--Launch-Program-2027---Arlington--VA--US_R-285985) | 93 | Arlington County, Arlington, VA | AI/ML/Data | 2026-10-01 |
+| [Site Reliability Engineering Intern, Summer 2027 – St. Louis, MO, US](https://mastercard.wd1.myworkdayjobs.com/Campus/job/OFallon-Missouri/Site-Reliability-Engineering-Intern--Summer-2027---St-Louis--MO--US_R-287654) | 93 | O'Fallon, Missouri | Software / Summer 2027 | 2026-09-20 |
+| [Software Engineer 1](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-291661) | 93 | O'Fallon, MO | Software | 2026-09-14 |
 | [Software Engineer - Launch Program](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer--Launch-Program-2027---Vancouver--Canada_R-287622) | 93 | Vancouver, BC, Canada | Software | 2026-08-24 |
 | [Software Engineer - Launch Program](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer--Launch-Program-2027---Toronto--Canada_R-287621) | 93 | Toronto, ON, Canada | Software | 2026-08-24 |
 
@@ -6952,6 +7045,7 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [AI/ML Engineer Intern](https://www.mastercontrol.com/careers/job-listings/role/?role=4738478005&gh_jid=4738478005) | 85 | United States | AI/ML/Data | 2026-10-02 |
+| [Context Engineering Intern](https://www.mastercontrol.com/careers/job-listings/role/?role=4738475005&gh_jid=4738475005) | 85 | United States | Software | 2026-10-02 |
 
 ## Match Group
 
@@ -7140,8 +7234,10 @@
 | --- | --- | --- | --- | --- |
 | [AI Engineer Intern - SMAI TD AI Engineering Team](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---SMAI-TD-AI-Engineering-Team_JR112991) | 93 | Boise, ID | Software | 2026-10-05 |
 | [Compute System Compatibility Engineer Intern](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Compute-System-Compatibility-Engineer_JR113627) | 83 | Boise, ID | Hardware | 2026-10-01 |
+| [Intern - Software Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Software-Engineer_JR108550) | 93 | Boise, ID - Main Site | Software / Not stated | 2026-09-20 |
 | [AI Infrastructure & HBM Architecture Engineer New Grad](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---AI-Infrastructure---HBM-Architecture-Engineer_JR109578) | 99 | Richardson, TX | Hardware | 2026-09-18 |
 | [Firmware Engineer Intern](https://micron.wd1.myworkdayjobs.com/External/job/Longmont-MAX--Office-CO/Intern---Firmware-Engineer_JR111584) | 83 | Longmont, CO | Hardware | 2026-09-15 |
+| [Intern - IT Software Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR111582) | 93 | Boise, ID - Main Site | Software / Not stated | 2026-09-15 |
 | [Electrical Design Engineer New Grad - Systems Integration Group](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---SIG-Building/New-College-Grad---ENGINEER--SIG-ELECTRICAL-DESIGN_JR109492) | 89 | Boise, ID | Hardware | 2026-09-03 |
 | [AI Systems and Infrastructure Engineering Intern](https://micron.wd1.myworkdayjobs.com/External/job/Austin-TX/Intern---AI-Systems-and-Infrastructure-Engineering_JR109990) | 93 | Austin, TX | AI/ML/Data | 2026-08-31 |
 | [AI Innovation Research Engineer New Grad](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad---AI-Innovation-Research-Engineer_JR108594) | 99 | San Jose, CA | AI/ML/Data | 2026-08-17 |
@@ -7150,7 +7246,6 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Software Engineer - Forward Deployed Engineer](https://apply.careers.microsoft.com/careers/job/1970393557004814) | 85 | Redmond, WA | Software | 2026-10-04 |
 | [Software Engineer - Intune](https://apply.careers.microsoft.com/careers/job/1970393556982925) | 85 | Redmond, WA | Software | 2026-10-04 |
 | [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393556999325) | 85 | Redmond, WA | Software | 2026-10-02 |
 | [Software Engineer](https://apply.careers.microsoft.com/careers/job/1970393556858723) | 85 | Annapolis Junction, MD / Redmond, WA / Reston, VA | Software | 2026-10-02 |
@@ -7291,6 +7386,8 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Intern, Embedded Design Engineering](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Embedded-Design-Engineering_R-26-20053) | 93 | Blacksburg, VA | Software / Fall 2026 | 2026-09-22 |
+| [Intern, Software Engineering](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Mineral-Wells-TX/Intern--Software-Engineering_R-26-19888-1) | 93 | Mineral Wells, TX | Software / Summer 2027 | 2026-07-29 |
 | [Software Engineer Intern](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-19948) | 93 | Torrance, CA | Hardware | 2026-07-29 |
 
 ## Moon
@@ -7317,8 +7414,11 @@
 | [Software Engineer Intern - Summer 2027](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Software-Engineering-Intern---Summer-2027_R69136) | 93 | Plantation, FL | Software | 2026-09-08 |
 | [Software Engineer Intern - Summer 2027](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Software-Engineer-Intern---Summer-2027_R68679) | 93 | Elgin, IL | Software | 2026-09-08 |
 | [Android Application Developer Intern - Summer 2027](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Android-Applications-Developer-Intern---Summer-2027_R67740) | 93 | Chicago, IL | Software | 2026-08-24 |
+| [Intern - Embedded Software, System, and Test Engineer - 2026](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Irvine-CA/Intern---Embedded-Software--System--and-Test-Engineer---2026_R62372) | 93 | Irvine, CA | Software / Fall 2026 | 2026-08-19 |
 | [Graduate Software Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R68006) | 99 | Glasgow, UK | Software | 2026-08-17 |
+| [Graduate Software Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cambridge-UK-ZUK140/Graduate-Software-Engineer_R69299-1) | 99 | Cambridge, UK | Hardware | 2026-08-17 |
 | [Embedded Software Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Embedded-Software-Engineer_R67073) | 93 | Schaumburg, IL | Hardware | 2026-08-17 |
+| [Junior Software Engineer - AI Agent Platform](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300) | 93 | Remote in Canada | Software | 2026-08-17 |
 | [Web Interface Software Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Los-Angeles-CA/Web-Interface-Software-Engineer_R66626) | 93 | LA | Software | 2026-08-17 |
 | [Android Platform Software Engineer Intern - Summer 2027](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68363) | 93 | Schaumburg, IL / Plantation, FL | Software | 2026-08-14 |
 
@@ -7327,12 +7427,6 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Software Engineer Intern - Product Development - Summer 2027](https://careers.msasafety.com/jobs/9993?icims=1) | 85 | Cranberry Township, PA | Hardware | 2026-08-24 |
-
-## Muon Space
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Flight Software Engineer Intern](https://job-boards.greenhouse.io/muonspace/jobs/5247725007) | 93 | San Jose, CA | Hardware | 2026-10-01 |
 
 ## N1
 
@@ -7352,6 +7446,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Analyst Software Developer](https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---Atlanta---Georgia/Analyst---Software-Developer_R0025662) | 93 | Atlanta, GA | Software | 2026-10-04 |
 | [Software Developer/Engineer Intern](https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/GA---Glenridge-Point/Software-Developer--Engineer-Intern---2027-Summer-Internship_R0026972) | 93 | Atlanta, GA | Software | 2026-09-16 |
 
 ## National Information Solutions Cooperative
@@ -7408,6 +7503,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Junior DevOps Engineer](https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Junior-DevOps-Engineer_R0158519) | 93 | Bath, UK | Software | 2026-10-02 |
 | [Software Engineer 1](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/SW-Engineer-I_R0157595) | 93 | Atlanta, GA | Software | 2026-08-17 |
 
 ## Nebius
@@ -7469,6 +7565,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Software Engineer Programming Knowledge](https://ntst.wd1.myworkdayjobs.com/careers/job/Great-River-NY/Software-Engineer-Programming-Knowledge--Onsite-Great-River--NY_R015853) | 93 | Great River, NY | Software | 2026-10-04 |
 | [Cloud Engineer Future  (Summer 2027 Internship)](https://ntst.wd1.myworkdayjobs.com/careers/job/Overland-Park-KS/Cloud-Engineer-Future---Summer-2027-Internship-_R015668) | 93 | Overland Park, KS | Software / Summer 2027 | 2026-09-20 |
 | [Software Engineer](https://ntst.wd1.myworkdayjobs.com/careers/job/Overland-Park-KS/Software-Engineer----Dec26-May-27-Grads-_R015658) | 93 | Overland Park, KS | Software | 2026-09-18 |
 | [Software Engineer Intern](https://ntst.wd1.myworkdayjobs.com/careers/job/Overland-Park-KS/Software-Engineer-Intern--Summer-2027-Internship-_R015667) | 93 | Overland Park, KS | Software | 2026-09-18 |
@@ -7615,6 +7712,13 @@
 | [Principal Product Engineer - Electronics](https://jobs.smartrecruiters.com/NorthStarStaffingSolutions1/83957507) | 93 | Farmington Hills, MI | Software | 2026-09-04 |
 | [Software Engineer - Multiple Teams](https://jobs.smartrecruiters.com/NorthStarStaffingSolutions1/84325294) | 93 | Boston, MA | Software | 2026-09-04 |
 
+## Northern Trust
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Technology Intern – Data Science and Analytics](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Chicago-IL/Technology-Intern---Data-Science-and-Analytics_R160865-1) | 93 | Chicago, IL | Data & ML/AI / Not stated | 2026-10-05 |
+| [Technology Intern – Software Engineering](https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Chicago-IL/Technology-Intern---Software-Engineering_R160832-1) | 93 | Chicago, IL | Software / Not stated | 2026-09-01 |
+
 ## Northrop Grumman
 
 | Title | Score | Location | Department | First seen |
@@ -7622,9 +7726,9 @@
 | [Software Engineer/ Software Engineer SkillBridge Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Oklahoma-Oklahoma-City/SkillBridge-Principal-Software-Engineer--Software-Engineer_R10235154) | 93 | Oklahoma City, OK | Hardware | 2026-10-04 |
 | [Graduate Software Engineer](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-Kingdom-New-Malden/Graduate-Software-Engineer_R10251080) | 99 | New Malden, UK | Software | 2026-09-17 |
 | [Graduate Software Engineer](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-Kingdom-Cheltenham/Graduate-Software-Engineer_R10251077) | 99 | Cheltenham, UK | Software | 2026-09-17 |
+| [Modeling and Simulation Engineer](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-El-Segundo/Modeling-and-Simulation-Engineer--1-2-_R10250968) | 93 | El Segundo, CA | AI/ML/Data | 2026-09-15 |
 | [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-North-Carolina-Morrisville/XMLNAME-2027-Software-Engineer-Intern---Morrisville-NC_R10253768) | 93 | Morrisville, NC | Software | 2026-09-02 |
 | [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Software-Engineer-Intern---Rolling-Meadows-IL_R10253772) | 93 | Rolling Meadows, IL | Software | 2026-09-02 |
-| [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Software-Engineering-Intern---Colorado-Springs-CO_R10254007) | 93 | Roy, UT | Software | 2026-09-02 |
 | [Embedded Software Engineer](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Ohio-Beavercreek/Associate----Engineer-Embedded-Software_R10245875) | 93 | Warner Robins, GA / Beavercreek, OH | Hardware | 2026-08-17 |
 | [Associate Software Engineer / Software Engineer](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027--Associate-Software-Engineer---Software-Engineer_R10243060) | 93 | Melbourne, FL | Software | 2026-08-17 |
 | [Associate Software Engineer/Software Engineer - Associate Engineer Software (T01) - Engineer Software (T02)](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Associate-Software-Engineer-Software-Engineer_R10245233) | 93 | Melbourne, FL | Software | 2026-08-17 |
@@ -7676,12 +7780,6 @@
 | --- | --- | --- | --- | --- |
 | [Software Engineer - Early Stage](https://jobs.ashbyhq.com/nova-talent/14c18114-f371-4ef2-8caa-6c0341777850/application?embed=true) | 93 | SF / LA / NYC | Software | 2026-08-17 |
 
-## NTT DATA AIVista
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [AI Scientist Intern](https://jobs.ashbyhq.com/ntt-data-aivista/75f9f312-1cf9-4141-b352-60cb2fac8fe9/application?embed=true) | 93 | Palo Alto, CA / SF | AI/ML/Data | 2026-08-04 |
-
 ## Nu Quantum
 
 | Title | Score | Location | Department | First seen |
@@ -7709,6 +7807,7 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Software Engineer New Grad - Master’s - Bachelor’s + 2](https://jobs.jobvite.com/nutanix/job/oZPOAfwW?nl=1&nl=1&fr=false) | 91 | Vancouver, BC, Canada | Software | 2026-10-01 |
+| [Member of Technical Staff 4 - Datahub](https://jobs.jobvite.com/nutanix/job/odPOAfwa?nl=1&nl=1&fr=false) | 85 | Vancouver, BC, Canada | Software | 2026-09-30 |
 | [Member of Technical Staff 2 - Service Provider](https://jobs.jobvite.com/nutanix/job/oiHuAfwN?nl=1&nl=1&fr=false) | 85 | Vancouver, BC, Canada | Software | 2026-08-23 |
 | [Software Engineer 1 / Early Career - Backend C++/Linux/AWS-S3](https://jobs.jobvite.com/nutanix/job/oGXDxfwx?nl=1&nl=1&fr=false) | 85 | Durham, NC | — | 2026-08-17 |
 
@@ -7728,6 +7827,7 @@
 | [Applied Systems Engineering Rotation Engineer New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Systems-Engineering-Rotation-Engineer---New-College-Graduate-2026_JR2024713) | 89 | Santa Clara, CA | Hardware | 2026-09-03 |
 | [Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Ignite-Internships--Software-Engineering_JR2026958) | 93 | Santa Clara, CA | Software | 2026-08-28 |
 | [Systems Software Engineering Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) | 93 | Santa Clara, CA | Software | 2026-08-19 |
+| [Research Scientist New Grad - Electronic Design Automation](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Electronic-Design-Automation---New-College-Grad-2026_JR2012979) | 99 | Santa Clara, CA | AI/ML/Data | 2026-08-17 |
 | [Software Engineer New Grad - Hardware Tools and Methodology](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Hardware-Tools-and-Methodology---New-College-Grad-2026_JR2018659) | 99 | Santa Clara, CA | Software | 2026-08-17 |
 | [Systems Software Engineer New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083) | 99 | Hillsboro, OR | Hardware | 2026-08-17 |
 | [Research Scientist – PhD New College Grad - Generative AI for Physical AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032) | 93 | Santa Clara, CA | AI/ML/Data | 2026-08-17 |
@@ -7758,6 +7858,12 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Embedded Software Engineer - DSP](https://apply.workable.com/oceancomm/j/912979C2F0/apply) | 93 | Chicago, IL | Hardware | 2026-08-25 |
+
+## Oklahoma State Government
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Applications Developer 1](https://okgov.wd1.myworkdayjobs.com/okgovjobs/job/Oklahoma-County/Applications-Developer-I_JR66262) | 93 | Oklahoma County, OK | Software | 2026-10-05 |
 
 ## Old Mission
 
@@ -7812,6 +7918,7 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Data Science Analyst](https://myhrhome.wd1.myworkdayjobs.com/en-US/OneMainCareers/job/Wilmington-DE/Data-Science-Analyst_R2609-52405) | 93 | Charlotte, NC / Wilmington, DE | AI/ML/Data | 2026-10-05 |
+| [Software Developer Intern – Document Shared Services (Part-Time)](https://myhrhome.wd1.myworkdayjobs.com/OneMainCareers/job/Evansville-IN/Software-Developer-Intern---Document-Shared-Services--Part-Time-_R2608-52284) | 93 | Evansville, IN | Software / Not stated | 2026-09-20 |
 
 ## ONEOK
 
@@ -7882,6 +7989,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Cyber Security Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Oshkosh-Wisconsin-United-States/Cyber-Security-Intern_R50267) | 93 | Oshkosh, Wisconsin, United States | Security / Not stated | 2026-10-05 |
 | [Welding Engineering/Robotics Programming Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greencastle-Pennsylvania-United-States/Robotics-Programming-Engineer-Intern_R49597) | 83 | Greencastle, Pennsylvania, United States | Hardware / Not stated | 2026-09-14 |
 | [Autonomy Engineering Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Frederick-Maryland-United-States/Autonomy-Engineering-Intern_R49418) | 93 | Frederick, MD | AI/ML/Data | 2026-09-14 |
 | [Autonomy Engineering Intern - Summer 2027](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Autonomy-Intern---Summer-2027_R50320) | 93 | New Hudson, MI | AI/ML/Data | 2026-09-14 |
@@ -7891,6 +7999,7 @@
 | [Software Engineer Intern](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/San-Francisco-California-United-States/Software-Engineering-Intern_R49493) | 93 | SF | Hardware | 2026-08-31 |
 | [Software Engineer Intern - Software - Summer 2027](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greenville-Wisconsin-United-States/Engineer-Intern---Software--Summer-2027-_R49745) | 93 | Greenville, WI / Oshkosh, WI | Hardware | 2026-08-31 |
 | [Software Engineer Intern - Software - Summer 2027](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Dodge-Center-Minnesota-United-States/Engineer-Intern---Software--Summer-2026-_R49786) | 93 | Dodge Center, MN | Hardware | 2026-08-31 |
+| [Software Engineer Intern - Summer 2027](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Huntersville-North-Carolina-United-States/Software-Engineer-Intern---Summer-2027_R50321) | 93 | Huntersville, North Carolina, United States | Software / Summer 2027 | 2026-08-31 |
 
 ## Output Biosciences
 
@@ -7992,6 +8101,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Senior Staff Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Santa-Clara-United-States-of-America/Sr-Staff-Engineer-Software_JR-017053) | 93 | Santa Clara, CA | Software | 2026-10-04 |
 | [Software Engineer](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011506) | 93 | California | Software | 2026-08-17 |
 | [Software Engineer Intern](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011570) | 93 | California | Software | 2026-07-01 |
 
@@ -8082,6 +8192,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Software Engineer](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Software-Engineer_REQ_0000079261-2) | 93 | State College, PA | Software | 2026-10-04 |
 | [Engineering Support Specialist Intern - Electronic Materials and Devices Department - Applied Research Laboratory](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Engineering-Support-Specialist-Intern_REQ_0000081764-2) | 83 | State College, PA | Hardware | 2026-09-29 |
 | [Software Engineer - Multiple Teams](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Reston-VA/R-D-Engineer--Software-Engineer_REQ_0000081569-2) | 93 | Reston, VA | Software | 2026-09-10 |
 | [Software Engineer - Strategic Systems Operation Division](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer--Software-Engineer_REQ_0000081602-2) | 93 | State College, PA | Software | 2026-09-10 |
@@ -8145,12 +8256,17 @@
 | [Data Analytics Engineering Intern](https://jobs.ashbyhq.com/Perchwell/9d34fc9d-e235-44fc-bdf9-42e75223839a/application?embed=true) | 93 | NYC | AI/ML/Data | 2026-09-29 |
 | [Software Engineer Intern](https://jobs.ashbyhq.com/Perchwell/194eec78-26db-4d8e-850f-a99ea2733e9f/application?embed=true) | 93 | NYC | Software | 2026-09-29 |
 
+## PerkinElmer
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Data Science Intern, Asset Intelligence](https://newperkinelmer.wd1.myworkdayjobs.com/External/job/US-Remote---NY/Data-Science-Intern--Asset-Intelligence_REQ-058421) | 93 | US Remote - NY | Data & ML/AI / Not stated | 2026-10-05 |
+
 ## Perpay
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Data Science Intern](https://job-boards.greenhouse.io/perpay/jobs/4076978007) | 93 | Philadelphia, PA | AI/ML/Data | 2026-10-05 |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/perpay/jobs/4076988007) | 93 | Philadelphia, PA | Software | 2026-09-22 |
 | [Data Engineering Intern](https://job-boards.greenhouse.io/perpay/jobs/4076965007) | 93 | Philadelphia, PA | AI/ML/Data | 2026-09-11 |
 
 ## Perplexity
@@ -8290,7 +8406,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Micro-Intern: Research Technology Developer](https://boards.greenhouse.io/point72/jobs/8236734002) | 93 | NYC | Software | 2026-10-01 |
+| [Micro-Intern: Research Technology Developer (IAP)](https://boards.greenhouse.io/point72/jobs/8236734002?gh_jid=8236734002) | 83 | New York | — | 2026-10-01 |
 | [Machine Learning Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002) | 93 | New York | — | 2026-09-21 |
 | [Quantitative Software Developer Intern](https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002) | 93 | New York, London, or Paris | — | 2026-09-21 |
 | [Quantitative Developer](https://careers.point72.com/CSJobDetail?jobName=quantitative-developer&jobCode=CSS-0013369&location=New%20York&locale=English) | 85 | New York, NY | — | 2026-08-17 |
@@ -8329,6 +8445,12 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Cloud Platform Engineer Intern, Growth](https://jobs.ashbyhq.com/poshmark/062b84e6-1633-43ae-870b-83cb62893caa) | 93 | Redwood City, CA | — | 2026-08-17 |
+
+## Power Design
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [AI Innovation Engineer - BIM](https://powerdesigninc.wd5.myworkdayjobs.com/PDI/job/FL-St-Petersburg/AI-Innovation-Engineer---BIM_R12319-1) | 93 | St. Petersburg, FL | Software | 2026-10-02 |
 
 ## PowerSchool Group
 
@@ -8419,12 +8541,6 @@
 | [Data & AI Engineering Intern](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data---AI-Engineering-Internship_R000157499) | 93 | Cincinnati, OH | AI/ML/Data | 2026-08-24 |
 | [Data Scientist Intern](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504) | 93 | Cincinnati, OH | AI/ML/Data | 2026-08-24 |
 | [Data Engineer - North America Fabric Care](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer---North-America-Fabric-Care_R000157463) | 93 | Cincinnati, OH | AI/ML/Data | 2026-08-17 |
-
-## Profluent
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/profluent/jobs/5441955008) | 93 | Emeryville, CA | Software | 2026-10-02 |
 
 ## Profound
 
@@ -8900,7 +9016,6 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Robot Software Engineer Intern](https://jobs.ashbyhq.com/rhoda-ai/9a57c8ff-dd2b-4547-a46a-44658a699ba5/application?embed=true) | 93 | Mountain View, CA | Software | 2026-09-29 |
-| [Engineer Product Manager Intern - Robot Data Systems](https://jobs.ashbyhq.com/rhoda-ai/ecadb13f-b6cd-4070-9a31-80c9fa355fe4/application?embed=true) | 83 | Mountain View, CA | Product | 2026-09-23 |
 
 ## Rilla
 
@@ -8912,7 +9027,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/riotgamesup/jobs/8222015) | 93 | LA | Software | 2026-10-01 |
+| [Software Engineer Intern](https://www.riotgames.com/en/work-with-us/job/8222014?gh_jid=8222014) | 85 | LA | Software | 2026-10-01 |
 
 ## Rippling
 
@@ -8989,7 +9104,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Data Science Intern](https://boards.greenhouse.io/robinhood/jobs/8241738) | 93 | Menlo Park, CA | AI/ML/Data | 2026-10-05 |
+| [Data Science Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8241738?t=gh_src=&gh_jid=8241738) | 83 | Menlo Park, CA | — | 2026-10-05 |
 | [Software Developer Intern, Backend (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8142930?t=gh_src=&gh_jid=8142930) | 93 | Toronto, Canada | — | 2026-09-14 |
 | [Software Developer Intern, iOS (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8199729?t=gh_src=&gh_jid=8199729) | 93 | Toronto, Canada | — | 2026-09-14 |
 | [Software Developer Intern, Web (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8199744?t=gh_src=&gh_jid=8199744) | 93 | Toronto, Canada | — | 2026-09-14 |
@@ -9078,8 +9193,21 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Software Engineer 1 - Receiver - Exciter](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/XMLNAME-2026-Raytheon-Full-Time---Receiver--Exciter----Processing-Architecture-Software-Engineer-I---Marlborough--MA--Onsite-_01848076) | 93 | Marlborough, MA | Software | 2026-10-05 |
+| [FPGA/ASIC Engineer 2 - Applied Research Technology](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-166--855-35Th-St-NE--BLDG-166/FPGA-ASIC-Engineer-II---Applied-Research-Technology--Onsite-_01878392-1) | 83 | Cedar Rapids, IA | Hardware | 2026-10-05 |
+| [Receiver – Exciter - & Processing Architecture Software Engineer I](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Receiver--Exciter----Processing-Architecture-Software-Engineer-I---Onsite_01873475) | 93 | Marlborough, MA | Hardware | 2026-10-04 |
+| [Research Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Research-Software-Engineer-I---Onsite_01878338) | 93 | Cambridge, MA | Software | 2026-10-04 |
+| [Software Engineer 2 - Receiver – Exciter & Processing Architecture](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Receiver--Exciter----Processing-Architecture-Software-Engineer-II---Onsite_01873479) | 93 | Marlborough, MA | Hardware | 2026-10-04 |
+| [Systems Engineer 2](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/Systems-Engineer-II--Onsite_01872207) | 83 | Marlborough, MA | Hardware | 2026-10-04 |
+| [Software Engineer 1 - Test](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I---Test_01873961) | 93 | Tucson, AZ | Software | 2026-10-02 |
+| [Software Test Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Test-Engineer-I_01879609) | 93 | Tucson, AZ | Software | 2026-10-02 |
 | [Embedded Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Summer-2027-Embedded-Software-Engineering-Intern--Onsite-_01878014) | 93 | East Hartford, CT | Hardware | 2026-10-01 |
 | [Software Developer Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AL-HUNTSVILLE-401--401-Jan-Davis-Dr-NW--JAN-DAVIS-401/Software-Developer-Engineer-I--Onsite-_01878887) | 93 | Huntsville, AL | Software | 2026-10-01 |
+| [Software Engineer/Developer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-WOBURN-WB1--235-Presidential-Way--SPENCER-BLDG/Software-Engineer-Developer-I--Onsite-_01879028) | 93 | Woburn, MA | Software | 2026-10-01 |
+| [Software Engineer/Developer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-Developer-I---Onsite-_01879030) | 93 | Marlborough, MA | Software | 2026-10-01 |
+| [Software Engineer/Developer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-Developer-I---Onsite-_01879022) | 93 | Tewksbury, MA | Software | 2026-10-01 |
+| [Software Engineer/Developer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Software-Engineer-Developer-I--Onsite-_01879018) | 93 | Portsmouth, RI | Software | 2026-10-01 |
+| [Software/Developer Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Developer-Engineer-I--Onsite-_01878880) | 93 | Fort Wayne, IN | Software | 2026-10-01 |
+| [Software/Developer Engineer 1](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-IN-INDIANAPOLIS-206--3939-Priority-Way-S-Dr--PRIORITY-BLDG-6/Software-Developer-Engineer-I--Onsite-_01879932) | 93 | Indianapolis, IN | Software | 2026-10-01 |
 | [Systems Engineering Intern - Integration and Test](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-ANDOVER-AN1--350-Lowell-St--AN1-ESSEX-BLDG/Systems-Engineering-Intern---Integration-and-Test--Onsite_01874598) | 83 | Andover, MA / Tewksbury, MA | Hardware | 2026-09-30 |
 | [System Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/System-Engineer-I_01866674) | 83 | Tewksbury, MA | Hardware | 2026-09-29 |
 | [Systems Engineering and Test Capabilities Intern](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Systems-Engineering-and-Test-Capabilities-Intern---Summer-2027_01866497) | 83 | Tucson, AZ | Hardware | 2026-09-29 |
@@ -9101,17 +9229,23 @@
 | [Systems Engineer 1](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-MA-WOBURN-WB2--225-Presidential-Way--GODDARD-BLDG/Systems-Engineer-I--Onsite_01877321) | 83 | Woburn, MA | Hardware | 2026-08-18 |
 | [Systems Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Systems-Engineer-I-onsite_01877314) | 83 | Andover, MA / Tewksbury, MA | Hardware | 2026-08-18 |
 | [Conversion Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/XMLNAME-2027-Conversion-Software-Engineer-I--Onsite-_01858534) | 93 | Richardson, TX | Software | 2026-08-17 |
-| [Embedded Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Embedded-Software-Engineer-I--Onsite-_01872627) | 93 | Cedar Rapids, IA | Hardware | 2026-08-17 |
+| [Embedded Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Embedded-Software-Engineer-I--Onsite-_01878013) | 93 | East Hartford, CT | Hardware | 2026-08-17 |
 | [Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I---Onsite-_01868242) | 93 | Cedar Rapids, IA | Hardware | 2026-08-17 |
 | [Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I--Onsite-_01866752) | 93 | Tucson, AZ | Hardware | 2026-08-17 |
-| [Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-WOBURN-WB1--235-Presidential-Way--SPENCER-BLDG/Software-Engineer-I---Onsite-_01872445) | 93 | Woburn, MA | Software | 2026-08-17 |
-| [Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-I---Onsite-_01872451) | 93 | Tewksbury, MA | Software | 2026-08-17 |
+| [Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-I--Onsite-_01873222) | 93 | Tewksbury, MA | Software | 2026-08-17 |
 | [Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA4--1001-Boston-Post-Rd--BLDG-4/Software-Engineer-I--Onsite-_01874953) | 93 | Marlborough, MA | Hardware | 2026-08-17 |
+| [Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-INDIANAPOLIS-206--3939-Priority-Way-S-Dr--PRIORITY-BLDG-6/Software-Developer-Engineer-I--Onsite-_01878881) | 93 | Indianapolis, IN | Software | 2026-08-17 |
+| [Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineer-I--Onsite-_01878759) | 93 | El Segundo, CA | Hardware | 2026-08-17 |
+| [Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Software-Engineer-I--Onsite-_01875418) | 93 | Richardson, TX | Software | 2026-08-17 |
+| [Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineer-I---Space-and-RF-Sensors--Onsite-_01878512) | 93 | Fort Wayne, IN | Hardware | 2026-08-17 |
+| [Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Software-Engineer-I--Onsite-_01874537) | 93 | East Hartford, CT | AI/ML/Data | 2026-08-17 |
 | [Software Engineer 2](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/XMLNAME-2026-Fulltime-Raytheon-Software-Engineer-II---Test-Equipment---Onsite_01790413) | 93 | Tucson, AZ | Software | 2026-08-17 |
 | [Software Engineer 2](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN01--10--50-Moulton-St--MOULTON-B2/Sotware-Engineer-II_01852180-1) | 93 | Cambridge, MA | Hardware | 2026-08-17 |
+| [Software Engineer 2](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-107--400-Collins-Rd-NE--BLDG-107/Software-Engineer-II--Onsite-_01872779) | 93 | Cedar Rapids, IA | Hardware | 2026-08-17 |
 | [Software Engineer Intern, Fleet Health Instrumentation](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineering-Intern--Summer-2027-_01863012) | 93 | Fullerton, CA | — | 2026-08-17 |
 | [Software Engineer Intern, Fleet Health Instrumentation](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-TX-MCKINNEY-513WD--2501-W-University-Dr--WING-D-BLDG/Software-Engineering-Intern--Summer-2027-_01863072) | 93 | McKinney, TX | — | 2026-08-17 |
 | [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-Intern---Summer-2027-_01870613) | 93 | Cedar Rapids, IA | Software | 2026-08-07 |
+| [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-Intern_01874282) | 93 | Tucson, AZ | Software | 2026-08-07 |
 | [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Software-Engineer-Intern--Summer-2027----Onsite_01873017) | 93 | Cambridge, MA | AI/ML/Data | 2026-08-07 |
 | [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-G--400-Main-St--BLDG-G/Summer-2027-Software-Engineering-Intern--Onsite-_01873645) | 93 | East Hartford, CT | Software | 2026-08-07 |
 | [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IL-ROCKFORD-P6--4747-Harrison-Ave--4747-HARRISON-AVE-P6/Software-Engineering-Intern--Summer-2027-_01876848) | 93 | Rockford, IL | Hardware | 2026-08-07 |
@@ -9121,6 +9255,7 @@
 | [Software Engineering Intern -  (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Software-Engineering-Intern-----Summer-2027-_01867602) | 93 | US-IA-CEDAR RAPIDS-131 ~ 5450 C Ave NE ~ BLDG 131 | Software / Summer 2027 | 2026-08-07 |
 | [Software Engineering Intern (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Software-Engineering-Intern--Summer-2027-_01877155) | 93 | US-IA-CEDAR RAPIDS-137 ~ 855 35Th St NE ~ BLDG 137 | Software / Summer 2027 | 2026-08-07 |
 | [Software Engineering Intern (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-166--855-35Th-St-NE--BLDG-166/Software-Engineering-Intern--Summer-2027-_01876388) | 93 | US-IA-CEDAR RAPIDS-166 ~ 855 35Th St NE ~ BLDG 166 | Software / Summer 2027 | 2026-08-07 |
+| [Software Engineering Intern (Summer/Fall 2027)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-179--855-35Th-St-NE--BLDG-179/Software-Engineering-Intern--Summer-Fall-2027-_01873006) | 93 | US-IA-CEDAR RAPIDS-179 ~ 855 35Th St NE ~ BLDG 179 | Software / Summer 2027 | 2026-08-07 |
 
 ## Rubrik
 
@@ -9225,8 +9360,8 @@
 | --- | --- | --- | --- | --- |
 | [Software Engineer, Public Sector - New Grad](https://job-boards.greenhouse.io/scaleai/jobs/4736426005) | 99 | San Francisco, CA | — | 2026-09-23 |
 | [Software Engineer - New Grad](https://job-boards.greenhouse.io/scaleai/jobs/4730836005) | 99 | San Francisco, CA | — | 2026-09-14 |
-| [Software Engineer - New Grad](https://job-boards.greenhouse.io/scaleai/jobs/4730851005) | 99 | Doha, Qatar | — | 2026-09-14 |
 | [Software Engineer - New Grad](https://job-boards.greenhouse.io/scaleai/jobs/4730862005) | 99 | London, UK | — | 2026-09-14 |
+| [Software Engineer - New Grad](https://job-boards.greenhouse.io/scaleai/jobs/4730851005) | 99 | Doha, Qatar | — | 2026-09-14 |
 | [Software Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/scaleai/jobs/4730846005) | 93 | London, UK | Software | 2026-09-04 |
 | [Software Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/scaleai/jobs/4730845005) | 93 | SF | Software | 2026-09-04 |
 | [Software Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) | 93 | Doha, Qatar | — | 2026-09-04 |
@@ -9283,6 +9418,12 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [New Grad 2025: Software Engineer](https://jobs.ashbyhq.com/sentry/90fb5dd4-410d-4672-9f40-3f11ea01c75d) | 99 | San Francisco, CA | — | 2026-08-17 |
+
+## Sentry Insurance
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Software Engineer](https://sentryinsurance.wd1.myworkdayjobs.com/en-US/SentryCareers/job/Stevens-Point-WI/Software-Engineer--Hybrid-Work-Model-_JR-142797-1) | 93 | Stevens Point, WI | Software | 2026-10-05 |
 
 ## SEP
 
@@ -9418,12 +9559,6 @@
 | --- | --- | --- | --- | --- |
 | [NYC Early Career Open House Event - Software Engineering New Grads and Interns](https://jobright.ai/jobs/info/685c466bb6b7da281327301a?utm_source=1099&utm_campaign=Software%20Engineer) | 77 | New York, NY | — | 2026-08-17 |
 
-## Signifyd
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Engineering Intern](https://job-boards.greenhouse.io/signifyd95/jobs/8240551) | 93 | Belfast, UK | Software | 2026-10-06 |
-
 ## Silicon Laboratories
 
 | Title | Score | Location | Department | First seen |
@@ -9478,7 +9613,9 @@
 | [MIT-Software Engineer-New Grad \|Helios\|](https://job-boards.greenhouse.io/singlestore/jobs/8220882) | 99 | United States | — | 2026-09-22 |
 | [Software Engineer-Engine-New Grad 2027](https://job-boards.greenhouse.io/singlestore/jobs/8205427) | 99 | United States | — | 2026-09-22 |
 | [Software Engineer-Helios-New Grad 2027](https://job-boards.greenhouse.io/singlestore/jobs/8205389) | 99 | United States | — | 2026-09-22 |
-| [Software Engineer Intern - Helios](https://job-boards.greenhouse.io/singlestore/jobs/8220941) | 93 | United States | Software | 2026-09-14 |
+| [MIT- Software Engineer Intern \| Engine](https://job-boards.greenhouse.io/singlestore/jobs/8220919) | 93 | United States | — | 2026-09-14 |
+| [MIT- Software Engineer Intern \| Helios](https://job-boards.greenhouse.io/singlestore/jobs/8220941) | 93 | United States | — | 2026-09-14 |
+| [Software Engineer Intern](https://job-boards.greenhouse.io/singlestore/jobs/8205514) | 93 | United States | Software | 2026-09-14 |
 
 ## Skydio
 
@@ -9523,6 +9660,12 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Junior Data Scientist](https://www.smxtech.com/careers/?gh_jid=7498313003) | 85 | Patuxent River, MD | — | 2026-08-17 |
+
+## Snap Finance
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Software Engineer - Applied AI](https://snapfinance.wd1.myworkdayjobs.com/snap_external_careers/job/Metro-9---West-Valley-City/Software-Engineer---Applied-AI_R-2928) | 93 | West Valley City, UT | Software | 2026-09-25 |
 
 ## Snowflake
 
@@ -9622,6 +9765,12 @@
 | [Data Scientist](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/21914) | 85 | Atlanta, GA | AI/ML/Data | 2026-10-02 |
 | [Application Developer 1 - Integrations](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/21843) | 85 | Naperville, IL / Atlanta, GA | Software | 2026-10-01 |
 
+## Southern Star Central Gas Pipeline
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Software Engineer 1](https://careers-sscgp.icims.com/jobs/3060/job?mobile=true&needsRedirect=false) | 85 | Owensboro, KY | Software | 2026-10-06 |
+
 ## Southwest Airlines
 
 | Title | Score | Location | Department | First seen |
@@ -9629,6 +9778,13 @@
 | [Customer Experience and Analytics Data Science Intern](https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/Summer-2027-Customer-Experience---Analytics-Data-Science-Internship_R-2026-73023) | 93 | Dallas, TX | AI/ML/Data | 2026-10-05 |
 | [Data Engineer Intern](https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/Summer-2027-Data-Engineer-Internship_R-2026-73271) | 93 | Dallas, TX | AI/ML/Data | 2026-10-01 |
 | [Software Engineer Intern](https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/Summer-2027-Software-Engineer-Internship_R-2026-73270) | 93 | Dallas, TX | Software | 2026-10-01 |
+
+## Space Dynamics Laboratory
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Software Engineer Intern - AI Enabled Software Development](https://spacedynamicslaboratory.applytojob.com/apply/82GBzTsnBq/Software-Engineering-Intern-AI-Enabled-Software-Development) | 85 | North Logan, UT | Software | 2026-10-06 |
+| [Software Engineer Intern - Software, AI, & Machine Learning](https://spacedynamicslaboratory.applytojob.com/apply/3M8cZAl86l/Software-Engineer-Intern-Software-AI-Machine-Learning) | 85 | North Logan, UT | Software | 2026-10-06 |
 
 ## SpaceX
 
@@ -9638,16 +9794,16 @@
 | [New Graduate Engineer, Security Software (Starshield)](https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002) | 99 | Washington, DC | — | 2026-09-21 |
 | [New Graduate Engineer, Security Software (Starshield)](https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002) | 99 | Hawthorne, CA | — | 2026-09-21 |
 | [New Graduate Engineer, Software](https://boards.greenhouse.io/spacex/jobs/8493079002?gh_jid=8493079002) | 99 | Hawthorne, CA | — | 2026-09-21 |
-| [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002) | 99 | Redmond, WA | — | 2026-09-21 |
 | [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002) | 99 | Hawthorne, CA | — | 2026-09-21 |
+| [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002) | 99 | Redmond, WA | — | 2026-09-21 |
 | [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002) | 99 | Bastrop, TX | — | 2026-09-21 |
 | [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002) | 99 | Palo Alto, CA | — | 2026-09-21 |
 | [New Graduate Engineer, Software  - '26/'27  (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002) | 99 | Bastrop, TX | — | 2026-09-03 |
 | [New Graduate Engineer, Software - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002) | 99 | Redmond, WA | — | 2026-09-03 |
 | [New Graduate Engineer, Software - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002) | 99 | Palo Alto, CA | — | 2026-09-03 |
 | [New Graduate Engineer, Software (Application Software)](https://boards.greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002) | 99 | Hawthorne, CA | — | 2026-09-03 |
-| [New Graduate Engineer, Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002) | 99 | Hawthorne, CA | — | 2026-09-03 |
 | [New Graduate Engineer, Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002) | 99 | Starbase, TX | — | 2026-09-03 |
+| [New Graduate Engineer, Software (Starship)](https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002) | 99 | Hawthorne, CA | — | 2026-09-03 |
 | [Software Engineering Intern/Co-op](https://boards.greenhouse.io/spacex/jobs/8621757002) | 93 | Palo Alto, CA / Bastrop, TX / Irvine, CA / Cape Canaveral, FL / Brownsville, TX / Redmond, WA / McGregor, TX / Hawthorne, CA | Software | 2026-08-04 |
 
 ## Spacial AI
@@ -9705,6 +9861,18 @@
 | --- | --- | --- | --- | --- |
 | [Android Engineer](https://jobs.lever.co/spotify/2193db3f-77c5-43b8-b030-8f92c9882bf1/apply) | 93 | London, UK | Software | 2026-08-17 |
 
+## SpreeAI
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Mobile Software Engineer Intern](https://ats.rippling.com/en-GB/spreeai/jobs/c52472cb-2671-45d7-b666-17196dc3df25) | 85 | San Francisco, CA | — | 2026-08-17 |
+
+## SPREEAI
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Software Engineer Intern, AI Infrastructure / Training / Inference](https://ats.rippling.com/en-GB/spreeai/jobs/d34aed29-7a11-4e37-b5bc-e9317f82f0b1) | 85 | San Francisco, CA | — | 2026-08-17 |
+
 ## Springs Window Fashions
 
 | Title | Score | Location | Department | First seen |
@@ -9716,11 +9884,12 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Intern Software Developer - Warsaw 2027](https://www.squarepoint-capital.com/open-opportunities?id=8045124&gh_jid=8045124) | 85 | Warsaw | — | 2026-10-06 |
 | [Graduate Quant Developer](https://www.squarepoint-capital.com/open-opportunities?id=7918610&gh_jid=7918610) | 91 | London, Montreal, Singapore | — | 2026-09-19 |
-| [Graduate Software Developer](https://www.squarepoint-capital.com/open-opportunities?id=6040910&gh_jid=6040910) | 91 | London, Montreal, Singapore | — | 2026-09-19 |
+| [Graduate Software Developer](https://www.squarepoint-capital.com/open-opportunities?id=6040910&gh_jid=6040910) | 91 | London, Montreal, Singapore, Warsaw | — | 2026-09-19 |
 | [Intern Software Developer - Singapore - 2027](https://www.squarepoint-capital.com/open-opportunities?id=6201998&gh_jid=6201998) | 85 | Singapore | — | 2026-09-19 |
-| [Software Developer Intern](https://boards.greenhouse.io/embed/job_app?token=7231006) | 93 | London, UK | Software | 2026-08-10 |
 | [Software Developer Intern](https://boards.greenhouse.io/embed/job_app?token=7905463) | 93 | Montreal, QC, Canada | Software | 2026-08-10 |
+| [Intern Software Developer - London - 2027](https://www.squarepoint-capital.com/open-opportunities?id=7231006&gh_jid=7231006) | 85 | London | — | 2026-08-10 |
 | [Intern Quant Researcher](https://boards.greenhouse.io/embed/job_app?token=243853) | 93 | London, UK / Paris, France / NYC | Quant | 2026-07-27 |
 
 ## SquareTrade
@@ -9772,6 +9941,12 @@
 | --- | --- | --- | --- | --- |
 | [Application Developer - Application Development](https://starbucks.eightfold.ai/careers/job/481078166376) | 85 | Nashville, TN | Software | 2026-09-16 |
 | [Application Developer - Application Development](https://starbucks.eightfold.ai/careers/job/481079150478) | 85 | Seattle, WA | Software | 2026-09-16 |
+
+## State Employees' Credit Union
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Server Engineering and Operations Intern](https://ncsecu.wd1.myworkdayjobs.com/secu/job/North-Carolina/Intern---Server-Engineering-and-Operations-Part-time-Spring-2027_JR-16564) | 93 | North Carolina | AI/ML/Data | 2026-10-06 |
 
 ## State Farm
 
@@ -9838,21 +10013,21 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Data Scientist Intern](https://stripe.com/jobs/search?gh_jid=8194283) | 85 | Seattle, WA / South SF / NYC | AI/ML/Data | 2026-10-01 |
 | [Data Scientist Intern](https://stripe.com/jobs/search?gh_jid=8194285) | 85 | Toronto, ON, Canada | AI/ML/Data | 2026-10-01 |
+| [Data Scientist Intern](https://stripe.com/jobs/search?gh_jid=8194283) | 85 | Seattle, WA / South SF / NYC | AI/ML/Data | 2026-10-01 |
 | [Software Engineer](https://stripe.com/jobs/search?gh_jid=8212517) | 85 | Toronto, ON, Canada | Software | 2026-09-18 |
 | [Software Engineer - Early Career - Immediate Start](https://stripe.com/jobs/search?gh_jid=8212508) | 85 | Seattle, WA / SF / NYC | Software | 2026-09-18 |
-| [Software Engineer Intern - Summer or Winter](https://stripe.com/jobs/search?gh_jid=8130805) | 85 | Toronto, ON, Canada | Software | 2026-09-01 |
 | [Software Engineer Intern - Summer or Winter](https://stripe.com/jobs/search?gh_jid=8128745) | 85 | Seattle, WA / SF / NYC | Software | 2026-09-01 |
+| [Software Engineer Intern - Summer or Winter](https://stripe.com/jobs/search?gh_jid=8130805) | 85 | Toronto, ON, Canada | Software | 2026-09-01 |
 | [Software Engineer, Intern (Summer or Winter)](https://stripe.com/jobs/search?gh_jid=8097801) | 85 | Dublin | — | 2026-09-01 |
 | [Software Engineer, New Grad - Frontend](https://stripe.com/jobs/search?gh_jid=8130927) | 91 | Barcelona | — | 2026-08-31 |
 | [Software Engineer - New Grad](https://stripe.com/jobs/search?gh_jid=7210112) | 91 | Seattle, WA / SF | — | 2026-08-17 |
 | [Software Engineer New Grad](https://stripe.com/jobs/search?gh_jid=8157838) | 91 | Toronto, ON, Canada | Software | 2026-08-17 |
-| [Software Engineer New Grad](https://stripe.com/jobs/search?gh_jid=8128744) | 91 | Seattle, WA / SF / NYC | Software | 2026-08-17 |
 | [Software Engineer New Grad](https://stripe.com/jobs/search?gh_jid=8130930) | 91 | London, UK | Software | 2026-08-17 |
+| [Software Engineer New Grad](https://stripe.com/jobs/search?gh_jid=8128744) | 91 | Seattle, WA / SF / NYC | Software | 2026-08-17 |
 | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8160776) | 91 | Singapore | — | 2026-08-17 |
-| [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130922) | 91 | Bucharest | — | 2026-08-17 |
 | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130881) | 91 | Dublin | — | 2026-08-17 |
+| [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130922) | 91 | Bucharest | — | 2026-08-17 |
 | [Software Engineer Intern](https://stripe.com/jobs/search?gh_jid=8241260) | 85 | Seattle, WA / SF | Software | 2026-07-10 |
 | [Software Engineer Intern](https://stripe.com/jobs/search?gh_jid=8130867) | 85 | London, UK | Software | 2026-07-10 |
 | [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130883) | 85 | Singapore | — | 2026-07-10 |
@@ -9971,6 +10146,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [DevOps Intern](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/DevOps-Intern_R0015484-2) | 93 | San Antonio, TX | Software / Not stated | 2026-10-05 |
 | [Software Engineer Intern](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/Software-Engineering-Intern_R0015482-2) | 93 | San Antonio, TX | Software | 2026-09-09 |
 
 ## Symphony
@@ -10062,11 +10238,23 @@
 | --- | --- | --- | --- | --- |
 | [Software Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/tanium/jobs/8181017) | 93 | Emeryville, CA / Durham, NC | Software | 2026-09-11 |
 
+## Target
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Software Engineering Summer Internship-Minneapolis, MN (Starting June 2027)](https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Software-Engineering-Summer-Internship-Minneapolis--MN--Starting-June-2027-_R0000451082) | 93 | 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 | Software / Summer 2027 | 2026-09-21 |
+
 ## Taro
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Founding Software Engineer](https://www.workatastartup.com/jobs/83287) | 91 | Palo Alto, CA | — | 2026-09-03 |
+
+## Tarrant Regional Water District
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Summer 2027 Infrastructure Engineering Intern (T036)](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Summer-2027-Infrastructure-Engineering-Intern--T036-_JR100218) | 93 | Fort Worth, TX | Software / Summer 2027 | 2026-09-20 |
 
 ## Tavern Research
 
@@ -10107,6 +10295,7 @@
 | --- | --- | --- | --- | --- |
 | [Machine Learning Intern](https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Machine-Learning-Intern_R108140) | 93 | Palo Alto, CA | AI/ML/Data | 2026-10-05 |
 | [Site Reliability Engineer (SRE) Intern — AI Infrastructure](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Site-Reliability-Engineer--SRE--Intern---AI-Infrastructure_R108158-1) | 93 | US-California-Palo Alto | Data & ML/AI / Not stated | 2026-09-22 |
+| [Cyber Security Engineer Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Cyber-Security-Engineer-Intern_R108141-2) | 93 | US-California-Palo Alto | Security / Not stated | 2026-09-14 |
 | [Multimodal Algorithm Researcher Intern - Omni-Modal](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-intern-Omni-Modal---_R106650) | 93 | Palo Alto, CA | AI/ML/Data | 2026-08-19 |
 | [Hunyuan Multimodal Algorithm Researcher Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-Intern-Omni-Modal---_R107051) | 93 | Palo Alto, CA | AI/ML/Data | 2026-06-13 |
 
@@ -10124,6 +10313,12 @@
 | --- | --- | --- | --- | --- |
 | [Software Engineer Intern](https://jobs.ashbyhq.com/terranova/a8e5a8d2-4af3-4736-b66e-e0804447f7a0/application?embed=true) | 93 | Berkeley, CA | Software | 2026-08-07 |
 
+## Teserac
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [AI Engineer](https://apply.workable.com/teserac-inc/j/01F1C3E218/apply) | 93 | Santa Clara, CA | AI/ML/Data | 2026-08-17 |
+
 ## Testing Xperts
 
 | Title | Score | Location | Department | First seen |
@@ -10138,6 +10333,12 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Software Engineer Intern, Embedded](https://tetramem.hrmdirect.com/employment/job-opening.php?req=3491042#job) | 85 | San Jose, CA | — | 2026-08-17 |
+
+## Texas A&M University System
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Postdoctoral Researcher - AI-Powered Multi-Agent System](https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/Prairie-View-TX/Postdoctoral-Researcher--AI-Powered-Multi-Agent-System-_R-097601) | 93 | Prairie View, TX | AI/ML/Data | 2026-09-30 |
 
 ## Texas Instruments
 
@@ -10220,8 +10421,13 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Data Science Intern - Summer 2027](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Data-Science-Intern---Summer-2027_R2627114) | 93 | Chicago, IL / Charlotte, NC / Hartford, CT | AI/ML/Data | 2026-10-05 |
+| [Tech & Data Program Summer 2027 - Software Engineer Intern (Charlotte)](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Charlotte-NC/Tech---Data-Program-Summer-2027---Software-Engineer-Intern--Charlotte-_R2626649) | 93 | Charlotte, NC | Data & ML/AI / Summer 2027 | 2026-08-26 |
+| [Tech & Data Program Summer 2027 - Data Engineer Intern (Columbus)](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Columbus-OH/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Columbus-_R2626610) | 93 | Columbus, OH | Data & ML/AI / Summer 2027 | 2026-08-24 |
 | [Data Engineer Intern - Technology, Data, AI, and Operations](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Hartford-_R2626103-1) | 93 | Hartford, CT | AI/ML/Data | 2026-08-24 |
 | [Software Engineer Intern - Tech & Data Program](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Tech---Data-Program-Summer-2027---Software-Engineer-Intern--Hartford-_R2626105-1) | 93 | Hartford, CT | Software | 2026-08-24 |
+| [Tech & Data Program Summer 2027 - Data Engineer Intern (Chicago)](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Chicago-IL/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Chicago-_R2626650) | 93 | Chicago, IL | Data & ML/AI / Summer 2027 | 2026-08-24 |
+| [Tech & Data Program Summer 2027 - Software Engineer Intern (Columbus)](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Columbus-OH/Tech---Data-Summer-Program-2027---Software-Engineer-Intern--Columbus-_R2626609) | 93 | Columbus, OH | Data & ML/AI / Summer 2027 | 2026-08-24 |
+| [Tech & Data Program Summer 2027 – Data Engineer Intern (Charlotte)](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Charlotte-NC/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Charlotte-_R2626648) | 93 | Charlotte, NC | Data & ML/AI / Summer 2027 | 2026-08-24 |
 
 ## The Home Depot
 
@@ -10302,6 +10508,7 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Application Engineer Intern - Investments](https://thrivent.wd5.myworkdayjobs.com/external/job/Mpls-Investments-Office/IT-Application-Engineer-Intern--Investments---Summer-2027_REQ-48511-2) | 93 | Minneapolis, MN | Software | 2026-09-29 |
+| [Associate Software Engineer - Sophomore Intern Summer 2027](https://thrivent.wd5.myworkdayjobs.com/external/job/Remote-Minnesota/Associate-Software-Engineer---Sophomore-Intern-Summer-2027_REQ-48457) | 93 | Remote-Minnesota | Software / Summer 2027 | 2026-09-19 |
 | [Associate Software Engineer Intern](https://thrivent.wd5.myworkdayjobs.com/external/job/Remote-Minnesota/Associate-Software-Engineer---Junior-Intern-Summer-2027_REQ-48334) | 93 | Minnesota | Software | 2026-09-19 |
 
 ## TickPick
@@ -10315,6 +10522,12 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [AI Engineering Intern](https://tifin.com/careers/apply/?gh_jid=5981740004) | 85 | Charlotte, NC / Boulder, CO | Software | 2026-06-04 |
+
+## Tihinsurance
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Internship - Software Engineering](https://tihinsurance.wd1.myworkdayjobs.com/crc_careers/job/Dallas-TX---12377-Merit-Dr/Internship---Software-Engineering_R0000003172) | 93 | Dallas TX - 12377 Merit Dr. | Software / Not stated | 2026-09-16 |
 
 ## TikTok
 
@@ -10664,8 +10877,8 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Software Engineer, New Grad (2027)](https://job-boards.greenhouse.io/togetherai/jobs/5211582007) | 99 | San Francisco | — | 2026-09-22 |
-| [Software Engineer Intern - Winter 2027](https://job-boards.greenhouse.io/togetherai/jobs/5238031007) | 93 | SF | Software | 2026-09-19 |
-| [Systems Research Engineer Intern - GPU Programming](https://job-boards.greenhouse.io/togetherai/jobs/5238460007) | 93 | SF | AI/ML/Data | 2026-09-19 |
+| [Software Engineer Intern (Summer 2027)](https://job-boards.greenhouse.io/togetherai/jobs/5232036007) | 93 | San Francisco | — | 2026-09-19 |
+| [Systems Research Engineer Intern - GPU Programming (Summer 2027)](https://job-boards.greenhouse.io/togetherai/jobs/5238460007) | 83 | San Francisco | — | 2026-09-19 |
 
 ## Tokyo Electron
 
@@ -10855,17 +11068,17 @@
 | --- | --- | --- | --- | --- |
 | [Scientific Data Engineer](https://jobs.ashbyhq.com/uncountable/48cbdfbc-c377-49bd-b39b-4c2d77357135/application) | 93 | SF / NYC | AI/ML/Data | 2026-08-17 |
 
+## Underwriters Laboratories
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Postdoctoral Researcher - Energy & AI](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Rockville-MD/Post-Doctoral-Researcher--Energy---AI---Electrochemical-Safety-Research-Institute_JR1595-1) | 93 | Rockville, MD | AI/ML/Data | 2026-10-04 |
+
 ## Uneekor
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Software Quality Assurance Engineer](https://uneekor.bamboohr.com/careers/119) | 85 | Dallas, TX | — | 2026-08-17 |
-
-## Unisys
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Support Services Engineer](https://unisys.wd5.myworkdayjobs.com/en-US/External/job/USA-MN-Remote/Support-Services-Engineer---USA_REQ574472) | 93 | Minnesota | Software | 2026-09-04 |
 
 ## United Launch Alliance
 
@@ -10923,6 +11136,8 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Intern – Cybersecurity Operations (Hybrid: Onsite & Remote)](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Cybersecurity-Operations--Hybrid--Onsite---Remote-_R282117) | 93 | Rosemont IL | Security / Not stated | 2026-10-05 |
+| [Intern – Cybersecurity Risk (Hybrid: Onsite & Remote)](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Cybersecurity-Risk--Hybrid--Onsite---Remote-_R282118) | 93 | Rosemont IL | Security / Not stated | 2026-10-05 |
 | [Data Engineer Intern](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Data-Engineer--Hybrid--Onsite---Remote-_R282116) | 93 | Rosemont, IL | AI/ML/Data | 2026-09-02 |
 | [Software Engineer Intern - Digital Commerce](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Software-Engineer--Digital-Commerce--Hybrid--Onsite---Remote-_R282111) | 93 | Rosemont, IL | Software | 2026-09-02 |
 | [Software Engineer Intern - Legacy Systems](https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Software-Engineer--Legacy-Systems--Hybrid--Onsite---Remote-_R282106) | 93 | Rosemont, IL | Software | 2026-09-02 |
@@ -11082,6 +11297,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Software Engineer Intern](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278777) | 85 | Delaware, OH | Hardware | 2026-10-06 |
 | [Innovation Lab Engineer Intern 1](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280112) | 85 | Delaware, OH | AI/ML/Data | 2026-09-03 |
 | [Innovation Lab Engineering Intern 2](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280113) | 85 | Delaware, OH | AI/ML/Data | 2026-08-27 |
 | [Firmware Engineer Intern - Summer 2027](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278957) | 75 | Delaware, OH | Hardware | 2026-08-26 |
@@ -11127,12 +11343,6 @@
 | --- | --- | --- | --- | --- |
 | [Founding Member of Technical Staff — Markets](https://simplify.jobs/p/0c6f879e-b3f8-47f4-85ed-ababb0e44d80) | 85 | Palo Alto, CA | Quant | 2026-08-26 |
 
-## Viking Global
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Data Science Intern](https://job-boards.greenhouse.io/vikingglobalinvestors/jobs/6202755004) | 93 | NYC | Quant | 2026-10-05 |
-
 ## Viridien
 
 | Title | Score | Location | Department | First seen |
@@ -11168,6 +11378,7 @@
 | [New Grad 2026: Site Reliability Engineer](https://jobs.smartrecruiters.com/visa/744000080905162-site-reliability-engineer-new-college-grad-2026) | 89 | Highlands Ranch, CO | — | 2026-10-05 |
 | [New Grad 2026: Site Reliability Engineer](https://jobs.smartrecruiters.com/visa/744000080908246-site-reliability-engineer-new-college-grad-2026) | 89 | Austin, TX | — | 2026-10-05 |
 | [New Grad 2026: Site Reliability Engineer](https://jobs.smartrecruiters.com/visa/744000080909305-site-reliability-engineer-new-college-grad-2026) | 89 | Ashburn, VA | — | 2026-10-05 |
+| [Software Engineer](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/SW-Engineer_REF081049W) | 93 | Denver, CO | Software | 2026-10-04 |
 | [Staff Research Scientist Intern - Agentic AI](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Staff-Research-Scientist--Intern---PhD-Agentic-AI_REF088582W-1) | 93 | Austin, TX | AI/ML/Data | 2026-09-19 |
 | [Research Scientist Intern - Quantum](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum_REF088578W-2) | 93 | Foster City, CA | AI/ML/Data | 2026-09-17 |
 | [Software Engineer Intern](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---Belfast-United-Kingdom/Software-Engineer-Placement-Year_REF088379W) | 93 | Belfast, UK | Software | 2026-09-17 |
@@ -11189,12 +11400,6 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Software Engineering Intern](https://jobs.ashbyhq.com/vital-lyfe/43a79d8f-a8bb-4c57-a411-1bac946128af) | 93 | Los Angeles, CA | — | 2026-08-01 |
-
-## Vizient 
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Data Science Fellow](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/Data-Science-Fellow_34535R) | 93 | Chicago, IL | AI/ML/Data | 2026-10-05 |
 
 ## Voloridge
 
@@ -11247,7 +11452,6 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Special Projects Developer Intern](https://job-boards.greenhouse.io/walleyecapital-external-students/jobs/4716166006) | 93 | NYC | Software | 2026-10-02 |
 | [Equity Volatility Quant Researcher Intern](https://job-boards.greenhouse.io/walleyecapital-external-students/jobs/4676334006) | 93 | Miami, FL | Quant | 2026-09-22 |
 | [Quantitative Developer Intern](https://job-boards.greenhouse.io/walleyecapital-external-students/jobs/4679168006) | 93 | Boston, MA | Quant | 2026-08-04 |
 | [PhD Quantitative Researcher Intern](https://job-boards.greenhouse.io/walleyecapital-external-students/jobs/4679184006) | 93 | Boston, MA | Quant | 2026-07-20 |
@@ -11365,7 +11569,6 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Software Developer 1 - Cobol](https://careers-westernsouthern.icims.com/jobs/24925/job?mobile=true&needsRedirect=false) | 85 | Cincinnati, OH | Software | 2026-10-04 |
 | [Software Engineer Intern](https://careers-westernsouthern.icims.com/jobs/25222/job?mobile=true&needsRedirect=false) | 85 | Cincinnati, OH | Software | 2026-09-03 |
 | [Data Engineering and Analytics Intern - Summer 2027](https://careers-westernsouthern.icims.com/jobs/25207/job?mobile=true&needsRedirect=false) | 85 | Cincinnati, OH | AI/ML/Data | 2026-09-01 |
 | [Artificial Intelligence Developer Intern](https://careers-westernsouthern.icims.com/jobs/25211/job?mobile=true&needsRedirect=false) | 85 | Cincinnati, OH | AI/ML/Data | 2026-09-01 |
@@ -11498,12 +11701,6 @@
 | [Data Scientist Intern - P&C Insurance](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605997) | 85 | London, UK / Reigate, UK | AI/ML/Data | 2026-09-19 |
 | [Data Scientist New Grad - Insurance Consulting](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605389) | 91 | London, UK / Reigate, UK | AI/ML/Data | 2026-09-19 |
 
-## Wurl
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Data Science Intern](https://job-boards.greenhouse.io/wurljobs/jobs/4716249006) | 93 | Remote in USA | AI/ML/Data | 2026-10-05 |
-
 ## Wyetech
 
 | Title | Score | Location | Department | First seen |
@@ -11521,7 +11718,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Software Engineer Intern/Co-op](https://job-boards.greenhouse.io/xai/jobs/5255111007) | 93 | Palo Alto, CA | Software | 2026-10-02 |
+| [Spring 2027 Software Engineering Internship/Co-op](https://job-boards.greenhouse.io/xai/jobs/5252108007) | 93 | Palo Alto, CA | — | 2026-10-02 |
 
 ## Xantium
 
@@ -11603,12 +11800,6 @@
 | [Embedded Software Engineer Intern - Spring 2027](https://www.zipline.com/open-roles?gh_jid=7974897003) | 85 | South SF | Hardware | 2026-08-26 |
 | [Software Engineer Intern - Spring 2027](https://www.zipline.com/open-roles?gh_jid=7907191003) | 85 | South SF | Software | 2026-08-20 |
 
-## ZipRecruiter
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineer Intern](https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455) | 93 | Santa Monica, CA | Software | 2026-09-23 |
-
 ## Zoox
 
 | Title | Score | Location | Department | First seen |
@@ -11633,7 +11824,9 @@
 - **Sea Limited**: timed out after 90000ms
 - **DeepMind**: greenhouse deepmind: HTTP 404
 - **Wayve**: greenhouse wayve: HTTP 404
+- **The Trade Desk**: timed out after 20000ms
 - **Nvidia**: timed out after 20000ms
+- **HubSpot**: greenhouse hubspot: HTTP 404
 - **Postman**: greenhouse postman: HTTP 404
 - **World Labs**: greenhouse worldlabs: HTTP 404
 - **Hex**: greenhouse hextechnologies: HTTP 404
