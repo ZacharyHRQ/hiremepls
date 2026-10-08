@@ -1,46 +1,51 @@
 {
   "Microsoft": {
-    "consecutiveFailures": 216,
+    "consecutiveFailures": 217,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
+  "Sea Limited": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 90000ms",
+    "alerted": false
+  },
   "DeepMind": {
-    "consecutiveFailures": 196,
+    "consecutiveFailures": 197,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 33,
+    "consecutiveFailures": 34,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
   "Nvidia": {
-    "consecutiveFailures": 13,
+    "consecutiveFailures": 14,
     "lastError": "timed out after 20000ms",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 9,
+    "consecutiveFailures": 10,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Postman": {
-    "consecutiveFailures": 124,
+    "consecutiveFailures": 125,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "World Labs": {
-    "consecutiveFailures": 158,
+    "consecutiveFailures": 159,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Hex": {
-    "consecutiveFailures": 29,
+    "consecutiveFailures": 30,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 34,
+    "consecutiveFailures": 35,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   }
