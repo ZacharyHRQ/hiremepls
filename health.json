@@ -1,67 +1,102 @@
 {
   "Microsoft": {
-    "consecutiveFailures": 223,
+    "consecutiveFailures": 224,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 203,
+    "consecutiveFailures": 204,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 40,
+    "consecutiveFailures": 41,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
   "Nvidia": {
-    "consecutiveFailures": 20,
-    "lastError": "timed out after 20000ms",
+    "consecutiveFailures": 21,
+    "lastError": "workday nvidia: expected JSON, got text/html: <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n    <meta http-equiv=\"Content-",
     "alerted": true
   },
+  "Snap": {
+    "consecutiveFailures": 1,
+    "lastError": "workday snap: expected JSON, got text/html: <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n    <meta http-equiv=\"Content-",
+    "alerted": false
+  },
   "HubSpot": {
-    "consecutiveFailures": 16,
+    "consecutiveFailures": 17,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Postman": {
-    "consecutiveFailures": 131,
+    "consecutiveFailures": 132,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
+  "BlackRock": {
+    "consecutiveFailures": 1,
+    "lastError": "workday blackrock: expected JSON, got text/html: <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n    <meta http-equiv=\"Content-",
+    "alerted": false
+  },
   "World Labs": {
-    "consecutiveFailures": 165,
+    "consecutiveFailures": 166,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 3,
+    "consecutiveFailures": 4,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 3,
+    "consecutiveFailures": 4,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Solarisbank": {
-    "consecutiveFailures": 3,
+    "consecutiveFailures": 4,
     "lastError": "personio solarisbank: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 3,
+    "consecutiveFailures": 4,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
   "Hex": {
-    "consecutiveFailures": 36,
+    "consecutiveFailures": 37,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 41,
+    "consecutiveFailures": 42,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
+  },
+  "Trafigura": {
+    "consecutiveFailures": 1,
+    "lastError": "workday trafigura: expected JSON, got text/html: <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n    <meta http-equiv=\"Content-",
+    "alerted": false
+  },
+  "Gunvor": {
+    "consecutiveFailures": 1,
+    "lastError": "workday gunvor: expected JSON, got text/html: <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n    <meta http-equiv=\"Content-",
+    "alerted": false
+  },
+  "Castleton Commodities": {
+    "consecutiveFailures": 1,
+    "lastError": "workday osv-cci: expected JSON, got text/html: <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n    <meta http-equiv=\"Content-",
+    "alerted": false
+  },
+  "Shell": {
+    "consecutiveFailures": 1,
+    "lastError": "workday shell: expected JSON, got text/html: <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n    <meta http-equiv=\"Content-",
+    "alerted": false
+  },
+  "Trayport": {
+    "consecutiveFailures": 1,
+    "lastError": "workday tmx: expected JSON, got text/html: <!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n    <meta http-equiv=\"Content-",
+    "alerted": false
   }
 }
