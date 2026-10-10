@@ -17,6 +17,7 @@ export type AtsKind =
   | "personio"
   | "webview"
   | "xAccount"
+  | "luma"
   | "manual";
 
 export interface Company {
@@ -37,6 +38,9 @@ export interface Job {
   location: string;
   department: string;
   company: string;
+  // Set on events (insight days, competitions, meetups) that ride the job
+  // pipeline; absent on real postings.
+  kind?: "event";
   // Extra identity keys (URLs, requisition ids, canonical hashes) this posting
   // was also seen under before duplicate rows were merged away. Persisted in
   // the snapshot so notify state can recognize it no matter which source wins

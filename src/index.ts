@@ -17,6 +17,7 @@ import { fetchRecruitee } from "./ats/recruitee.ts";
 import { fetchPersonio } from "./ats/personio.ts";
 import { fetchWebview } from "./ats/webview.ts";
 import { fetchXFeed } from "./ats/xFeed.ts";
+import { fetchLuma } from "./ats/luma.ts";
 import {
   isEarlyCareer,
   isSoftwareEngineering,
@@ -26,6 +27,7 @@ import {
 import { dedupeJobs } from "./dedupe.ts";
 import { reconcileCompanyNames } from "./reconcileCompany.ts";
 import { buildTopTier, isTopTier } from "./tier.ts";
+import { isBoardEvent, isTechEvent } from "./events.ts";
 import {
   computeNewJobs,
   expandFirstSeen,
@@ -161,6 +163,7 @@ async function fetchCompany(c: Company): Promise<Job[]> {
   if (c.ats === "personio") return fetchPersonio(c);
   if (c.ats === "webview") return fetchWebview(c);
   if (c.ats === "xAccount") return fetchXFeed(c);
+  if (c.ats === "luma") return fetchLuma(c);
   if (c.ats === "manual") return [];
   throw new Error(`unknown ats: ${c.ats}`);
 }
@@ -226,8 +229,17 @@ async function main() {
 
     const assumeEarlyCareer = ASSUME_EARLY_CAREER.has(company.name);
     const skipSweFilter = SKIP_SWE_FILTER.has(company.name);
-    const interns = jobs.filter((j) => matchesAll(j, assumeEarlyCareer, skipSweFilter));
-    if (AGGREGATOR_ATS.has(company.ats)) {
+    const isAggregator = AGGREGATOR_ATS.has(company.ats);
+    const interns = jobs.flatMap((j): Job[] => {
+      if (company.ats === "luma") return isTechEvent(j) ? [j] : [];
+      // Insight days and competitions on a company's own board skip the
+      // early-career/SWE filters, which would always reject them.
+      if (!isAggregator && isBoardEvent(j)) {
+        return !locationFilter || passesLocation(j, locationFilter) ? [{ ...j, kind: "event" }] : [];
+      }
+      return matchesAll(j, assumeEarlyCareer, skipSweFilter) ? [j] : [];
+    });
+    if (isAggregator) {
       aggregatorInterns.push(...interns);
     } else {
       directInterns.push(...interns);

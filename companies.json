@@ -449,5 +449,6 @@
   { "name": "Engelhart", "ats": "greenhouse", "slug": "engelhart" },
   { "name": "Gelber Group", "ats": "greenhouse", "slug": "gelbergroup" },
   { "name": "Kpler", "ats": "lever", "slug": "kpler" },
-  { "name": "Vortexa", "ats": "workable", "slug": "vortexa" }
+  { "name": "Vortexa", "ats": "workable", "slug": "vortexa" },
+  { "name": "Luma Singapore", "ats": "luma", "slug": "singapore" }
 ]

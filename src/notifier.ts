@@ -12,7 +12,8 @@ function formatJob(job: Job): string {
   const score = typeof job.score === "number" ? `\n⭐ ${job.score}/100` : "";
   const loc = job.location ? `\n📍 ${escapeHtml(job.location)}` : "";
   const dept = job.department ? `\n🏢 ${escapeHtml(job.department)}` : "";
-  return `🆕 <b>${company}</b>\n<a href="${job.url}">${title}</a>${score}${loc}${dept}`;
+  const badge = job.kind === "event" ? "📅 Event ·" : "🆕";
+  return `${badge} <b>${company}</b>\n<a href="${job.url}">${title}</a>${score}${loc}${dept}`;
 }
 
 export async function sendJob(

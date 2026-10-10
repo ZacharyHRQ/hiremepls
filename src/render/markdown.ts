@@ -37,7 +37,7 @@ function renderTable(jobs: Job[], firstSeen: Record<string, string>): string {
   });
   for (const j of sorted) {
     rows.push(
-      `| [${cell(j.title)}](${j.url}) | ${cell(j.score?.toString())} | ${cell(j.location)} | ${cell(j.department)} | ${fmtDate(firstSeen[j.id])} |`,
+      `| ${j.kind === "event" ? "📅 " : ""}[${cell(j.title)}](${j.url}) | ${cell(j.score?.toString())} | ${cell(j.location)} | ${cell(j.department)} | ${fmtDate(firstSeen[j.id])} |`,
     );
   }
   return rows.join("\n");
