@@ -174,16 +174,11 @@
 
   { "name": "Deel", "ats": "ashby", "slug": "deel" },
   { "name": "Flexport", "ats": "greenhouse", "slug": "flexport" },
-  { "name": "GOAT Group", "ats": "greenhouse", "slug": "goatgroup" },
-  { "name": "Podium", "ats": "ashby", "slug": "podium" },
   { "name": "Faire", "ats": "greenhouse", "slug": "faire" },
   { "name": "Algolia", "ats": "greenhouse", "slug": "algolia" },
   { "name": "Checkr", "ats": "greenhouse", "slug": "checkr" },
   { "name": "Zapier", "ats": "ashby", "slug": "zapier" },
-  { "name": "Bird", "ats": "greenhouse", "slug": "bird" },
   { "name": "Mixpanel", "ats": "greenhouse", "slug": "mixpanel" },
-  { "name": "Odeko", "ats": "greenhouse", "slug": "odeko" },
-  { "name": "SmartAsset", "ats": "greenhouse", "slug": "smartasset" },
 
   { "name": "Anduril", "ats": "greenhouse", "slug": "andurilindustries" },
   { "name": "Sierra", "ats": "ashby", "slug": "sierra" },
@@ -219,11 +214,8 @@
   { "name": "Crusoe", "ats": "ashby", "slug": "crusoe" },
   { "name": "Lambda", "ats": "ashby", "slug": "lambda" },
   { "name": "Helsing", "ats": "greenhouse", "slug": "helsing" },
-  { "name": "Fastned", "ats": "recruitee", "slug": "fastned" },
-  { "name": "Wingcopter", "ats": "personio", "slug": "wingcopter" },
   { "name": "Scalable Capital", "ats": "personio", "slug": "scalablecapital" },
   { "name": "Trade Republic", "ats": "personio", "slug": "traderepublic" },
-  { "name": "Solarisbank", "ats": "personio", "slug": "solarisbank" },
   { "name": "Deepset", "ats": "personio", "slug": "deepset" },
 
   { "name": "Character.AI", "ats": "ashby", "slug": "character" },
@@ -235,7 +227,6 @@
   { "name": "Carta", "ats": "greenhouse", "slug": "carta" },
   { "name": "SpaceX", "ats": "greenhouse", "slug": "spacex" },
   { "name": "Epic Games", "ats": "greenhouse", "slug": "epicgames" },
-  { "name": "Calm", "ats": "greenhouse", "slug": "calm" },
 
   { "name": "SimplifyJobs 2026", "ats": "simplify", "slug": "" },
   {
@@ -279,7 +270,6 @@
     "slug": "zshah101-summer-2027-fall-2026",
     "sourceUrl": "https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/api/jobs.json"
   },
-  { "name": "Careers@Gov", "ats": "careersGovSg", "slug": "careersgovsg" },
   { "name": "Kraken", "ats": "ashby", "slug": "kraken.com" },
   { "name": "Gemini", "ats": "greenhouse", "slug": "gemini" },
   { "name": "Ripple", "ats": "greenhouse", "slug": "ripple" },
@@ -448,7 +438,6 @@
   { "name": "Hyperspell", "ats": "ashby", "slug": "hyperspell" },
   { "name": "F2", "ats": "ashby", "slug": "f2-ai" },
   { "name": "Whatnot", "ats": "ashby", "slug": "whatnot" },
-  { "name": "Go1", "ats": "greenhouse", "slug": "go1us" },
   { "name": "Vitol", "ats": "smartrecruiters", "slug": "Vitol" },
   { "name": "Louis Dreyfus Company", "ats": "smartrecruiters", "slug": "LouisDreyfusCompany" },
   { "name": "Trafigura", "ats": "workday", "slug": "trafigura", "cluster": "wd3", "site": "TrafiguraCareerSite" },

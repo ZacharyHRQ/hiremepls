@@ -25,6 +25,7 @@ import {
 } from "./filter.ts";
 import { dedupeJobs } from "./dedupe.ts";
 import { reconcileCompanyNames } from "./reconcileCompany.ts";
+import { buildTopTier, isTopTier } from "./tier.ts";
 import {
   computeNewJobs,
   expandFirstSeen,
@@ -239,12 +240,20 @@ async function main() {
     );
   }
 
+  const topTier = buildTopTier(companies);
+  const topTierAggregatorInterns = reconcileCompanyNames(aggregatorInterns, companies).filter((j) =>
+    isTopTier(j.company, topTier),
+  );
+  console.log(
+    `✗ dropped ${aggregatorInterns.length - topTierAggregatorInterns.length} aggregator job(s) outside the top-tier list`,
+  );
+
   const livenessCache = await loadJson<LivenessCache>(LIVENESS_PATH, {});
   const { live: liveAggregatorInterns, cache: nextLivenessCache } = await filterLive(
-    aggregatorInterns,
+    topTierAggregatorInterns,
     livenessCache,
   );
-  const deadCount = aggregatorInterns.length - liveAggregatorInterns.length;
+  const deadCount = topTierAggregatorInterns.length - liveAggregatorInterns.length;
   if (deadCount > 0) {
     console.log(`✗ dropped ${deadCount} aggregator job(s) with dead links`);
   }
