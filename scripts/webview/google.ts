@@ -13,13 +13,19 @@ interface RawCard {
   location: string;
 }
 
-const BASE_URL =
-  "https://www.google.com/about/careers/applications/jobs/results/?target_level=EARLY&target_level=INTERN";
-const MAX_PAGES = Number(process.env.WEBVIEW_MAX_PAGES ?? 5);
+const RESULTS_URL =
+  "https://www.google.com/about/careers/applications/jobs/results/?target_level=EARLY&target_level=INTERN&sort_by=date";
+// The full early-career board runs to several hundred roles, more during
+// recruiting season. Newest-first plus paging to the end means a fresh wave
+// can't sit past the cutoff. Singapore gets its own pass so a stall deep in
+// the global list never hides local roles.
+const SEARCHES = [RESULTS_URL, `${RESULTS_URL}&location=Singapore`];
+const MAX_PAGES = Number(process.env.WEBVIEW_MAX_PAGES ?? 60);
+const PAGE_SIZE = 20;
 const RENDER_WAIT_MS = 3000;
 
-async function scrapePage(view: InstanceType<typeof Bun.WebView>, page: number): Promise<RawCard[]> {
-  const url = page === 1 ? BASE_URL : `${BASE_URL}&page=${page}`;
+async function scrapePage(view: InstanceType<typeof Bun.WebView>, baseUrl: string, page: number): Promise<RawCard[]> {
+  const url = page === 1 ? baseUrl : `${baseUrl}&page=${page}`;
   await view.navigate(url);
   await new Promise((r) => setTimeout(r, RENDER_WAIT_MS));
 
@@ -49,11 +55,20 @@ async function main() {
   const seen = new Map<string, RawCard>();
 
   try {
-    for (let page = 1; page <= MAX_PAGES; page++) {
-      const cards = await scrapePage(view, page);
-      console.error(`google: page ${page} — ${cards.length} card(s)`);
-      if (cards.length === 0) break;
-      for (const c of cards) seen.set(c.id, c);
+    for (const baseUrl of SEARCHES) {
+      const fromThisSearch = new Set<string>();
+      for (let page = 1; page <= MAX_PAGES; page++) {
+        const cards = await scrapePage(view, baseUrl, page);
+        // Past the last page Google may repeat the final page instead of
+        // returning nothing, so stop once a page adds no new ids.
+        const fresh = cards.filter((c) => !fromThisSearch.has(c.id));
+        console.error(`google: ${baseUrl.includes("location=") ? "singapore" : "all"} page ${page} — ${cards.length} card(s), ${fresh.length} new`);
+        for (const c of cards) {
+          fromThisSearch.add(c.id);
+          seen.set(c.id, c);
+        }
+        if (fresh.length === 0 || cards.length < PAGE_SIZE) break;
+      }
     }
   } finally {
     await view.close?.();
@@ -62,7 +77,8 @@ async function main() {
   const jobs = Array.from(seen.values()).map((c) => ({
     id: c.id,
     title: c.title,
-    url: c.url,
+    // Drop the sort/location params so a role keeps one URL whichever pass found it.
+    url: `${c.url.split("?")[0]}?target_level=EARLY&target_level=INTERN`,
     location: c.location,
     department: "",
     company: "Google",

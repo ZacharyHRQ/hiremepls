@@ -15,25 +15,44 @@ function formatJob(job: Job): string {
   return `🆕 <b>${company}</b>\n<a href="${job.url}">${title}</a>${score}${loc}${dept}`;
 }
 
+const MAX_RATE_LIMIT_RETRIES = 5;
+
+// A big posting wave can trip Telegram's flood limit. The job is marked seen
+// either way, so a dropped message is lost for good — wait out `retry_after`
+// and resend instead.
+async function postMessage(token: string, payload: Record<string, unknown>): Promise<void> {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(`${TG_API}/bot${token}/sendMessage`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    if (res.ok) return;
+
+    const body = await res.text();
+    if (res.status === 429 && attempt < MAX_RATE_LIMIT_RETRIES) {
+      let retryAfter = 5;
+      try {
+        retryAfter = (JSON.parse(body) as { parameters?: { retry_after?: number } }).parameters?.retry_after ?? retryAfter;
+      } catch {}
+      await new Promise((r) => setTimeout(r, retryAfter * 1000));
+      continue;
+    }
+    throw new Error(`telegram sendMessage failed: ${res.status} ${body}`);
+  }
+}
+
 export async function sendJob(
   token: string,
   chatId: string,
   job: Job,
 ): Promise<void> {
-  const res = await fetch(`${TG_API}/bot${token}/sendMessage`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      chat_id: chatId,
-      text: formatJob(job),
-      parse_mode: "HTML",
-      disable_web_page_preview: false,
-    }),
+  await postMessage(token, {
+    chat_id: chatId,
+    text: formatJob(job),
+    parse_mode: "HTML",
+    disable_web_page_preview: false,
   });
-  if (!res.ok) {
-    const body = await res.text();
-    throw new Error(`telegram sendMessage failed: ${res.status} ${body}`);
-  }
 }
 
 export async function sendText(
@@ -41,18 +60,10 @@ export async function sendText(
   chatId: string,
   text: string,
 ): Promise<void> {
-  const res = await fetch(`${TG_API}/bot${token}/sendMessage`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      chat_id: chatId,
-      text,
-      parse_mode: "HTML",
-      disable_web_page_preview: true,
-    }),
+  await postMessage(token, {
+    chat_id: chatId,
+    text,
+    parse_mode: "HTML",
+    disable_web_page_preview: true,
   });
-  if (!res.ok) {
-    const body = await res.text();
-    throw new Error(`telegram sendMessage failed: ${res.status} ${body}`);
-  }
 }
