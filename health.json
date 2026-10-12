@@ -1,61 +1,91 @@
 {
+  "Schonfeld": {
+    "consecutiveFailures": 1,
+    "lastError": "fetch failed",
+    "alerted": false
+  },
+  "Old Mission": {
+    "consecutiveFailures": 1,
+    "lastError": "fetch failed",
+    "alerted": false
+  },
+  "Marshall Wace": {
+    "consecutiveFailures": 1,
+    "lastError": "fetch failed",
+    "alerted": false
+  },
+  "GSA Capital": {
+    "consecutiveFailures": 1,
+    "lastError": "fetch failed",
+    "alerted": false
+  },
+  "ExodusPoint": {
+    "consecutiveFailures": 1,
+    "lastError": "fetch failed",
+    "alerted": false
+  },
+  "Belvedere Trading": {
+    "consecutiveFailures": 1,
+    "lastError": "fetch failed",
+    "alerted": false
+  },
   "Microsoft": {
-    "consecutiveFailures": 234,
+    "consecutiveFailures": 235,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 214,
+    "consecutiveFailures": 215,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 51,
+    "consecutiveFailures": 52,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
   "Nvidia": {
-    "consecutiveFailures": 31,
+    "consecutiveFailures": 32,
     "lastError": "timed out after 20000ms",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 27,
+    "consecutiveFailures": 28,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Postman": {
-    "consecutiveFailures": 142,
+    "consecutiveFailures": 143,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "World Labs": {
-    "consecutiveFailures": 176,
+    "consecutiveFailures": 177,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 14,
+    "consecutiveFailures": 15,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 14,
+    "consecutiveFailures": 15,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 14,
+    "consecutiveFailures": 15,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
   "Hex": {
-    "consecutiveFailures": 47,
+    "consecutiveFailures": 48,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 52,
+    "consecutiveFailures": 53,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   }
