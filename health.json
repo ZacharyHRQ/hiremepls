@@ -1,81 +1,76 @@
 {
+  "Two Sigma": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 90000ms",
+    "alerted": false
+  },
   "Microsoft": {
-    "consecutiveFailures": 245,
+    "consecutiveFailures": 246,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "Sea Limited": {
-    "consecutiveFailures": 1,
+    "consecutiveFailures": 2,
     "lastError": "timed out after 90000ms",
     "alerted": false
   },
   "DeepMind": {
-    "consecutiveFailures": 225,
+    "consecutiveFailures": 226,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 62,
+    "consecutiveFailures": 63,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
-  "Palantir": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
   "Nvidia": {
-    "consecutiveFailures": 42,
+    "consecutiveFailures": 43,
     "lastError": "timed out after 20000ms",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 38,
+    "consecutiveFailures": 39,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Postman": {
-    "consecutiveFailures": 153,
+    "consecutiveFailures": 154,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "Anduril": {
-    "consecutiveFailures": 2,
+    "consecutiveFailures": 3,
     "lastError": "timed out after 20000ms",
-    "alerted": false
+    "alerted": true
   },
   "World Labs": {
-    "consecutiveFailures": 187,
+    "consecutiveFailures": 188,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 25,
+    "consecutiveFailures": 26,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 25,
+    "consecutiveFailures": 26,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 25,
+    "consecutiveFailures": 26,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
-  "SpaceX": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
   "Hex": {
-    "consecutiveFailures": 58,
+    "consecutiveFailures": 59,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 63,
+    "consecutiveFailures": 64,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   }
