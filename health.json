@@ -1,72 +1,82 @@
 {
   "Microsoft": {
-    "consecutiveFailures": 258,
+    "consecutiveFailures": 259,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
+  "Sea Limited": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 90000ms",
+    "alerted": false
+  },
   "DeepMind": {
-    "consecutiveFailures": 238,
+    "consecutiveFailures": 239,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 75,
+    "consecutiveFailures": 76,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
   "Nvidia": {
-    "consecutiveFailures": 55,
+    "consecutiveFailures": 56,
     "lastError": "timed out after 20000ms",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 51,
+    "consecutiveFailures": 52,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Webflow": {
-    "consecutiveFailures": 1,
+    "consecutiveFailures": 2,
     "lastError": "greenhouse webflow: HTTP 404",
     "alerted": false
   },
   "Postman": {
-    "consecutiveFailures": 166,
+    "consecutiveFailures": 167,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
-  "Anduril": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
   "World Labs": {
-    "consecutiveFailures": 200,
+    "consecutiveFailures": 201,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 38,
+    "consecutiveFailures": 39,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 38,
+    "consecutiveFailures": 39,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 38,
+    "consecutiveFailures": 39,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
+  "SimplifyJobs 2026": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 20000ms",
+    "alerted": false
+  },
   "Hex": {
-    "consecutiveFailures": 71,
+    "consecutiveFailures": 72,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 76,
+    "consecutiveFailures": 77,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
+  },
+  "Solva": {
+    "consecutiveFailures": 1,
+    "lastError": "ashby solva: HTTP 404",
+    "alerted": false
   }
 }
