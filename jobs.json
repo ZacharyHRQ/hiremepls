@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-17T22:49:07.936Z",
+  "generatedAt": "2026-10-18T00:29:28.589Z",
   "companyCount": 400,
   "okCount": 386,
   "jobCount": 1748,
@@ -28720,7 +28720,9 @@
     "canonical:9f77c31ffa73e80b": "2026-10-17T18:38:08.499Z",
     "https://jobs.lever.co/zoox/cc43bf88-ed84-408f-a557-3d1c7263ddff": "2026-10-17T18:38:08.499Z",
     "lever:cc43bf88-ed84-408f-a557-3d1c7263ddff": "2026-10-17T18:38:08.499Z",
-    "role:zoox:ai and benchmarking engineer intern validation": "2026-10-17T18:38:08.499Z"
+    "role:zoox:ai and benchmarking engineer intern validation": "2026-10-17T18:38:08.499Z",
+    "canonical:04d93657c9c7b12b": "2026-10-01T00:38:48.440Z",
+    "role:nvidia:design engineer system": "2026-10-01T00:38:48.440Z"
   },
   "lastSeen": {
     "canonical:c5317c579e0e23b7": "2026-09-24T02:47:46.931Z",
@@ -30531,6 +30533,10 @@
     "canonical:bb888e2362dd25d1": "2026-10-10T06:31:33.885Z",
     "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Systems-Engineer-Intern---Annapolis-Junction--MD_R0248384": "2026-10-10T06:31:33.885Z",
     "workday:R0248384": "2026-09-23T14:26:59.524Z",
+    "canonical:8dffe9c2479c49cb": "2026-10-17T22:49:07.936Z",
+    "https://jobs.ashbyhq.com/reflect-orbital/d2ad1427-89aa-404d-8678-7b8e6dace5e2": "2026-10-17T22:49:07.936Z",
+    "canonical:c566453687a43fe0": "2026-10-17T22:49:07.936Z",
+    "https://jobs.ashbyhq.com/reflect-orbital/d5ade048-5555-4a77-b002-d117254b6e6b": "2026-10-17T22:49:07.936Z",
     "canonical:0c46b45f816e188a": "2026-10-10T06:31:33.885Z",
     "https://careersus-shure.icims.com/jobs/4966/job?mobile=true&needsRedirect=false": "2026-10-10T06:31:33.885Z",
     "icims:4966": "2026-10-10T06:31:33.885Z",
@@ -44908,6 +44914,8 @@
     "canonical:581c78050553d4d7": "2026-10-09T21:03:57.097Z",
     "https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/Richardson-Texas-HQ-1001-E-Lookout-Drive/Early-Careers---Developer-Intern--Compliance---Health-Quality-_R0059503": "2026-10-09T21:03:57.097Z",
     "role:hcsc:developer intern": "2026-10-09T16:23:51.962Z",
+    "canonical:1d4435c5dff6dad5": "2026-10-17T22:49:07.936Z",
+    "role:nvidia:college design engineer grad new system": "2026-10-17T22:49:07.936Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214": "2026-10-10T06:31:33.885Z",
     "req:rtx:01879214": "2026-10-10T06:31:33.885Z",
     "workday:globalhr:01879214": "2026-10-10T06:31:33.885Z",
@@ -56540,21 +56548,6 @@
       ]
     },
     {
-      "id": "canonical:84beb60eb4400bde",
-      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
-      "location": "Palo Alto, CA",
-      "department": "",
-      "company": "SpaceX",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:5c783175efb2d21d",
       "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
       "url": "https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002",
@@ -56600,6 +56593,21 @@
       ]
     },
     {
+      "id": "canonical:84beb60eb4400bde",
+      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
+      "location": "Palo Alto, CA",
+      "department": "",
+      "company": "SpaceX",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:7a08d20a7000530a",
       "title": "Software Engineer New Grad - Software - Starfall",
       "url": "https://boards.greenhouse.io/spacex/jobs/8854394002",
@@ -56619,15 +56627,15 @@
       ]
     },
     {
-      "id": "canonical:6c1d9b5740c75774",
-      "title": "Software Engineer New Grad - Software",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8729121002",
-      "location": "Brownsville, TX",
+      "id": "canonical:f2d1867fa59bed95",
+      "title": "Software Engineer New Grad - Software - Starship",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8743362002",
+      "location": "Hawthorne, CA",
       "department": "Software",
       "company": "SpaceX",
       "aliases": [
-        "canonical:add981c52fbf5a78",
-        "https://greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002"
+        "canonical:59a779057245b873",
+        "https://greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002"
       ],
       "score": 99,
       "scoreReasons": [
@@ -56638,15 +56646,15 @@
       ]
     },
     {
-      "id": "canonical:f2d1867fa59bed95",
-      "title": "Software Engineer New Grad - Software - Starship",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8743362002",
-      "location": "Hawthorne, CA",
+      "id": "canonical:6c1d9b5740c75774",
+      "title": "Software Engineer New Grad - Software",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8729121002",
+      "location": "Brownsville, TX",
       "department": "Software",
       "company": "SpaceX",
       "aliases": [
-        "canonical:59a779057245b873",
-        "https://greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002"
+        "canonical:add981c52fbf5a78",
+        "https://greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002"
       ],
       "score": 99,
       "scoreReasons": [
@@ -61341,10 +61349,6 @@
       "location": "Hawthorne, CA",
       "department": "Hardware",
       "company": "Reflect Orbital",
-      "aliases": [
-        "canonical:8dffe9c2479c49cb",
-        "https://jobs.ashbyhq.com/reflect-orbital/d2ad1427-89aa-404d-8678-7b8e6dace5e2"
-      ],
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -61359,10 +61363,6 @@
       "location": "Hawthorne, CA",
       "department": "Hardware",
       "company": "Reflect Orbital",
-      "aliases": [
-        "canonical:c566453687a43fe0",
-        "https://jobs.ashbyhq.com/reflect-orbital/d5ade048-5555-4a77-b002-d117254b6e6b"
-      ],
       "score": 83,
       "scoreReasons": [
         "SWE-aligned",
@@ -64668,19 +64668,6 @@
       "location": "Foster City, CA",
       "department": "",
       "company": "Zoox",
-      "score": 83,
-      "scoreReasons": [
-        "SWE-aligned",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:1d4435c5dff6dad5",
-      "title": "System Design Engineer – New College Grad 2026",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Design-Engineer---New-College-Grad-2026_JR2011879",
-      "location": "Santa Clara, CA",
-      "department": "Hardware",
-      "company": "NVIDIA",
       "score": 83,
       "scoreReasons": [
         "SWE-aligned",
@@ -72036,6 +72023,19 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:04d93657c9c7b12b",
+      "title": "System Design Engineer",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Design-Engineer---New-College-Grad-2026_JR2011879",
+      "location": "Santa Clara, CA",
+      "department": "Hardware",
+      "company": "NVIDIA",
+      "score": 83,
+      "scoreReasons": [
+        "SWE-aligned",
+        "direct ATS"
       ]
     },
     {
