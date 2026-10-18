@@ -1,66 +1,66 @@
 {
   "Microsoft": {
-    "consecutiveFailures": 273,
+    "consecutiveFailures": 274,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 253,
+    "consecutiveFailures": 254,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 90,
+    "consecutiveFailures": 91,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
   "Nvidia": {
-    "consecutiveFailures": 70,
+    "consecutiveFailures": 71,
     "lastError": "timed out after 20000ms",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 66,
+    "consecutiveFailures": 67,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Postman": {
-    "consecutiveFailures": 181,
+    "consecutiveFailures": 182,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "World Labs": {
-    "consecutiveFailures": 215,
+    "consecutiveFailures": 216,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 53,
+    "consecutiveFailures": 54,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 53,
+    "consecutiveFailures": 54,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 53,
+    "consecutiveFailures": 54,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
   "Hex": {
-    "consecutiveFailures": 86,
+    "consecutiveFailures": 87,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 91,
+    "consecutiveFailures": 92,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   },
   "Solva": {
-    "consecutiveFailures": 15,
+    "consecutiveFailures": 16,
     "lastError": "ashby solva: HTTP 404",
     "alerted": true
   }
