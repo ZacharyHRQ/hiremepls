@@ -1,66 +1,71 @@
 {
   "Microsoft": {
-    "consecutiveFailures": 287,
+    "consecutiveFailures": 288,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 267,
+    "consecutiveFailures": 268,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 104,
+    "consecutiveFailures": 105,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
+  "Spotify": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 20000ms",
+    "alerted": false
+  },
   "Nvidia": {
-    "consecutiveFailures": 84,
+    "consecutiveFailures": 85,
     "lastError": "timed out after 20000ms",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 80,
+    "consecutiveFailures": 81,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Postman": {
-    "consecutiveFailures": 195,
+    "consecutiveFailures": 196,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "World Labs": {
-    "consecutiveFailures": 229,
+    "consecutiveFailures": 230,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 67,
+    "consecutiveFailures": 68,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 67,
+    "consecutiveFailures": 68,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 67,
+    "consecutiveFailures": 68,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
   "Hex": {
-    "consecutiveFailures": 100,
+    "consecutiveFailures": 101,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 105,
+    "consecutiveFailures": 106,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   },
   "Solva": {
-    "consecutiveFailures": 29,
+    "consecutiveFailures": 30,
     "lastError": "ashby solva: HTTP 404",
     "alerted": true
   }
