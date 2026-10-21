@@ -1,146 +1,71 @@
 {
   "Old Mission": {
-    "consecutiveFailures": 1,
+    "consecutiveFailures": 2,
     "lastError": "greenhouse oldmissioncapital: HTTP 404",
     "alerted": false
   },
-  "Netflix": {
-    "consecutiveFailures": 1,
-    "lastError": "webview netflix: 31 | \n32 | async function fetchPage(start: number): Promise<EightfoldResponse> {\n33 |   const params = new URLSearchParams({ domain: DOMAIN, start: String(start), num: String(PAGE_SIZE), sort_by: \"relevance\" });\n34 |   for (const t of TEAMS) params.append(\"Teams\", t);\n35 |   const res = await fetch(`${HOST}/api/apply/v2/jobs?${params}`, { headers: { Accept: \"application/json\" } });\n36 |   if (!res.ok) throw new Error(`netflix: HTTP ${res.status} at start=${start}`);\n                              ^\nerror: netflix: HTTP 429 at start=0\n      at fetchPage (/home/runner/work/hiremepls/hiremepls/scripts/webview/netflix.ts:36:26)\n      at async main (/home/runner/work/hiremepls/hiremepls/scripts/webview/netflix.ts:47:24)",
-    "alerted": false
-  },
   "Microsoft": {
-    "consecutiveFailures": 290,
+    "consecutiveFailures": 291,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
-  "Sea Limited": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 90000ms",
-    "alerted": false
-  },
   "DeepMind": {
-    "consecutiveFailures": 270,
+    "consecutiveFailures": 271,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 107,
+    "consecutiveFailures": 108,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
   "Nvidia": {
-    "consecutiveFailures": 87,
+    "consecutiveFailures": 88,
     "lastError": "timed out after 20000ms",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 83,
-    "lastError": "timed out after 20000ms",
+    "consecutiveFailures": 84,
+    "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
-  "Vercel": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
-  "Intercom": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
-  "Klaviyo": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
   "Postman": {
-    "consecutiveFailures": 198,
+    "consecutiveFailures": 199,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
-  "Faire": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
-  "Anduril": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
   "World Labs": {
-    "consecutiveFailures": 232,
+    "consecutiveFailures": 233,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 70,
+    "consecutiveFailures": 71,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 70,
+    "consecutiveFailures": 71,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 70,
+    "consecutiveFailures": 71,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
-  "SpaceX": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
-  "Gemini": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
-  "Ripple": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
-  "Blockchain.com": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
-  "LayerZero Labs": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
-  "Voloridge": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
-  "XTX Markets": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
-  "Mako": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
   "Hex": {
-    "consecutiveFailures": 103,
+    "consecutiveFailures": 104,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 108,
+    "consecutiveFailures": 109,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   },
   "Solva": {
-    "consecutiveFailures": 32,
+    "consecutiveFailures": 33,
     "lastError": "ashby solva: HTTP 404",
     "alerted": true
   }
