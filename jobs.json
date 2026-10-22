@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-10-21T23:15:17.284Z",
+  "generatedAt": "2026-10-22T01:39:09.104Z",
   "companyCount": 400,
-  "okCount": 383,
-  "jobCount": 1763,
+  "okCount": 384,
+  "jobCount": 1762,
   "firstSeen": {
     "canonical:37665850921afcbe": "2026-09-22T11:32:18.603Z",
     "https://www.google.com/about/careers/applications/jobs/results/137787779495928518-software-engineer-ii-gti-threat-intelligence?target_level=EARLY&target_level=INTERN": "2026-09-22T11:32:18.603Z",
@@ -18125,7 +18125,6 @@
     "canonical:461ea1c070649acf": "2026-08-17T16:14:31.608Z",
     "canonical:46205b9335861e9c": "2026-07-14T00:56:03.544Z",
     "canonical:4628db787e593f3a": "2026-08-17T16:14:31.608Z",
-    "canonical:467f8f4fe3444d0f": "2026-08-06T03:38:35.332Z",
     "canonical:468d3184c1e510c5": "2026-09-01T01:54:35.378Z",
     "canonical:46a3d295fb00b3a4": "2026-09-22T01:08:40.255Z",
     "canonical:47277f254f28a808": "2026-09-21T19:23:21.311Z",
@@ -18151,7 +18150,6 @@
     "canonical:4aa3f28456c91bf9": "2026-08-17T16:14:31.608Z",
     "canonical:4adc66ead5a05872": "2026-09-02T19:45:55.407Z",
     "canonical:4ae090f51da276c9": "2026-05-09T15:28:15.527Z",
-    "canonical:4aeb2d33b626d0ff": "2026-07-02T04:36:39.736Z",
     "canonical:4b013f78dbfbf03a": "2026-09-09T04:55:57.490Z",
     "canonical:4b165e836087cd17": "2026-08-17T16:14:31.608Z",
     "canonical:4b345ce0f3352bbe": "2026-09-01T16:46:49.371Z",
@@ -18262,7 +18260,6 @@
     "canonical:5f1b9d9abeb8cb43": "2026-09-18T00:31:04.057Z",
     "canonical:5f230ded265696fa": "2026-09-15T23:48:55.061Z",
     "canonical:5f35833fe6a19070": "2026-09-03T09:02:19.192Z",
-    "canonical:5f7d0a443c180754": "2026-09-22T01:08:40.255Z",
     "canonical:5fd3acaec8ad0924": "2026-09-21T14:03:01.321Z",
     "canonical:5ff52085952b23b9": "2026-09-03T09:02:19.192Z",
     "canonical:604c97dbd54e87b3": "2026-08-17T16:14:31.608Z",
@@ -18278,7 +18275,6 @@
     "canonical:61df5a44084f1288": "2026-09-16T23:04:19.880Z",
     "canonical:62388f9a8d7fd92c": "2026-08-01T11:57:30.860Z",
     "canonical:623b4b742e215bfa": "2026-08-17T15:15:37.907Z",
-    "canonical:62f6d13ffb055b2b": "2026-09-21T22:40:08.592Z",
     "canonical:62fd25dd9d577448": "2026-08-25T21:17:30.223Z",
     "canonical:6310b368103f7ecb": "2026-09-18T09:42:06.959Z",
     "canonical:6329765fc96fd228": "2026-08-17T15:15:37.907Z",
@@ -18453,7 +18449,6 @@
     "canonical:8454763146aa7c45": "2026-09-10T00:11:36.570Z",
     "canonical:849a1d4193b99ec5": "2026-09-10T00:11:36.570Z",
     "canonical:84e47c84ff7efde2": "2026-09-04T23:01:37.225Z",
-    "canonical:85686364cf82ac88": "2026-09-15T10:13:38.897Z",
     "canonical:857f6181c7060d80": "2026-09-15T05:19:58.382Z",
     "canonical:85a6241b5e76ec50": "2026-09-10T00:11:36.570Z",
     "canonical:85b4de9f5d871dbe": "2026-09-15T23:48:55.061Z",
@@ -18523,7 +18518,6 @@
     "canonical:936c5f9bc9374d6c": "2026-08-20T15:55:35.841Z",
     "canonical:937bdb274355336b": "2026-09-01T06:57:50.577Z",
     "canonical:9406d2d1fdd4703a": "2026-09-01T12:19:57.491Z",
-    "canonical:946bbec147bc57f6": "2026-09-15T10:13:38.897Z",
     "canonical:94ebc49a870f2bed": "2026-07-20T23:30:05.931Z",
     "canonical:94f373a721452ee7": "2026-09-16T17:23:06.001Z",
     "canonical:95195b2a9942ac46": "2026-08-17T16:14:31.608Z",
@@ -18542,13 +18536,11 @@
     "canonical:96ceb34c2b4f0bf4": "2026-09-19T04:48:04.277Z",
     "canonical:96eafb7e00128f53": "2026-08-24T15:33:54.257Z",
     "canonical:96edcbe728e3d688": "2026-08-17T16:14:31.608Z",
-    "canonical:9717afd8981e5aaa": "2026-09-11T23:14:05.971Z",
     "canonical:972ec139bc21354e": "2026-09-09T00:23:05.748Z",
     "canonical:973440b53ffde054": "2026-08-31T13:40:30.201Z",
     "canonical:97464d4895d8f08b": "2026-09-18T00:31:04.057Z",
     "canonical:9750bf54b300cf9e": "2026-07-08T21:59:46.351Z",
     "canonical:976b7bf0821e2849": "2026-09-09T00:23:05.748Z",
-    "canonical:97ec54e4623935d4": "2026-09-21T22:40:08.592Z",
     "canonical:984513d871d8a7d1": "2026-09-14T22:11:46.865Z",
     "canonical:9872667a0b013708": "2026-08-21T07:22:30.366Z",
     "canonical:988a53264e1ee8b0": "2026-09-20T09:46:35.372Z",
@@ -18671,7 +18663,6 @@
     "canonical:affe882a525a8458": "2026-08-28T22:47:36.607Z",
     "canonical:b09c0a4e6d147686": "2026-07-20T23:30:05.931Z",
     "canonical:b0c5502214d82cf1": "2026-09-09T00:23:05.748Z",
-    "canonical:b1174f1bd6e3ac0f": "2026-09-22T01:08:40.255Z",
     "canonical:b1714abc24ad9bd3": "2026-09-14T22:11:46.865Z",
     "canonical:b198ba4c9b9544ea": "2026-08-17T15:15:37.907Z",
     "canonical:b1cc84be1fc93573": "2026-09-03T04:19:40.378Z",
@@ -18693,7 +18684,6 @@
     "canonical:b55a207e67539c0b": "2026-09-18T00:31:04.057Z",
     "canonical:b5855ed40cdae552": "2026-08-17T16:14:31.608Z",
     "canonical:b58f60cb811fbb7c": "2026-09-18T05:10:39.974Z",
-    "canonical:b590d83cccd3c0e4": "2026-08-21T10:25:43.461Z",
     "canonical:b5a9c122a9cd630e": "2026-08-01T16:36:04.156Z",
     "canonical:b5fef276c7b7d76f": "2026-09-03T17:12:07.167Z",
     "canonical:b642b4b0cb22d2b2": "2026-09-19T00:16:55.014Z",
@@ -18743,7 +18733,6 @@
     "canonical:bfafbb9ac9f1497b": "2026-09-03T13:32:35.377Z",
     "canonical:bfcc011cde48ce0b": "2026-09-03T09:02:19.192Z",
     "canonical:c03c8bc657693227": "2026-08-17T16:14:31.608Z",
-    "canonical:c06c68c72b2eed19": "2026-09-21T19:23:21.311Z",
     "canonical:c0e389f04329ee5a": "2026-09-19T00:16:55.014Z",
     "canonical:c14bec3bf47cd880": "2026-08-25T15:56:19.861Z",
     "canonical:c15f52ffd8d27d28": "2026-08-21T07:22:30.366Z",
@@ -18766,7 +18755,6 @@
     "canonical:c3f60d4b34321261": "2026-09-15T23:48:55.061Z",
     "canonical:c3f7ebccb0cd621e": "2026-09-04T01:49:31.643Z",
     "canonical:c42b7d7e86312877": "2026-09-01T01:54:35.378Z",
-    "canonical:c43304aefbfb49c3": "2026-08-21T10:25:43.461Z",
     "canonical:c4364ae941de1dfd": "2026-05-09T15:28:15.527Z",
     "canonical:c45777a86fa5d49d": "2026-09-09T17:24:47.204Z",
     "canonical:c45fd2e6df482207": "2026-08-21T07:22:30.366Z",
@@ -19064,7 +19052,6 @@
     "greenhouse:4405032009": "2026-09-15T00:36:26.615Z",
     "greenhouse:4643333008": "2026-09-01T19:40:41.041Z",
     "greenhouse:4712896006": "2026-09-12T01:07:12.050Z",
-    "greenhouse:4736127005": "2026-09-21T19:23:21.311Z",
     "greenhouse:4806713008": "2026-09-04T01:49:31.643Z",
     "greenhouse:4883829101": "2026-09-03T13:32:35.377Z",
     "greenhouse:5186916007": "2026-07-23T22:36:18.111Z",
@@ -19094,7 +19081,6 @@
     "https://athene.wd5.myworkdayjobs.com/athene_careers/job/West-Des-Moines-Iowa/Software-Developer-Internship-_R255125": "2026-09-19T04:48:04.277Z",
     "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Toronto-ON-CAN/Software-Developer_26WD100537": "2026-09-05T05:02:35.358Z",
     "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Quantitative-Developer--Alpha-Research-Team----GAM--Summer-2027--Co-op-Internship----12-months_R260026715-2": "2026-09-14T22:11:46.865Z",
-    "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/AUSTIN/Graduate-Student-Intern---Software-Engineering_R56029-2": "2026-09-03T09:02:19.192Z",
     "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-FIN-275-Software-Engineering-Intern--AI--Automation-and-Business-Intelligence_123477-1": "2026-09-03T09:02:19.192Z",
     "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Cambridge-MA/Part-Time-Applied-Data-Scientist_R1000592": "2026-09-12T01:07:12.050Z",
     "https://career-schwab.icims.com/jobs/126227/job?mobile=true&needsRedirect=false": "2026-08-29T03:57:27.442Z",
@@ -19116,7 +19102,6 @@
     "https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/12862": "2026-09-09T00:23:05.748Z",
     "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/Machine-Learning-Engineer--AI-Inference-Solutions--University-Grad-_JR-202610103": "2026-09-11T23:14:05.971Z",
     "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529": "2026-08-21T20:13:32.090Z",
-    "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-VA-ARLINGTON-111--1300-17Th-St-N--BBN-ARLINGTON/Engineer-I---RTX-BBN-Analytics-and-Machine-Intelligence--AMI----Arlington--VA-and-Cambridge--MA--Hybrid-_01874936": "2026-09-15T10:13:38.897Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-ON-MISSISSAUGA-P22M01--1801-Courtney-Park-Dr--P22M01-BLDG/Internship---Winter-2027---Software-Developer-Aerospace-Control-Systems---Web-Applications_01874412": "2026-09-11T23:14:05.971Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AL-HUNTSVILLE-401--401-Jan-Davis-Dr-NW--JAN-DAVIS-401/Software-Engineering-Intern--Summer-2027-_01870007": "2026-08-07T11:29:59.962Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/HWIL-Software-Engineer-I_01874565": "2026-09-14T22:11:46.865Z",
@@ -19127,7 +19112,6 @@
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/Systems-Engineer-I_01866673": "2026-08-18T07:12:07.808Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-I--Onsite-_01861525": "2026-08-18T22:46:41.666Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA4--1001-Boston-Post-Rd--BLDG-4/Software-Engineer-I--Onsite-_01874953": "2026-08-17T16:14:31.608Z",
-    "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA4--1001-Boston-Post-Rd--BLDG-4/Software-Engineering-Intern--Summer-2027-_01874955": "2026-09-15T23:48:55.061Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-905--2551-Riva-Rd--BLDG-905/Software-Engineer-Intern--Summer-2027-_01873556": "2026-08-07T11:29:59.962Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Software-Engineer-I--Onsite-_01874854": "2026-09-15T23:48:55.061Z",
     "https://greenhouse.io/aquaticcapitalmanagement/jobs/7990895002?fbclid=PAQ0xDSwK38VtleHRuA2FlbQIxMQABpwFCtP3w0jUMJ2UyUfRb7jqEW6gF5Rr31twvg5geVxUyYXlmmQrGSEf9O3Pw_aem_MfePXp-UnrQgRcTvm_Lh4Q": "2026-07-20T23:30:05.931Z",
@@ -19142,7 +19126,6 @@
     "https://greenhouse.io/oneimaging/jobs/4405032009": "2026-09-15T00:36:26.615Z",
     "https://greenhouse.io/rendezvousrobotics/jobs/4328555009": "2026-07-28T16:21:38.267Z",
     "https://greenhouse.io/scoutai/jobs/4643333008": "2026-09-01T19:40:41.041Z",
-    "https://greenhouse.io/sironamedical/jobs/4736127005": "2026-09-21T19:23:21.311Z",
     "https://greenhouse.io/tenstorrentuniversity/jobs/5186916007": "2026-07-23T22:36:18.111Z",
     "https://greenhouse.io/twitch/jobs/8457711002": "2026-08-17T16:14:31.608Z",
     "https://greenhouse.io/twitch/jobs/8459320002": "2026-08-17T16:14:31.608Z",
@@ -19160,7 +19143,6 @@
     "https://jobs.l3harris.com/job/Montreal-Software-Engineer-Queb-H4T-1G5/1427503700/?ats=successfactors": "2026-09-05T12:38:47.988Z",
     "https://jobs.l3harris.com/job/Salt-Lake-City-Sr-Associate,-Software-Engineer-UT-84116/1425107000/?ats=successfactors": "2026-09-01T01:54:35.378Z",
     "https://jobs.lever.co/make-rain/b45f954e-19df-45b1-8748-c8ae442a2e8b": "2026-05-09T15:28:15.527Z",
-    "https://jobs.smartrecruiters.com/Canva/6000000001289889": "2026-08-06T03:38:35.332Z",
     "https://jobs.stryten.com/jobs/5799?icims=1": "2026-09-03T09:02:19.192Z",
     "https://legalshieldcorp.wd1.myworkdayjobs.com/en-US/lsc/job/Remote-Job-Posting/Software-Engineer_R0002820": "2026-08-21T14:51:02.139Z",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Computer-Scientist_R-00190248": "2026-08-24T14:57:09.843Z",
@@ -19171,7 +19153,6 @@
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083": "2026-08-17T16:14:31.608Z",
     "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Software-Engineer--Simulation-and-Virtualization--RDSS-Intern-_JR2025783": "2026-09-20T23:31:38.635Z",
     "https://nwis.wd12.myworkdayjobs.com/NW/job/Sterling-VA/Software-Engineer-I_JR101958": "2026-08-24T22:44:52.251Z",
-    "https://otppb.wd3.myworkdayjobs.com/OntarioTeachers_Careers/job/Toronto-Canada/Intern---Portfolio-Engineering--Capital-Markets--CMIA--January-2027---8-months-_7193": "2026-08-21T10:25:43.461Z",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Support-Specialist_REQ_0000077999-2": "2026-09-03T13:32:35.377Z",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Operations-Research-Undersea-Systems-Analyst_REQ_0000081646-1": "2026-08-24T15:33:54.257Z",
     "https://repligen.wd108.myworkdayjobs.com/Repligen_Careers/job/Bridgewater-NJ/Software-Developer-I_R-583": "2026-08-18T08:22:37.110Z",
@@ -19207,7 +19188,6 @@
     "req:bytedance:7671034858089040181": "2026-08-17T16:14:31.608Z",
     "req:caci:330802": "2026-08-19T22:41:06.261Z",
     "req:cae:123477": "2026-09-03T09:02:19.192Z",
-    "req:canva:6000000001289889": "2026-08-06T03:38:35.332Z",
     "req:charles schwab:126227": "2026-08-29T03:57:27.442Z",
     "req:charles schwab:126228": "2026-08-29T03:57:27.442Z",
     "req:charles schwab:126708": "2026-09-15T23:48:55.061Z",
@@ -19259,13 +19239,10 @@
     "req:rtx:01874565": "2026-09-14T22:11:46.865Z",
     "req:rtx:01874854": "2026-09-15T23:48:55.061Z",
     "req:rtx:01874924": "2026-08-17T16:14:31.608Z",
-    "req:rtx:01874936": "2026-09-15T10:13:38.897Z",
     "req:rtx:01874953": "2026-08-17T16:14:31.608Z",
-    "req:rtx:01874955": "2026-09-15T23:48:55.061Z",
     "req:rtx:01875743": "2026-09-15T23:48:55.061Z",
     "req:rtx:01875780": "2026-09-19T04:48:04.277Z",
     "req:scout ai:4643333008": "2026-09-01T19:40:41.041Z",
-    "req:sirona medical:4736127005": "2026-09-21T19:23:21.311Z",
     "req:slice slicelife com:7547313": "2026-08-17T16:14:31.608Z",
     "req:slice slicelife com:8220121": "2026-09-22T01:08:40.255Z",
     "req:stripe:7206505": "2026-08-17T16:14:31.608Z",
@@ -19428,7 +19405,6 @@
     "role:oneimaging:associate data engineer georgia only tech": "2026-09-15T00:36:26.615Z",
     "role:oneimaging:associate engineer full georgia only software stack tech": "2026-09-12T01:07:12.050Z",
     "role:oneimaging:associate engineer only software uf": "2026-09-12T01:07:12.050Z",
-    "role:ontario teachers pension plan:capital cmia engineer intern markets portfolio": "2026-08-21T10:25:43.461Z",
     "role:palantir:at deployed engineer forward intern palantir software year": "2026-07-20T23:30:05.931Z",
     "role:palantir:commercial deployed engineer forward intern palantir software": "2026-05-14T23:10:51.689Z",
     "role:palantir:deployed engineer forward france intern software": "2026-07-20T23:30:05.931Z",
@@ -19454,7 +19430,6 @@
     "role:robinhood:backend developer intern op software": "2026-09-14T13:20:06.851Z",
     "role:robinhood:backend developer intern software": "2026-09-14T13:20:06.851Z",
     "role:robinhood:developer intern software web": "2026-09-14T13:20:06.851Z",
-    "role:rtx:1 ami analytics and engineer intelligence machine research": "2026-09-15T10:13:38.897Z",
     "role:rtx:1 engineer hardware in loop software the": "2026-09-14T22:11:46.865Z",
     "role:rtx:1 engineer i integration software system": "2026-09-16T23:04:19.880Z",
     "role:rtx:1 engineer software solutions test": "2026-09-01T01:54:35.378Z",
@@ -19472,7 +19447,6 @@
     "role:singlestore:engine engineer intern mit software": "2026-09-14T22:11:46.865Z",
     "role:singlestore:engine engineer intern software": "2026-09-14T22:11:46.865Z",
     "role:singlestore:engineer helios intern software": "2026-09-14T22:11:46.865Z",
-    "role:sirona medical:engineer go market to": "2026-09-21T19:23:21.311Z",
     "role:slice slicelife com:and deploy developer run software": "2026-09-22T01:08:40.255Z",
     "role:slice slicelife com:developer services software staff": "2026-08-17T16:14:31.608Z",
     "role:sony:engineer intern software": "2026-08-01T15:33:38.600Z",
@@ -19501,7 +19475,6 @@
     "role:the nuclear:engineer intern software": "2026-08-07T19:27:37.563Z",
     "role:tiktok:ads bs engineer infrastructure intern ms software": "2026-09-12T05:44:33.050Z",
     "role:tiktok:architecture commerce data e engineer intern software": "2026-08-03T10:31:55.539Z",
-    "role:tiktok:crm engineer frontend global intern project software": "2026-07-02T04:36:39.736Z",
     "role:tiktok:data engineer infra intern search software tiktok": "2026-08-18T09:35:52.481Z",
     "role:tower research:developer intern quantitative": "2026-08-17T15:15:37.907Z",
     "role:tracebit:careers early engineer founding": "2026-08-17T16:14:31.608Z",
@@ -19526,7 +19499,6 @@
     "role:wex:ai and cloud engineer graduate intern master s software": "2026-09-14T22:11:46.865Z",
     "role:wex:engineer fullstack intern software undergraduate": "2026-09-14T22:11:46.865Z",
     "role:yotta labs:engineer intern research": "2026-09-17T01:21:40.582Z",
-    "smartrecruiters:6000000001289889": "2026-08-06T03:38:35.332Z",
     "workable:846F99F456": "2026-09-14T22:11:46.865Z",
     "workable:AA3FB20456": "2026-08-17T16:14:31.608Z",
     "workday:accenture:R00343768": "2026-08-17T16:14:31.608Z",
@@ -19549,7 +19521,6 @@
     "workday:bmo:R260026715": "2026-09-14T22:11:46.865Z",
     "workday:boeing:JR2026500069": "2026-09-19T00:16:55.014Z",
     "workday:caci:330802": "2026-08-19T22:41:06.261Z",
-    "workday:cadence:R56029": "2026-09-03T09:02:19.192Z",
     "workday:cae:123477": "2026-09-03T09:02:19.192Z",
     "workday:cai:R8481": "2026-09-15T15:00:22.919Z",
     "workday:capitalone:R1000592": "2026-09-12T01:07:12.050Z",
@@ -19580,9 +19551,7 @@
     "workday:globalhr:01874565": "2026-09-14T22:11:46.865Z",
     "workday:globalhr:01874854": "2026-09-15T23:48:55.061Z",
     "workday:globalhr:01874924": "2026-08-17T16:14:31.608Z",
-    "workday:globalhr:01874936": "2026-09-15T10:13:38.897Z",
     "workday:globalhr:01874953": "2026-08-17T16:14:31.608Z",
-    "workday:globalhr:01874955": "2026-09-15T23:48:55.061Z",
     "workday:globalhr:01875743": "2026-09-15T23:48:55.061Z",
     "workday:globalhr:01875780": "2026-09-19T04:48:04.277Z",
     "workday:guidestone:R1989": "2026-09-16T17:23:06.001Z",
@@ -19617,7 +19586,6 @@
     "workday:nvidia:JR2025914": "2026-09-22T06:09:56.941Z",
     "workday:nvidia:JR2026218": "2026-09-22T01:08:40.255Z",
     "workday:nwis:JR101958": "2026-08-24T22:44:52.251Z",
-    "workday:otppb:7193": "2026-08-21T10:25:43.461Z",
     "workday:psu:REQ_0000077999": "2026-09-03T13:32:35.377Z",
     "workday:psu:REQ_0000081646": "2026-08-24T15:33:54.257Z",
     "workday:repligen:R-583": "2026-08-18T08:22:37.110Z",
@@ -28531,7 +28499,13 @@
     "canonical:46a65db3d4eb5cdb": "2026-10-21T23:15:17.284Z",
     "https://intel.wd1.myworkdayjobs.com/external/job/US-California-Folsom/Information-Security-Engineer-Undergraduate-Intern_JR0287588": "2026-10-21T23:15:17.284Z",
     "workday:intel:JR0287588": "2026-10-21T23:15:17.284Z",
-    "role:intel:engineer information intern security undergraduate": "2026-10-21T23:15:17.284Z"
+    "role:intel:engineer information intern security undergraduate": "2026-10-21T23:15:17.284Z",
+    "canonical:32ab942748a8f691": "2026-10-22T01:39:09.104Z",
+    "https://qualcomm.eightfold.ai/careers/job/446721664194": "2026-10-22T01:39:09.104Z",
+    "req:qualcomm:446721664194": "2026-10-22T01:39:09.104Z",
+    "role:qualcomm:ai applied engineer intern": "2026-10-22T01:39:09.104Z",
+    "https://jobs.bytedance.com/en/position/7698902624003229957/detail": "2026-09-04T01:49:31.643Z",
+    "req:bytedance:7698902624003229957": "2026-09-04T01:49:31.643Z"
   },
   "lastSeen": {
     "canonical:c5317c579e0e23b7": "2026-09-24T02:47:46.931Z",
@@ -28641,8 +28615,6 @@
     "canonical:016212ee850c24ca": "2026-10-10T06:31:33.885Z",
     "canonical:d4008e835726c3c8": "2026-10-16T03:07:18.126Z",
     "https://www.deshaw.com/careers/systems-engineering-intern-new-york-summer-2027-5916": "2026-10-16T03:07:18.126Z",
-    "canonical:bdc4c085bd1d62db": "2026-10-21T20:06:23.401Z",
-    "https://explore.jobs.netflix.net/careers/job/790317917022": "2026-10-21T20:06:23.401Z",
     "canonical:5bdbbb6114c04263": "2026-10-04T23:25:37.011Z",
     "canonical:7c6eb9f417a1965e": "2026-10-21T20:06:23.401Z",
     "https://career.sea.com/position/J02180598": "2026-10-21T20:06:23.401Z",
@@ -28838,19 +28810,12 @@
     "canonical:7b214bf8e2cceb5c": "2026-09-29T00:02:35.193Z",
     "https://greenhouse.io/mercury/jobs/6199367004": "2026-09-29T00:02:35.193Z",
     "greenhouse:6199367004": "2026-09-29T00:02:35.193Z",
-    "canonical:2777222a56a4574d": "2026-10-21T20:06:23.401Z",
-    "https://greenhouse.io/andurilindustries/jobs/4802146007?gh_jid=4802146007": "2026-10-21T20:06:23.401Z",
     "canonical:1decc6cedb24c4ec": "2026-09-24T17:51:04.764Z",
     "https://greenhouse.io/andurilindustries/jobs/5211095007?gh_jid=5211095007": "2026-09-24T17:51:04.764Z",
     "greenhouse:5211095007": "2026-09-24T17:51:04.764Z",
     "canonical:fde48c682ccfb6da": "2026-09-24T17:51:04.764Z",
     "https://greenhouse.io/andurilindustries/jobs/5211077007?gh_jid=5211077007": "2026-09-24T17:51:04.764Z",
     "greenhouse:5211077007": "2026-09-24T17:51:04.764Z",
-    "https://greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007": "2026-10-21T20:06:23.401Z",
-    "canonical:8ce5c5128297d3ca": "2026-10-21T20:06:23.401Z",
-    "https://greenhouse.io/andurilindustries/jobs/5162263007?gh_jid=5162263007": "2026-10-21T20:06:23.401Z",
-    "https://greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007": "2026-10-21T20:06:23.401Z",
-    "canonical:39f60567540d2f24": "2026-10-21T20:06:23.401Z",
     "canonical:a0382b2f9e9afb28": "2026-09-22T15:40:41.893Z",
     "https://greenhouse.io/andurilindustries/jobs/5241134007?gh_jid=5241134007": "2026-10-14T10:23:03.442Z",
     "greenhouse:5241134007": "2026-10-14T10:23:03.442Z",
@@ -28869,6 +28834,41 @@
     "https://jobs.ashbyhq.com/abridge/6569d8f7-bd0b-4bb0-a3af-37f83e19ec5e": "2026-10-15T21:51:53.501Z",
     "https://jobs.ashbyhq.com/abridge/6569d8f7-bd0b-4bb0-a3af-37f83e19ec5e/application?embed=true": "2026-10-15T23:58:04.250Z",
     "ashby:3f07a457-dc14-4238-bf4e-5c33b5c1f883": "2026-10-15T21:51:53.501Z",
+    "canonical:b2b48070c0d91da2": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002": "2026-10-21T23:15:17.284Z",
+    "greenhouse:8802882002": "2026-10-21T23:15:17.284Z",
+    "canonical:43d687b94e0ab208": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002": "2026-10-21T23:15:17.284Z",
+    "greenhouse:8802897002": "2026-10-21T23:15:17.284Z",
+    "canonical:a06ff7d34ddacf39": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8493079002?gh_jid=8493079002": "2026-10-21T23:15:17.284Z",
+    "canonical:76aaa72949509efc": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002": "2026-10-21T23:15:17.284Z",
+    "canonical:65b7744d39e701da": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002": "2026-10-21T23:15:17.284Z",
+    "canonical:ff94ce3e3a61871d": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002": "2026-10-21T23:15:17.284Z",
+    "canonical:fb01bf97eeabc1a1": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002": "2026-10-21T23:15:17.284Z",
+    "canonical:84beb60eb4400bde": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002": "2026-10-21T23:15:17.284Z",
+    "greenhouse:8696158002": "2026-10-21T23:15:17.284Z",
+    "canonical:5c783175efb2d21d": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002": "2026-10-21T23:15:17.284Z",
+    "greenhouse:8696156002": "2026-10-21T23:15:17.284Z",
+    "canonical:e5fc71d7f2747338": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002": "2026-10-21T23:15:17.284Z",
+    "greenhouse:8696143002": "2026-10-21T23:15:17.284Z",
+    "canonical:9e3d2558ee1b8bbf": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002": "2026-10-21T23:15:17.284Z",
+    "greenhouse:8724316002": "2026-10-21T23:15:17.284Z",
+    "canonical:add981c52fbf5a78": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002": "2026-10-21T23:15:17.284Z",
+    "canonical:59a779057245b873": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002": "2026-10-21T23:15:17.284Z",
+    "canonical:0c2f1d7fdd81d47c": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002": "2026-10-21T23:15:17.284Z",
     "greenhouse:6141180004": "2026-09-25T17:22:53.399Z",
     "https://epicgames.com/careers/jobs/6141180004?gh_jid=6141180004": "2026-09-25T17:22:53.399Z",
     "canonical:029eb3cf2b108240": "2026-09-25T01:53:43.021Z",
@@ -36291,7 +36291,6 @@
     "req:schonfeld:7185553": "2026-10-02T08:29:28.407Z",
     "req:man group:4969142101": "2026-10-01T06:31:49.007Z",
     "req:aquatic capital management:8489226002": "2026-09-23T00:27:47.619Z",
-    "req:netflix:790317917022": "2026-10-21T20:06:23.401Z",
     "req:flow traders:6492219": "2026-10-09T09:21:47.918Z",
     "req:amazon:10555867": "2026-09-29T05:38:43.484Z",
     "req:amazon:10555863": "2026-09-28T12:19:44.814Z",
@@ -36320,6 +36319,12 @@
     "req:anduril:5211095007": "2026-09-24T17:51:04.764Z",
     "req:anduril:5211077007": "2026-09-24T17:51:04.764Z",
     "req:anduril:5241134007": "2026-10-14T10:23:03.442Z",
+    "req:spacex:8802882002": "2026-10-21T23:15:17.284Z",
+    "req:spacex:8802897002": "2026-10-21T23:15:17.284Z",
+    "req:spacex:8696158002": "2026-10-21T23:15:17.284Z",
+    "req:spacex:8696156002": "2026-10-21T23:15:17.284Z",
+    "req:spacex:8696143002": "2026-10-21T23:15:17.284Z",
+    "req:spacex:8724316002": "2026-10-21T23:15:17.284Z",
     "req:wtw:202600804": "2026-09-30T21:24:55.231Z",
     "req:cresta:5106468008": "2026-10-01T06:31:49.007Z",
     "req:respec:744000107100902": "2026-10-01T23:09:10.365Z",
@@ -37198,7 +37203,6 @@
     "amazon:10557133": "2026-09-24T17:51:04.764Z",
     "req:amazon:10557133": "2026-09-24T17:51:04.764Z",
     "https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us": "2026-09-24T17:51:04.764Z",
-    "https://greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007": "2026-10-21T20:06:23.401Z",
     "canonical:240ccf0a6d113791": "2026-10-14T10:23:03.442Z",
     "canonical:3871c9a1420047c5": "2026-10-02T19:39:14.065Z",
     "https://jobs.keysight.com/jobs/53636?icims=1": "2026-10-02T19:39:14.065Z",
@@ -37368,8 +37372,6 @@
     "icims:3786": "2026-10-10T06:31:33.885Z",
     "canonical:20efc7f7d16df7d1": "2026-09-30T05:57:38.795Z",
     "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Austin-Texas-US/Software-Engineer-Complier-I--Full-Time----United-States_2025313": "2026-09-30T05:57:38.795Z",
-    "canonical:4a77656807157e3b": "2026-10-21T16:00:21.951Z",
-    "https://davincitrading.com/job/graduate-c-software-engineer-2/": "2026-10-21T16:00:21.951Z",
     "https://www.google.com/about/careers/applications/jobs/results/120188596949787334-research-data-scientist-ii-waze?target_level=EARLY&target_level=INTERN": "2026-09-29T05:38:43.484Z",
     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1": "2026-10-21T20:06:23.401Z",
     "canonical:7157582e262b9981": "2026-10-10T06:31:33.885Z",
@@ -37428,7 +37430,6 @@
     "role:old mission:august engineer graduate program software start": "2026-10-19T13:03:04.400Z",
     "role:man group:intern quantitative researcher": "2026-10-01T06:31:49.007Z",
     "role:d e shaw:engineer intern new systems york": "2026-10-16T03:07:18.126Z",
-    "role:netflix:ai engineer infrastructure intern learning machine phd platform": "2026-10-21T20:06:23.401Z",
     "role:netflix:ai intern learning machine phd scientist": "2026-10-04T23:25:37.011Z",
     "role:sea limited:engineer intern security": "2026-10-21T20:06:23.401Z",
     "role:sea limited:backend engineer intern": "2026-10-01T00:38:48.440Z",
@@ -37484,6 +37485,8 @@
     "role:anduril:c2 clearance eligible engineer grad integration new systems": "2026-10-14T10:23:03.442Z",
     "role:sierra:engineer intern software": "2026-10-01T06:31:49.007Z",
     "role:abridge:engineer intern software": "2026-10-15T23:58:04.250Z",
+    "role:spacex:engineer graduate new security software starshield": "2026-10-21T23:15:17.284Z",
+    "role:spacex:26 27 engineer graduate new security software starlink": "2026-10-21T23:15:17.284Z",
     "role:bytedance:data engineer intern project security software start": "2026-09-25T01:53:43.021Z",
     "role:wtw:developer intern software": "2026-10-10T06:31:33.885Z",
     "role:cresta:agent ai deployed engineer forward intern": "2026-10-01T06:31:49.007Z",
@@ -40486,7 +40489,6 @@
     "role:lockheed martin:ai engineer platform": "2026-10-10T06:31:33.885Z",
     "role:drs:engineer i software": "2026-10-10T06:31:33.885Z",
     "role:sentry:2025 engineer grad new software": "2026-10-10T06:31:33.885Z",
-    "role:da vinci:c engineer graduate software": "2026-10-21T16:00:21.951Z",
     "role:collective hub:engineer grad new software": "2026-10-10T06:31:33.885Z",
     "role:bits to atoms:engineer software": "2026-10-10T06:31:33.885Z",
     "role:porter:engineer full stack": "2026-10-10T06:31:33.885Z",
@@ -41166,7 +41168,6 @@
     "canonical:461ea1c070649acf": "2026-09-22T11:32:18.603Z",
     "canonical:46205b9335861e9c": "2026-09-22T11:32:18.603Z",
     "canonical:4628db787e593f3a": "2026-09-22T11:32:18.603Z",
-    "canonical:467f8f4fe3444d0f": "2026-09-22T01:08:40.255Z",
     "canonical:468d3184c1e510c5": "2026-09-30T05:57:38.795Z",
     "canonical:46a3d295fb00b3a4": "2026-09-22T11:32:18.603Z",
     "canonical:47277f254f28a808": "2026-09-22T11:32:18.603Z",
@@ -41191,7 +41192,6 @@
     "canonical:4a857d9e6e2d5b4c": "2026-09-22T11:32:18.603Z",
     "canonical:4adc66ead5a05872": "2026-09-22T11:32:18.603Z",
     "canonical:4ae090f51da276c9": "2026-09-22T11:32:18.603Z",
-    "canonical:4aeb2d33b626d0ff": "2026-09-22T01:08:40.255Z",
     "canonical:4b013f78dbfbf03a": "2026-09-22T11:32:18.603Z",
     "canonical:4b165e836087cd17": "2026-09-22T11:32:18.603Z",
     "canonical:4b345ce0f3352bbe": "2026-09-22T11:32:18.603Z",
@@ -41300,7 +41300,6 @@
     "canonical:5f1b9d9abeb8cb43": "2026-09-22T11:32:18.603Z",
     "canonical:5f230ded265696fa": "2026-09-22T11:32:18.603Z",
     "canonical:5f35833fe6a19070": "2026-09-22T11:32:18.603Z",
-    "canonical:5f7d0a443c180754": "2026-09-22T01:08:40.255Z",
     "canonical:5fd3acaec8ad0924": "2026-09-22T11:32:18.603Z",
     "canonical:5ff52085952b23b9": "2026-09-22T11:32:18.603Z",
     "canonical:604c97dbd54e87b3": "2026-09-22T11:32:18.603Z",
@@ -41316,7 +41315,6 @@
     "canonical:61df5a44084f1288": "2026-09-22T11:32:18.603Z",
     "canonical:62388f9a8d7fd92c": "2026-09-22T11:32:18.603Z",
     "canonical:623b4b742e215bfa": "2026-10-08T03:31:26.134Z",
-    "canonical:62f6d13ffb055b2b": "2026-09-22T01:08:40.255Z",
     "canonical:62fd25dd9d577448": "2026-09-22T11:32:18.603Z",
     "canonical:6310b368103f7ecb": "2026-09-22T11:32:18.603Z",
     "canonical:6329765fc96fd228": "2026-09-22T11:32:18.603Z",
@@ -41491,7 +41489,6 @@
     "canonical:8454763146aa7c45": "2026-09-22T11:32:18.603Z",
     "canonical:849a1d4193b99ec5": "2026-09-22T11:32:18.603Z",
     "canonical:84e47c84ff7efde2": "2026-09-22T11:32:18.603Z",
-    "canonical:85686364cf82ac88": "2026-09-22T01:08:40.255Z",
     "canonical:857f6181c7060d80": "2026-09-22T11:32:18.603Z",
     "canonical:85a6241b5e76ec50": "2026-09-22T11:32:18.603Z",
     "canonical:85b4de9f5d871dbe": "2026-09-22T11:32:18.603Z",
@@ -41561,7 +41558,6 @@
     "canonical:936c5f9bc9374d6c": "2026-09-22T11:32:18.603Z",
     "canonical:937bdb274355336b": "2026-09-22T11:32:18.603Z",
     "canonical:9406d2d1fdd4703a": "2026-09-22T11:32:18.603Z",
-    "canonical:946bbec147bc57f6": "2026-09-22T01:08:40.255Z",
     "canonical:94ebc49a870f2bed": "2026-09-22T11:32:18.603Z",
     "canonical:94f373a721452ee7": "2026-09-22T11:32:18.603Z",
     "canonical:95195b2a9942ac46": "2026-09-22T11:32:18.603Z",
@@ -41580,13 +41576,11 @@
     "canonical:96ceb34c2b4f0bf4": "2026-09-22T11:32:18.603Z",
     "canonical:96eafb7e00128f53": "2026-09-22T11:32:18.603Z",
     "canonical:96edcbe728e3d688": "2026-09-22T11:32:18.603Z",
-    "canonical:9717afd8981e5aaa": "2026-09-22T01:08:40.255Z",
     "canonical:972ec139bc21354e": "2026-09-22T11:32:18.603Z",
     "canonical:973440b53ffde054": "2026-09-22T11:32:18.603Z",
     "canonical:97464d4895d8f08b": "2026-09-22T11:32:18.603Z",
     "canonical:9750bf54b300cf9e": "2026-09-22T11:32:18.603Z",
     "canonical:976b7bf0821e2849": "2026-09-22T11:32:18.603Z",
-    "canonical:97ec54e4623935d4": "2026-09-22T01:08:40.255Z",
     "canonical:984513d871d8a7d1": "2026-09-22T11:32:18.603Z",
     "canonical:9872667a0b013708": "2026-09-22T11:32:18.603Z",
     "canonical:988a53264e1ee8b0": "2026-09-22T11:32:18.603Z",
@@ -41709,7 +41703,6 @@
     "canonical:affe882a525a8458": "2026-09-22T11:32:18.603Z",
     "canonical:b09c0a4e6d147686": "2026-09-22T11:32:18.603Z",
     "canonical:b0c5502214d82cf1": "2026-09-22T11:32:18.603Z",
-    "canonical:b1174f1bd6e3ac0f": "2026-09-22T01:08:40.255Z",
     "canonical:b1714abc24ad9bd3": "2026-09-22T11:32:18.603Z",
     "canonical:b198ba4c9b9544ea": "2026-09-22T11:32:18.603Z",
     "canonical:b1cc84be1fc93573": "2026-09-22T11:32:18.603Z",
@@ -41731,7 +41724,6 @@
     "canonical:b55a207e67539c0b": "2026-09-22T11:32:18.603Z",
     "canonical:b5855ed40cdae552": "2026-09-22T11:32:18.603Z",
     "canonical:b58f60cb811fbb7c": "2026-09-22T11:32:18.603Z",
-    "canonical:b590d83cccd3c0e4": "2026-09-22T01:08:40.255Z",
     "canonical:b5a9c122a9cd630e": "2026-09-22T11:32:18.603Z",
     "canonical:b5fef276c7b7d76f": "2026-09-22T11:32:18.603Z",
     "canonical:b642b4b0cb22d2b2": "2026-09-22T11:32:18.603Z",
@@ -41781,7 +41773,6 @@
     "canonical:bfafbb9ac9f1497b": "2026-09-22T11:32:18.603Z",
     "canonical:bfcc011cde48ce0b": "2026-09-22T11:32:18.603Z",
     "canonical:c03c8bc657693227": "2026-09-22T11:32:18.603Z",
-    "canonical:c06c68c72b2eed19": "2026-09-22T01:08:40.255Z",
     "canonical:c0e389f04329ee5a": "2026-09-22T11:32:18.603Z",
     "canonical:c14bec3bf47cd880": "2026-09-22T11:32:18.603Z",
     "canonical:c15f52ffd8d27d28": "2026-09-22T11:32:18.603Z",
@@ -41804,7 +41795,6 @@
     "canonical:c3f60d4b34321261": "2026-10-10T06:31:33.885Z",
     "canonical:c3f7ebccb0cd621e": "2026-09-22T11:32:18.603Z",
     "canonical:c42b7d7e86312877": "2026-09-22T11:32:18.603Z",
-    "canonical:c43304aefbfb49c3": "2026-09-22T01:08:40.255Z",
     "canonical:c4364ae941de1dfd": "2026-09-22T11:32:18.603Z",
     "canonical:c45777a86fa5d49d": "2026-09-22T11:32:18.603Z",
     "canonical:c45fd2e6df482207": "2026-10-10T06:31:33.885Z",
@@ -42100,7 +42090,6 @@
     "greenhouse:4405032009": "2026-10-07T23:48:26.205Z",
     "greenhouse:4643333008": "2026-10-01T23:09:10.365Z",
     "greenhouse:4712896006": "2026-10-10T06:31:33.885Z",
-    "greenhouse:4736127005": "2026-09-22T01:08:40.255Z",
     "greenhouse:4806713008": "2026-10-01T06:31:49.007Z",
     "greenhouse:4883829101": "2026-10-07T06:41:00.566Z",
     "greenhouse:5186916007": "2026-10-01T23:09:10.365Z",
@@ -42129,7 +42118,6 @@
     "https://athene.wd5.myworkdayjobs.com/athene_careers/job/West-Des-Moines-Iowa/Software-Developer-Internship-_R255125": "2026-10-10T06:31:33.885Z",
     "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Toronto-ON-CAN/Software-Developer_26WD100537": "2026-09-29T00:02:35.193Z",
     "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Quantitative-Developer--Alpha-Research-Team----GAM--Summer-2027--Co-op-Internship----12-months_R260026715-2": "2026-09-22T06:09:56.941Z",
-    "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/AUSTIN/Graduate-Student-Intern---Software-Engineering_R56029-2": "2026-09-22T01:08:40.255Z",
     "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-FIN-275-Software-Engineering-Intern--AI--Automation-and-Business-Intelligence_123477-1": "2026-10-10T06:31:33.885Z",
     "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Cambridge-MA/Part-Time-Applied-Data-Scientist_R1000592": "2026-10-06T21:22:28.571Z",
     "https://career-schwab.icims.com/jobs/126227/job?mobile=true&needsRedirect=false": "2026-10-05T08:57:33.968Z",
@@ -42150,7 +42138,6 @@
     "https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/12862": "2026-09-22T06:09:56.941Z",
     "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/Machine-Learning-Engineer--AI-Inference-Solutions--University-Grad-_JR-202610103": "2026-10-10T06:31:33.885Z",
     "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202618529": "2026-10-08T22:26:29.171Z",
-    "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-VA-ARLINGTON-111--1300-17Th-St-N--BBN-ARLINGTON/Engineer-I---RTX-BBN-Analytics-and-Machine-Intelligence--AMI----Arlington--VA-and-Cambridge--MA--Hybrid-_01874936": "2026-09-22T01:08:40.255Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-ON-MISSISSAUGA-P22M01--1801-Courtney-Park-Dr--P22M01-BLDG/Internship---Winter-2027---Software-Developer-Aerospace-Control-Systems---Web-Applications_01874412": "2026-10-01T19:08:04.604Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AL-HUNTSVILLE-401--401-Jan-Davis-Dr-NW--JAN-DAVIS-401/Software-Engineering-Intern--Summer-2027-_01870007": "2026-10-01T06:31:49.007Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/HWIL-Software-Engineer-I_01874565": "2026-10-10T06:31:33.885Z",
@@ -42161,7 +42148,6 @@
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/Systems-Engineer-I_01866673": "2026-10-07T06:41:00.566Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA2--1001-Boston-Post-Rd--BLDG-2/Software-Engineer-I--Onsite-_01861525": "2026-09-30T05:57:38.795Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA4--1001-Boston-Post-Rd--BLDG-4/Software-Engineer-I--Onsite-_01874953": "2026-10-08T10:55:11.077Z",
-    "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-MARLBOROUGH-MA4--1001-Boston-Post-Rd--BLDG-4/Software-Engineering-Intern--Summer-2027-_01874955": "2026-09-22T01:08:40.255Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-905--2551-Riva-Rd--BLDG-905/Software-Engineer-Intern--Summer-2027-_01873556": "2026-09-28T12:19:44.814Z",
     "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Software-Engineer-I--Onsite-_01874854": "2026-09-22T06:09:56.941Z",
     "https://greenhouse.io/aquaticcapitalmanagement/jobs/7990895002?fbclid=PAQ0xDSwK38VtleHRuA2FlbQIxMQABpwFCtP3w0jUMJ2UyUfRb7jqEW6gF5Rr31twvg5geVxUyYXlmmQrGSEf9O3Pw_aem_MfePXp-UnrQgRcTvm_Lh4Q": "2026-09-29T21:22:43.551Z",
@@ -42176,7 +42162,6 @@
     "https://greenhouse.io/oneimaging/jobs/4405032009": "2026-10-07T23:48:26.205Z",
     "https://greenhouse.io/rendezvousrobotics/jobs/4328555009": "2026-10-01T23:09:10.365Z",
     "https://greenhouse.io/scoutai/jobs/4643333008": "2026-10-01T23:09:10.365Z",
-    "https://greenhouse.io/sironamedical/jobs/4736127005": "2026-09-22T01:08:40.255Z",
     "https://greenhouse.io/tenstorrentuniversity/jobs/5186916007": "2026-10-01T23:09:10.365Z",
     "https://greenhouse.io/twitch/jobs/8457711002": "2026-09-29T21:22:43.551Z",
     "https://greenhouse.io/twitch/jobs/8459320002": "2026-09-29T05:38:43.484Z",
@@ -42193,7 +42178,6 @@
     "https://jobs.l3harris.com/job/Montreal-Software-Engineer-Queb-H4T-1G5/1427503700/?ats=successfactors": "2026-10-05T02:10:51.750Z",
     "https://jobs.l3harris.com/job/Salt-Lake-City-Sr-Associate,-Software-Engineer-UT-84116/1425107000/?ats=successfactors": "2026-09-30T05:57:38.795Z",
     "https://jobs.lever.co/make-rain/b45f954e-19df-45b1-8748-c8ae442a2e8b": "2026-09-24T17:51:04.764Z",
-    "https://jobs.smartrecruiters.com/Canva/6000000001289889": "2026-09-22T01:08:40.255Z",
     "https://jobs.stryten.com/jobs/5799?icims=1": "2026-10-10T06:31:33.885Z",
     "https://legalshieldcorp.wd1.myworkdayjobs.com/en-US/lsc/job/Remote-Job-Posting/Software-Engineer_R0002820": "2026-10-10T06:31:33.885Z",
     "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Entry-Level-Computer-Scientist_R-00190248": "2026-10-08T22:26:29.171Z",
@@ -42204,7 +42188,6 @@
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-OR-Hillsboro/Systems-Software-Engineer---New-College-Grad-2026_JR2017083": "2026-10-06T16:48:25.904Z",
     "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Software-Engineer--Simulation-and-Virtualization--RDSS-Intern-_JR2025783": "2026-09-22T11:32:18.603Z",
     "https://nwis.wd12.myworkdayjobs.com/NW/job/Sterling-VA/Software-Engineer-I_JR101958": "2026-09-22T06:09:56.941Z",
-    "https://otppb.wd3.myworkdayjobs.com/OntarioTeachers_Careers/job/Toronto-Canada/Intern---Portfolio-Engineering--Capital-Markets--CMIA--January-2027---8-months-_7193": "2026-09-22T01:08:40.255Z",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Support-Specialist_REQ_0000077999-2": "2026-10-10T06:31:33.885Z",
     "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Operations-Research-Undersea-Systems-Analyst_REQ_0000081646-1": "2026-10-10T06:31:33.885Z",
     "https://repligen.wd108.myworkdayjobs.com/Repligen_Careers/job/Bridgewater-NJ/Software-Developer-I_R-583": "2026-09-22T06:09:56.941Z",
@@ -42238,7 +42221,6 @@
     "req:bytedance:7671034858089040181": "2026-10-01T00:38:48.440Z",
     "req:caci:330802": "2026-10-06T21:22:28.571Z",
     "req:cae:123477": "2026-10-10T06:31:33.885Z",
-    "req:canva:6000000001289889": "2026-09-22T01:08:40.255Z",
     "req:charles schwab:126227": "2026-10-05T08:57:33.968Z",
     "req:charles schwab:126228": "2026-10-05T02:10:51.750Z",
     "req:charles schwab:126708": "2026-10-09T02:21:40.162Z",
@@ -42290,13 +42272,10 @@
     "req:rtx:01874565": "2026-10-10T06:31:33.885Z",
     "req:rtx:01874854": "2026-09-22T06:09:56.941Z",
     "req:rtx:01874924": "2026-10-10T06:31:33.885Z",
-    "req:rtx:01874936": "2026-09-22T01:08:40.255Z",
     "req:rtx:01874953": "2026-10-08T10:55:11.077Z",
-    "req:rtx:01874955": "2026-09-22T01:08:40.255Z",
     "req:rtx:01875743": "2026-09-23T04:58:30.403Z",
     "req:rtx:01875780": "2026-09-23T04:58:30.403Z",
     "req:scout ai:4643333008": "2026-10-01T23:09:10.365Z",
-    "req:sirona medical:4736127005": "2026-09-22T01:08:40.255Z",
     "req:slice slicelife com:7547313": "2026-09-22T11:32:18.603Z",
     "req:slice slicelife com:8220121": "2026-09-22T11:32:18.603Z",
     "req:tenstorrent:5186916007": "2026-10-01T23:09:10.365Z",
@@ -42452,7 +42431,6 @@
     "role:oneimaging:associate data engineer georgia only tech": "2026-10-07T23:48:26.205Z",
     "role:oneimaging:associate engineer full georgia only software stack tech": "2026-10-07T19:38:18.521Z",
     "role:oneimaging:associate engineer only software uf": "2026-10-07T19:38:18.521Z",
-    "role:ontario teachers pension plan:capital cmia engineer intern markets portfolio": "2026-09-22T01:08:40.255Z",
     "role:palantir:at deployed engineer forward intern palantir software year": "2026-10-14T19:31:36.616Z",
     "role:palantir:commercial deployed engineer forward intern palantir software": "2026-10-14T19:31:36.616Z",
     "role:palantir:deployed engineer forward france intern software": "2026-09-22T11:32:18.603Z",
@@ -42476,7 +42454,6 @@
     "role:robinhood:backend developer intern op software": "2026-10-14T05:21:59.796Z",
     "role:robinhood:backend developer intern software": "2026-10-14T05:21:59.796Z",
     "role:robinhood:developer intern software web": "2026-10-14T05:21:59.796Z",
-    "role:rtx:1 ami analytics and engineer intelligence machine research": "2026-09-22T01:08:40.255Z",
     "role:rtx:1 engineer hardware in loop software the": "2026-10-10T06:31:33.885Z",
     "role:rtx:1 engineer i integration software system": "2026-10-10T06:31:33.885Z",
     "role:rtx:1 engineer software solutions test": "2026-09-30T05:57:38.795Z",
@@ -42491,7 +42468,6 @@
     "role:singlestore:engine engineer intern mit software": "2026-10-06T16:48:25.904Z",
     "role:singlestore:engine engineer intern software": "2026-10-21T20:06:23.401Z",
     "role:singlestore:engineer helios intern software": "2026-10-21T16:00:21.951Z",
-    "role:sirona medical:engineer go market to": "2026-09-22T01:08:40.255Z",
     "role:slice slicelife com:and deploy developer run software": "2026-09-22T11:32:18.603Z",
     "role:slice slicelife com:developer services software staff": "2026-09-22T11:32:18.603Z",
     "role:sony:engineer intern software": "2026-09-23T00:27:47.619Z",
@@ -42520,7 +42496,6 @@
     "role:the nuclear:engineer intern software": "2026-09-22T11:32:18.603Z",
     "role:tiktok:ads bs engineer infrastructure intern ms software": "2026-09-22T06:09:56.941Z",
     "role:tiktok:architecture commerce data e engineer intern software": "2026-09-22T11:32:18.603Z",
-    "role:tiktok:crm engineer frontend global intern project software": "2026-09-22T01:08:40.255Z",
     "role:tiktok:data engineer infra intern search software tiktok": "2026-09-22T11:32:18.603Z",
     "role:tower research:developer intern quantitative": "2026-09-22T11:32:18.603Z",
     "role:tracebit:careers early engineer founding": "2026-09-22T15:40:41.893Z",
@@ -42543,7 +42518,6 @@
     "role:wex:ai and cloud engineer graduate intern master s software": "2026-10-05T17:48:19.230Z",
     "role:wex:engineer fullstack intern software undergraduate": "2026-10-05T17:48:19.230Z",
     "role:yotta labs:engineer intern research": "2026-09-22T11:32:18.603Z",
-    "smartrecruiters:6000000001289889": "2026-09-22T01:08:40.255Z",
     "workable:846F99F456": "2026-09-22T11:32:18.603Z",
     "workable:AA3FB20456": "2026-09-22T06:09:56.941Z",
     "workday:accenture:R00343768": "2026-09-28T05:51:55.735Z",
@@ -42566,7 +42540,6 @@
     "workday:bmo:R260026715": "2026-09-22T06:09:56.941Z",
     "workday:boeing:JR2026500069": "2026-09-23T04:58:30.403Z",
     "workday:caci:330802": "2026-10-06T21:22:28.571Z",
-    "workday:cadence:R56029": "2026-09-22T01:08:40.255Z",
     "workday:cae:123477": "2026-10-10T06:31:33.885Z",
     "workday:cai:R8481": "2026-09-22T15:40:41.893Z",
     "workday:capitalone:R1000592": "2026-10-06T21:22:28.571Z",
@@ -42597,9 +42570,7 @@
     "workday:globalhr:01874565": "2026-10-10T06:31:33.885Z",
     "workday:globalhr:01874854": "2026-09-22T06:09:56.941Z",
     "workday:globalhr:01874924": "2026-10-10T06:31:33.885Z",
-    "workday:globalhr:01874936": "2026-09-22T01:08:40.255Z",
     "workday:globalhr:01874953": "2026-10-08T10:55:11.077Z",
-    "workday:globalhr:01874955": "2026-09-22T01:08:40.255Z",
     "workday:globalhr:01875743": "2026-09-23T04:58:30.403Z",
     "workday:globalhr:01875780": "2026-09-23T04:58:30.403Z",
     "workday:guidestone:R1989": "2026-09-23T00:27:47.619Z",
@@ -42634,7 +42605,6 @@
     "workday:nvidia:JR2025914": "2026-09-22T19:08:45.590Z",
     "workday:nvidia:JR2026218": "2026-09-23T00:27:47.619Z",
     "workday:nwis:JR101958": "2026-09-22T06:09:56.941Z",
-    "workday:otppb:7193": "2026-09-22T01:08:40.255Z",
     "workday:psu:REQ_0000077999": "2026-10-10T06:31:33.885Z",
     "workday:psu:REQ_0000081646": "2026-10-10T06:31:33.885Z",
     "workday:repligen:R-583": "2026-09-22T06:09:56.941Z",
@@ -43655,6 +43625,8 @@
     "https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineering-Intern--Summer-2027-_01874696": "2026-10-10T06:31:33.885Z",
     "workday:globalhr:01874696": "2026-10-10T06:31:33.885Z",
     "req:rtx:01874696": "2026-10-10T06:31:33.885Z",
+    "canonical:70c88eb83603c29c": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002": "2026-10-21T23:15:17.284Z",
     "role:spacex:engineer graduate new software starfall": "2026-10-21T05:59:32.073Z",
     "canonical:b1e3b8e86a13bdd4": "2026-10-10T06:31:33.885Z",
     "https://careers.garmin.com/jobs/20255?icims=1": "2026-10-10T06:31:33.885Z",
@@ -46759,11 +46731,6 @@
     "greenhouse:4333179009": "2026-10-10T06:31:33.885Z",
     "req:advanced space:4333179009": "2026-10-10T06:31:33.885Z",
     "role:advanced space:devops intern": "2026-10-10T06:31:33.885Z",
-    "canonical:f76a9da7e6927331": "2026-10-21T20:06:23.401Z",
-    "https://greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007": "2026-10-21T20:06:23.401Z",
-    "greenhouse:5257690007": "2026-10-21T20:06:23.401Z",
-    "req:anduril:5257690007": "2026-10-21T20:06:23.401Z",
-    "role:anduril:engineer intern systems": "2026-10-21T20:06:23.401Z",
     "canonical:32b535ad9711e7fa": "2026-10-10T06:31:33.885Z",
     "canonical:faeb4617b3e9245b": "2026-10-10T06:31:33.885Z",
     "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016392": "2026-10-10T06:31:33.885Z",
@@ -47576,7 +47543,6 @@
     "canonical:c5e651315d4d538b": "2026-10-14T15:16:56.915Z",
     "https://www.google.com/about/careers/applications/jobs/results/96710280632771270-software-engineer-ii-infrastructure?target_level=EARLY&target_level=INTERN&page=5": "2026-10-14T15:16:56.915Z",
     "role:google:engineer ii infrastructure software": "2026-10-14T15:16:56.915Z",
-    "https://greenhouse.io/andurilindustries/jobs/5255902007?gh_jid=5255902007": "2026-10-21T20:06:23.401Z",
     "canonical:6e500465eacabd0f": "2026-10-10T06:31:33.885Z",
     "https://careers.jhuapl.edu/jobs/59779?icims=1": "2026-10-10T06:31:33.885Z",
     "role:johns hopkins applied physics laboratory:capabilities cyber development engineer intern software": "2026-10-10T06:31:33.885Z",
@@ -48411,11 +48377,6 @@
     "role:gcm grosvenor:engineer intern software": "2026-10-10T06:31:33.885Z",
     "canonical:c55308f247ec035a": "2026-10-10T06:31:33.885Z",
     "role:hp iq:engineer intern security software": "2026-10-10T06:31:33.885Z",
-    "canonical:d3b4970969e1fc53": "2026-10-21T20:06:23.401Z",
-    "https://greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007": "2026-10-21T20:06:23.401Z",
-    "greenhouse:5262340007": "2026-10-21T20:06:23.401Z",
-    "req:anduril:5262340007": "2026-10-21T20:06:23.401Z",
-    "role:anduril:career early engineer systems": "2026-10-21T20:06:23.401Z",
     "https://careers.docusign.com/jobs/30513?icims=1": "2026-10-10T06:31:33.885Z",
     "canonical:1ed51fc9a1da634c": "2026-10-10T06:31:33.885Z",
     "canonical:6a6f0f1578b49667": "2026-10-10T06:31:33.885Z",
@@ -48636,7 +48597,6 @@
     "canonical:0474b422b5ca66a9": "2026-10-15T23:58:04.250Z",
     "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033-1": "2026-10-20T11:54:04.641Z",
     "role:kla:characterization coating intern research scientist": "2026-10-15T21:51:53.501Z",
-    "https://greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007": "2026-10-21T20:06:23.401Z",
     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision-Machine-Learning-Intern_2641921-1": "2026-10-21T20:06:23.401Z",
     "https://jobs.smartrecruiters.com/Grab/744000155475389": "2026-10-16T03:07:18.126Z",
     "smartrecruiters:744000155475389": "2026-10-16T03:07:18.126Z",
@@ -48793,6 +48753,11 @@
     "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Microarchitecture-and-Design-Engineer---AI-SoC_JR0287996": "2026-10-21T11:19:53.876Z",
     "workday:intel:JR0287996": "2026-10-21T11:19:53.876Z",
     "role:intel:ai and design engineer microarchitecture soc": "2026-10-21T11:19:53.876Z",
+    "canonical:77cbe87fe69def18": "2026-10-21T23:15:17.284Z",
+    "https://greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002": "2026-10-21T23:15:17.284Z",
+    "greenhouse:8893406002": "2026-10-21T23:15:17.284Z",
+    "req:spacex:8893406002": "2026-10-21T23:15:17.284Z",
+    "role:spacex:engineer graduate infrastructure new": "2026-10-21T23:15:17.284Z",
     "https://amazon.jobs/en/jobs/10581332/2027-software-dev-engineer-intern-united-kingdom": "2026-10-19T06:09:46.904Z",
     "amazon:10581332": "2026-10-19T06:09:46.904Z",
     "req:amazon:10581332": "2026-10-19T06:09:46.904Z",
@@ -49652,10 +49617,10 @@
       ]
     },
     {
-      "id": "canonical:a1463d846fbcc734",
+      "id": "canonical:92e7af06463e4163",
       "title": "Campus C++ Software Engineer (Intern)",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027946",
-      "location": "Singapore",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027860",
+      "location": "Hong Kong; Shanghai",
       "department": "",
       "company": "Jump Trading",
       "score": 85,
@@ -49665,10 +49630,10 @@
       ]
     },
     {
-      "id": "canonical:92e7af06463e4163",
+      "id": "canonical:a1463d846fbcc734",
       "title": "Campus C++ Software Engineer (Intern)",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027860",
-      "location": "Hong Kong; Shanghai",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027946",
+      "location": "Singapore",
       "department": "",
       "company": "Jump Trading",
       "score": 85,
@@ -49867,18 +49832,6 @@
       ]
     },
     {
-      "id": "canonical:2be710765affefcc",
-      "title": "Campus Systems Engineer (Intern)",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8000323",
-      "location": "London; Amsterdam",
-      "department": "",
-      "company": "Jump Trading",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
       "id": "canonical:4d567555739a50bd",
       "title": "Campus Systems Engineer (Intern)",
       "url": "https://www.jumptrading.com/hr/job?gh_jid=8027952",
@@ -49903,20 +49856,15 @@
       ]
     },
     {
-      "id": "canonical:d7f4d0fccfb1c39a",
-      "title": "Campus UI Software Engineer Intern",
-      "url": "https://boards.greenhouse.io/embed/job_app?token=7974943",
-      "location": "London, UK",
-      "department": "Software",
+      "id": "canonical:2be710765affefcc",
+      "title": "Campus Systems Engineer (Intern)",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8000323",
+      "location": "London; Amsterdam",
+      "department": "",
       "company": "Jump Trading",
-      "aliases": [
-        "https://www.jumptrading.com/hr/job?gh_jid=7974943"
-      ],
-      "score": 93,
+      "score": 75,
       "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
+        "SWE-aligned"
       ]
     },
     {
@@ -49937,14 +49885,14 @@
       ]
     },
     {
-      "id": "canonical:1d41c103b87b651a",
-      "title": "Software Developer Intern",
-      "url": "https://job-boards.greenhouse.io/drweng/jobs/7992936",
-      "location": "Chicago, IL",
+      "id": "canonical:d7f4d0fccfb1c39a",
+      "title": "Campus UI Software Engineer Intern",
+      "url": "https://boards.greenhouse.io/embed/job_app?token=7974943",
+      "location": "London, UK",
       "department": "Software",
-      "company": "DRW",
+      "company": "Jump Trading",
       "aliases": [
-        "https://www.drw.com/work-at-drw/listings/software-developer-intern-3467328"
+        "https://www.jumptrading.com/hr/job?gh_jid=7974943"
       ],
       "score": 93,
       "scoreReasons": [
@@ -49971,6 +49919,20 @@
       ]
     },
     {
+      "id": "canonical:bd72b8a6944f6777",
+      "title": "Software Developer Intern",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
+      "location": "London, UK",
+      "department": "Software",
+      "company": "DRW",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:75d93cb6dc467034",
       "title": "Software Developer Intern",
       "url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
@@ -49985,12 +49947,15 @@
       ]
     },
     {
-      "id": "canonical:bd72b8a6944f6777",
+      "id": "canonical:1d41c103b87b651a",
       "title": "Software Developer Intern",
-      "url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
-      "location": "London, UK",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/7992936",
+      "location": "Chicago, IL",
       "department": "Software",
       "company": "DRW",
+      "aliases": [
+        "https://www.drw.com/work-at-drw/listings/software-developer-intern-3467328"
+      ],
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -50692,6 +50657,38 @@
       ]
     },
     {
+      "id": "canonical:08e23c82c640a609",
+      "title": "Software Engineer Intern - Summer 2027",
+      "url": "https://netflix.wd108.myworkdayjobs.com/en-US/netflix/job/Los-Gatos/Software-Engineer-Intern---Summer-2027_JR42989",
+      "location": "Los Gatos, CA",
+      "department": "Engineering",
+      "company": "Netflix",
+      "aliases": [
+        "canonical:8a4f6dc3cea2ddd7",
+        "https://explore.jobs.netflix.net/careers/job/790318904468",
+        "req:netflix:790318904468"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:bdc4c085bd1d62db",
+      "title": "Machine Learning/AI Infrastructure Engineering Intern (AI Platform) PhD, Winter 2027",
+      "url": "https://explore.jobs.netflix.net/careers/job/790317917022",
+      "location": "Los Gatos,California,United States of America",
+      "department": "Engineering",
+      "company": "Netflix",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:549ef6a5f6937c16",
       "title": "Intern, Software Engineer",
       "url": "https://jobs.smartrecruiters.com/Grab/744000155926216",
@@ -50766,21 +50763,6 @@
       ]
     },
     {
-      "id": "canonical:d19545db62bdc3b4",
-      "title": "PhD Graduate Quantitative Researcher",
-      "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8213037",
-      "location": "Hong Kong",
-      "department": "",
-      "company": "Flow Traders",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:5826a425d15d5c11",
       "title": "Quantitative Researcher",
       "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8156203",
@@ -50794,6 +50776,21 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:d19545db62bdc3b4",
+      "title": "PhD Graduate Quantitative Researcher",
+      "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8213037",
+      "location": "Hong Kong",
+      "department": "",
+      "company": "Flow Traders",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
         "direct ATS"
       ]
     },
@@ -50911,6 +50908,20 @@
       ]
     },
     {
+      "id": "canonical:1b33b491fc7263cf",
+      "title": "Software Engineering Intern (Summer 2027) ",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
+      "location": "Doha, Qatar ",
+      "department": "",
+      "company": "Scale AI",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:ffadb843c21bd341",
       "title": "Software Engineer Intern - Summer 2027",
       "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
@@ -50920,20 +50931,6 @@
       "aliases": [
         "canonical:77fe08ffc47bcf55"
       ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:1b33b491fc7263cf",
-      "title": "Software Engineering Intern (Summer 2027) ",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
-      "location": "Doha, Qatar ",
-      "department": "",
-      "company": "Scale AI",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -50959,11 +50956,11 @@
       ]
     },
     {
-      "id": "canonical:f72ac2c518d6964f",
-      "title": "Software Engineer New Grad",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
-      "location": "London, UK",
-      "department": "Software",
+      "id": "canonical:8d7d69128e29dfb4",
+      "title": "Software Engineer - New Grad",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005",
+      "location": "Doha, Qatar ",
+      "department": "",
       "company": "Scale AI",
       "score": 99,
       "scoreReasons": [
@@ -50989,11 +50986,11 @@
       ]
     },
     {
-      "id": "canonical:8d7d69128e29dfb4",
-      "title": "Software Engineer - New Grad",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005",
-      "location": "Doha, Qatar ",
-      "department": "",
+      "id": "canonical:f72ac2c518d6964f",
+      "title": "Software Engineer New Grad",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
+      "location": "London, UK",
+      "department": "Software",
       "company": "Scale AI",
       "score": 99,
       "scoreReasons": [
@@ -52935,19 +52932,6 @@
       ]
     },
     {
-      "id": "canonical:5fe0f826cda230bd",
-      "title": "2027 Summer Intern, BS/MS, Software Engineering, Commercialization",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8268204",
-      "location": "Warsaw, Poland",
-      "department": "",
-      "company": "Waymo",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
       "id": "canonical:d5a614f244b80ad7",
       "title": "Software Engineering Intern - Commercialization",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8198218",
@@ -52957,6 +52941,19 @@
       "aliases": [
         "canonical:8f6170efc6bc335e"
       ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:5fe0f826cda230bd",
+      "title": "2027 Summer Intern, BS/MS, Software Engineering, Commercialization",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8268204",
+      "location": "Warsaw, Poland",
+      "department": "",
+      "company": "Waymo",
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -53974,22 +53971,6 @@
       ]
     },
     {
-      "id": "canonical:87df765ec2d80d82",
-      "title": "Data Scientist Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194283",
-      "location": "Seattle, WA / South SF / NYC",
-      "department": "AI/ML/Data",
-      "company": "Stripe",
-      "aliases": [
-        "canonical:8dd38a0c2ce53487"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
       "id": "canonical:8534725b4fb87e5b",
       "title": "Data Scientist Intern",
       "url": "https://stripe.com/jobs/search?gh_jid=8194285",
@@ -53998,6 +53979,22 @@
       "company": "Stripe",
       "aliases": [
         "canonical:2c40ec8b098abbab"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:87df765ec2d80d82",
+      "title": "Data Scientist Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194283",
+      "location": "Seattle, WA / South SF / NYC",
+      "department": "AI/ML/Data",
+      "company": "Stripe",
+      "aliases": [
+        "canonical:8dd38a0c2ce53487"
       ],
       "score": 85,
       "scoreReasons": [
@@ -54020,22 +54017,6 @@
       ]
     },
     {
-      "id": "canonical:caf5e25513e7b970",
-      "title": "Software Engineer",
-      "url": "https://stripe.com/jobs/search?gh_jid=8212517",
-      "location": "Toronto, ON, Canada",
-      "department": "Software",
-      "company": "Stripe",
-      "aliases": [
-        "canonical:128ea6e33dce55c2"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
       "id": "canonical:df7294fbd93455be",
       "title": "Software Engineer - Early Career - Immediate Start",
       "url": "https://stripe.com/jobs/search?gh_jid=8212508",
@@ -54052,11 +54033,27 @@
       ]
     },
     {
-      "id": "canonical:e8a5b9fc6e1a4de2",
-      "title": "Software Engineer, Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8031833",
-      "location": "Bengaluru",
-      "department": "",
+      "id": "canonical:caf5e25513e7b970",
+      "title": "Software Engineer",
+      "url": "https://stripe.com/jobs/search?gh_jid=8212517",
+      "location": "Toronto, ON, Canada",
+      "department": "Software",
+      "company": "Stripe",
+      "aliases": [
+        "canonical:128ea6e33dce55c2"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:8628737f8939c967",
+      "title": "Software Engineer Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130867",
+      "location": "London, UK",
+      "department": "Software",
       "company": "Stripe",
       "score": 85,
       "scoreReasons": [
@@ -54078,11 +54075,11 @@
       ]
     },
     {
-      "id": "canonical:8628737f8939c967",
-      "title": "Software Engineer Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130867",
-      "location": "London, UK",
-      "department": "Software",
+      "id": "canonical:e8a5b9fc6e1a4de2",
+      "title": "Software Engineer, Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8031833",
+      "location": "Bengaluru",
+      "department": "",
       "company": "Stripe",
       "score": 85,
       "scoreReasons": [
@@ -54117,19 +54114,6 @@
       ]
     },
     {
-      "id": "canonical:dcdffbf0f5d02936",
-      "title": "Software Engineer Intern - Summer or Winter",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130805",
-      "location": "Toronto, ON, Canada",
-      "department": "Software",
-      "company": "Stripe",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
       "id": "canonical:3129b32f37837532",
       "title": "Software Engineer Intern - Summer or Winter",
       "url": "https://stripe.com/jobs/search?gh_jid=8128745",
@@ -54147,17 +54131,16 @@
       ]
     },
     {
-      "id": "canonical:d2da0508b4983912",
-      "title": "Software Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8160776",
-      "location": "Singapore",
-      "department": "",
+      "id": "canonical:dcdffbf0f5d02936",
+      "title": "Software Engineer Intern - Summer or Winter",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+      "location": "Toronto, ON, Canada",
+      "department": "Software",
       "company": "Stripe",
-      "score": 91,
+      "score": 85,
       "scoreReasons": [
         "SWE-aligned",
-        "high-signal role",
-        "new grad"
+        "high-signal role"
       ]
     },
     {
@@ -54197,11 +54180,11 @@
       ]
     },
     {
-      "id": "canonical:f1b7875beb4816bc",
-      "title": "Software Engineer New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130930",
-      "location": "London, UK",
-      "department": "Software",
+      "id": "canonical:813e5792c4ee4443",
+      "title": "Software Engineer, New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
+      "location": "Dublin",
+      "department": "",
       "company": "Stripe",
       "score": 91,
       "scoreReasons": [
@@ -54225,10 +54208,24 @@
       ]
     },
     {
-      "id": "canonical:813e5792c4ee4443",
+      "id": "canonical:f1b7875beb4816bc",
+      "title": "Software Engineer New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130930",
+      "location": "London, UK",
+      "department": "Software",
+      "company": "Stripe",
+      "score": 91,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad"
+      ]
+    },
+    {
+      "id": "canonical:d2da0508b4983912",
       "title": "Software Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
-      "location": "Dublin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8160776",
+      "location": "Singapore",
       "department": "",
       "company": "Stripe",
       "score": 91,
@@ -55470,6 +55467,170 @@
       ]
     },
     {
+      "id": "canonical:f61ef83d7dd60ea6",
+      "title": "Early Career Software Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4802146007",
+      "location": "Newport Beach, CA",
+      "department": "Software",
+      "company": "Anduril",
+      "aliases": [
+        "canonical:2777222a56a4574d",
+        "https://greenhouse.io/andurilindustries/jobs/4802146007?gh_jid=4802146007"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:aab5c1632cf1cef2",
+      "title": "Early Career Firmware Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246141007",
+      "location": "Costa Mesa, CA",
+      "department": "Hardware",
+      "company": "Anduril",
+      "aliases": [
+        "https://greenhouse.io/andurilindustries/jobs/5246141007?gh_jid=5246141007"
+      ],
+      "score": 83,
+      "scoreReasons": [
+        "SWE-aligned",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:02e303d9221d195a",
+      "title": "Early Career Flight Software Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007",
+      "location": "Costa Mesa, CA",
+      "department": "Hardware",
+      "company": "Anduril",
+      "aliases": [
+        "https://greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:a28114cd2279335a",
+      "title": "Software Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5162263007",
+      "location": "Boston, MA / Seattle, WA / Newport Beach, CA / Irvine, CA / Atlanta, GA",
+      "department": "Software",
+      "company": "Anduril",
+      "aliases": [
+        "canonical:8ce5c5128297d3ca",
+        "https://greenhouse.io/andurilindustries/jobs/5162263007?gh_jid=5162263007"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:d3b4970969e1fc53",
+      "title": "2027 Early Career Systems Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007",
+      "location": "Boston, Massachusetts, United States; Boulder, Colorado, United States; Costa Mesa, California, United States; Foothill Ranch, California, United States; Huntsville, Alabama, United States; Reston, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+      "department": "",
+      "company": "Anduril",
+      "score": 83,
+      "scoreReasons": [
+        "SWE-aligned",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:47a097e039c07966",
+      "title": "Firmware Engineer Intern",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007",
+      "location": "Costa Mesa, CA",
+      "department": "Hardware",
+      "company": "Anduril",
+      "aliases": [
+        "https://greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007"
+      ],
+      "score": 83,
+      "scoreReasons": [
+        "SWE-aligned",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:5575df42862145e2",
+      "title": "Flight Software Engineer Intern",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239083007",
+      "location": "Costa Mesa, CA",
+      "department": "Hardware",
+      "company": "Anduril",
+      "aliases": [
+        "https://greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:3f9244d9c8701c2e",
+      "title": "Software Engineer Intern",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007",
+      "location": "Boston, MA / Seattle, WA / Newport Beach, CA / Irvine, CA / Reston, VA / Atlanta, GA",
+      "department": "Software",
+      "company": "Anduril",
+      "aliases": [
+        "canonical:39f60567540d2f24",
+        "canonical:cc3f7f00f37ae10b",
+        "https://greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:0155660cf919fa36",
+      "title": "Software Engineer Intern",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5255902007",
+      "location": "London, UK",
+      "department": "Software",
+      "company": "Anduril",
+      "aliases": [
+        "https://greenhouse.io/andurilindustries/jobs/5255902007?gh_jid=5255902007"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:f76a9da7e6927331",
+      "title": "2027 Systems Engineer Intern",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007",
+      "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
+      "department": "",
+      "company": "Anduril",
+      "score": 83,
+      "scoreReasons": [
+        "SWE-aligned",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:5fd92038a2e849c7",
       "title": "Software Engineer, Agent (New Grad)",
       "url": "https://jobs.ashbyhq.com/sierra/0ff928f7-cca0-4d2b-ae64-c07277ff5252",
@@ -55826,287 +55987,6 @@
       ]
     },
     {
-      "id": "canonical:77cbe87fe69def18",
-      "title": "New Graduate Engineer, Infrastructure ",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002",
-      "location": "Starbase, TX",
-      "department": "",
-      "company": "SpaceX",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:43d687b94e0ab208",
-      "title": "New Graduate Engineer, Security Software (Starshield) ",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002",
-      "location": "Washington, DC",
-      "department": "",
-      "company": "SpaceX",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:b2b48070c0d91da2",
-      "title": "New Graduate Engineer, Security Software (Starshield) ",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002",
-      "location": "Hawthorne, CA",
-      "department": "",
-      "company": "SpaceX",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:d1a27599897ccd8d",
-      "title": "New Graduate Engineer - Software",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8493079002",
-      "location": "West Athens, CA",
-      "department": "Hardware",
-      "company": "SpaceX",
-      "aliases": [
-        "canonical:a06ff7d34ddacf39",
-        "https://greenhouse.io/spacex/jobs/8493079002?gh_jid=8493079002"
-      ],
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:2cb879f2039b951e",
-      "title": "Software Engineer New Grad - Software - Starlink",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696097002",
-      "location": "Bastrop, TX",
-      "department": "Software",
-      "company": "SpaceX",
-      "aliases": [
-        "canonical:76aaa72949509efc",
-        "https://greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002"
-      ],
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:6f052f41bfe12eb1",
-      "title": "Software Engineer New Grad - Software",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696058002",
-      "location": "Redmond, WA",
-      "department": "Hardware",
-      "company": "SpaceX",
-      "aliases": [
-        "canonical:ff94ce3e3a61871d",
-        "https://greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002"
-      ],
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:1659145d5a3bb946",
-      "title": "Software Engineer New Grad - Software - Starlink",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696080002",
-      "location": "Palo Alto, CA",
-      "department": "Hardware",
-      "company": "SpaceX",
-      "aliases": [
-        "canonical:65b7744d39e701da",
-        "https://greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002"
-      ],
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:6f65a1c6122410f1",
-      "title": "Software Engineer New Grad - Software - Application Software",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8730567002",
-      "location": "Hawthorne, CA",
-      "department": "Software",
-      "company": "SpaceX",
-      "aliases": [
-        "canonical:fb01bf97eeabc1a1",
-        "https://greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002"
-      ],
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:9e3d2558ee1b8bbf",
-      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002",
-      "location": "Hawthorne, CA",
-      "department": "",
-      "company": "SpaceX",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:e5fc71d7f2747338",
-      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002",
-      "location": "Redmond, WA",
-      "department": "",
-      "company": "SpaceX",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:5c783175efb2d21d",
-      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002",
-      "location": "Bastrop, TX",
-      "department": "",
-      "company": "SpaceX",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:84beb60eb4400bde",
-      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
-      "location": "Palo Alto, CA",
-      "department": "",
-      "company": "SpaceX",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:7a08d20a7000530a",
-      "title": "Software Engineer New Grad - Software - Starfall",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8854394002",
-      "location": "Hawthorne, CA",
-      "department": "Hardware",
-      "company": "SpaceX",
-      "aliases": [
-        "canonical:70c88eb83603c29c",
-        "https://greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002"
-      ],
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:f2d1867fa59bed95",
-      "title": "Software Engineer New Grad - Software - Starship",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8743362002",
-      "location": "Hawthorne, CA",
-      "department": "Software",
-      "company": "SpaceX",
-      "aliases": [
-        "canonical:59a779057245b873",
-        "https://greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002"
-      ],
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:6c1d9b5740c75774",
-      "title": "Software Engineer New Grad - Software",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8729121002",
-      "location": "Brownsville, TX",
-      "department": "Software",
-      "company": "SpaceX",
-      "aliases": [
-        "canonical:add981c52fbf5a78",
-        "https://greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002"
-      ],
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:8126a7438f2a003c",
-      "title": "Software Engineering Intern/Co-op",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8621757002",
-      "location": "Palo Alto, CA / Bastrop, TX / Irvine, CA / Cape Canaveral, FL / Brownsville, TX / Redmond, WA / McGregor, TX / Hawthorne, CA",
-      "department": "Software",
-      "company": "SpaceX",
-      "aliases": [
-        "canonical:0c2f1d7fdd81d47c",
-        "canonical:bdfcd53d33a68528",
-        "canonical:be7df9f945478de0",
-        "greenhouse:8621756002",
-        "https://greenhouse.io/spacex/jobs/8621756002",
-        "https://greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002",
-        "https://greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002",
-        "req:spacex:8621756002"
-      ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:f35f2843af333d79",
       "title": "Backend Services Programmer Intern",
       "url": "https://epicgames.com/careers/jobs/6183293004?gh_jid=6183293004",
@@ -56157,10 +56037,10 @@
       ]
     },
     {
-      "id": "canonical:581198e461f355b3",
+      "id": "canonical:12501bdb826e1e5f",
       "title": "Machine Learning Intern",
-      "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
-      "location": "London,England,United Kingdom",
+      "url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
+      "location": "Montreal,Quebec,Canada",
       "department": "",
       "company": "Epic Games",
       "score": 85,
@@ -56170,10 +56050,10 @@
       ]
     },
     {
-      "id": "canonical:12501bdb826e1e5f",
+      "id": "canonical:581198e461f355b3",
       "title": "Machine Learning Intern",
-      "url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
-      "location": "Montreal,Quebec,Canada",
+      "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
+      "location": "London,England,United Kingdom",
       "department": "",
       "company": "Epic Games",
       "score": 85,
@@ -56343,20 +56223,6 @@
       ]
     },
     {
-      "id": "canonical:6a66b864bc99f318",
-      "title": "2027 Internship - Quantitative Researcher (PhD)",
-      "url": "https://job-boards.greenhouse.io/virtu/jobs/7617953002",
-      "location": "Singapore",
-      "department": "",
-      "company": "Virtu Financial",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:47c57e4efacf1a79",
       "title": "Quantitative Researcher Internship",
       "url": "https://job-boards.greenhouse.io/virtu/jobs/8624424002",
@@ -56366,6 +56232,20 @@
       "aliases": [
         "canonical:94fdc81356bd9867"
       ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:6a66b864bc99f318",
+      "title": "2027 Internship - Quantitative Researcher (PhD)",
+      "url": "https://job-boards.greenhouse.io/virtu/jobs/7617953002",
+      "location": "Singapore",
+      "department": "",
+      "company": "Virtu Financial",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -56503,21 +56383,6 @@
       ]
     },
     {
-      "id": "canonical:c5f1b02cccbc6023",
-      "title": "Graduate Software Engineer - DV Commodities",
-      "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719126005",
-      "location": "NYC",
-      "department": "Software",
-      "company": "DV Trading",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:d1f450e28b560159",
       "title": "Graduate Software Engineer",
       "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4742955005",
@@ -56527,6 +56392,21 @@
       "aliases": [
         "canonical:307ebdae9936b535"
       ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:c5f1b02cccbc6023",
+      "title": "Graduate Software Engineer - DV Commodities",
+      "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719126005",
+      "location": "NYC",
+      "department": "Software",
+      "company": "DV Trading",
       "score": 99,
       "scoreReasons": [
         "SWE-aligned",
@@ -56567,15 +56447,14 @@
       ]
     },
     {
-      "id": "canonical:e1c1d6aad06999cd",
-      "title": "Software Engineer Intern",
-      "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
-      "location": "NYC",
+      "id": "canonical:4b3f11e8c942ee2b",
+      "title": "Software Engineer Intern - DV Commodities",
+      "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
+      "location": "London, UK",
       "department": "Software",
       "company": "DV Trading",
       "aliases": [
-        "canonical:1ae79c2525559441",
-        "canonical:ee00289739d527a4"
+        "canonical:6a1509dc10df117c"
       ],
       "score": 93,
       "scoreReasons": [
@@ -56585,14 +56464,15 @@
       ]
     },
     {
-      "id": "canonical:4b3f11e8c942ee2b",
-      "title": "Software Engineer Intern - DV Commodities",
-      "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
-      "location": "London, UK",
+      "id": "canonical:e1c1d6aad06999cd",
+      "title": "Software Engineer Intern",
+      "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
+      "location": "NYC",
       "department": "Software",
       "company": "DV Trading",
       "aliases": [
-        "canonical:6a1509dc10df117c"
+        "canonical:1ae79c2525559441",
+        "canonical:ee00289739d527a4"
       ],
       "score": 93,
       "scoreReasons": [
@@ -57728,24 +57608,6 @@
       ]
     },
     {
-      "id": "canonical:3f9244d9c8701c2e",
-      "title": "Software Engineer Intern",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007",
-      "location": "Boston, MA / Seattle, WA / Newport Beach, CA / Irvine, CA / Reston, VA / Atlanta, GA",
-      "department": "Software",
-      "company": "Anduril",
-      "aliases": [
-        "canonical:cc3f7f00f37ae10b",
-        "https://greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007"
-      ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:2b6b13fd07779d8a",
       "title": "Data Scientist Intern - TikTok Shop User Product DS",
       "url": "https://lifeattiktok.com/search/7532254890627696903",
@@ -58694,6 +58556,37 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:8126a7438f2a003c",
+      "title": "Software Engineering Intern/Co-op",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8621757002",
+      "location": "Palo Alto, CA / Bastrop, TX / Irvine, CA / Cape Canaveral, FL / Brownsville, TX / Redmond, WA / McGregor, TX / Hawthorne, CA",
+      "department": "Software",
+      "company": "SpaceX",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:be7df9f945478de0",
+      "title": "Software Engineer Intern/Co-op",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8621756002",
+      "location": "Palo Alto, CA / Bastrop, TX / Irvine, CA / Cape Canaveral, FL / Brownsville, TX / Redmond, WA / McGregor, TX / Hawthorne, CA",
+      "department": "Software",
+      "company": "SpaceX",
+      "aliases": [
+        "canonical:bdfcd53d33a68528"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
       ]
     },
     {
@@ -61601,20 +61494,6 @@
       ]
     },
     {
-      "id": "canonical:5575df42862145e2",
-      "title": "Flight Software Engineer Intern",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239083007",
-      "location": "Costa Mesa, CA",
-      "department": "Hardware",
-      "company": "Anduril",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:5a965f80dc06a1f2",
       "title": "Research Scientist Intern - Seed Responsible AI",
       "url": "https://jobs.bytedance.com/en/position/7685504461452577077/detail",
@@ -62632,20 +62511,6 @@
       ]
     },
     {
-      "id": "canonical:0155660cf919fa36",
-      "title": "Software Engineer Intern",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5255902007",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Anduril",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:7004a332ab09f7ae",
       "title": "PhD Research Intern - AI-Aided Engineering",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Aided-Engineering---2027_JR2026940",
@@ -63101,25 +62966,6 @@
       ]
     },
     {
-      "id": "canonical:08e23c82c640a609",
-      "title": "Software Engineer Intern - Summer 2027",
-      "url": "https://netflix.wd108.myworkdayjobs.com/en-US/netflix/job/Los-Gatos/Software-Engineer-Intern---Summer-2027_JR42989",
-      "location": "Los Gatos, CA",
-      "department": "Software",
-      "company": "Netflix",
-      "aliases": [
-        "canonical:8a4f6dc3cea2ddd7",
-        "https://explore.jobs.netflix.net/careers/job/790318904468",
-        "req:netflix:790318904468"
-      ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:6561384d8e53186d",
       "title": "Research Intern - Machine Learning for Biology and Healthcare",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
@@ -63192,19 +63038,6 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:47a097e039c07966",
-      "title": "Firmware Engineer Intern",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007",
-      "location": "Costa Mesa, CA",
-      "department": "Hardware",
-      "company": "Anduril",
-      "score": 83,
-      "scoreReasons": [
-        "SWE-aligned",
-        "direct ATS"
       ]
     },
     {
@@ -63800,6 +63633,19 @@
       ]
     },
     {
+      "id": "canonical:32ab942748a8f691",
+      "title": "Applied AI Engineer Intern",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446721664194",
+      "location": "Markham, ON, Canada",
+      "department": "Software",
+      "company": "Qualcomm",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:9f416e88ae96e1ff",
       "title": "Frontend Software Engineer Intern",
       "url": "https://ats.rippling.com/en-GB/rippling/jobs/3fd9615a-d0c7-458c-a0fc-5d9d7f0ce77c",
@@ -64384,6 +64230,21 @@
       ]
     },
     {
+      "id": "canonical:d1a27599897ccd8d",
+      "title": "New Graduate Engineer - Software",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8493079002",
+      "location": "West Athens, CA",
+      "department": "Hardware",
+      "company": "SpaceX",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:93d997137f4e772d",
       "title": "Research Scientist Graduate - Security Flow",
       "url": "https://jobs.bytedance.com/en/position/7582010220022106421/detail",
@@ -64657,20 +64518,6 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:f61ef83d7dd60ea6",
-      "title": "Early Career Software Engineer",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4802146007",
-      "location": "Newport Beach, CA",
-      "department": "Software",
-      "company": "Anduril",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
       ]
     },
     {
@@ -64969,20 +64816,6 @@
       "location": "Ann Arbor, MI",
       "department": "Hardware",
       "company": "KLA Corporation",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:a28114cd2279335a",
-      "title": "Software Engineer",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5162263007",
-      "location": "Boston, MA / Seattle, WA / Newport Beach, CA / Irvine, CA / Atlanta, GA",
-      "department": "Software",
-      "company": "Anduril",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -68162,6 +67995,51 @@
       ]
     },
     {
+      "id": "canonical:6f052f41bfe12eb1",
+      "title": "Software Engineer New Grad - Software",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696058002",
+      "location": "Redmond, WA",
+      "department": "Hardware",
+      "company": "SpaceX",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:1659145d5a3bb946",
+      "title": "Software Engineer New Grad - Software - Starlink",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696080002",
+      "location": "Palo Alto, CA",
+      "department": "Hardware",
+      "company": "SpaceX",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:2cb879f2039b951e",
+      "title": "Software Engineer New Grad - Software - Starlink",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696097002",
+      "location": "Bastrop, TX",
+      "department": "Software",
+      "company": "SpaceX",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:5f20df7dba6b9eed",
       "title": "LLM Post-Training Engineer Graduate - Research & Product",
       "url": "https://lifeattiktok.com/search/7673672141012093189",
@@ -68397,6 +68275,21 @@
         "SWE-aligned",
         "high-signal role",
         "new grad"
+      ]
+    },
+    {
+      "id": "canonical:6f65a1c6122410f1",
+      "title": "Software Engineer New Grad - Software - Application Software",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8730567002",
+      "location": "Hawthorne, CA",
+      "department": "Software",
+      "company": "SpaceX",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
       ]
     },
     {
@@ -68954,20 +68847,6 @@
       ]
     },
     {
-      "id": "canonical:02e303d9221d195a",
-      "title": "Early Career Flight Software Engineer",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007",
-      "location": "Costa Mesa, CA",
-      "department": "Hardware",
-      "company": "Anduril",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:a5e8cd54f7526875",
       "title": "Forward Deployed Engineer New Grad",
       "url": "https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943/application?embed=true",
@@ -69189,7 +69068,9 @@
       "department": "AI/ML/Data",
       "company": "ByteDance",
       "aliases": [
+        "https://jobs.bytedance.com/en/position/7698902624003229957/detail",
         "https://jobs.bytedance.com/en/position/7698902624389482757/detail",
+        "req:bytedance:7698902624003229957",
         "req:bytedance:7698902624389482757"
       ],
       "score": 85,
@@ -69436,6 +69317,21 @@
       ]
     },
     {
+      "id": "canonical:6c1d9b5740c75774",
+      "title": "Software Engineer New Grad - Software",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8729121002",
+      "location": "Brownsville, TX",
+      "department": "Software",
+      "company": "SpaceX",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:9531c803315b5c1a",
       "title": "Associate Database Platform Developer - Database Platform Development",
       "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Wilmington-DE/Associate-Database-Platform-Developer_R266105",
@@ -69544,6 +69440,21 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:f2d1867fa59bed95",
+      "title": "Software Engineer New Grad - Software - Starship",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8743362002",
+      "location": "Hawthorne, CA",
+      "department": "Software",
+      "company": "SpaceX",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
       ]
     },
     {
@@ -69855,19 +69766,6 @@
       ]
     },
     {
-      "id": "canonical:aab5c1632cf1cef2",
-      "title": "Early Career Firmware Engineer",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5246141007",
-      "location": "Costa Mesa, CA",
-      "department": "Hardware",
-      "company": "Anduril",
-      "score": 83,
-      "scoreReasons": [
-        "SWE-aligned",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:4bd5eddbddaec130",
       "title": "Quantitative Researcher Graduate",
       "url": "https://www.optiver.com/join-us/jobs/8451764002/?gh_jid=8451764002",
@@ -70059,6 +69957,21 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:7a08d20a7000530a",
+      "title": "Software Engineer New Grad - Software - Starfall",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8854394002",
+      "location": "Hawthorne, CA",
+      "department": "Hardware",
+      "company": "SpaceX",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
       ]
     },
     {
@@ -72094,6 +72007,20 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:4a77656807157e3b",
+      "title": "Graduate C++ Software Engineer",
+      "url": "https://davincitrading.com/job/graduate-c-software-engineer-2/",
+      "location": "Miami, FL",
+      "department": "",
+      "company": "Da Vinci",
+      "score": 91,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad"
       ]
     },
     {
@@ -74646,10 +74573,6 @@
       "message": "greenhouse oldmissioncapital: HTTP 404"
     },
     {
-      "company": "Netflix",
-      "message": "webview netflix: 31 | \n32 | async function fetchPage(start: number): Promise<EightfoldResponse> {\n33 |   const params = new URLSearchParams({ domain: DOMAIN, start: String(start), num: String(PAGE_SIZE), sort_by: \"relevance\" });\n34 |   for (const t of TEAMS) params.append(\"Teams\", t);\n35 |   const res = await fetch(`${HOST}/api/apply/v2/jobs?${params}`, { headers: { Accept: \"application/json\" } });\n36 |   if (!res.ok) throw new Error(`netflix: HTTP ${res.status} at start=${start}`);\n                              ^\nerror: netflix: HTTP 429 at start=0\n      at fetchPage (/home/runner/work/hiremepls/hiremepls/scripts/webview/netflix.ts:36:26)\n      at async main (/home/runner/work/hiremepls/hiremepls/scripts/webview/netflix.ts:47:24)"
-    },
-    {
       "company": "Microsoft",
       "message": "timed out after 90000ms"
     },
@@ -74678,10 +74601,6 @@
       "message": "greenhouse postman: HTTP 404"
     },
     {
-      "company": "Anduril",
-      "message": "timed out after 20000ms"
-    },
-    {
       "company": "World Labs",
       "message": "greenhouse worldlabs: HTTP 404"
     },
@@ -74696,6 +74615,10 @@
     {
       "company": "Deepset",
       "message": "personio deepset: HTTP 404"
+    },
+    {
+      "company": "SpaceX",
+      "message": "timed out after 20000ms"
     },
     {
       "company": "Hex",
