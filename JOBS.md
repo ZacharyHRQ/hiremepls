@@ -1,6 +1,6 @@
 # Open Internships
 
-**1622** internships across **384/400** companies — last updated 2026-10-24.
+**1622** internships across **383/400** companies — last updated 2026-10-24.
 
 ## Companies
 
@@ -2852,6 +2852,7 @@
 - **Sea Limited**: timed out after 90000ms
 - **DeepMind**: greenhouse deepmind: HTTP 404
 - **Wayve**: greenhouse wayve: HTTP 404
+- **Spotify**: lever spotify: HTTP 500
 - **Nvidia**: timed out after 20000ms
 - **HubSpot**: greenhouse hubspot: HTTP 404
 - **Postman**: greenhouse postman: HTTP 404
