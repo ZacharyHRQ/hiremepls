@@ -1,6 +1,6 @@
 # Open Internships
 
-**1664** internships across **385/400** companies — last updated 2026-10-25.
+**1669** internships across **385/400** companies — last updated 2026-10-25.
 
 ## Companies
 
@@ -86,7 +86,7 @@
 - [Hadrian](#hadrian) (3)
 - [Happyrobot](#happyrobot) (1)
 - [Harvey](#harvey) (4)
-- [Hermeus](#hermeus) (5)
+- [Hermeus](#hermeus) (6)
 - [HeyGen](#heygen) (1)
 - [IMC Trading](#imc-trading) (16)
 - [incident.io](#incident-io) (3)
@@ -130,7 +130,7 @@
 - [Pinterest](#pinterest) (16)
 - [Plaid](#plaid) (1)
 - [PlanetScale](#planetscale) (1)
-- [Point72](#point72) (9)
+- [Point72](#point72) (13)
 - [Pylon](#pylon) (2)
 - [Qualcomm](#qualcomm) (32)
 - [Qualcomm Technologies, Inc.](#qualcomm-technologies-inc) (2)
@@ -1281,6 +1281,7 @@
 | [Software Engineering Intern (HIL) - Spring/Summer 2027](https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b) | 93 | Atlanta, GA | Software / Summer 2027 | 2026-09-01 |
 | [Software Engineer Intern - Modeling & Simulation - Multiple Teams](https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936/apply) | 93 | LA | Software | 2026-09-01 |
 | [Software Engineer Intern - Command & Control](https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796/apply) | 93 | Atlanta, GA | Software | 2026-08-04 |
+| [Flight Software Engineering Intern](https://jobs.lever.co/hermeus/51378fa0-0327-45fd-9420-b6e7d8b56440) | 93 | Atlanta, GA | Hardware Engineering | 2026-05-09 |
 
 ## HeyGen
 
@@ -1854,6 +1855,10 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [2027 Software Engineer - Campus Graduate Program - IIT BHU](https://boards.greenhouse.io/point72/jobs/8893940002?gh_jid=8893940002) | 99 | India, Bengaluru | — | 2026-10-25 |
+| [2027 Software Engineer - Campus Graduate Program - IIT Hyderabad](https://boards.greenhouse.io/point72/jobs/8893936002?gh_jid=8893936002) | 99 | India, Bengaluru | — | 2026-10-25 |
+| [2027 Software Engineer - Campus Graduate Program - IIT Kanpur](https://boards.greenhouse.io/point72/jobs/8893939002?gh_jid=8893939002) | 99 | India, Bengaluru | — | 2026-10-25 |
+| [2027 Software Engineer - Campus Graduate Program - IIT Madras](https://boards.greenhouse.io/point72/jobs/8893935002?gh_jid=8893935002) | 99 | India, Bengaluru | — | 2026-10-25 |
 | [Data Scientist Intern](https://boards.greenhouse.io/point72/jobs/8885299002) | 93 | NYC | AI/ML/Data | 2026-10-14 |
 | [Software Engineer Intern](https://boards.greenhouse.io/point72/jobs/8885733002) | 93 | NYC | Software | 2026-10-14 |
 | [Micro-Intern: Research Technology Developer](https://boards.greenhouse.io/point72/jobs/8236734002) | 93 | NYC | Software | 2026-10-01 |
