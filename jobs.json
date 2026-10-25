@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-10-24T22:05:43.826Z",
+  "generatedAt": "2026-10-25T00:18:36.580Z",
   "companyCount": 400,
-  "okCount": 383,
-  "jobCount": 1622,
+  "okCount": 385,
+  "jobCount": 1624,
   "firstSeen": {
     "canonical:37665850921afcbe": "2026-09-22T11:32:18.603Z",
     "https://www.google.com/about/careers/applications/jobs/results/137787779495928518-software-engineer-ii-gti-threat-intelligence?target_level=EARLY&target_level=INTERN": "2026-09-22T11:32:18.603Z",
@@ -4090,8 +4090,6 @@
     "https://jobs.lever.co/shieldai/8c850c75-081d-4d09-bebf-096379a93010/apply": "2026-09-10T04:38:16.275Z",
     "https://jobs.lever.co/shieldai/8c850c75-081d-4d09-bebf-096379a93010": "2026-09-10T04:38:16.275Z",
     "lever:8c850c75-081d-4d09-bebf-096379a93010": "2026-09-10T04:38:16.275Z",
-    "canonical:96c51f4e439b1c54": "2026-09-10T04:38:16.275Z",
-    "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Virtual-Canada/AI-and-Compiler-Engineering-Graduate-Intern_JR0286850": "2026-09-10T04:38:16.275Z",
     "canonical:8582305a1ddd7f68": "2026-09-10T04:38:16.275Z",
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineering-Graduate-Intern_R016432": "2026-09-10T04:38:16.275Z",
     "canonical:52d27afceb056cee": "2026-09-10T04:38:16.275Z",
@@ -6923,9 +6921,6 @@
     "canonical:eb98420c49e4a7fd": "2026-08-17T16:14:31.608Z",
     "https://jobs.ashbyhq.com/sentilink/cbe2397c-5e7a-4649-a8c0-07e5d1204e82/application?embed=true": "2026-08-17T16:14:31.608Z",
     "ashby:cbe2397c-5e7a-4649-a8c0-07e5d1204e82": "2026-08-17T16:14:31.608Z",
-    "canonical:0237b0b4b07b80ce": "2026-08-17T16:14:31.608Z",
-    "https://jobs.ashbyhq.com/sentilink/4e28d1a3-75a8-4031-85eb-82b7847d365a/application?embed=true": "2026-08-17T16:14:31.608Z",
-    "ashby:4e28d1a3-75a8-4031-85eb-82b7847d365a": "2026-08-17T16:14:31.608Z",
     "canonical:7d5902d763d3cae4": "2026-08-17T16:14:31.608Z",
     "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2434164": "2026-08-17T16:14:31.608Z",
     "canonical:1f30df661286969b": "2026-08-17T16:14:31.608Z",
@@ -7996,9 +7991,6 @@
     "canonical:6ccc30070ea0e72d": "2026-09-03T09:02:19.192Z",
     "https://ats.rippling.com/lyte/jobs/6136b8d2-90a9-449e-94b2-716f30cf8e3a": "2026-09-03T09:02:19.192Z",
     "rippling:6136b8d2-90a9-449e-94b2-716f30cf8e3a": "2026-09-03T09:02:19.192Z",
-    "canonical:520e30b22d0cac54": "2026-09-03T09:02:19.192Z",
-    "https://jobs.ashbyhq.com/trulioo/51347dfe-5ba8-4480-a225-ffd7f641613e/application?embed=true": "2026-09-03T09:02:19.192Z",
-    "ashby:51347dfe-5ba8-4480-a225-ffd7f641613e": "2026-09-03T09:02:19.192Z",
     "canonical:812eb1f06dcb3671": "2026-09-03T09:02:19.192Z",
     "https://jobs.ashbyhq.com/arch.co/3600530a-7f41-4583-8d92-443f6978c847/application?embed=true": "2026-09-03T09:02:19.192Z",
     "ashby:3600530a-7f41-4583-8d92-443f6978c847": "2026-09-03T09:02:19.192Z",
@@ -8834,8 +8826,6 @@
     "canonical:52ff1b58ac42ee51": "2026-09-22T11:32:18.603Z",
     "https://greenhouse.io/blenheimchalcot/jobs/8207802": "2026-09-22T11:32:18.603Z",
     "greenhouse:8207802": "2026-09-22T11:32:18.603Z",
-    "canonical:0d0c502d3d69be8e": "2026-09-16T17:23:06.001Z",
-    "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Junior-Software-Engineer--Entry-level---Remote-US-_R2603054": "2026-09-16T17:23:06.001Z",
     "canonical:47c6c81f91196c88": "2026-09-16T17:23:06.001Z",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bingen-WA/HMI-Desktop-Applications-Software-Engineer_JR10439506": "2026-09-16T17:23:06.001Z",
     "canonical:47fd5426103bfed9": "2026-08-17T16:14:31.608Z",
@@ -13512,8 +13502,6 @@
     "workday:intel:JR0287019": "2026-09-10T04:38:16.275Z",
     "role:intel:engineer intern phd software solutions": "2026-09-10T04:38:16.275Z",
     "role:shield ai:engineer intern software": "2026-09-10T04:38:16.275Z",
-    "workday:intel:JR0286850": "2026-09-10T04:38:16.275Z",
-    "role:intel:ai and compiler engineer graduate intern": "2026-09-10T04:38:16.275Z",
     "workday:aero:R016432": "2026-09-10T04:38:16.275Z",
     "role:the aerospace:engineer intern learning machine": "2026-09-10T04:38:16.275Z",
     "workday:allegion:JR37479": "2026-09-10T04:38:16.275Z",
@@ -14832,7 +14820,6 @@
     "role:ubds group:data engineer": "2026-09-03T09:02:19.192Z",
     "role:two sigma:campus full hire quantitative researcher time": "2026-08-17T16:14:31.608Z",
     "role:sentilink:applied grad multiple new scientist teams": "2026-08-17T16:14:31.608Z",
-    "role:sentilink:application emerging fraud grad new products quantitative researcher": "2026-08-17T16:14:31.608Z",
     "role:cummins:1 engineer software": "2026-08-17T16:14:31.608Z",
     "role:cummins:electronic engineer software systems": "2026-08-17T16:14:31.608Z",
     "role:cummins:engineer product software": "2026-08-17T16:14:31.608Z",
@@ -15359,7 +15346,6 @@
     "workday:motorolasolutions:R68006": "2026-08-17T16:14:31.608Z",
     "role:motorola:engineer graduate software": "2026-08-17T16:14:31.608Z",
     "role:lyte ai:engineer integration optical optics system": "2026-09-03T09:02:19.192Z",
-    "role:trulioo:engineer junior software": "2026-09-03T09:02:19.192Z",
     "role:arch:careers early engineer operations": "2026-09-03T09:02:19.192Z",
     "role:arch:careers early engineer software": "2026-09-03T09:02:19.192Z",
     "role:accenture:data engineer": "2026-09-22T11:32:18.603Z",
@@ -15803,8 +15789,6 @@
     "role:bny:analyst developer engineer software": "2026-09-16T17:23:06.001Z",
     "role:bny:analyst developer engineer": "2026-09-16T17:23:06.001Z",
     "role:blenheim chalcot:data engineer graduate": "2026-09-22T11:32:18.603Z",
-    "workday:icf:R2603054": "2026-09-16T17:23:06.001Z",
-    "role:icf international:engineer junior software": "2026-09-16T17:23:06.001Z",
     "workday:ag:JR10439506": "2026-09-16T17:23:06.001Z",
     "role:airbus:applications desktop engineer hmi software": "2026-09-16T17:23:06.001Z",
     "role:anduril:awareness battlespace engineer software": "2026-09-22T11:32:18.603Z",
@@ -16878,7 +16862,6 @@
     "role:spacex:application engineer graduate new software": "2026-09-03T13:32:35.377Z",
     "role:spacex:engineer graduate new software starship": "2026-09-03T13:32:35.377Z",
     "role:squarepoint capital:developer intern london software": "2026-08-10T13:55:59.000Z",
-    "role:stanley black and decker:embedded engineer intern": "2026-09-01T19:40:41.041Z",
     "role:stanley black and decker:embedded engineer leadership program software": "2026-08-21T07:22:30.366Z",
     "role:state street:ai associate developer senior": "2026-09-09T00:23:05.748Z",
     "role:stryten:engineer intern system": "2026-09-03T09:02:19.192Z",
@@ -26340,8 +26323,6 @@
     "canonical:d4008e835726c3c8": "2026-10-16T03:07:18.126Z",
     "https://www.deshaw.com/careers/systems-engineering-intern-new-york-summer-2027-5916": "2026-10-16T03:07:18.126Z",
     "canonical:5bdbbb6114c04263": "2026-10-04T23:25:37.011Z",
-    "canonical:7c6eb9f417a1965e": "2026-10-24T17:42:38.831Z",
-    "https://career.sea.com/position/J02180598": "2026-10-24T17:42:38.831Z",
     "canonical:195863c173af834e": "2026-10-01T00:38:48.440Z",
     "https://career.sea.com/position/J02044564": "2026-10-01T00:38:48.440Z",
     "https://greenhouse.io/flowtraders/jobs/6492219": "2026-10-09T09:21:47.918Z",
@@ -28574,8 +28555,6 @@
     "https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Toronto-Ontario-CAN/AI-Developer---4-Month-Internship-Co-op--Winter-2027--_R155234": "2026-09-26T07:03:01.651Z",
     "canonical:54d3b06180009f69": "2026-09-26T01:57:58.411Z",
     "https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Montral-Quebec-CAN/AI-Developer---4-Month-Internship-Co-op--Winter-2027--_R155233": "2026-09-26T01:57:58.411Z",
-    "canonical:96c51f4e439b1c54": "2026-09-24T23:41:06.409Z",
-    "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Virtual-Canada/AI-and-Compiler-Engineering-Graduate-Intern_JR0286850": "2026-09-24T23:41:06.409Z",
     "canonical:8582305a1ddd7f68": "2026-09-30T05:57:38.795Z",
     "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineering-Graduate-Intern_R016432": "2026-09-30T05:57:38.795Z",
     "canonical:52d27afceb056cee": "2026-10-10T06:31:33.885Z",
@@ -30722,9 +30701,6 @@
     "canonical:eb98420c49e4a7fd": "2026-09-25T01:53:43.021Z",
     "https://jobs.ashbyhq.com/sentilink/cbe2397c-5e7a-4649-a8c0-07e5d1204e82/application?embed=true": "2026-09-25T01:53:43.021Z",
     "ashby:cbe2397c-5e7a-4649-a8c0-07e5d1204e82": "2026-09-25T01:53:43.021Z",
-    "canonical:0237b0b4b07b80ce": "2026-09-24T23:41:06.409Z",
-    "https://jobs.ashbyhq.com/sentilink/4e28d1a3-75a8-4031-85eb-82b7847d365a/application?embed=true": "2026-09-24T23:41:06.409Z",
-    "ashby:4e28d1a3-75a8-4031-85eb-82b7847d365a": "2026-09-24T23:41:06.409Z",
     "canonical:7d5902d763d3cae4": "2026-10-10T06:31:33.885Z",
     "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2434164": "2026-10-10T06:31:33.885Z",
     "canonical:1f30df661286969b": "2026-10-02T14:53:57.845Z",
@@ -31560,9 +31536,6 @@
     "canonical:6ccc30070ea0e72d": "2026-10-10T06:31:33.885Z",
     "https://ats.rippling.com/lyte/jobs/6136b8d2-90a9-449e-94b2-716f30cf8e3a": "2026-10-10T06:31:33.885Z",
     "rippling:6136b8d2-90a9-449e-94b2-716f30cf8e3a": "2026-10-10T06:31:33.885Z",
-    "canonical:520e30b22d0cac54": "2026-09-24T23:41:06.409Z",
-    "https://jobs.ashbyhq.com/trulioo/51347dfe-5ba8-4480-a225-ffd7f641613e/application?embed=true": "2026-09-24T23:41:06.409Z",
-    "ashby:51347dfe-5ba8-4480-a225-ffd7f641613e": "2026-09-24T23:41:06.409Z",
     "canonical:812eb1f06dcb3671": "2026-10-10T06:31:33.885Z",
     "https://jobs.ashbyhq.com/arch.co/3600530a-7f41-4583-8d92-443f6978c847/application?embed=true": "2026-10-10T06:31:33.885Z",
     "ashby:3600530a-7f41-4583-8d92-443f6978c847": "2026-10-10T06:31:33.885Z",
@@ -32273,8 +32246,6 @@
     "canonical:52ff1b58ac42ee51": "2026-10-10T06:31:33.885Z",
     "https://greenhouse.io/blenheimchalcot/jobs/8207802": "2026-10-10T06:31:33.885Z",
     "greenhouse:8207802": "2026-10-10T06:31:33.885Z",
-    "canonical:0d0c502d3d69be8e": "2026-09-24T23:41:06.409Z",
-    "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/Junior-Software-Engineer--Entry-level---Remote-US-_R2603054": "2026-09-24T23:41:06.409Z",
     "canonical:47c6c81f91196c88": "2026-10-10T06:31:33.885Z",
     "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bingen-WA/HMI-Desktop-Applications-Software-Engineer_JR10439506": "2026-10-10T06:31:33.885Z",
     "canonical:47fd5426103bfed9": "2026-10-08T10:55:11.077Z",
@@ -34506,7 +34477,6 @@
     "role:man group:intern quantitative researcher": "2026-10-01T06:31:49.007Z",
     "role:d e shaw:engineer intern new systems york": "2026-10-16T03:07:18.126Z",
     "role:netflix:ai intern learning machine phd scientist": "2026-10-04T23:25:37.011Z",
-    "role:sea limited:engineer intern security": "2026-10-24T17:42:38.831Z",
     "role:sea limited:backend engineer intern": "2026-10-01T00:38:48.440Z",
     "role:replit:engineer grad new software": "2026-10-22T06:33:55.099Z",
     "role:palantir:defense deployed engineer forward intern software tech": "2026-10-19T13:03:04.400Z",
@@ -35445,8 +35415,6 @@
     "workday:intactfc:R155234": "2026-09-26T07:03:01.651Z",
     "role:intact:artificial developer intelligence intern op": "2026-09-26T07:03:01.651Z",
     "workday:intactfc:R155233": "2026-09-26T01:57:58.411Z",
-    "workday:intel:JR0286850": "2026-09-24T23:41:06.409Z",
-    "role:intel:ai and compiler engineer graduate intern": "2026-09-24T23:41:06.409Z",
     "workday:aero:R016432": "2026-09-30T05:57:38.795Z",
     "role:the aerospace:engineer intern learning machine": "2026-10-02T02:11:58.688Z",
     "workday:allegion:JR37479": "2026-10-10T06:31:33.885Z",
@@ -36471,7 +36439,6 @@
     "role:flexcompute:cfd developer solver": "2026-10-10T06:31:33.885Z",
     "role:ubds group:data engineer": "2026-10-10T06:31:33.885Z",
     "role:sentilink:applied grad multiple new scientist teams": "2026-09-25T01:53:43.021Z",
-    "role:sentilink:application emerging fraud grad new products quantitative researcher": "2026-09-24T23:41:06.409Z",
     "role:cummins:1 engineer software": "2026-10-10T06:31:33.885Z",
     "role:cummins:electronic engineer software systems": "2026-10-10T06:31:33.885Z",
     "role:cummins:engineer product software": "2026-10-10T06:31:33.885Z",
@@ -36893,7 +36860,6 @@
     "workday:motorolasolutions:R68006": "2026-10-10T06:31:33.885Z",
     "role:motorola:engineer graduate software": "2026-10-10T06:31:33.885Z",
     "role:lyte ai:engineer integration optical optics system": "2026-10-10T06:31:33.885Z",
-    "role:trulioo:engineer junior software": "2026-09-24T23:41:06.409Z",
     "role:arch:careers early engineer operations": "2026-10-10T06:31:33.885Z",
     "role:arch:careers early engineer software": "2026-10-10T06:31:33.885Z",
     "role:accenture:data engineer": "2026-10-08T03:31:26.134Z",
@@ -37287,8 +37253,6 @@
     "role:bny:analyst developer engineer software": "2026-10-10T06:31:33.885Z",
     "role:bny:analyst developer engineer": "2026-10-10T06:31:33.885Z",
     "role:blenheim chalcot:data engineer graduate": "2026-10-10T06:31:33.885Z",
-    "workday:icf:R2603054": "2026-09-24T23:41:06.409Z",
-    "role:icf international:engineer junior software": "2026-09-24T23:41:06.409Z",
     "workday:ag:JR10439506": "2026-10-10T06:31:33.885Z",
     "role:airbus:applications desktop engineer hmi software": "2026-10-10T06:31:33.885Z",
     "role:anduril:emerging engineer firmware space talent": "2026-10-01T00:38:48.440Z",
@@ -38251,7 +38215,6 @@
     "role:spacex:application engineer graduate new software": "2026-10-23T06:48:05.441Z",
     "role:spacex:engineer graduate new software starship": "2026-10-24T14:52:20.804Z",
     "role:squarepoint capital:developer intern london software": "2026-10-08T17:39:07.869Z",
-    "role:stanley black and decker:embedded engineer intern": "2026-09-24T23:41:06.409Z",
     "role:stanley black and decker:embedded engineer leadership program software": "2026-10-10T06:31:33.885Z",
     "role:state street:ai associate developer senior": "2026-10-10T06:31:33.885Z",
     "role:stryten:engineer intern system": "2026-10-10T06:31:33.885Z",
@@ -40476,9 +40439,6 @@
     "workday:globalhr:01879609": "2026-10-07T06:41:00.566Z",
     "req:rtx:01879609": "2026-10-07T06:41:00.566Z",
     "role:rtx:1 engineer software test": "2026-10-09T02:21:40.162Z",
-    "canonical:2aa47f73311ecfd9": "2026-10-24T17:42:38.831Z",
-    "https://career.sea.com/position/J02195534": "2026-10-24T17:42:38.831Z",
-    "role:sea limited:backend engineer focused intern product": "2026-10-24T17:42:38.831Z",
     "canonical:e0dd5dcd280ff0cc": "2026-10-10T06:31:33.885Z",
     "https://greenhouse.io/profluent/jobs/5441955008": "2026-10-10T06:31:33.885Z",
     "greenhouse:5441955008": "2026-10-10T06:31:33.885Z",
@@ -44739,7 +44699,10 @@
     "role:mongodb:amer engineer intern software": "2026-10-23T17:19:26.860Z",
     "role:affirm:engineer grad i instruments new software team": "2026-10-23T23:29:10.147Z",
     "role:optiver:austin engineer intern software": "2026-10-23T20:32:31.531Z",
-    "role:optiver:chicago engineer intern software": "2026-10-23T20:32:31.531Z"
+    "role:optiver:chicago engineer intern software": "2026-10-23T20:32:31.531Z",
+    "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Burlington-VT/SRAM-Software-Engineer-Intern--BS---Summer-2027_2603760": "2026-10-24T22:05:43.826Z",
+    "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Native-Development-Platform-Engineer-Intern--MS---Summer-2027_2603848": "2026-10-24T22:05:43.826Z",
+    "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Data-Science-Intern--MS---Summer-2027_2603846": "2026-10-24T22:05:43.826Z"
   },
   "jobs": [
     {
@@ -46575,6 +46538,32 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:2aa47f73311ecfd9",
+      "title": "Product Engineer Intern - Backend Focused",
+      "url": "https://career.sea.com/position/J02195534",
+      "location": "Singapore",
+      "department": "Engineering and Technology",
+      "company": "Sea Limited",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:7c6eb9f417a1965e",
+      "title": "Security Engineering Intern",
+      "url": "https://career.sea.com/position/J02180598",
+      "location": "Singapore",
+      "department": "Engineering and Technology",
+      "company": "Sea Limited",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
       ]
     },
     {
@@ -57668,8 +57657,7 @@
       "company": "Marvell",
       "aliases": [
         "canonical:272574a17362c9d3",
-        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Burlington-VT/SRAM-Software-Engineer-Intern--BS---Summer-2027_2603760-1",
-        "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Burlington-VT/SRAM-Software-Engineer-Intern--BS---Summer-2027_2603760"
+        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Burlington-VT/SRAM-Software-Engineer-Intern--BS---Summer-2027_2603760-1"
       ],
       "score": 93,
       "scoreReasons": [
@@ -57970,8 +57958,7 @@
       "company": "Marvell",
       "aliases": [
         "canonical:3ced39970c688d65",
-        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Native-Development-Platform-Engineer-Intern--MS---Summer-2027_2603848",
-        "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Native-Development-Platform-Engineer-Intern--MS---Summer-2027_2603848"
+        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Native-Development-Platform-Engineer-Intern--MS---Summer-2027_2603848"
       ],
       "score": 93,
       "scoreReasons": [
@@ -59217,8 +59204,7 @@
       "company": "Marvell",
       "aliases": [
         "canonical:c7b7aa8a08336d19",
-        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/AI-Data-Science-Intern--MS---Summer-2027_2603846-1",
-        "https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/AI-Data-Science-Intern--MS---Summer-2027_2603846"
+        "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/AI-Data-Science-Intern--MS---Summer-2027_2603846-1"
       ],
       "score": 93,
       "scoreReasons": [
@@ -68645,20 +68631,12 @@
       "message": "timed out after 90000ms"
     },
     {
-      "company": "Sea Limited",
-      "message": "timed out after 90000ms"
-    },
-    {
       "company": "DeepMind",
       "message": "greenhouse deepmind: HTTP 404"
     },
     {
       "company": "Wayve",
       "message": "greenhouse wayve: HTTP 404"
-    },
-    {
-      "company": "Spotify",
-      "message": "lever spotify: HTTP 500"
     },
     {
       "company": "Nvidia",
