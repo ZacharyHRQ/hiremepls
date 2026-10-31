@@ -1,86 +1,86 @@
 {
   "Old Mission": {
-    "consecutiveFailures": 56,
+    "consecutiveFailures": 57,
     "lastError": "greenhouse oldmissioncapital: HTTP 404",
     "alerted": true
   },
-  "Microsoft": {
-    "consecutiveFailures": 345,
-    "lastError": "timed out after 90000ms",
-    "alerted": true
+  "Netflix": {
+    "consecutiveFailures": 1,
+    "lastError": "webview netflix: netflix: start 0 — 10 of 83\nnetflix: start 10 — 10 of 83\nnetflix: start 20 — 10 of 83\nnetflix: start 30 — 10 of 83\nnetflix: start 40 — 10 of 83\nnetflix: start 50 — 10 of 83\nnetflix: start 60 — 10 of 83\n31 | \n32 | async function fetchPage(start: number): Promise<EightfoldResponse> {\n33 |   const params = new URLSearchParams({ domain: DOMAIN, start: String(start), num: String(PAGE_SIZE), sort_by: \"relevance\" });\n34 |   for (const t of TEAMS) params.append(\"Teams\", t);\n35 |   const res = await fetch(`${HOST}/api/apply/v2/jobs?${params}`, { headers: { Accept: \"application/json\" } });\n36 |   if (!res.ok) throw new Error(`netflix: HTTP ${res.status} at start=${start}`);\n                              ^\nerror: netflix: HTTP 429 at start=70\n      at fetchPage (/home/runner/work/hiremepls/hiremepls/scripts/webview/netflix.ts:36:26)\n      at async main (/home/runner/work/hiremepls/hiremepls/scripts/webview/netflix.ts:47:24)",
+    "alerted": false
   },
-  "Sea Limited": {
-    "consecutiveFailures": 4,
+  "Microsoft": {
+    "consecutiveFailures": 346,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 325,
+    "consecutiveFailures": 326,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 162,
+    "consecutiveFailures": 163,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
   "Nvidia": {
-    "consecutiveFailures": 142,
+    "consecutiveFailures": 143,
     "lastError": "timed out after 20000ms",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 138,
+    "consecutiveFailures": 139,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Postman": {
-    "consecutiveFailures": 253,
+    "consecutiveFailures": 254,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "World Labs": {
-    "consecutiveFailures": 287,
+    "consecutiveFailures": 288,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 125,
+    "consecutiveFailures": 126,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 125,
+    "consecutiveFailures": 126,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 125,
+    "consecutiveFailures": 126,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
   "Ventuals": {
-    "consecutiveFailures": 20,
+    "consecutiveFailures": 21,
     "lastError": "ashby ventuals: HTTP 404",
     "alerted": true
   },
   "Hex": {
-    "consecutiveFailures": 158,
+    "consecutiveFailures": 159,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 163,
+    "consecutiveFailures": 164,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   },
   "Solva": {
-    "consecutiveFailures": 87,
+    "consecutiveFailures": 88,
     "lastError": "ashby solva: HTTP 404",
     "alerted": true
   },
   "Hyperspell": {
-    "consecutiveFailures": 45,
+    "consecutiveFailures": 46,
     "lastError": "ashby hyperspell: HTTP 404",
     "alerted": true
   }
