@@ -1992,7 +1992,10 @@
     "vansh:f4b6f9d7-ced6-4d94-9be5-6a974966eb39",
     "vansh:efbc9130-73e4-4d04-b7f2-b2f52dec6953",
     "vansh:e6c54299-f853-48fe-809f-28dac76240d3",
-    "vansh:5e4c6e14-95b0-445d-a5ac-4eeb780a5ded"
+    "vansh:5e4c6e14-95b0-445d-a5ac-4eeb780a5ded",
+    "vansh:49f34eb5-d141-4b0d-aaf3-f2c0c617e028",
+    "vansh:cdfaface-5d3f-43bb-bdba-7b7d973da95d",
+    "vansh:419891dc-fc5e-4473-a5dc-ab97ecb181bd"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2614,7 +2617,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:quberesearchandtechnologies:8777760002",
     "github-json:zshah101-summer-2027-fall-2026:lever:futo-org:7dd9877a-9009-408d-aa50-623cd5153f70",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:k2spacecorporation:5418727008",
-    "github-json:zshah101-summer-2027-fall-2026:workday:amat:/job/Santa-ClaraCA/XMLNAME-2027-Software-Engineering-Intern--Masters---Santa-Clara--CA-_R2628265",
     "github-json:zshah101-summer-2027-fall-2026:lever:shieldai:8c850c75-081d-4d09-bebf-096379a93010",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:viamrobotics:6185046004",
     "github-json:zshah101-summer-2027-fall-2026:workday:cox:/job/Atlanta-GA/Data-Scientist-Intern---Summer-2027--Atlanta--GA-_R202682164",
@@ -3536,7 +3538,6 @@
     "simplify:23e12460-dde2-43ba-9921-b229626b3d25",
     "simplify:1cc17ed5-3841-485e-bfcd-d41dec899b72",
     "simplify:0d138427-6921-4a12-99e2-30a0b223cef3",
-    "simplify:d55a832d-489f-468a-8688-f419fb8b1b38",
     "simplify:40a73eb1-1878-4203-a116-82e2ad5c39c2",
     "simplify:b3e5cba2-cc35-4da5-88b4-0dcc462d5536",
     "simplify:4a6c8dec-bbc4-43b8-a768-fbedfacf95d3",
@@ -3844,6 +3845,7 @@
     "simplify:75efacf7-58e1-468e-9621-e23a1444acdf",
     "simplify:5c47dfa0-2340-4231-a8bc-20e900f594c7",
     "simplify:56542a8e-855c-488c-913e-1d63b6c0a8d6",
+    "simplify:cebe2404-0f14-43f7-a80e-93b201cd0441",
     "simplify:26b899cd-fb20-45b5-b6b5-8dd3ad3e54c8",
     "simplify:cd25d440-052a-4851-9715-cd9f0d4cc849",
     "simplify:e6dbbc55-6f12-4929-aae1-6c7b7e14a24b",
@@ -5308,7 +5310,6 @@
     "simplify:2ef8d3a4-d742-471f-81ab-d84c40ed6070",
     "simplify:4ebdb3ee-932e-4e34-80a3-dd7c09749e71",
     "simplify:bfa01257-724c-4c7e-9a32-1bd1a99d9b9e",
-    "simplify:a00f22bf-8c0f-4b8b-b6cb-997259b24257",
     "simplify:c1ac74d2-f7fa-4011-8d78-025691a38abc",
     "simplify:68688728-c254-4961-b5ba-f479aace81a0",
     "simplify:a56c3be4-35d8-45ca-a8f7-c98206f9e105",
@@ -6113,7 +6114,6 @@
     "simplify:23e12460-dde2-43ba-9921-b229626b3d25",
     "simplify:1cc17ed5-3841-485e-bfcd-d41dec899b72",
     "simplify:0d138427-6921-4a12-99e2-30a0b223cef3",
-    "simplify:d55a832d-489f-468a-8688-f419fb8b1b38",
     "simplify:40a73eb1-1878-4203-a116-82e2ad5c39c2",
     "simplify:b3e5cba2-cc35-4da5-88b4-0dcc462d5536",
     "simplify:4a6c8dec-bbc4-43b8-a768-fbedfacf95d3",
@@ -6421,6 +6421,7 @@
     "simplify:75efacf7-58e1-468e-9621-e23a1444acdf",
     "simplify:5c47dfa0-2340-4231-a8bc-20e900f594c7",
     "simplify:56542a8e-855c-488c-913e-1d63b6c0a8d6",
+    "simplify:cebe2404-0f14-43f7-a80e-93b201cd0441",
     "simplify:26b899cd-fb20-45b5-b6b5-8dd3ad3e54c8",
     "simplify:cd25d440-052a-4851-9715-cd9f0d4cc849",
     "simplify:e6dbbc55-6f12-4929-aae1-6c7b7e14a24b",
@@ -7885,7 +7886,6 @@
     "simplify:2ef8d3a4-d742-471f-81ab-d84c40ed6070",
     "simplify:4ebdb3ee-932e-4e34-80a3-dd7c09749e71",
     "simplify:bfa01257-724c-4c7e-9a32-1bd1a99d9b9e",
-    "simplify:a00f22bf-8c0f-4b8b-b6cb-997259b24257",
     "simplify:c1ac74d2-f7fa-4011-8d78-025691a38abc",
     "simplify:68688728-c254-4961-b5ba-f479aace81a0",
     "simplify:a56c3be4-35d8-45ca-a8f7-c98206f9e105",
@@ -10559,7 +10559,9 @@
     "vansh:f45349e7-4f0f-4f03-b9b4-6caa9cab151b",
     "vansh:7f27e341-da83-400f-9568-a71a2af353d4",
     "vansh:079842d7-d40e-43d2-99e2-9e259217cd0b",
-    "vansh:b3a6a75c-aed2-42d6-844b-4adc837596f7"
+    "vansh:b3a6a75c-aed2-42d6-844b-4adc837596f7",
+    "vansh:b1b74c12-a936-4cb0-84ea-bd9850a90a89",
+    "vansh:02ae98e8-36b4-42a4-ac48-6c3ccd2b73b6"
   ],
   "Google": [
     "134388894849213126",

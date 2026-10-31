@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-10-31T19:56:32.424Z",
+  "generatedAt": "2026-10-31T22:57:40.927Z",
   "companyCount": 400,
-  "okCount": 383,
-  "jobCount": 1862,
+  "okCount": 384,
+  "jobCount": 1863,
   "firstSeen": {
     "canonical:37665850921afcbe": "2026-09-22T11:32:18.603Z",
     "https://www.google.com/about/careers/applications/jobs/results/137787779495928518-software-engineer-ii-gti-threat-intelligence?target_level=EARLY&target_level=INTERN": "2026-09-22T11:32:18.603Z",
@@ -26141,8 +26141,6 @@
     "canonical:d4008e835726c3c8": "2026-10-16T03:07:18.126Z",
     "https://www.deshaw.com/careers/systems-engineering-intern-new-york-summer-2027-5916": "2026-10-16T03:07:18.126Z",
     "canonical:5bdbbb6114c04263": "2026-10-04T23:25:37.011Z",
-    "canonical:7c6eb9f417a1965e": "2026-10-31T16:05:29.379Z",
-    "https://career.sea.com/position/J02180598": "2026-10-31T16:05:29.379Z",
     "https://greenhouse.io/flowtraders/jobs/6492219": "2026-10-09T09:21:47.918Z",
     "greenhouse:6492219": "2026-10-09T09:21:47.918Z",
     "canonical:fb464843adeee1d2": "2026-10-22T06:33:55.099Z",
@@ -26329,6 +26327,9 @@
     "canonical:173fa70e244903a7": "2026-10-10T06:31:33.885Z",
     "https://jobs.ashbyhq.com/tilderesearch/e850d5b0-a5d6-4b9c-9898-f7addb441508/application": "2026-10-10T06:31:33.885Z",
     "ashby:e850d5b0-a5d6-4b9c-9898-f7addb441508": "2026-10-10T06:31:33.885Z",
+    "canonical:848a0432a1a778c6": "2026-10-31T19:56:32.424Z",
+    "https://jobs.lever.co/hermeus/51378fa0-0327-45fd-9420-b6e7d8b56440": "2026-10-31T19:56:32.424Z",
+    "lever:51378fa0-0327-45fd-9420-b6e7d8b56440": "2026-10-31T19:56:32.424Z",
     "canonical:b8e9ae65c4c0bcdb": "2026-10-10T06:31:33.885Z",
     "https://jobs.ashbyhq.com/interplay/da19ed8a-f03c-49d8-a2fd-d2988b8c3369": "2026-10-10T06:31:33.885Z",
     "ashby:da19ed8a-f03c-49d8-a2fd-d2988b8c3369": "2026-10-10T06:31:33.885Z",
@@ -33480,6 +33481,7 @@
     "req:national information solutions cooperative nisc:8167884": "2026-10-08T10:55:11.077Z",
     "req:national information solutions cooperative:8167883": "2026-10-08T10:55:11.077Z",
     "req:bosch:744000145785190": "2026-10-10T06:31:33.885Z",
+    "canonical:ee2490c8ed707a1c": "2026-10-31T19:56:32.424Z",
     "req:l3harris technologies:1409213300": "2026-10-10T06:31:33.885Z",
     "req:l3harris technologies:1413277600": "2026-10-10T06:31:33.885Z",
     "req:l3harris technologies:1415275000": "2026-10-10T06:31:33.885Z",
@@ -33717,7 +33719,6 @@
     "role:d e shaw:engineer intern london systems": "2026-10-27T05:48:02.475Z",
     "role:d e shaw:engineer intern new systems york": "2026-10-16T03:07:18.126Z",
     "role:netflix:ai intern learning machine phd scientist": "2026-10-04T23:25:37.011Z",
-    "role:sea limited:engineer intern security": "2026-10-31T16:05:29.379Z",
     "role:replit:engineer grad new software": "2026-10-22T06:33:55.099Z",
     "role:palantir:defense deployed engineer forward intern software tech": "2026-10-19T13:03:04.400Z",
     "role:palantir:deployed engineer forward intel intern software": "2026-10-19T13:03:04.400Z",
@@ -37015,6 +37016,7 @@
     "role:geotab:developer intern months software": "2026-10-05T08:57:33.968Z",
     "role:goldman sachs:americas analyst engineer intern": "2026-10-06T10:13:19.008Z",
     "role:goldman sachs:analyst engineer new": "2026-10-10T00:46:06.946Z",
+    "role:hermeus:engineer flight intern software": "2026-10-31T19:56:32.424Z",
     "role:hitachi energy:developer intern onboard software": "2026-10-10T06:31:33.885Z",
     "role:honeywell:1 engineer software": "2026-10-10T06:31:33.885Z",
     "role:icf:developer intern reston software va": "2026-10-10T06:31:33.885Z",
@@ -38956,9 +38958,6 @@
     "workday:globalhr:01879609": "2026-10-07T06:41:00.566Z",
     "req:rtx:01879609": "2026-10-07T06:41:00.566Z",
     "role:rtx:1 engineer software test": "2026-10-09T02:21:40.162Z",
-    "canonical:2aa47f73311ecfd9": "2026-10-31T16:05:29.379Z",
-    "https://career.sea.com/position/J02195534": "2026-10-31T16:05:29.379Z",
-    "role:sea limited:backend engineer focused intern product": "2026-10-31T16:05:29.379Z",
     "canonical:e0dd5dcd280ff0cc": "2026-10-10T06:31:33.885Z",
     "https://greenhouse.io/profluent/jobs/5441955008": "2026-10-10T06:31:33.885Z",
     "greenhouse:5441955008": "2026-10-10T06:31:33.885Z",
@@ -45476,6 +45475,32 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:2aa47f73311ecfd9",
+      "title": "Product Engineer Intern - Backend Focused",
+      "url": "https://career.sea.com/position/J02195534",
+      "location": "Singapore",
+      "department": "Engineering and Technology",
+      "company": "Sea Limited",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:7c6eb9f417a1965e",
+      "title": "Security Engineering Intern",
+      "url": "https://career.sea.com/position/J02180598",
+      "location": "Singapore",
+      "department": "Engineering and Technology",
+      "company": "Sea Limited",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
       ]
     },
     {
@@ -52322,20 +52347,6 @@
       ]
     },
     {
-      "id": "canonical:848a0432a1a778c6",
-      "title": "Flight Software Engineering Intern",
-      "url": "https://jobs.lever.co/hermeus/51378fa0-0327-45fd-9420-b6e7d8b56440",
-      "location": "Atlanta, GA",
-      "department": "Hardware Engineering",
-      "company": "Hermeus",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:ba0c85dbb7b0c6b0",
       "title": "Software Engineer Intern - Internal Apps",
       "url": "https://boards.greenhouse.io/neuralink/jobs/6083322003",
@@ -56121,9 +56132,6 @@
       "location": "Santa Clara, CA",
       "department": "Hardware",
       "company": "Applied Materials",
-      "aliases": [
-        "canonical:ee2490c8ed707a1c"
-      ],
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -70907,10 +70915,6 @@
     },
     {
       "company": "Microsoft",
-      "message": "timed out after 90000ms"
-    },
-    {
-      "company": "Sea Limited",
       "message": "timed out after 90000ms"
     },
     {
