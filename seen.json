@@ -145,23 +145,23 @@
     "8328662",
     "8328664",
     "8257892",
-    "8212508",
     "8212517",
-    "8130883",
+    "8212508",
     "8031833",
     "8130867",
+    "8130883",
     "8130807",
-    "8130805",
-    "8128745",
     "8097801",
-    "8128744",
+    "8128745",
+    "8130805",
+    "8130876",
     "8130881",
     "8160776",
     "8130922",
-    "8130930",
-    "8130876",
     "8157838",
+    "8130930",
     "8202299",
+    "8128744",
     "8130927"
   ],
   "Databricks": [
@@ -2155,7 +2155,8 @@
     "vansh:04d85d96-fd50-4d54-b914-0e05daa94c5b",
     "vansh:aa399b12-0937-4b45-a85d-1b84792293ad",
     "vansh:41b012a3-1216-4d8f-b95b-2d45d3894daf",
-    "vansh:3aecf07f-7524-4261-a4ab-e44b72f0abfc"
+    "vansh:3aecf07f-7524-4261-a4ab-e44b72f0abfc",
+    "vansh:0e2a9fdd-5b7e-481b-980c-6d2373b376e3"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2770,7 +2771,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:quberesearchandtechnologies:8777760002",
     "github-json:zshah101-summer-2027-fall-2026:lever:futo-org:7dd9877a-9009-408d-aa50-623cd5153f70",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:k2spacecorporation:5418727008",
-    "github-json:zshah101-summer-2027-fall-2026:workday:amat:/job/Santa-ClaraCA/XMLNAME-2027-Software-Engineering-Intern--Masters---Santa-Clara--CA-_R2628265",
     "github-json:zshah101-summer-2027-fall-2026:lever:shieldai:8c850c75-081d-4d09-bebf-096379a93010",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:viamrobotics:6185046004",
     "github-json:zshah101-summer-2027-fall-2026:workday:cox:/job/Atlanta-GA/Data-Scientist-Intern---Summer-2027--Atlanta--GA-_R202682164",
@@ -2906,7 +2906,6 @@
     "github-json:zshah101-summer-2027-fall-2026:workday:bah:/job/San-Diego-CA/University---2027-Summer-Games-Data-Scientist-Intern---San-Diego--CA_R0248045",
     "github-json:zshah101-summer-2027-fall-2026:workday:bah:/job/San-Diego-CA/University---2027-Summer-Games-Software-Developer-Intern---San-Diego--CA_R0248038",
     "github-json:zshah101-summer-2027-fall-2026:workday:aoins:/job/Lansing-MI/Software-Developer-Internship_R_2121",
-    "github-json:zshah101-summer-2027-fall-2026:workday:aoins:/job/Lansing-MI/Intern---Analytics-Web-Systems-Developer_R_14272",
     "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Alexandria-VA/Cybersecurity-Analyst-Intern_R-00190671",
     "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Odenton-MD/Cybersecurity-Analyst-Intern_R-00190663",
     "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Pearl-Harbor-HI/Cybersecurity-Analyst-Intern_R-00190665",
@@ -2925,7 +2924,6 @@
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155555",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155561",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155562",
-    "github-json:zshah101-summer-2027-fall-2026:workday:brunswick:/job/Oshkosh-WI/Mercury-Marine--Software-Validation-Intern_JR-051160",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5210813007",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5210942007",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5211595007",
@@ -8177,8 +8175,8 @@
     "5262340007",
     "5265158007",
     "5239083007",
-    "5148079007",
     "5255902007",
+    "5148079007",
     "5257690007"
   ],
   "Sierra": [
@@ -10776,7 +10774,9 @@
     "vansh:f2f4a1d7-0400-4364-837c-db28f11d2797",
     "vansh:13ac9e06-5df9-4c70-bf4b-226fef01eca0",
     "vansh:38878537-5293-45cc-9ce0-afa880119561",
-    "vansh:9a4d6793-5caf-4fbb-a0b5-4daa41194263"
+    "vansh:9a4d6793-5caf-4fbb-a0b5-4daa41194263",
+    "vansh:5d900540-0f12-4c44-940c-842994e59867",
+    "vansh:8e7f772d-309d-472d-bf62-9472f09f7870"
   ],
   "Google": [
     "134388894849213126",

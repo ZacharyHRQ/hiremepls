@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-01T19:49:06.871Z",
+  "generatedAt": "2026-11-01T23:13:00.194Z",
   "companyCount": 400,
   "okCount": 384,
   "jobCount": 2050,
@@ -26202,7 +26202,9 @@
     "role:amazon:amazon cloud dedicated development engineer software": "2026-11-01T15:20:33.653Z",
     "canonical:bf7944c09d9f6d66": "2026-08-17T16:14:31.608Z",
     "https://go.vansh.nyc/17q": "2026-08-17T16:14:31.608Z",
-    "role:amazon:amazon development engineer leo software": "2026-08-17T16:14:31.608Z"
+    "role:amazon:amazon development engineer leo software": "2026-08-17T16:14:31.608Z",
+    "https://go.vansh.nyc/18Z": "2026-09-04T01:49:31.643Z",
+    "https://go.vansh.nyc/190": "2026-09-04T01:49:31.643Z"
   },
   "lastSeen": {
     "canonical:37665850921afcbe": "2026-10-22T12:23:22.361Z",
@@ -30095,6 +30097,8 @@
     "canonical:86bc07ea433b1d92": "2026-10-10T06:31:33.885Z",
     "https://jobs.ashbyhq.com/pariveda/cc4fc0be-c414-4aba-a15d-64daa03476a0/application?embed=true": "2026-10-10T06:31:33.885Z",
     "ashby:cc4fc0be-c414-4aba-a15d-64daa03476a0": "2026-10-10T06:31:33.885Z",
+    "greenhouse:4709991005": "2026-11-01T19:49:06.871Z",
+    "https://greenhouse.io/ctccampusboard/jobs/4709991005": "2026-11-01T19:49:06.871Z",
     "canonical:aeea24eb36157037": "2026-10-10T06:31:33.885Z",
     "https://greenhouse.io/simplisafe/jobs/8095181": "2026-10-10T06:31:33.885Z",
     "greenhouse:8095181": "2026-10-10T06:31:33.885Z",
@@ -33501,6 +33505,7 @@
     "req:national information solutions cooperative nisc:8167884": "2026-10-08T10:55:11.077Z",
     "req:national information solutions cooperative:8167883": "2026-10-08T10:55:11.077Z",
     "req:bosch:744000145785190": "2026-10-10T06:31:33.885Z",
+    "canonical:ee2490c8ed707a1c": "2026-11-01T19:49:06.871Z",
     "req:l3harris technologies:1409213300": "2026-10-10T06:31:33.885Z",
     "req:l3harris technologies:1413277600": "2026-10-10T06:31:33.885Z",
     "req:l3harris technologies:1415275000": "2026-10-10T06:31:33.885Z",
@@ -33546,6 +33551,7 @@
     "req:jobsbridge:93677898": "2026-10-07T00:51:34.835Z",
     "req:pmg:8587050002": "2026-10-10T06:31:33.885Z",
     "req:jp morgan chase:210774111": "2026-10-10T06:31:33.885Z",
+    "req:chicago trading:4709991005": "2026-11-01T19:49:06.871Z",
     "req:freeform:7895902003": "2026-10-10T06:31:33.885Z",
     "req:think cell:4844701101": "2026-10-10T06:31:33.885Z",
     "req:american express:26013253": "2026-10-10T06:31:33.885Z",
@@ -48691,22 +48697,6 @@
       ]
     },
     {
-      "id": "canonical:df7294fbd93455be",
-      "title": "Software Engineer - Early Career - Immediate Start",
-      "url": "https://stripe.com/jobs/search?gh_jid=8212508",
-      "location": "Seattle, WA / SF / NYC",
-      "department": "Software",
-      "company": "Stripe",
-      "aliases": [
-        "canonical:ed6644813330a7f6"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
       "id": "canonical:caf5e25513e7b970",
       "title": "Software Engineer",
       "url": "https://stripe.com/jobs/search?gh_jid=8212517",
@@ -48723,12 +48713,15 @@
       ]
     },
     {
-      "id": "canonical:b225a0af94850a24",
-      "title": "Software Engineer, Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130883",
-      "location": "Singapore",
-      "department": "",
+      "id": "canonical:df7294fbd93455be",
+      "title": "Software Engineer - Early Career - Immediate Start",
+      "url": "https://stripe.com/jobs/search?gh_jid=8212508",
+      "location": "Seattle, WA / SF / NYC",
+      "department": "Software",
       "company": "Stripe",
+      "aliases": [
+        "canonical:ed6644813330a7f6"
+      ],
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -48762,6 +48755,19 @@
       ]
     },
     {
+      "id": "canonical:b225a0af94850a24",
+      "title": "Software Engineer, Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+      "location": "Singapore",
+      "department": "",
+      "company": "Stripe",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:5c02db278d29ada5",
       "title": "Software Engineer, Intern ",
       "url": "https://stripe.com/jobs/search?gh_jid=8130807",
@@ -48775,11 +48781,11 @@
       ]
     },
     {
-      "id": "canonical:dcdffbf0f5d02936",
-      "title": "Software Engineer Intern - Summer or Winter",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130805",
-      "location": "Toronto, ON, Canada",
-      "department": "Software",
+      "id": "canonical:11201074643ce9db",
+      "title": "Software Engineer, Intern (Summer or Winter)",
+      "url": "https://stripe.com/jobs/search?gh_jid=8097801",
+      "location": "Dublin",
+      "department": "",
       "company": "Stripe",
       "score": 85,
       "scoreReasons": [
@@ -48805,11 +48811,11 @@
       ]
     },
     {
-      "id": "canonical:11201074643ce9db",
-      "title": "Software Engineer, Intern (Summer or Winter)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8097801",
-      "location": "Dublin",
-      "department": "",
+      "id": "canonical:dcdffbf0f5d02936",
+      "title": "Software Engineer Intern - Summer or Winter",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+      "location": "Toronto, ON, Canada",
+      "department": "Software",
       "company": "Stripe",
       "score": 85,
       "scoreReasons": [
@@ -48818,15 +48824,12 @@
       ]
     },
     {
-      "id": "canonical:240f6f37969d6f84",
-      "title": "Software Engineer New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8128744",
-      "location": "Seattle, WA / SF / NYC",
-      "department": "Software",
+      "id": "canonical:c4198a77441ea926",
+      "title": "Software Engineer, New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130876",
+      "location": "Bangalore",
+      "department": "",
       "company": "Stripe",
-      "aliases": [
-        "canonical:e84321e1fc7276da"
-      ],
       "score": 91,
       "scoreReasons": [
         "SWE-aligned",
@@ -48877,34 +48880,6 @@
       ]
     },
     {
-      "id": "canonical:f1b7875beb4816bc",
-      "title": "Software Engineer New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130930",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Stripe",
-      "score": 91,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad"
-      ]
-    },
-    {
-      "id": "canonical:c4198a77441ea926",
-      "title": "Software Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130876",
-      "location": "Bangalore",
-      "department": "",
-      "company": "Stripe",
-      "score": 91,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad"
-      ]
-    },
-    {
       "id": "canonical:393d4afb3f9ec25c",
       "title": "Software Engineer New Grad",
       "url": "https://stripe.com/jobs/search?gh_jid=8157838",
@@ -48922,12 +48897,43 @@
       ]
     },
     {
+      "id": "canonical:f1b7875beb4816bc",
+      "title": "Software Engineer New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130930",
+      "location": "London, UK",
+      "department": "Software",
+      "company": "Stripe",
+      "score": 91,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad"
+      ]
+    },
+    {
       "id": "canonical:37c0c312310a33f8",
       "title": "Software Engineer, New Grad",
       "url": "https://stripe.com/jobs/search?gh_jid=8202299",
       "location": "Taiwan",
       "department": "",
       "company": "Stripe",
+      "score": 91,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad"
+      ]
+    },
+    {
+      "id": "canonical:240f6f37969d6f84",
+      "title": "Software Engineer New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8128744",
+      "location": "Seattle, WA / SF / NYC",
+      "department": "Software",
+      "company": "Stripe",
+      "aliases": [
+        "canonical:e84321e1fc7276da"
+      ],
       "score": 91,
       "scoreReasons": [
         "SWE-aligned",
@@ -50429,15 +50435,14 @@
       ]
     },
     {
-      "id": "canonical:3f9244d9c8701c2e",
+      "id": "canonical:0155660cf919fa36",
       "title": "Software Engineer Intern",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007",
-      "location": "Boston, MA / Seattle, WA / Newport Beach, CA / Irvine, CA / Reston, VA / Atlanta, GA",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5255902007",
+      "location": "London, UK",
       "department": "Software",
       "company": "Anduril",
       "aliases": [
-        "canonical:39f60567540d2f24",
-        "https://greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007"
+        "https://greenhouse.io/andurilindustries/jobs/5255902007?gh_jid=5255902007"
       ],
       "score": 93,
       "scoreReasons": [
@@ -50447,14 +50452,15 @@
       ]
     },
     {
-      "id": "canonical:0155660cf919fa36",
+      "id": "canonical:3f9244d9c8701c2e",
       "title": "Software Engineer Intern",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5255902007",
-      "location": "London, UK",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007",
+      "location": "Boston, MA / Seattle, WA / Newport Beach, CA / Irvine, CA / Reston, VA / Atlanta, GA",
       "department": "Software",
       "company": "Anduril",
       "aliases": [
-        "https://greenhouse.io/andurilindustries/jobs/5255902007?gh_jid=5255902007"
+        "canonical:39f60567540d2f24",
+        "https://greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007"
       ],
       "score": 93,
       "scoreReasons": [
@@ -52192,6 +52198,9 @@
       "location": "San Jose, CA",
       "department": "Software",
       "company": "TikTok",
+      "aliases": [
+        "https://go.vansh.nyc/18Z"
+      ],
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -52635,6 +52644,9 @@
       "location": "San Jose, CA",
       "department": "Software",
       "company": "TikTok",
+      "aliases": [
+        "https://go.vansh.nyc/190"
+      ],
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -56004,9 +56016,6 @@
       "location": "Santa Clara, CA",
       "department": "Hardware",
       "company": "Applied Materials",
-      "aliases": [
-        "canonical:ee2490c8ed707a1c"
-      ],
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -63208,11 +63217,6 @@
       "location": "Chicago, IL / NYC",
       "department": "Software",
       "company": "Chicago Trading Company",
-      "aliases": [
-        "greenhouse:4709991005",
-        "https://greenhouse.io/ctccampusboard/jobs/4709991005",
-        "req:chicago trading:4709991005"
-      ],
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
