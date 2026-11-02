@@ -33,14 +33,14 @@
     "8052281",
     "8052351",
     "7976964",
-    "8027860",
     "8027946",
+    "8027860",
     "8002998",
     "8027923",
     "8027955",
+    "8027939",
     "8027900",
     "8010307",
-    "8027939",
     "8059384",
     "8027898",
     "8049938",
@@ -53,10 +53,10 @@
     "7974943"
   ],
   "DRW": [
-    "7991196",
+    "7992936",
     "7942281",
-    "8020364",
-    "7992936"
+    "7991196",
+    "8020364"
   ],
   "Akuna Capital": [
     "8018856"
@@ -126,8 +126,8 @@
   "Scale AI": [
     "4735665005",
     "4730845005",
-    "4730834005",
     "4730846005",
+    "4730834005",
     "4730851005",
     "4730836005",
     "4730862005",
@@ -145,23 +145,23 @@
     "8328662",
     "8328664",
     "8257892",
-    "8212517",
     "8212508",
-    "8031833",
-    "8130867",
+    "8212517",
     "8130883",
+    "8130867",
+    "8031833",
     "8130807",
     "8097801",
-    "8128745",
     "8130805",
-    "8130876",
+    "8128745",
     "8130881",
+    "8128744",
     "8160776",
+    "8202299",
+    "8130876",
+    "8130930",
     "8130922",
     "8157838",
-    "8130930",
-    "8202299",
-    "8128744",
     "8130927"
   ],
   "Databricks": [
@@ -193,8 +193,8 @@
     "8199958"
   ],
   "Datadog": [
-    "8114161",
     "8114186",
+    "8114161",
     "8052118"
   ],
   "Robinhood": [],
@@ -257,8 +257,8 @@
   "Instacart": [],
   "Lyft": [
     "8797376002",
-    "8796124002",
     "8767723002",
+    "8796124002",
     "8767697002",
     "8817974002",
     "8767715002",
@@ -2156,7 +2156,8 @@
     "vansh:aa399b12-0937-4b45-a85d-1b84792293ad",
     "vansh:41b012a3-1216-4d8f-b95b-2d45d3894daf",
     "vansh:3aecf07f-7524-4261-a4ab-e44b72f0abfc",
-    "vansh:0e2a9fdd-5b7e-481b-980c-6d2373b376e3"
+    "vansh:0e2a9fdd-5b7e-481b-980c-6d2373b376e3",
+    "vansh:7adc5864-3766-4b01-ab7f-2de824a0b4ed"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2177,6 +2178,7 @@
   ],
   "Wayve": [],
   "zshah101 Summer 2027/Fall 2026": [
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:knowbe4:8919280002",
     "github-json:zshah101-summer-2027-fall-2026:lever:fireworkhq:36722fbd-2705-4beb-83aa-1884068eaa09",
     "github-json:zshah101-summer-2027-fall-2026:lever:tevora:2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d",
     "github-json:zshah101-summer-2027-fall-2026:lever:tevora:4e3b7ae3-cb18-4c76-815c-0014e3c7598c",
@@ -2664,15 +2666,10 @@
     "github-json:zshah101-summer-2027-fall-2026:workday:centene:/job/Remote-MO/Cybersecurity-Summer-2027-Intern--Undergraduate-_1660514",
     "github-json:zshah101-summer-2027-fall-2026:workday:motorolasolutions:/job/Chicago-IL/Cyber-Security---2027-Summer-Internship--Chicago-Hybrid-_R68369",
     "github-json:zshah101-summer-2027-fall-2026:oracle:hdhl.fa.us6.oraclecloud.com:1007804",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:asteraearlycareer2027:4731584005",
-    "github-json:zshah101-summer-2027-fall-2026:breezy:ninjaholdings:85be8c78a2ba",
     "github-json:zshah101-summer-2027-fall-2026:workday:churchdwight:/job/USA-Ewing-NJ/AI-Developer-Co-op---Graduate-Program--9-Months-_R2026-15686",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10552937",
     "github-json:zshah101-summer-2027-fall-2026:workday:labcorp:/job/Durham-NC/Intern---Network-Infrastructure---Automation-Engineering_2632795",
-    "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Pittsburgh-PA/Research-Engineer-Intern_R-00192500",
     "github-json:zshah101-summer-2027-fall-2026:workday:marvell:/job/Burlington-VT/SRAM-Software-Engineer-Intern--BS---Summer-2027_2603760-1",
-    "github-json:zshah101-summer-2027-fall-2026:ashby:conductorai:d6a1b110-10ad-4b5e-83a0-88c5fd7bc891",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:sharkninjaoperatingllc:4713808006",
     "github-json:zshah101-summer-2027-fall-2026:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:260795",
     "github-json:zshah101-summer-2027-fall-2026:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:260804",
     "github-json:zshah101-summer-2027-fall-2026:workday:clarios:/job/United-States-Wisconsin-Milwaukee/Data-Science-Intern--Summer-2027-_WD50211",
@@ -2771,6 +2768,7 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:quberesearchandtechnologies:8777760002",
     "github-json:zshah101-summer-2027-fall-2026:lever:futo-org:7dd9877a-9009-408d-aa50-623cd5153f70",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:k2spacecorporation:5418727008",
+    "github-json:zshah101-summer-2027-fall-2026:workday:amat:/job/Santa-ClaraCA/XMLNAME-2027-Software-Engineering-Intern--Masters---Santa-Clara--CA-_R2628265",
     "github-json:zshah101-summer-2027-fall-2026:lever:shieldai:8c850c75-081d-4d09-bebf-096379a93010",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:viamrobotics:6185046004",
     "github-json:zshah101-summer-2027-fall-2026:workday:cox:/job/Atlanta-GA/Data-Scientist-Intern---Summer-2027--Atlanta--GA-_R202682164",
@@ -2906,6 +2904,7 @@
     "github-json:zshah101-summer-2027-fall-2026:workday:bah:/job/San-Diego-CA/University---2027-Summer-Games-Data-Scientist-Intern---San-Diego--CA_R0248045",
     "github-json:zshah101-summer-2027-fall-2026:workday:bah:/job/San-Diego-CA/University---2027-Summer-Games-Software-Developer-Intern---San-Diego--CA_R0248038",
     "github-json:zshah101-summer-2027-fall-2026:workday:aoins:/job/Lansing-MI/Software-Developer-Internship_R_2121",
+    "github-json:zshah101-summer-2027-fall-2026:workday:aoins:/job/Lansing-MI/Intern---Analytics-Web-Systems-Developer_R_14272",
     "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Alexandria-VA/Cybersecurity-Analyst-Intern_R-00190671",
     "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Odenton-MD/Cybersecurity-Analyst-Intern_R-00190663",
     "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Pearl-Harbor-HI/Cybersecurity-Analyst-Intern_R-00190665",
@@ -2924,6 +2923,7 @@
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155555",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155561",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155562",
+    "github-json:zshah101-summer-2027-fall-2026:workday:brunswick:/job/Oshkosh-WI/Mercury-Marine--Software-Validation-Intern_JR-051160",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5210813007",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5210942007",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5211595007",
@@ -3933,9 +3933,6 @@
     "simplify:da56c477-505d-47e8-8a53-536887f0784e",
     "simplify:a9900edf-029b-4f1e-98cb-a9a1c96f11b3",
     "simplify:a62e77a9-988b-42c6-abf2-5885839a948c",
-    "simplify:5bdec003-2a02-42a4-a602-467541840552",
-    "simplify:06098497-6840-4802-8838-81e0dbdec164",
-    "simplify:792220f4-3ba1-4cf8-843e-e23208ba8d24",
     "simplify:d3f54d58-9f89-4689-b91d-f9e03013c3ca",
     "simplify:640267ea-75f8-4809-867d-5b98a529ed1e",
     "simplify:d0242b0d-eda0-4a81-b130-d0719520e546",
@@ -5571,7 +5568,8 @@
     "simplify:6f8c758c-6226-484d-afe1-b9ad5f302b81",
     "simplify:f682356d-55da-4f90-987d-77f140cc652d",
     "simplify:e8f323c9-7a0d-4a50-9915-19d7661ecb06",
-    "simplify:406b0816-39b7-4e44-bdd9-17030f08c8f2"
+    "simplify:406b0816-39b7-4e44-bdd9-17030f08c8f2",
+    "simplify:bf1ec0ef-494e-419c-abea-be20337732b0"
   ],
   "DoorDash": [
     "8204111",
@@ -6494,9 +6492,6 @@
     "simplify:da56c477-505d-47e8-8a53-536887f0784e",
     "simplify:a9900edf-029b-4f1e-98cb-a9a1c96f11b3",
     "simplify:a62e77a9-988b-42c6-abf2-5885839a948c",
-    "simplify:5bdec003-2a02-42a4-a602-467541840552",
-    "simplify:06098497-6840-4802-8838-81e0dbdec164",
-    "simplify:792220f4-3ba1-4cf8-843e-e23208ba8d24",
     "simplify:d3f54d58-9f89-4689-b91d-f9e03013c3ca",
     "simplify:640267ea-75f8-4809-867d-5b98a529ed1e",
     "simplify:d0242b0d-eda0-4a81-b130-d0719520e546",
@@ -8132,7 +8127,8 @@
     "simplify:6f8c758c-6226-484d-afe1-b9ad5f302b81",
     "simplify:f682356d-55da-4f90-987d-77f140cc652d",
     "simplify:e8f323c9-7a0d-4a50-9915-19d7661ecb06",
-    "simplify:406b0816-39b7-4e44-bdd9-17030f08c8f2"
+    "simplify:406b0816-39b7-4e44-bdd9-17030f08c8f2",
+    "simplify:bf1ec0ef-494e-419c-abea-be20337732b0"
   ],
   "Wintermute": [],
   "QCP": [
@@ -8175,8 +8171,8 @@
     "5262340007",
     "5265158007",
     "5239083007",
-    "5255902007",
     "5148079007",
+    "5255902007",
     "5257690007"
   ],
   "Sierra": [
@@ -8811,9 +8807,7 @@
     "simplify:4ac72dac-062c-4ad9-94fb-8bd0961f1d95",
     "simplify:13e63ccc-9879-4a3a-a29a-f10688ec7ba6",
     "simplify:880f2a36-5a43-4a08-ba33-5d4e5a77f266",
-    "simplify:43a5374e-0e70-4dc9-82b0-687b54e8c5da",
     "simplify:00e9ac82-474b-46a0-bc46-aa9e240f3efd",
-    "simplify:ebecfe1f-3890-4cf8-8663-d7b118197e24",
     "simplify:2e2c0e4f-cc59-4c29-a9fb-d9908fcc7e06",
     "simplify:632238a5-1d61-4694-a8d0-c8d596b89c37",
     "simplify:a4647510-ce85-43c7-af8c-50d890fbd299",
@@ -10868,13 +10862,13 @@
     "8802882002",
     "8493079002",
     "8696097002",
-    "8696058002",
     "8696080002",
+    "8696058002",
     "8730567002",
+    "8696156002",
+    "8696158002",
     "8724316002",
     "8696143002",
-    "8696158002",
-    "8696156002",
     "8854394002",
     "8743362002",
     "8729121002",
@@ -10887,8 +10881,8 @@
     "6138140004",
     "5708589004",
     "6138134004",
-    "6174265004",
-    "6163851004"
+    "6163851004",
+    "6174265004"
   ],
   "Calm": [],
   "Aquatic Capital Management": [
@@ -11070,8 +11064,8 @@
     "7617953002",
     "8624424002",
     "8142539002",
-    "8624410002",
     "8551566002",
+    "8624410002",
     "5513756002"
   ],
   "DV Trading": [
@@ -11080,8 +11074,8 @@
     "4732429005",
     "4742962005",
     "4730886005",
-    "4719126005",
     "4742955005",
+    "4719126005",
     "4736603005",
     "4733138005",
     "4719119005",
