@@ -1,87 +1,82 @@
 {
   "Old Mission": {
-    "consecutiveFailures": 67,
+    "consecutiveFailures": 68,
     "lastError": "greenhouse oldmissioncapital: HTTP 404",
     "alerted": true
   },
   "Microsoft": {
-    "consecutiveFailures": 356,
+    "consecutiveFailures": 357,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 336,
+    "consecutiveFailures": 337,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 173,
+    "consecutiveFailures": 174,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
   "Nvidia": {
-    "consecutiveFailures": 153,
+    "consecutiveFailures": 154,
     "lastError": "timed out after 20000ms",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 149,
+    "consecutiveFailures": 150,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Postman": {
-    "consecutiveFailures": 264,
+    "consecutiveFailures": 265,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "World Labs": {
-    "consecutiveFailures": 298,
+    "consecutiveFailures": 299,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 136,
+    "consecutiveFailures": 137,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 136,
+    "consecutiveFailures": 137,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 136,
+    "consecutiveFailures": 137,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
   "Ventuals": {
-    "consecutiveFailures": 31,
+    "consecutiveFailures": 32,
     "lastError": "ashby ventuals: HTTP 404",
     "alerted": true
   },
   "Hex": {
-    "consecutiveFailures": 169,
+    "consecutiveFailures": 170,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 174,
+    "consecutiveFailures": 175,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   },
   "Solva": {
-    "consecutiveFailures": 98,
+    "consecutiveFailures": 99,
     "lastError": "ashby solva: HTTP 404",
     "alerted": true
   },
   "Hyperspell": {
-    "consecutiveFailures": 56,
+    "consecutiveFailures": 57,
     "lastError": "ashby hyperspell: HTTP 404",
     "alerted": true
-  },
-  "Gunvor": {
-    "consecutiveFailures": 1,
-    "lastError": "workday gunvor: HTTP 401",
-    "alerted": false
   }
 }
