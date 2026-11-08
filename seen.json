@@ -1893,7 +1893,6 @@
     "vansh:087d5c6f-1283-46ce-bdb7-c67429dd7639",
     "vansh:21ef37db-fdb3-4354-be4f-9ff2c228a8ca",
     "vansh:04c8e2d9-c146-442f-ab8d-f339fc7ef19c",
-    "vansh:b3079d04-e46e-474a-964f-7f4335aabf74",
     "vansh:159b415e-ba3b-4e1d-a4a7-9f0f019c50da",
     "vansh:9aadf633-61dc-4442-a7fd-4295dbc69d03",
     "vansh:eea976ed-50b1-4c37-a835-29371dd45d89",
@@ -2411,7 +2410,12 @@
     "vansh:8ef761a5-f3f8-4a85-b411-ccbb028cd05f",
     "vansh:2ea95c5c-8bbf-4fff-b497-844a2040d183",
     "vansh:a2a79c77-974f-400d-a645-ca059cbe5ea9",
-    "vansh:7a973823-2752-458d-ab30-14773b10fe25"
+    "vansh:7a973823-2752-458d-ab30-14773b10fe25",
+    "vansh:50a309fa-94fa-4b70-94f6-29dfcfbbb38d",
+    "vansh:5d961286-024e-4053-9556-a3368020a2cf",
+    "vansh:9e248626-b519-4e7f-9c7e-d1a16fac1602",
+    "vansh:e83dd9f2-fe23-46c6-8cc4-1bee8a4a3e19",
+    "vansh:1cf594c9-7f0a-4bf6-8a3d-994bb986e3aa"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -4695,7 +4699,6 @@
     "simplify:5128ff22-0d67-4cac-b57c-437fd5ab220d",
     "simplify:fbc605f2-1c14-4f86-b047-d9e7c04be13a",
     "simplify:cdebfd0a-6bc1-4ec9-904b-67106dabdb42",
-    "simplify:7e94c6d9-c88c-4d70-8bd0-51a2cc801485",
     "simplify:5026ba2b-5cad-47ff-afae-726a8320e7f1",
     "simplify:b5e54246-5cf1-4854-8ea2-77816df0b012",
     "simplify:1e39ef9b-ab50-405f-808e-28002f4fc72f",
@@ -5547,7 +5550,6 @@
     "simplify:16383177-59a6-4e58-94ba-2fb28a3c779a",
     "simplify:fef80be2-32b2-45c7-8fd7-acdeba3b2295",
     "simplify:f0720d7f-0077-43cf-959f-4ac76d40e302",
-    "simplify:faaf5b8b-6d65-440e-b445-14d9f0e1bd7c",
     "simplify:d3fea6f1-3557-4f70-b650-ab6dedaf6706",
     "simplify:fb64e1f2-3b7a-4ca1-9b36-3e2b08047160",
     "simplify:2ef8d3a4-d742-471f-81ab-d84c40ed6070",
@@ -5936,7 +5938,8 @@
     "simplify:269361e6-7489-4a2a-96a6-4cf863538625",
     "simplify:680cbf01-1662-4204-9638-55b49e07da7c",
     "simplify:82d52f8a-60a6-470b-abc6-feb1c6b7df89",
-    "simplify:60fd1301-4412-4891-b853-6eec26f242df"
+    "simplify:60fd1301-4412-4891-b853-6eec26f242df",
+    "simplify:bead51fa-aa91-421e-9b22-bc3e451072b1"
   ],
   "DoorDash": [
     "8204111",
@@ -7343,7 +7346,6 @@
     "simplify:5128ff22-0d67-4cac-b57c-437fd5ab220d",
     "simplify:fbc605f2-1c14-4f86-b047-d9e7c04be13a",
     "simplify:cdebfd0a-6bc1-4ec9-904b-67106dabdb42",
-    "simplify:7e94c6d9-c88c-4d70-8bd0-51a2cc801485",
     "simplify:5026ba2b-5cad-47ff-afae-726a8320e7f1",
     "simplify:b5e54246-5cf1-4854-8ea2-77816df0b012",
     "simplify:1e39ef9b-ab50-405f-808e-28002f4fc72f",
@@ -8195,7 +8197,6 @@
     "simplify:16383177-59a6-4e58-94ba-2fb28a3c779a",
     "simplify:fef80be2-32b2-45c7-8fd7-acdeba3b2295",
     "simplify:f0720d7f-0077-43cf-959f-4ac76d40e302",
-    "simplify:faaf5b8b-6d65-440e-b445-14d9f0e1bd7c",
     "simplify:d3fea6f1-3557-4f70-b650-ab6dedaf6706",
     "simplify:fb64e1f2-3b7a-4ca1-9b36-3e2b08047160",
     "simplify:2ef8d3a4-d742-471f-81ab-d84c40ed6070",
@@ -8584,7 +8585,8 @@
     "simplify:269361e6-7489-4a2a-96a6-4cf863538625",
     "simplify:680cbf01-1662-4204-9638-55b49e07da7c",
     "simplify:82d52f8a-60a6-470b-abc6-feb1c6b7df89",
-    "simplify:60fd1301-4412-4891-b853-6eec26f242df"
+    "simplify:60fd1301-4412-4891-b853-6eec26f242df",
+    "simplify:bead51fa-aa91-421e-9b22-bc3e451072b1"
   ],
   "Wintermute": [],
   "QCP": [
@@ -10332,7 +10334,6 @@
     "simplify:4ac8a904-55c8-41a8-bf6f-024654bfb82b",
     "simplify:735db69e-c591-4f36-8a68-480a6492a64b",
     "simplify:e8c065bb-38a4-449d-a3c5-01e4519c1fef",
-    "simplify:82bec8a9-ec01-4b76-8b37-2700ee8c35b6",
     "simplify:9a5b3491-8814-46d6-a763-011f3dcbc487",
     "simplify:fe1906d8-f670-4a3c-8fdf-278ca22f798f",
     "simplify:4980d404-088f-44fa-b01b-2c92138bf715",
@@ -10360,7 +10361,6 @@
     "simplify:c95a8759-ec1e-4a10-995b-fa1c59f0f47e",
     "simplify:ab0c341b-313a-4fe1-aaeb-6c41d0eeb290",
     "simplify:a258eec4-7137-4d4b-b446-f390e0c33826",
-    "simplify:ea6b3e49-22fb-4f11-8863-1c5c552146e9",
     "simplify:de269612-0d8c-41bb-863a-9ba3e034cacd",
     "simplify:76d5d2fb-6a28-4159-8fc6-bfde1e69edd6",
     "simplify:7091a4f2-60c5-478f-b408-4819e922d483",
@@ -10618,7 +10618,14 @@
     "simplify:1394a2d1-a410-42ee-ba22-80962c84f4b1",
     "simplify:7ac9326f-37b2-436b-9e22-dc571c015743",
     "simplify:9529a91a-0f92-4987-80c6-e2efaf3ba2f5",
-    "simplify:e4839ecb-2777-4886-93d2-c56612b08784"
+    "simplify:e4839ecb-2777-4886-93d2-c56612b08784",
+    "simplify:cb9057c1-ead7-42d2-8535-e6ee376a8005",
+    "simplify:5443fedc-d890-4929-9ace-e2ce40d1b5a6",
+    "simplify:2a02aac8-141d-448e-bdf4-a6842f1f372e",
+    "simplify:07edd5c1-ff46-4123-aaab-3b21723aefff",
+    "simplify:cbd9ea2f-0c98-4c65-b81a-72290dca5c9c",
+    "simplify:978b9780-aeb1-4efa-a91f-a2184ed0d0d9",
+    "simplify:4ec3d85d-62a9-4b10-8936-7508a8f35bac"
   ],
   "vanshb03 New Grad": [
     "vansh:5dac35b2-b148-49f8-b3f5-828ba68da99c",
@@ -11262,7 +11269,10 @@
     "vansh:2c0f0ca5-f8d1-44e1-99f9-ce7b7f79a736",
     "vansh:3e4fffc8-067c-46ed-95c4-0109aa3a557d",
     "vansh:f4bcdc3a-3cfc-45f6-b92e-4b18961afb5b",
-    "vansh:65ab575c-06c1-40fa-b34d-097c1bdb1fa2"
+    "vansh:65ab575c-06c1-40fa-b34d-097c1bdb1fa2",
+    "vansh:29ca2b91-b27d-447b-870c-c6281e3f2a3d",
+    "vansh:b2e4da5b-ce65-44ca-bdb0-5494b6f85754",
+    "vansh:318f0a61-91ee-4e98-88cb-67c6ce27acfe"
   ],
   "Google": [
     "93868335938052806",
@@ -11349,17 +11359,17 @@
   "Carta": [],
   "SpaceX": [
     "8893406002",
-    "8802897002",
     "8802882002",
+    "8802897002",
     "8493079002",
     "8696097002",
     "8696080002",
     "8696058002",
     "8730567002",
     "8724316002",
-    "8696143002",
     "8696158002",
     "8696156002",
+    "8696143002",
     "8854394002",
     "8743362002",
     "8729121002",
