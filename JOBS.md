@@ -1,6 +1,6 @@
 # Open Internships
 
-**2038** internships across **381/400** companies — last updated 2026-11-14.
+**2041** internships across **382/400** companies — last updated 2026-11-14.
 
 ## Companies
 
@@ -153,6 +153,7 @@
 - [Saronic](#saronic) (2)
 - [Scale AI](#scale-ai) (10)
 - [Schonfeld](#schonfeld) (7)
+- [Sea Limited](#sea-limited) (3)
 - [Semgrep](#semgrep) (1)
 - [ServiceNow](#servicenow) (12)
 - [Shell](#shell) (1)
@@ -1668,8 +1669,8 @@
 | [Data Scientist New Grad - AI for Business Functions](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Data-Scientist--AI-for-Business-Functions_JR115682) | 99 | Boise, ID | AI/ML/Data | 2026-10-29 |
 | [Intern - Embedded Software Engineer](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---SIG-Building/Embedded-Software-Engineering-Intern_JR115959) | 93 | Boise, ID - SIG Building | Software / Not stated | 2026-10-28 |
 | [Embedded Software Engineering Intern](https://go.vansh.nyc/XX) | 85 | Boise, ID | — | 2026-10-28 |
-| [HBM Data Scientist Intern](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---HBM-Data-Scientist_JR115127) | 93 | Richardson, TX | AI/ML/Data | 2026-10-27 |
 | [Intern -  AI Engineer Platform](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern----AI-Engineer-Platform_JR115934) | 93 | Boise, ID - Main Site | Data & ML/AI / Not stated | 2026-10-27 |
+| [Intern - HBM Data Scientist](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---HBM-Data-Scientist_JR115127) | 93 | Richardson, TX | Data & ML/AI / Not stated | 2026-10-27 |
 | [AI Engineer Platform Intern](https://go.vansh.nyc/1z5) | 85 | Boise, ID | — | 2026-10-27 |
 | [Product Yield Enhancement Software Engineer Intern](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Yield-Software-Engineer_JR115864) | 93 | Boise, ID | Software | 2026-10-27 |
 | [Product Yield Software Engineer Intern](https://go.vansh.nyc/VP) | 85 | Boise, ID | — | 2026-10-27 |
@@ -2286,6 +2287,14 @@
 | [Data Science Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171692) | 93 | NYC | AI/ML/Data | 2026-10-26 |
 | [AI Engineer](https://job-boards.greenhouse.io/schonfeld/jobs/7843962) | 93 | NYC | Software | 2026-10-20 |
 | [2027 Quantitative C++ Developer Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8238451) | 93 | Hong Kong, Hong Kong | — | 2026-09-29 |
+
+## Sea Limited
+
+| Title | Score | Location | Department | First seen |
+| --- | --- | --- | --- | --- |
+| [Security Operations Intern (6 months)](https://career.sea.com/position/J02211894) | 85 | Singapore | Engineering and Technology | 2026-11-12 |
+| [Product Engineer Intern - Backend Focused](https://career.sea.com/position/J02195534) | 85 | Singapore | Engineering and Technology | 2026-10-02 |
+| [Security Engineering Intern](https://career.sea.com/position/J02180598) | 85 | Singapore | Engineering and Technology | 2026-09-19 |
 
 ## Semgrep
 
@@ -3259,11 +3268,10 @@
 
 - **Old Mission**: greenhouse oldmissioncapital: HTTP 404
 - **Microsoft**: timed out after 90000ms
-- **Sea Limited**: timed out after 90000ms
 - **Mistral**: lever mistral: HTTP 404
 - **DeepMind**: greenhouse deepmind: HTTP 404
 - **Wayve**: greenhouse wayve: HTTP 404
-- **Nvidia**: workday nvidia: expected JSON, got text/html; charset=UTF-8: <!DOCTYPE html> <html lang="en" dir="ltr">   <head>     <meta charset="utf-8" />
+- **Nvidia**: timed out after 20000ms
 - **HubSpot**: greenhouse hubspot: HTTP 404
 - **Postman**: greenhouse postman: HTTP 404
 - **World Labs**: greenhouse worldlabs: HTTP 404
