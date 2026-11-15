@@ -31,13 +31,13 @@
     "8052281",
     "8052351",
     "7976964",
-    "8027946",
     "8027860",
+    "8027946",
     "8002998",
-    "8027955",
     "8027923",
-    "8027939",
+    "8027955",
     "8027900",
+    "8027939",
     "8010307",
     "8059384",
     "8027898",
@@ -51,10 +51,10 @@
     "8003019"
   ],
   "DRW": [
-    "7992936",
-    "7991196",
     "8020364",
-    "7942281"
+    "7942281",
+    "7991196",
+    "7992936"
   ],
   "Akuna Capital": [
     "8018856"
@@ -65,8 +65,8 @@
   "Tower Research Capital": [
     "8126667",
     "7077280",
-    "8138524",
     "7011493",
+    "8138524",
     "8044334",
     "8168750",
     "8168634",
@@ -92,8 +92,8 @@
     "8171692",
     "8350719",
     "8238451",
-    "8356747",
-    "8346891"
+    "8346891",
+    "8356747"
   ],
   "Old Mission": [],
   "Marshall Wace": [],
@@ -123,40 +123,40 @@
   ],
   "Scale AI": [
     "4735665005",
-    "4730846005",
     "4730834005",
     "4730845005",
-    "4730851005",
-    "4730836005",
+    "4730846005",
     "4730862005",
+    "4730836005",
+    "4730851005",
     "4736426005"
   ],
   "Replit": [],
   "Stripe": [
     "8241260",
-    "8333074",
     "8333122",
-    "8194285",
+    "8333074",
     "8194283",
+    "8194285",
     "8328662",
     "8328664",
     "8257892",
     "8212517",
     "8212508",
+    "8031833",
     "8130867",
     "8130883",
-    "8031833",
     "8130807",
     "8130805",
     "8128745",
     "8097801",
-    "8202299",
-    "8160776",
+    "8130881",
     "8130930",
+    "8128744",
+    "8160776",
     "8130922",
     "8157838",
-    "8130881",
-    "8128744",
+    "8202299",
     "8130927"
   ],
   "Databricks": [
@@ -194,8 +194,8 @@
     "8245211"
   ],
   "Datadog": [
-    "8114186",
     "8114161",
+    "8114186",
     "8052118"
   ],
   "Robinhood": [],
@@ -256,8 +256,8 @@
   "Instacart": [],
   "Lyft": [
     "8797376002",
-    "8767723002",
     "8796124002",
+    "8767723002",
     "8767697002",
     "8817974002",
     "8767715002",
@@ -2525,7 +2525,9 @@
     "vansh:91a8d22f-feea-4802-80cf-acea6652eefe",
     "vansh:a0ba899c-7e15-4b02-8d1e-1b9ecca3f9fd",
     "vansh:77cf25ba-f921-4df4-b968-7aee04dc38fa",
-    "vansh:d37a6117-143b-4ac2-bea0-2925e48530dd"
+    "vansh:d37a6117-143b-4ac2-bea0-2925e48530dd",
+    "vansh:5ece417b-0ae9-45c8-8538-901e3b2f4325",
+    "vansh:c46882c7-736e-4ec8-9f08-b1f2a1fd1835"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2597,7 +2599,6 @@
     "github-json:zshah101-summer-2027-fall-2026:ashby:skydio:c85af510-9fe4-4167-a914-c3ab344bef03",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:minitab:8200356003",
     "github-json:zshah101-summer-2027-fall-2026:smartrecruiters:WesternDigital:744000160975819",
-    "github-json:zshah101-summer-2027-fall-2026:workday:salesforce:/job/California---San-Francisco/Summer-2027-Intern---Applied-AI-Strategy---Research_JR367516-3",
     "github-json:zshah101-summer-2027-fall-2026:workday:tsys:/job/COLUMBUS-GEORGIA/CyberSecurity-Intern_R0077068",
     "github-json:zshah101-summer-2027-fall-2026:ashby:regent:9f25824f-486e-4d3a-b444-116b474619d7",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:addepar1:8927531002",
@@ -2660,7 +2661,6 @@
     "github-json:zshah101-summer-2027-fall-2026:oracle:iadugs.fa.ocs.oraclecloud.com:1809",
     "github-json:zshah101-summer-2027-fall-2026:workday:ilitch:/job/Detroit-MI/Intern--Cyber-Security_R9669",
     "github-json:zshah101-summer-2027-fall-2026:workday:ilitch:/job/Detroit-MI/Intern--Developer-IT_R9677",
-    "github-json:zshah101-summer-2027-fall-2026:workday:jmfamily:/job/Florida---Deerfield-Beach/Software-Engineer-Intern_JR105199",
     "github-json:zshah101-summer-2027-fall-2026:workday:paypal:/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
     "github-json:zshah101-summer-2027-fall-2026:workday:paypal:/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
     "github-json:zshah101-summer-2027-fall-2026:workday:snc:/job/Sparks-NV/Firmware-Engineer-Intern--Summer-2027-_R0031233",
@@ -4269,9 +4269,6 @@
     "simplify:da56c477-505d-47e8-8a53-536887f0784e",
     "simplify:a9900edf-029b-4f1e-98cb-a9a1c96f11b3",
     "simplify:04fa737d-39fc-4d4c-a941-98752f72b8ec",
-    "simplify:5bdec003-2a02-42a4-a602-467541840552",
-    "simplify:06098497-6840-4802-8838-81e0dbdec164",
-    "simplify:792220f4-3ba1-4cf8-843e-e23208ba8d24",
     "simplify:d3f54d58-9f89-4689-b91d-f9e03013c3ca",
     "simplify:640267ea-75f8-4809-867d-5b98a529ed1e",
     "simplify:d0242b0d-eda0-4a81-b130-d0719520e546",
@@ -6057,7 +6054,8 @@
     "simplify:793ec0c7-1beb-4313-b882-ed495d809c95",
     "simplify:7cb846f0-4e40-4dae-a481-dbc9848337d9",
     "simplify:008cb674-f57a-4a6c-8865-05d831611eb9",
-    "simplify:07be1235-79b7-4049-9c79-2e17928f19b4"
+    "simplify:07be1235-79b7-4049-9c79-2e17928f19b4",
+    "simplify:aabe0127-a865-419b-ad95-ec112ec672e9"
   ],
   "DoorDash": [
     "8204111",
@@ -6890,9 +6888,6 @@
     "simplify:da56c477-505d-47e8-8a53-536887f0784e",
     "simplify:a9900edf-029b-4f1e-98cb-a9a1c96f11b3",
     "simplify:04fa737d-39fc-4d4c-a941-98752f72b8ec",
-    "simplify:5bdec003-2a02-42a4-a602-467541840552",
-    "simplify:06098497-6840-4802-8838-81e0dbdec164",
-    "simplify:792220f4-3ba1-4cf8-843e-e23208ba8d24",
     "simplify:d3f54d58-9f89-4689-b91d-f9e03013c3ca",
     "simplify:640267ea-75f8-4809-867d-5b98a529ed1e",
     "simplify:d0242b0d-eda0-4a81-b130-d0719520e546",
@@ -8678,7 +8673,8 @@
     "simplify:793ec0c7-1beb-4313-b882-ed495d809c95",
     "simplify:7cb846f0-4e40-4dae-a481-dbc9848337d9",
     "simplify:008cb674-f57a-4a6c-8865-05d831611eb9",
-    "simplify:07be1235-79b7-4049-9c79-2e17928f19b4"
+    "simplify:07be1235-79b7-4049-9c79-2e17928f19b4",
+    "simplify:aabe0127-a865-419b-ad95-ec112ec672e9"
   ],
   "Wintermute": [],
   "QCP": [
@@ -8690,8 +8686,8 @@
     "d2d0a311-b102-4fda-b537-1a8e926b55c7"
   ],
   "Flow Traders": [
-    "8213037",
     "8156203",
+    "8213037",
     "8266897"
   ],
   "Amber Group": [],
@@ -11460,16 +11456,16 @@
   "SpaceX": [
     "8939697002",
     "8893406002",
-    "8802897002",
     "8802882002",
+    "8802897002",
     "8493079002",
     "8696097002",
     "8696058002",
     "8696080002",
     "8730567002",
-    "8696156002",
-    "8696158002",
     "8724316002",
+    "8696158002",
+    "8696156002",
     "8696143002",
     "8854394002",
     "8743362002",
@@ -11480,9 +11476,9 @@
   "Epic Games": [
     "6251540004",
     "6202675004",
+    "6138140004",
     "5708589004",
     "6138134004",
-    "6138140004",
     "6174265004",
     "6163851004"
   ],
@@ -11529,17 +11525,17 @@
     "github-md:speedyapply:18b34fc8fc03",
     "github-md:speedyapply:a510408faec0",
     "github-md:speedyapply:3c91a414c216",
-    "github-md:speedyapply:3fc7aa0ca894",
     "github-md:speedyapply:eb0ca39ddedf",
-    "github-md:speedyapply:ea008f593c76",
-    "github-md:speedyapply:54e35c7c82e9",
     "github-md:speedyapply:5d767bcd6a66",
+    "github-md:speedyapply:ea008f593c76",
+    "github-md:speedyapply:3fc7aa0ca894",
+    "github-md:speedyapply:54e35c7c82e9",
     "github-md:speedyapply:786e684e3cbe",
     "github-md:speedyapply:d70ab5c9cb75",
-    "github-md:speedyapply:afc2d282b5b9",
-    "github-md:speedyapply:b7f364479b07",
     "github-md:speedyapply:30c55f24eb04",
     "github-md:speedyapply:3ddc02fa1bd6",
+    "github-md:speedyapply:afc2d282b5b9",
+    "github-md:speedyapply:b7f364479b07",
     "github-md:speedyapply:d2701ce7376c",
     "github-md:speedyapply:9153ecee838c",
     "github-md:speedyapply:d03c1343c6d5",
@@ -11679,8 +11675,8 @@
     "4732429005",
     "4742962005",
     "4730886005",
-    "4719126005",
     "4742955005",
+    "4719126005",
     "4736603005",
     "4733138005",
     "4719125005",
