@@ -1,117 +1,102 @@
 {
-  "Apple": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 90000ms",
-    "alerted": false
-  },
   "Old Mission": {
-    "consecutiveFailures": 121,
+    "consecutiveFailures": 122,
     "lastError": "greenhouse oldmissioncapital: HTTP 404",
     "alerted": true
   },
   "Microsoft": {
-    "consecutiveFailures": 410,
+    "consecutiveFailures": 411,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
-  "Sea Limited": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 90000ms",
-    "alerted": false
-  },
   "Mistral": {
-    "consecutiveFailures": 46,
+    "consecutiveFailures": 47,
     "lastError": "lever mistral: HTTP 404",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 390,
+    "consecutiveFailures": 391,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 227,
+    "consecutiveFailures": 228,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
-  "Spotify": {
-    "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
-    "alerted": false
-  },
   "Nvidia": {
-    "consecutiveFailures": 207,
-    "lastError": "timed out after 20000ms",
+    "consecutiveFailures": 208,
+    "lastError": "workday nvidia: HTTP 429",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 203,
+    "consecutiveFailures": 204,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Postman": {
-    "consecutiveFailures": 318,
+    "consecutiveFailures": 319,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
+  "BlackRock": {
+    "consecutiveFailures": 1,
+    "lastError": "workday blackrock: HTTP 429",
+    "alerted": false
+  },
   "World Labs": {
-    "consecutiveFailures": 352,
+    "consecutiveFailures": 353,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 190,
+    "consecutiveFailures": 191,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 190,
+    "consecutiveFailures": 191,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 190,
+    "consecutiveFailures": 191,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
   "Ventuals": {
-    "consecutiveFailures": 85,
+    "consecutiveFailures": 86,
     "lastError": "ashby ventuals: HTTP 404",
     "alerted": true
   },
   "Hex": {
-    "consecutiveFailures": 223,
+    "consecutiveFailures": 224,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 228,
+    "consecutiveFailures": 229,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   },
   "Rappi": {
-    "consecutiveFailures": 1,
+    "consecutiveFailures": 2,
     "lastError": "workday rappi: HTTP 429",
     "alerted": false
   },
   "Solva": {
-    "consecutiveFailures": 152,
+    "consecutiveFailures": 153,
     "lastError": "ashby solva: HTTP 404",
     "alerted": true
   },
   "Fleetline": {
-    "consecutiveFailures": 24,
+    "consecutiveFailures": 25,
     "lastError": "ashby fleetline: HTTP 404",
     "alerted": true
   },
   "Hyperspell": {
-    "consecutiveFailures": 110,
+    "consecutiveFailures": 111,
     "lastError": "ashby hyperspell: HTTP 404",
     "alerted": true
-  },
-  "Freepoint Commodities": {
-    "consecutiveFailures": 1,
-    "lastError": "workday freepoint: HTTP 429",
-    "alerted": false
   }
 }
