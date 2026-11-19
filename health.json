@@ -1,112 +1,132 @@
 {
   "Old Mission": {
-    "consecutiveFailures": 130,
+    "consecutiveFailures": 131,
     "lastError": "greenhouse oldmissioncapital: HTTP 404",
     "alerted": true
   },
   "Microsoft": {
-    "consecutiveFailures": 419,
+    "consecutiveFailures": 420,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "Mistral": {
-    "consecutiveFailures": 55,
+    "consecutiveFailures": 56,
     "lastError": "lever mistral: HTTP 404",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 399,
+    "consecutiveFailures": 400,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 236,
+    "consecutiveFailures": 237,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
   "Nvidia": {
-    "consecutiveFailures": 216,
-    "lastError": "timed out after 20000ms",
+    "consecutiveFailures": 217,
+    "lastError": "workday nvidia: HTTP 429",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 212,
+    "consecutiveFailures": 213,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Postman": {
-    "consecutiveFailures": 327,
+    "consecutiveFailures": 328,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
-  "Anduril": {
+  "BlackRock": {
     "consecutiveFailures": 1,
-    "lastError": "timed out after 20000ms",
+    "lastError": "workday blackrock: HTTP 429",
     "alerted": false
   },
   "World Labs": {
-    "consecutiveFailures": 361,
+    "consecutiveFailures": 362,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 199,
+    "consecutiveFailures": 200,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 199,
+    "consecutiveFailures": 200,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 199,
+    "consecutiveFailures": 200,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
   "Ventuals": {
-    "consecutiveFailures": 94,
+    "consecutiveFailures": 95,
     "lastError": "ashby ventuals: HTTP 404",
     "alerted": true
   },
   "Browserbase": {
-    "consecutiveFailures": 7,
+    "consecutiveFailures": 8,
     "lastError": "ashby browserbase: HTTP 404",
     "alerted": true
   },
   "Hex": {
-    "consecutiveFailures": 232,
+    "consecutiveFailures": 233,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 237,
+    "consecutiveFailures": 238,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   },
   "Rappi": {
-    "consecutiveFailures": 2,
+    "consecutiveFailures": 3,
     "lastError": "workday rappi: HTTP 429",
-    "alerted": false
+    "alerted": true
   },
   "Solva": {
-    "consecutiveFailures": 161,
+    "consecutiveFailures": 162,
     "lastError": "ashby solva: HTTP 404",
     "alerted": true
   },
   "Fleetline": {
-    "consecutiveFailures": 33,
+    "consecutiveFailures": 34,
     "lastError": "ashby fleetline: HTTP 404",
     "alerted": true
   },
   "Hyperspell": {
-    "consecutiveFailures": 119,
+    "consecutiveFailures": 120,
     "lastError": "ashby hyperspell: HTTP 404",
     "alerted": true
   },
-  "Freepoint Commodities": {
+  "Trafigura": {
     "consecutiveFailures": 1,
+    "lastError": "fetch failed",
+    "alerted": false
+  },
+  "Gunvor": {
+    "consecutiveFailures": 1,
+    "lastError": "workday gunvor: HTTP 429",
+    "alerted": false
+  },
+  "Freepoint Commodities": {
+    "consecutiveFailures": 2,
     "lastError": "workday freepoint: HTTP 429",
+    "alerted": false
+  },
+  "Shell": {
+    "consecutiveFailures": 1,
+    "lastError": "workday shell: HTTP 429",
+    "alerted": false
+  },
+  "Trayport": {
+    "consecutiveFailures": 1,
+    "lastError": "workday tmx: HTTP 429",
     "alerted": false
   }
 }
