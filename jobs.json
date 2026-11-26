@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-25T17:56:08.390Z",
+  "generatedAt": "2026-11-26T01:22:25.828Z",
   "companyCount": 400,
-  "okCount": 377,
-  "jobCount": 1737,
+  "okCount": 379,
+  "jobCount": 1765,
   "firstSeen": {
     "canonical:0e69c3f2d97002b9": "2026-09-16T12:55:32.693Z",
     "https://www.google.com/about/careers/applications/jobs/results/93439214212784838-network-operation-engineer?target_level=EARLY&target_level=INTERN&page=3": "2026-09-16T12:55:32.693Z",
@@ -1116,9 +1116,6 @@
     "canonical:4190d5e683492192": "2026-07-20T23:30:05.931Z",
     "https://greenhouse.io/walleyecapital-external-students/jobs/4679184006": "2026-07-20T23:30:05.931Z",
     "greenhouse:4679184006": "2026-07-20T23:30:05.931Z",
-    "https://greenhouse.io/walleyecapital-external-students/jobs/4679168006": "2026-08-04T23:53:58.307Z",
-    "canonical:910a33048f04484e": "2026-08-04T23:53:58.307Z",
-    "greenhouse:4679168006": "2026-08-04T23:53:58.307Z",
     "canonical:2b6b13fd07779d8a": "2026-06-15T11:27:26.940Z",
     "https://lifeattiktok.com/search/7532254890627696903": "2026-06-15T11:27:26.940Z",
     "canonical:f675f8273d9a1aff": "2026-09-04T01:49:31.643Z",
@@ -1741,9 +1738,6 @@
     "https://jobs.ashbyhq.com/Talos-Trading/91fd5274-3b6b-43cf-b366-9f6dc2ae5977/application?embed=true": "2026-09-08T19:59:09.154Z",
     "https://jobs.ashbyhq.com/talos-trading/91fd5274-3b6b-43cf-b366-9f6dc2ae5977": "2026-09-08T19:59:09.154Z",
     "ashby:91fd5274-3b6b-43cf-b366-9f6dc2ae5977": "2026-09-08T19:59:09.154Z",
-    "canonical:d700d7202a5c8628": "2026-09-09T00:23:05.748Z",
-    "https://greenhouse.io/schonfeld/jobs/8187178": "2026-09-09T00:23:05.748Z",
-    "greenhouse:8187178": "2026-09-09T00:23:05.748Z",
     "canonical:6a9bf3515992ec10": "2026-09-09T04:55:57.490Z",
     "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Software-Engineering-Intern--Masters---Santa-Clara--CA-_R2628265": "2026-09-09T04:55:57.490Z",
     "canonical:a403eb72e3bcdd06": "2026-09-09T09:18:53.094Z",
@@ -3018,7 +3012,6 @@
     "req:bytedance:7538943251756910856": "2026-06-03T10:04:55.299Z",
     "req:walleye capital:4676334006": "2026-09-22T01:08:40.255Z",
     "req:walleye capital:4679184006": "2026-07-20T23:30:05.931Z",
-    "req:walleye capital:4679168006": "2026-08-04T23:53:58.307Z",
     "req:tiktok:7532254890627696903": "2026-06-15T11:27:26.940Z",
     "req:tiktok:7530513185797359880": "2026-09-04T01:49:31.643Z",
     "req:netflix:790316547536": "2026-08-01T16:36:04.156Z",
@@ -3183,7 +3176,6 @@
     "req:tiktok:7670876223732762933": "2026-09-04T01:49:31.643Z",
     "req:amazon:10529525": "2026-09-04T06:51:14.708Z",
     "req:bytedance:7538139519473092882": "2026-09-04T11:52:44.031Z",
-    "req:schonfeld:8187178": "2026-09-09T00:23:05.748Z",
     "req:k2 space:5418727008": "2026-09-09T09:18:53.094Z",
     "req:dv trading:4732429005": "2026-09-10T00:11:36.570Z",
     "req:tanium:8181017": "2026-09-11T06:20:23.484Z",
@@ -4160,7 +4152,6 @@
     "role:dimensional fund advisors:engineer intern software": "2026-09-08T17:18:10.791Z",
     "role:talos:engineer intern rfq software": "2026-09-08T19:59:09.154Z",
     "role:talos:dealer engineer intern software": "2026-09-08T19:59:09.154Z",
-    "role:schonfeld:intern quantitative researcher": "2026-09-09T00:23:05.748Z",
     "workday:amat:R2628265": "2026-09-09T04:55:57.490Z",
     "role:applied materials:engineer intern masters software": "2026-09-09T04:55:57.490Z",
     "role:k2 space:engineer intern simulation software": "2026-09-09T09:18:53.094Z",
@@ -4748,7 +4739,6 @@
     "role:salesforce:college engineer grad software": "2026-08-17T16:14:31.608Z",
     "role:semgrep:engineer intern software": "2026-09-09T00:23:05.748Z",
     "role:sierra:agent engineer intern software": "2026-09-01T06:57:50.577Z",
-    "role:singlestore:engine engineer intern software": "2026-09-14T22:11:46.865Z",
     "role:spacex:26 27 engineer graduate new software starlink": "2026-09-03T13:32:35.377Z",
     "role:spacex:application engineer graduate new software": "2026-09-03T13:32:35.377Z",
     "role:spacex:engineer graduate new software starship": "2026-09-03T13:32:35.377Z",
@@ -5367,9 +5357,6 @@
     "req:pinterest:7838591": "2026-10-01T19:08:04.604Z",
     "role:pinterest:engineer grad software university usa": "2026-10-01T19:08:04.604Z",
     "canonical:e918470b4aa64d2b": "2026-10-01T19:08:04.604Z",
-    "https://greenhouse.io/gleanwork/jobs/4595665005": "2026-10-01T19:08:04.604Z",
-    "greenhouse:4595665005": "2026-10-01T19:08:04.604Z",
-    "req:glean:4595665005": "2026-10-01T19:08:04.604Z",
     "role:glean:engineer intern software": "2026-10-01T19:08:04.604Z",
     "canonical:680d4d3032eaee5d": "2026-10-01T23:09:10.365Z",
     "https://greenhouse.io/point72/jobs/8236734002": "2026-10-01T23:09:10.365Z",
@@ -5537,13 +5524,9 @@
     "req:affirm:8008645003": "2026-10-02T23:14:31.923Z",
     "canonical:0c4a96c4a50f858a": "2026-10-02T23:14:31.923Z",
     "role:affirm:engineer intern learning machine software": "2026-10-02T23:14:31.923Z",
-    "canonical:78191664c4d24059": "2026-10-02T19:39:14.065Z",
-    "https://jobs.ashbyhq.com/harvey/06d64648-b84b-48ae-94a2-d9c06dfdcb5d/application?embed=true": "2026-10-02T19:39:14.065Z",
     "https://jobs.ashbyhq.com/harvey/b0996df6-6b6e-42be-a4f9-0084536068f5/application?embed=true": "2026-08-17T16:14:31.608Z",
     "canonical:79d82c030f7ae314": "2026-08-17T16:14:31.608Z",
     "https://jobs.ashbyhq.com/harvey/4d8dc9ba-eb86-4d88-af7d-65d2fdaf3fdc/application?embed=true": "2026-08-17T16:14:31.608Z",
-    "canonical:8c4caa2c4ab1027f": "2026-10-02T19:39:14.065Z",
-    "https://jobs.ashbyhq.com/harvey/3a34578d-d42e-45bb-ac5c-0c3357e8cbb7/application?embed=true": "2026-10-02T19:39:14.065Z",
     "canonical:4d17f419402c3e0a": "2026-10-02T19:39:14.065Z",
     "https://jobs.ashbyhq.com/bedrock-robotics/96a6423e-7439-4cb4-9109-117b14e47f7c/application?embed=true": "2026-10-02T19:39:14.065Z",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698": "2026-09-30T00:36:31.193Z",
@@ -6013,11 +5996,6 @@
     "canonical:53c31e2cc3ed8f16": "2026-10-05T17:48:19.230Z",
     "https://careers.amd.com/jobs/91363?icims=1": "2026-10-05T17:48:19.230Z",
     "https://careers.amd.com/jobs/90383?icims=1": "2026-10-05T17:48:19.230Z",
-    "canonical:34412eda93f682ad": "2026-10-05T17:48:19.230Z",
-    "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Machine-Learning-Intern_R108140": "2026-10-05T17:48:19.230Z",
-    "workday:tencent:R108140": "2026-10-05T17:48:19.230Z",
-    "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Machine-Learning-Intern_R108140-1": "2026-10-05T17:48:19.230Z",
-    "role:tencent:intern learning machine": "2026-10-05T17:48:19.230Z",
     "canonical:8a7c374fc468d254": "2026-10-05T17:48:19.230Z",
     "https://campus-americas.icims.com/jobs/26268/machine-learning-intern%2c-2027-summer-u.s./job": "2026-10-05T17:48:19.230Z",
     "icims:26268": "2026-10-05T17:48:19.230Z",
@@ -6544,10 +6522,6 @@
     "workday:kla:2641701": "2026-10-12T20:02:41.552Z",
     "req:kla:2641701": "2026-10-12T20:02:41.552Z",
     "role:kla:ai engineer intern ml software": "2026-10-12T20:02:41.552Z",
-    "canonical:5fe0f826cda230bd": "2026-09-15T00:36:26.615Z",
-    "https://careers.withwaymo.com/jobs?gh_jid=8268204": "2026-09-15T00:36:26.615Z",
-    "greenhouse:8268204": "2026-09-15T00:36:26.615Z",
-    "req:waymo:8268204": "2026-09-15T00:36:26.615Z",
     "canonical:ecbea2f4271afdd4": "2026-10-12T20:02:41.552Z",
     "https://greenhouse.io/duolingounirecruitment/jobs/8883870002": "2026-10-12T20:02:41.552Z",
     "greenhouse:8883870002": "2026-10-12T20:02:41.552Z",
@@ -8352,7 +8326,6 @@
     "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb": "2026-10-26T21:43:17.836Z",
     "ashby:ec82eb16-a5b4-46e7-827a-326b33d7d2cb": "2026-10-26T21:43:17.836Z",
     "role:skydio:and autonomy engineer hq infrastructure intern systems tools": "2026-10-26T21:43:17.836Z",
-    "role:walleye capital:developer intern quantic quantitative": "2026-08-04T23:53:58.307Z",
     "canonical:8b208dd9b3d0b5d4": "2026-10-26T17:19:47.448Z",
     "canonical:45b3c787380c3685": "2026-10-26T21:43:17.836Z",
     "canonical:4957259c4e8d722c": "2026-10-27T00:50:29.469Z",
@@ -11552,7 +11525,18 @@
     "canonical:06d8eb2bc06fcf66": "2026-11-25T17:56:08.390Z",
     "https://lifeattiktok.com/search/7710030288165996805": "2026-11-25T17:56:08.390Z",
     "req:tiktok:7710030288165996805": "2026-11-25T17:56:08.390Z",
-    "role:tiktok:backend data engineer lifecycle management software": "2026-11-25T17:56:08.390Z"
+    "role:tiktok:backend data engineer lifecycle management software": "2026-11-25T17:56:08.390Z",
+    "canonical:0a0f3cb34ba6b045": "2026-11-26T01:22:25.828Z",
+    "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869": "2026-11-26T01:22:25.828Z",
+    "greenhouse:8415869": "2026-11-26T01:22:25.828Z",
+    "req:coinbase:8415869": "2026-11-26T01:22:25.828Z",
+    "role:coinbase:engineer intern security": "2026-11-26T01:22:25.828Z",
+    "canonical:c0c99a066785bdc2": "2026-10-14T00:36:06.231Z",
+    "https://apply.careers.microsoft.com/careers/job/1970393557097217": "2026-10-14T00:36:06.231Z",
+    "req:microsoft:1970393557097217": "2026-10-14T00:36:06.231Z",
+    "canonical:d394d682e672b5eb": "2026-11-26T01:22:25.828Z",
+    "https://synopsys.avature.net/careers/JobDetail/18860": "2026-11-26T01:22:25.828Z",
+    "role:synopsys:asic design digital engineer": "2026-11-26T01:22:25.828Z"
   },
   "lastSeen": {
     "canonical:0e69c3f2d97002b9": "2026-11-02T09:48:17.399Z",
@@ -11641,39 +11625,13 @@
     "https://jobs.ashbyhq.com/cohere/8c035d3d-081d-4c8a-914a-72f4efaad254/application": "2026-11-03T22:01:06.822Z",
     "https://jobs.ashbyhq.com/cohere/8c035d3d-081d-4c8a-914a-72f4efaad254": "2026-11-03T16:42:41.649Z",
     "ashby:8c035d3d-081d-4c8a-914a-72f4efaad254": "2026-11-03T22:01:06.822Z",
-    "canonical:dd954ac095268319": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6": "2026-11-25T07:03:29.213Z",
-    "lever:cadc0eb2-2703-43e4-8e4f-41edf5b071c6": "2026-11-25T07:03:29.213Z",
-    "canonical:7a187301654803f6": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/33243fb5-6907-40c7-930c-968b25d825d0": "2026-11-25T07:03:29.213Z",
-    "lever:33243fb5-6907-40c7-930c-968b25d825d0": "2026-11-25T07:03:29.213Z",
-    "canonical:410a962c07e976da": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/5a28f3a5-8655-47f2-ab19-a79b8a319da8": "2026-11-25T07:03:29.213Z",
-    "lever:5a28f3a5-8655-47f2-ab19-a79b8a319da8": "2026-11-25T07:03:29.213Z",
-    "canonical:fa8fd988eca3fca8": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12": "2026-11-25T07:03:29.213Z",
-    "lever:701a9307-0619-45d3-b077-cabe9897cd12": "2026-11-25T07:03:29.213Z",
-    "canonical:d642f5df026ac60a": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/91117724-9389-48dc-912f-98e48d4d45d8": "2026-11-25T07:03:29.213Z",
-    "lever:91117724-9389-48dc-912f-98e48d4d45d8": "2026-11-25T07:03:29.213Z",
-    "canonical:4c559bf2aa2f7510": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a": "2026-11-25T07:03:29.213Z",
-    "lever:1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a": "2026-11-25T07:03:29.213Z",
     "canonical:f198a2c5e20edc62": "2026-11-24T04:43:36.854Z",
     "https://jobs.lever.co/palantir/395a4483-fc3d-4b77-a500-501923fd0976": "2026-11-24T04:43:36.854Z",
     "lever:395a4483-fc3d-4b77-a500-501923fd0976": "2026-11-24T04:43:36.854Z",
-    "canonical:399413da6b9bcfd8": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd": "2026-11-25T07:03:29.213Z",
-    "lever:2ad0ab10-34c3-410d-883b-8052864a95cd": "2026-11-25T07:03:29.213Z",
     "canonical:2501fddd6f81d2c3": "2026-11-23T08:11:47.355Z",
     "https://jobs.lever.co/palantir/4d29249a-d7e8-4c39-880d-3b35d7b2f6f6": "2026-11-23T08:11:47.355Z",
-    "canonical:67c404c0bf6780fd": "2026-11-25T07:03:29.213Z",
-    "canonical:921c278eb9088217": "2026-11-25T07:03:29.213Z",
     "https://jobs.lever.co/palantir/4d29249a-d7e8-4c39-880d-3b35d7b2f6f6/apply": "2026-11-23T08:11:47.355Z",
-    "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f": "2026-11-25T07:03:29.213Z",
     "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f/apply": "2026-11-05T10:16:13.126Z",
-    "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f": "2026-11-25T07:03:29.213Z",
-    "lever:ac0dc094-2480-43c2-8495-26ade227ff4f": "2026-11-25T07:03:29.213Z",
     "lever:4d29249a-d7e8-4c39-880d-3b35d7b2f6f6": "2026-11-23T08:11:47.355Z",
     "canonical:8aa078ca6aa36f81": "2026-10-29T07:19:58.116Z",
     "https://jobs.lever.co/palantir/599b1907-aba1-4303-837b-66e69a521636": "2026-10-29T07:19:58.116Z",
@@ -11683,92 +11641,10 @@
     "https://jobs.lever.co/palantir/d5486403-c050-4920-b2e0-91b69b61ebb2": "2026-11-23T08:11:47.355Z",
     "https://jobs.lever.co/palantir/d5486403-c050-4920-b2e0-91b69b61ebb2/apply": "2026-11-23T08:11:47.355Z",
     "lever:d5486403-c050-4920-b2e0-91b69b61ebb2": "2026-11-23T08:11:47.355Z",
-    "canonical:8bc011fe30914481": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf": "2026-11-25T07:03:29.213Z",
-    "canonical:33718308010ce236": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e": "2026-11-25T07:03:29.213Z",
-    "lever:315f695d-04d1-4a9a-848e-cb2bec7a997e": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2": "2026-11-25T07:03:29.213Z",
     "canonical:867eb4567a6a1cdb": "2026-11-23T08:11:47.355Z",
     "https://jobs.lever.co/palantir/2aa14e4f-d406-486e-9aa8-6ff3358d70a0": "2026-11-23T08:11:47.355Z",
     "https://jobs.lever.co/palantir/2aa14e4f-d406-486e-9aa8-6ff3358d70a0/apply": "2026-11-23T08:11:47.355Z",
     "lever:2aa14e4f-d406-486e-9aa8-6ff3358d70a0": "2026-11-23T08:11:47.355Z",
-    "https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728": "2026-11-25T07:03:29.213Z",
-    "canonical:fdfd243c2aa915ab": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253": "2026-11-25T07:03:29.213Z",
-    "lever:341d5cae-a473-4813-9a6c-0f67fcc1b253": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a": "2026-11-25T07:03:29.213Z",
-    "canonical:0c31efe4f8ce7a76": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb": "2026-11-25T07:03:29.213Z",
-    "canonical:95975850f85cb0e5": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382": "2026-11-25T07:03:29.213Z",
-    "canonical:4b45e912ca0feb5f": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca": "2026-11-25T07:03:29.213Z",
-    "canonical:a88363e205c781a0": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb": "2026-11-25T07:03:29.213Z",
-    "lever:ef725594-42dd-4f0d-ba8e-df8179dbc6cb": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7": "2026-11-25T07:03:29.213Z",
-    "canonical:d38be247a4498949": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3": "2026-11-25T07:03:29.213Z",
-    "lever:b229baac-494b-4a0d-9a13-2e38806e06f3": "2026-11-25T07:03:29.213Z",
-    "canonical:2f50ac59b2aec718": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4": "2026-11-25T07:03:29.213Z",
-    "lever:f221738b-e97c-4ce3-a12a-17ada2b855e4": "2026-11-25T07:03:29.213Z",
-    "canonical:093c01e322f50a82": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e": "2026-11-25T07:03:29.213Z",
-    "lever:fd3603a9-7016-45c6-9c8d-04c9279ab85e": "2026-11-25T07:03:29.213Z",
-    "canonical:c6e0e5df6e2da286": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1": "2026-11-25T07:03:29.213Z",
-    "lever:373367a9-3160-49d8-b7af-2efec062fad1": "2026-11-25T07:03:29.213Z",
-    "canonical:643a53eedd716971": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116": "2026-11-25T07:03:29.213Z",
-    "lever:37964982-9b4c-471e-a1d8-fb8f45d7f116": "2026-11-25T07:03:29.213Z",
-    "canonical:555f2e6a0fff0f40": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86": "2026-11-25T07:03:29.213Z",
-    "lever:3ab9e715-1ea9-4c6c-ad50-7340eac14e86": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3": "2026-11-25T07:03:29.213Z",
-    "canonical:50c4f1529a892234": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d": "2026-11-25T07:03:29.213Z",
-    "lever:7d75bed5-45d8-4876-840a-2d92ea79c98d": "2026-11-25T07:03:29.213Z",
-    "canonical:5d37f731bddf0126": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/9265acce-12cd-4179-8c50-55d15963532b": "2026-11-25T07:03:29.213Z",
-    "lever:9265acce-12cd-4179-8c50-55d15963532b": "2026-11-25T07:03:29.213Z",
-    "canonical:098280625dc9323d": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6": "2026-11-25T07:03:29.213Z",
-    "lever:15844944-fb69-4b57-9531-e988650b20c6": "2026-11-25T07:03:29.213Z",
-    "canonical:8031368f2a6c9083": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af": "2026-11-25T07:03:29.213Z",
-    "lever:4d5a144e-87ea-45e2-a68c-3fad590629af": "2026-11-25T07:03:29.213Z",
-    "canonical:1adabb00bcdee2ad": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a": "2026-11-25T07:03:29.213Z",
-    "canonical:df5a2b86fcb3e345": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92": "2026-11-25T07:03:29.213Z",
-    "lever:4abf26b4-795c-420a-bf22-1ab98db268b4": "2026-11-25T07:03:29.213Z",
-    "lever:e1a6c138-98bf-45e2-97f7-2c70371cc38a": "2026-11-25T07:03:29.213Z",
-    "canonical:dd80ad13d5031525": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3": "2026-11-25T07:03:29.213Z",
-    "canonical:b351bb505161076d": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d": "2026-11-25T07:03:29.213Z",
-    "canonical:b36f0625cb0db659": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019": "2026-11-25T07:03:29.213Z",
-    "canonical:80ac048bab3755ae": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333": "2026-11-25T07:03:29.213Z",
-    "canonical:498dd379fab5ddbe": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329": "2026-11-25T07:03:29.213Z",
     "canonical:28c8ddd5f4656a31": "2026-11-09T03:37:56.689Z",
     "https://amazon.jobs/en/jobs/3130528/software-dev-engineer-internship-embedded-development-linux": "2026-11-09T03:37:56.689Z",
     "amazon:3130528": "2026-11-09T03:37:56.689Z",
@@ -11887,12 +11763,6 @@
     "canonical:a06ff7d34ddacf39": "2026-11-16T16:11:04.996Z",
     "https://greenhouse.io/spacex/jobs/8493079002?gh_jid=8493079002": "2026-11-16T16:11:04.996Z",
     "greenhouse:8493079002": "2026-11-16T16:11:04.996Z",
-    "canonical:2cb879f2039b951e": "2026-11-23T20:10:06.567Z",
-    "https://greenhouse.io/spacex/jobs/8696097002": "2026-11-23T20:10:06.567Z",
-    "canonical:1659145d5a3bb946": "2026-11-23T20:10:06.567Z",
-    "https://greenhouse.io/spacex/jobs/8696080002": "2026-11-23T20:10:06.567Z",
-    "canonical:6f052f41bfe12eb1": "2026-11-23T20:10:06.567Z",
-    "https://greenhouse.io/spacex/jobs/8696058002": "2026-11-23T20:10:06.567Z",
     "canonical:6f65a1c6122410f1": "2026-11-23T20:10:06.567Z",
     "https://greenhouse.io/spacex/jobs/8730567002": "2026-11-23T20:10:06.567Z",
     "canonical:6c1d9b5740c75774": "2026-11-23T00:31:25.949Z",
@@ -11947,9 +11817,6 @@
     "canonical:4190d5e683492192": "2026-10-30T09:30:21.789Z",
     "https://greenhouse.io/walleyecapital-external-students/jobs/4679184006": "2026-10-30T09:30:21.789Z",
     "greenhouse:4679184006": "2026-10-30T09:30:21.789Z",
-    "https://greenhouse.io/walleyecapital-external-students/jobs/4679168006": "2026-10-26T21:43:17.836Z",
-    "canonical:910a33048f04484e": "2026-10-26T21:43:17.836Z",
-    "greenhouse:4679168006": "2026-10-26T21:43:17.836Z",
     "canonical:68297b37cb4f4754": "2026-11-24T04:43:36.854Z",
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011570": "2026-11-23T08:11:47.355Z",
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011589": "2026-11-19T02:47:55.500Z",
@@ -11957,6 +11824,9 @@
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011594": "2026-11-19T02:47:55.500Z",
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011595": "2026-11-23T08:11:47.355Z",
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-011598": "2026-11-24T04:43:36.854Z",
+    "canonical:352c458057ef4fcc": "2026-11-25T17:56:08.390Z",
+    "https://careers-sig.icims.com/jobs/11170/job?mobile=true&needsRedirect=false": "2026-11-25T17:56:08.390Z",
+    "icims:11170": "2026-11-25T17:56:08.390Z",
     "canonical:824b038c14b32c4d": "2026-11-23T08:11:47.355Z",
     "https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Developer-Intern--Summer-2027_R1506": "2026-11-23T08:11:47.355Z",
     "canonical:564534a264215b14": "2026-11-19T02:47:55.500Z",
@@ -11966,6 +11836,9 @@
     "greenhouse:4224862009": "2026-11-06T18:13:00.115Z",
     "canonical:ea138e7431ac1dc4": "2026-11-18T21:39:26.226Z",
     "https://lifeattiktok.com/search/7667690418804902149": "2026-11-18T21:39:26.226Z",
+    "canonical:a271207f2510ab40": "2026-11-25T17:56:08.390Z",
+    "https://careers-sig.icims.com/jobs/11169/job?mobile=true&needsRedirect=false": "2026-11-25T17:56:08.390Z",
+    "icims:11169": "2026-11-25T17:56:08.390Z",
     "canonical:faaa960ed08a784c": "2026-11-12T18:27:54.532Z",
     "https://lifeattiktok.com/search/7667935565120112949": "2026-11-11T14:48:28.296Z",
     "canonical:2b8424d3cc22a572": "2026-11-11T14:48:28.296Z",
@@ -12082,8 +11955,6 @@
     "https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Aerospace-Software-Apps-Engineer-I_R70306": "2026-11-20T01:16:10.045Z",
     "canonical:9c24e5bfe17c8c73": "2026-11-20T23:12:50.069Z",
     "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666": "2026-11-20T23:12:50.069Z",
-    "canonical:482d14595fbefcc8": "2026-11-24T04:43:36.854Z",
-    "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666": "2026-11-24T04:43:36.854Z",
     "canonical:30ef0757fdb2ebae": "2026-11-18T13:53:57.878Z",
     "https://careers.aqr.com/jobs?gh_jid=7926647&gh_jid=7926647": "2026-11-18T13:53:57.878Z",
     "greenhouse:7926647": "2026-11-18T13:53:57.878Z",
@@ -12099,9 +11970,6 @@
     "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Austin/Internship-in-Technology---Software-Engineer_2026-9022": "2026-11-11T14:48:28.296Z",
     "https://jobs.ashbyhq.com/talos-trading/2c833180-484f-4657-80e3-f822cf1a0285": "2026-11-06T18:13:00.115Z",
     "https://jobs.ashbyhq.com/talos-trading/91fd5274-3b6b-43cf-b366-9f6dc2ae5977": "2026-11-06T18:13:00.115Z",
-    "canonical:d700d7202a5c8628": "2026-10-26T21:43:17.836Z",
-    "https://greenhouse.io/schonfeld/jobs/8187178": "2026-10-26T21:43:17.836Z",
-    "greenhouse:8187178": "2026-10-26T21:43:17.836Z",
     "canonical:6a9bf3515992ec10": "2026-11-23T00:31:25.949Z",
     "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Software-Engineering-Intern--Masters---Santa-Clara--CA-_R2628265": "2026-11-23T00:31:25.949Z",
     "canonical:a403eb72e3bcdd06": "2026-11-12T23:44:54.330Z",
@@ -12152,8 +12020,6 @@
     "canonical:47d5863e2dad8820": "2026-11-20T23:12:50.069Z",
     "canonical:eb6b7562a1aee5df": "2026-11-05T10:16:13.126Z",
     "canonical:15aae2454f838851": "2026-11-01T01:48:50.039Z",
-    "canonical:222f0c62ed4ff4f8": "2026-11-25T07:03:29.213Z",
-    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Dynamo---Fall-2026_JR2022295": "2026-11-25T07:03:29.213Z",
     "canonical:590ef4739668bc87": "2026-11-02T09:48:17.399Z",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Electronic-Design-Automation---New-College-Grad-2026_JR2012979": "2026-11-19T10:53:58.221Z",
     "canonical:28f6e407fc9fc38d": "2026-11-21T19:08:29.457Z",
@@ -12188,6 +12054,7 @@
     "canonical:748aead81ffce9fc": "2026-11-13T11:31:03.950Z",
     "https://jobs.ashbyhq.com/saronic/36bc1c45-abbf-47dc-8fcb-11570da920bb/application": "2026-11-13T11:31:03.950Z",
     "ashby:36bc1c45-abbf-47dc-8fcb-11570da920bb": "2026-11-13T11:31:03.950Z",
+    "canonical:dd45350830afd849": "2026-11-25T17:56:08.390Z",
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011506": "2026-11-15T20:22:22.680Z",
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011497": "2026-11-23T00:31:25.949Z",
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011504": "2026-11-17T07:52:11.646Z",
@@ -12198,6 +12065,7 @@
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011519": "2026-11-20T08:44:48.227Z",
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011520": "2026-11-22T03:59:27.714Z",
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011521": "2026-11-22T03:59:27.714Z",
+    "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011522": "2026-11-25T17:56:08.390Z",
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011523": "2026-11-15T20:22:22.680Z",
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011524": "2026-11-23T20:10:06.567Z",
     "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011526": "2026-11-22T03:59:27.714Z",
@@ -12456,7 +12324,6 @@
     "req:bytedance:7533045355162044690": "2026-11-12T02:30:17.216Z",
     "req:bytedance:7539697151993268488": "2026-11-12T02:30:17.216Z",
     "req:walleye capital:4679184006": "2026-10-30T09:30:21.789Z",
-    "req:walleye capital:4679168006": "2026-10-26T21:43:17.836Z",
     "req:voloridge:4224862009": "2026-11-06T18:13:00.115Z",
     "req:tiktok:7667690418804902149": "2026-11-18T21:39:26.226Z",
     "req:tiktok:7667935565120112949": "2026-11-11T14:48:28.296Z",
@@ -12474,7 +12341,6 @@
     "req:jane street:8700980002": "2026-11-13T03:36:32.142Z",
     "req:k2 space:5411920008": "2026-11-12T23:44:54.330Z",
     "req:microsoft:1970393556982928": "2026-11-21T03:57:52.772Z",
-    "req:schonfeld:8187178": "2026-10-26T21:43:17.836Z",
     "req:k2 space:5418727008": "2026-11-12T23:44:54.330Z",
     "req:klaviyo:7989364003": "2026-11-09T12:05:55.769Z",
     "req:qualcomm:446721109229": "2026-11-04T17:29:54.633Z",
@@ -12576,16 +12442,7 @@
     "role:flow traders:quantitative researcher": "2026-11-23T00:31:25.949Z",
     "role:perplexity:engineer intern learning machine research": "2026-11-13T18:44:51.061Z",
     "role:cohere:engineer intern software": "2026-11-09T22:16:24.685Z",
-    "role:palantir:deployed engineer forward government grad infrastructure new uk": "2026-11-25T07:03:29.213Z",
     "role:palantir:aus deployed engineer forward government intern software": "2026-11-24T04:43:36.854Z",
-    "role:palantir:commercial deployed engineer forward intern software": "2026-11-25T07:03:29.213Z",
-    "role:palantir:deployed engineer forward government intern software uk": "2026-11-25T07:03:29.213Z",
-    "role:palantir:deployed engineer forward government grad new software us": "2026-11-25T07:03:29.213Z",
-    "role:palantir:engineer information intern security": "2026-11-25T07:03:29.213Z",
-    "role:palantir:engineer infrastructure intern software": "2026-11-25T07:03:29.213Z",
-    "role:palantir:engineer infrastructure intern production software": "2026-11-25T07:03:29.213Z",
-    "role:palantir:at deployed engineer forward intern palantir software usg year": "2026-11-25T07:03:29.213Z",
-    "role:palantir:at engineer intern palantir software year": "2026-11-25T07:03:29.213Z",
     "role:amazon:dev development embedded engineer intern linux software": "2026-11-09T03:37:56.689Z",
     "role:amazon:dc intern security specialist": "2026-11-05T23:35:29.997Z",
     "role:amazon:aws career cloud development early engineer hardware": "2026-10-27T20:57:55.450Z",
@@ -12619,8 +12476,6 @@
     "role:fireworks ai:bs grad member ms new of staff technical": "2026-11-16T16:11:04.996Z",
     "role:decagon:grad member new of staff start technical": "2026-11-16T16:11:04.996Z",
     "role:spacex:engineer graduate new software": "2026-11-16T16:11:04.996Z",
-    "role:spacex:engineer grad new software starlink": "2026-11-23T20:10:06.567Z",
-    "role:spacex:engineer grad new software": "2026-11-23T20:10:06.567Z",
     "role:spacex:application engineer grad new software": "2026-11-23T20:10:06.567Z",
     "role:spacex:engineer grad new software starship": "2026-11-23T00:31:25.949Z",
     "role:epic games:frontend intern programmer": "2026-11-06T11:28:25.060Z",
@@ -12632,6 +12487,8 @@
     "role:neuralink:apps engineer intern internal software": "2026-11-08T23:50:42.845Z",
     "workday:amat:R2616095": "2026-11-18T05:05:21.318Z",
     "role:applied materials:ai and engineer intern modeling physics": "2026-11-18T05:05:21.318Z",
+    "role:susquehanna international group sig:engineer intern system trading": "2026-11-25T17:56:08.390Z",
+    "role:susquehanna international group sig:developer intern quantitative strategy": "2026-11-25T17:56:08.390Z",
     "workday:salesforce:JR340771": "2026-11-25T07:03:29.213Z",
     "role:salesforce:engineer intern software": "2026-11-25T07:03:29.213Z",
     "role:kla:engineer intern software": "2026-11-24T15:17:42.561Z",
@@ -12690,8 +12547,6 @@
     "workday:intel:JR0286828": "2026-11-13T18:44:51.061Z",
     "role:intel:and engineer hardware intern platform systems": "2026-11-13T18:44:51.061Z",
     "workday:blueorigin:R70306": "2026-11-20T01:16:10.045Z",
-    "workday:adobe:R171666": "2026-11-24T04:43:36.854Z",
-    "role:adobe:engineer intern software": "2026-11-24T04:43:36.854Z",
     "req:aqr capital management:7926647": "2026-11-18T13:53:57.878Z",
     "role:aqr capital management:analyst engineer intern": "2026-11-18T13:53:57.878Z",
     "workday:marvell:2604513": "2026-11-23T00:31:25.949Z",
@@ -12702,7 +12557,6 @@
     "role:incident io:engineer intern product": "2026-11-02T09:48:17.399Z",
     "workday:dimensional:2026-9022": "2026-11-11T14:48:28.296Z",
     "role:dimensional fund advisors:engineer intern software": "2026-11-11T14:48:28.296Z",
-    "role:schonfeld:intern quantitative researcher": "2026-10-26T21:43:17.836Z",
     "workday:amat:R2628265": "2026-11-23T00:31:25.949Z",
     "role:applied materials:engineer intern masters software": "2026-11-23T00:31:25.949Z",
     "role:k2 space:engineer intern simulation software": "2026-11-12T23:44:54.330Z",
@@ -12742,8 +12596,6 @@
     "req:kla:2641392": "2026-11-23T00:31:25.949Z",
     "role:kla:algorithm engineer intern": "2026-11-23T08:11:47.355Z",
     "role:susquehanna:engineer intern system trading": "2026-11-05T10:16:13.126Z",
-    "workday:nvidia:JR2022295": "2026-11-25T07:03:29.213Z",
-    "role:nvidia:dynamo engineer intern software": "2026-11-25T07:03:29.213Z",
     "role:replit:engineer intern software": "2026-11-02T09:48:17.399Z",
     "workday:nvidia:JR2012979": "2026-11-19T10:53:58.221Z",
     "role:ellipsis labs:engineer grads multiple new software teams": "2026-11-21T19:08:29.457Z",
@@ -12761,6 +12613,7 @@
     "role:tiktok:commerce e engineer global graduate learning machine phd recommendation search": "2026-11-18T21:39:26.226Z",
     "role:saronic:and autonomy engineer perception": "2026-11-13T11:31:03.950Z",
     "workday:paloaltonetworks:JR-011506": "2026-11-15T20:22:22.680Z",
+    "role:palo alto networks:engineer software": "2026-11-25T17:56:08.390Z",
     "req:jump trading:7977132": "2026-11-25T07:03:29.213Z",
     "role:jump trading:engineer ml research": "2026-11-25T07:03:29.213Z",
     "role:akuna capital university:engineer python software": "2026-10-27T16:40:25.018Z",
@@ -12842,7 +12695,6 @@
     "workday:micron:JR111840": "2026-11-20T23:12:50.069Z",
     "role:micron technology:ai architect generative grad hbm memory new system": "2026-11-20T23:12:50.069Z",
     "workday:amat:R2625914": "2026-11-23T00:31:25.949Z",
-    "role:applied materials:engineer grad new software": "2026-11-23T00:31:25.949Z",
     "role:microsoft:cleared engineer software": "2026-11-17T23:50:02.727Z",
     "role:kla:2 engineer software": "2026-11-20T23:12:50.069Z",
     "role:nutanix:2 member of staff technical": "2026-11-04T09:32:34.069Z",
@@ -12911,17 +12763,15 @@
     "role:hermeus:engineer flight intern software": "2026-10-31T19:56:32.424Z",
     "role:microsoft:coreai engineer software": "2026-11-09T03:37:56.689Z",
     "role:microsoft:engineer full intern product services stack web": "2026-10-27T05:48:02.475Z",
+    "role:palantir:at deployed engineer forward intern palantir software year": "2026-11-25T17:56:08.390Z",
+    "role:palantir:commercial deployed engineer forward intern palantir software": "2026-11-25T17:56:08.390Z",
+    "role:palantir:deployed engineer forward grad new software": "2026-11-25T17:56:08.390Z",
+    "role:palantir:engineer intern palantir software": "2026-11-25T17:56:08.390Z",
     "role:salesforce:college engineer grad software": "2026-11-11T14:48:28.296Z",
-    "role:singlestore:engine engineer intern software": "2026-10-26T21:43:17.836Z",
+    "role:spacex:26 27 engineer graduate new software starlink": "2026-11-25T17:56:08.390Z",
     "role:squarepoint capital:developer intern london software": "2026-11-01T08:22:35.097Z",
     "role:waymo:bs commercialization engineer intern ms software": "2026-11-05T18:08:32.270Z",
     "workday:salesforce:JR355250": "2026-11-11T14:48:28.296Z",
-    "canonical:73b3e437e0cda484": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1": "2026-11-25T07:03:29.213Z",
-    "lever:3531977a-9b2f-40a0-a486-4eeb38e75fc1": "2026-11-25T07:03:29.213Z",
-    "canonical:c935a14f481fc64b": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e": "2026-11-25T07:03:29.213Z",
-    "lever:2458ba08-de79-4e8f-b553-060f9568727e": "2026-11-25T07:03:29.213Z",
     "https://jobs.ashbyhq.com/talos-trading/f2a0aaa2-af88-4715-9f2d-8f61bd5e2935": "2026-11-06T11:28:25.060Z",
     "https://jobs.ashbyhq.com/talos-trading/42cad756-c312-4142-a9b7-18ed76f61c5d": "2026-11-06T11:28:25.060Z",
     "canonical:cbfb72e145a3fce1": "2026-11-18T21:39:26.226Z",
@@ -12956,6 +12806,7 @@
     "workday:paloaltonetworks:JR-011519": "2026-11-20T08:44:48.227Z",
     "workday:paloaltonetworks:JR-011520": "2026-11-22T03:59:27.714Z",
     "workday:paloaltonetworks:JR-011521": "2026-11-22T03:59:27.714Z",
+    "workday:paloaltonetworks:JR-011522": "2026-11-25T17:56:08.390Z",
     "workday:paloaltonetworks:JR-011523": "2026-11-15T20:22:22.680Z",
     "workday:paloaltonetworks:JR-011524": "2026-11-23T20:10:06.567Z",
     "workday:paloaltonetworks:JR-011526": "2026-11-22T03:59:27.714Z",
@@ -13066,6 +12917,10 @@
     "canonical:55b19499f07b8adc": "2026-11-23T00:31:25.949Z",
     "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Native-Development-Platform-Engineer-Intern--MS---Summer-2027_2603848": "2026-11-23T00:31:25.949Z",
     "role:marvell:ai development engineer intern native platform": "2026-11-23T00:31:25.949Z",
+    "canonical:72b2a52a65f289ff": "2026-11-25T17:56:08.390Z",
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Machine-Learning-Engineer--AI-for-VLSI-Design---New-College-Grad-2026_JR2026576": "2026-11-25T17:56:08.390Z",
+    "workday:nvidia:JR2026576": "2026-11-25T17:56:08.390Z",
+    "role:nvidia:ai applied design engineer for learning machine vlsi": "2026-11-25T17:56:08.390Z",
     "canonical:67a8746b86c4793e": "2026-11-21T23:46:23.535Z",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2026739": "2026-11-21T23:46:23.535Z",
     "workday:nvidia:JR2026739": "2026-11-21T23:46:23.535Z",
@@ -13102,8 +12957,6 @@
     "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525": "2026-11-23T00:31:25.949Z",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Design-Engineer---New-College-Grad-2026_JR2011879": "2026-11-09T12:05:55.769Z",
     "workday:nvidia:JR2011879": "2026-11-09T12:05:55.769Z",
-    "canonical:cedae780be6dbedb": "2026-11-25T07:03:29.213Z",
-    "role:kla:1 engineer software": "2026-11-25T07:03:29.213Z",
     "https://www.google.com/about/careers/applications/jobs/results/93439214212784838-network-operation-engineer?target_level=EARLY&target_level=INTERN&page=4": "2026-11-02T09:48:17.399Z",
     "canonical:0dc03fbb428f6ee9": "2026-10-28T05:42:36.060Z",
     "https://www.google.com/about/careers/applications/jobs/results/97874955504362182-forward-deployed-engineer-global-scaled-delivery-english-french?target_level=EARLY&target_level=INTERN&page=4": "2026-10-28T05:42:36.060Z",
@@ -13115,9 +12968,6 @@
     "canonical:6f5d027c853db38d": "2026-11-16T16:11:04.996Z",
     "canonical:5f990551ee1a56eb": "2026-11-06T03:39:01.533Z",
     "canonical:e918470b4aa64d2b": "2026-10-29T19:50:37.989Z",
-    "https://greenhouse.io/gleanwork/jobs/4595665005": "2026-10-26T21:43:17.836Z",
-    "greenhouse:4595665005": "2026-10-26T21:43:17.836Z",
-    "req:glean:4595665005": "2026-10-26T21:43:17.836Z",
     "role:glean:engineer intern software": "2026-10-29T19:50:37.989Z",
     "canonical:680d4d3032eaee5d": "2026-11-24T04:43:36.854Z",
     "https://greenhouse.io/point72/jobs/8236734002": "2026-11-24T04:43:36.854Z",
@@ -13186,13 +13036,9 @@
     "req:affirm:8008645003": "2026-11-12T23:44:54.330Z",
     "canonical:0c4a96c4a50f858a": "2026-11-12T23:44:54.330Z",
     "role:affirm:engineer intern learning machine software": "2026-11-12T23:44:54.330Z",
-    "canonical:78191664c4d24059": "2026-10-27T00:50:29.469Z",
-    "https://jobs.ashbyhq.com/harvey/06d64648-b84b-48ae-94a2-d9c06dfdcb5d/application?embed=true": "2026-10-27T00:50:29.469Z",
     "https://jobs.ashbyhq.com/harvey/b0996df6-6b6e-42be-a4f9-0084536068f5/application?embed=true": "2026-11-17T00:12:36.632Z",
     "canonical:79d82c030f7ae314": "2026-11-17T00:12:36.632Z",
     "https://jobs.ashbyhq.com/harvey/4d8dc9ba-eb86-4d88-af7d-65d2fdaf3fdc/application?embed=true": "2026-11-17T00:12:36.632Z",
-    "canonical:8c4caa2c4ab1027f": "2026-10-27T00:50:29.469Z",
-    "https://jobs.ashbyhq.com/harvey/3a34578d-d42e-45bb-ac5c-0c3357e8cbb7/application?embed=true": "2026-10-27T00:50:29.469Z",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698": "2026-11-15T20:22:22.680Z",
     "workday:nvidia:JR2012698": "2026-11-15T20:22:22.680Z",
     "canonical:f9c7d80c3594d732": "2026-11-25T07:03:29.213Z",
@@ -13404,11 +13250,6 @@
     "canonical:53c31e2cc3ed8f16": "2026-11-11T06:53:39.915Z",
     "https://careers.amd.com/jobs/91363?icims=1": "2026-11-11T06:53:39.915Z",
     "https://careers.amd.com/jobs/90383?icims=1": "2026-11-11T06:53:39.915Z",
-    "canonical:34412eda93f682ad": "2026-10-27T00:50:29.469Z",
-    "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Machine-Learning-Intern_R108140": "2026-10-27T00:50:29.469Z",
-    "workday:tencent:R108140": "2026-10-27T00:50:29.469Z",
-    "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Machine-Learning-Intern_R108140-1": "2026-10-27T00:50:29.469Z",
-    "role:tencent:intern learning machine": "2026-10-27T00:50:29.469Z",
     "canonical:63d07cbfccd45277": "2026-11-04T09:32:34.069Z",
     "https://careers.amd.com/jobs/79898?icims=1": "2026-11-04T09:32:34.069Z",
     "role:amd:engineer software": "2026-11-04T09:32:34.069Z",
@@ -13519,6 +13360,10 @@
     "https://jobs.lever.co/shieldai/39a7aa1b-9988-4ac7-ade9-12dd16cbae62/apply": "2026-11-11T06:53:39.915Z",
     "lever:39a7aa1b-9988-4ac7-ade9-12dd16cbae62": "2026-11-11T06:53:39.915Z",
     "role:shield ai:2 engineer framework simulation": "2026-11-11T06:53:39.915Z",
+    "canonical:38afd63bcec143d0": "2026-11-25T17:56:08.390Z",
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2026_JR2027551": "2026-11-25T17:56:08.390Z",
+    "workday:nvidia:JR2027551": "2026-11-25T17:56:08.390Z",
+    "role:nvidia:ai and autonomous grad new phd physical research scientist systems": "2026-11-25T17:56:08.390Z",
     "canonical:06a525cac864dd8b": "2026-11-15T20:22:22.680Z",
     "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Applications-Development-Engineering-Intern---BBP_2641507-1": "2026-11-15T20:22:22.680Z",
     "workday:kla:2641507": "2026-11-15T20:22:22.680Z",
@@ -13613,10 +13458,6 @@
     "workday:kla:2641701": "2026-11-15T20:22:22.680Z",
     "req:kla:2641701": "2026-11-15T20:22:22.680Z",
     "role:kla:ai engineer intern ml software": "2026-11-23T08:11:47.355Z",
-    "canonical:5fe0f826cda230bd": "2026-10-27T00:50:29.469Z",
-    "https://careers.withwaymo.com/jobs?gh_jid=8268204": "2026-10-27T00:50:29.469Z",
-    "greenhouse:8268204": "2026-10-27T00:50:29.469Z",
-    "req:waymo:8268204": "2026-10-27T00:50:29.469Z",
     "https://greenhouse.io/duolingounirecruitment/jobs/8883870002": "2026-11-23T00:31:25.949Z",
     "greenhouse:8883870002": "2026-11-23T00:31:25.949Z",
     "req:duolingo:8883870002": "2026-11-23T00:31:25.949Z",
@@ -13745,9 +13586,6 @@
     "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Microarchitecture-and-Design-Engineer---AI-SoC_JR0287996": "2026-11-25T07:03:29.213Z",
     "workday:intel:JR0287996": "2026-11-25T07:03:29.213Z",
     "role:intel:ai and design engineer microarchitecture soc": "2026-11-25T07:03:29.213Z",
-    "canonical:bc70006ba36bb5f5": "2026-11-24T04:43:36.854Z",
-    "https://jobs.jobvite.com/nutanix/job/omPOAfwj?nl=1&nl=1&fr=false": "2026-11-24T04:43:36.854Z",
-    "role:nutanix:datahub engineer staff": "2026-11-24T04:43:36.854Z",
     "https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033-1": "2026-11-16T00:04:24.099Z",
     "canonical:bca3d0e5c09c3a0f": "2026-10-27T11:14:53.951Z",
     "role:apple:engineer intern learning machine soc software": "2026-10-27T11:14:53.951Z",
@@ -13786,6 +13624,8 @@
     "https://apply.careers.microsoft.com/careers/job/1970393557027406": "2026-10-27T05:48:02.475Z",
     "req:microsoft:1970393557027406": "2026-10-27T05:48:02.475Z",
     "canonical:52aa66f3d0a85101": "2026-11-23T08:11:47.355Z",
+    "canonical:9f77c31ffa73e80b": "2026-11-25T17:56:08.390Z",
+    "role:zoox:ai and benchmarking engineer intern validation": "2026-11-25T17:56:08.390Z",
     "canonical:04d93657c9c7b12b": "2026-11-09T12:05:55.769Z",
     "role:nvidia:design engineer system": "2026-11-09T12:05:55.769Z",
     "canonical:afc932b122e28487": "2026-11-17T17:11:49.337Z",
@@ -13828,9 +13668,6 @@
     "canonical:80adde42b5d7eeba": "2026-10-28T17:22:37.465Z",
     "workday:kla:2642693": "2026-10-28T17:22:37.465Z",
     "req:kla:2642693": "2026-10-28T17:22:37.465Z",
-    "https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac": "2026-11-25T07:03:29.213Z",
     "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern/216250": "2026-11-23T08:11:47.355Z",
     "req:electronic arts:216250": "2026-11-23T08:11:47.355Z",
     "https://kla.wd1.myworkdayjobs.com/UR/job/USA-NY-Remote-US03K/Engr--Software-1_2642693-3": "2026-10-28T17:22:37.465Z",
@@ -13975,6 +13812,10 @@
     "role:crusoe:engineer intern software": "2026-11-20T23:12:50.069Z",
     "https://qualcomm.eightfold.ai/careers/job/446721661677": "2026-11-20T17:18:26.809Z",
     "req:qualcomm:446721661677": "2026-11-20T17:18:26.809Z",
+    "canonical:be16b764859dae1e": "2026-11-25T17:56:08.390Z",
+    "https://qualcomm.eightfold.ai/careers/job/446721661830": "2026-11-25T17:56:08.390Z",
+    "req:qualcomm:446721661830": "2026-11-25T17:56:08.390Z",
+    "role:qualcomm:ai and architecture development display edge engineer hardware interim intern systems": "2026-11-25T17:56:08.390Z",
     "canonical:d6765c991931c366": "2026-10-28T05:42:36.060Z",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/High-Performance-LLM-Training-Engineer---New-College-Grad-2027_JR2028237": "2026-10-28T05:42:36.060Z",
     "workday:nvidia:JR2028237": "2026-10-28T05:42:36.060Z",
@@ -13999,8 +13840,6 @@
     "req:apple:200690044": "2026-11-02T09:48:17.399Z",
     "role:apple:engineer icloud intern platform software": "2026-11-02T09:48:17.399Z",
     "role:databricks:data intern science start": "2026-11-01T08:22:35.097Z",
-    "canonical:dcccec2de897d021": "2026-11-25T07:03:29.213Z",
-    "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7": "2026-11-25T07:03:29.213Z",
     "canonical:04b3ee9bcc97125a": "2026-11-15T20:22:22.680Z",
     "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933": "2026-11-15T20:22:22.680Z",
     "workday:intel:JR0287933": "2026-11-15T20:22:22.680Z",
@@ -14073,7 +13912,6 @@
     "workday:kla:2642129": "2026-11-23T00:31:25.949Z",
     "req:kla:2642129": "2026-11-23T00:31:25.949Z",
     "role:kla:ai and calibration diagnostics engineer for intern ml software": "2026-11-23T00:31:25.949Z",
-    "canonical:423779db49265a83": "2026-11-20T08:44:48.227Z",
     "canonical:4d1e043c01c8f523": "2026-11-23T00:31:25.949Z",
     "https://greenhouse.io/spacex/jobs/8839057002": "2026-11-23T00:31:25.949Z",
     "greenhouse:8839057002": "2026-11-23T00:31:25.949Z",
@@ -14130,7 +13968,6 @@
     "https://go.vansh.nyc/3E": "2026-10-28T11:38:36.140Z",
     "https://go.vansh.nyc/3z": "2026-10-28T11:38:36.140Z",
     "https://go.vansh.nyc/3D": "2026-10-28T11:38:36.140Z",
-    "role:palantir:deployed engineer forward france intern software": "2026-11-25T07:03:29.213Z",
     "https://go.vansh.nyc/gE": "2026-10-31T00:14:23.994Z",
     "https://go.vansh.nyc/gI": "2026-10-27T20:57:55.450Z",
     "https://go.vansh.nyc/gH": "2026-10-27T20:57:55.450Z",
@@ -14167,6 +14004,7 @@
     "https://go.vansh.nyc/6A": "2026-11-01T01:48:50.039Z",
     "role:bytedance:ai automation engineer global infra intern network physical": "2026-11-01T01:48:50.039Z",
     "https://go.vansh.nyc/8e": "2026-11-23T08:11:47.355Z",
+    "https://go.vansh.nyc/8X": "2026-11-25T17:56:08.390Z",
     "https://go.vansh.nyc/aN": "2026-10-27T11:14:53.951Z",
     "https://go.vansh.nyc/bk": "2026-11-16T16:11:04.996Z",
     "https://go.vansh.nyc/bA": "2026-11-25T07:03:29.213Z",
@@ -14232,7 +14070,6 @@
     "role:applied materials:engineer software": "2026-11-13T11:31:03.950Z",
     "https://go.vansh.nyc/Bi": "2026-11-15T20:22:22.680Z",
     "role:applied materials:engineer master s software": "2026-11-15T20:22:22.680Z",
-    "https://go.vansh.nyc/Bj": "2026-11-20T08:44:48.227Z",
     "https://go.vansh.nyc/Bx": "2026-11-15T20:22:22.680Z",
     "role:intel:cad eda engineer master s software tools": "2026-11-15T20:22:22.680Z",
     "canonical:c43a22b14df69dc5": "2026-11-03T08:48:57.858Z",
@@ -14308,7 +14145,6 @@
     "role:skydio:and autonomy engineer infrastructure intern systems tools": "2026-11-20T23:12:50.069Z",
     "https://go.vansh.nyc/Pb": "2026-10-31T00:14:23.994Z",
     "https://go.vansh.nyc/Kv": "2026-11-21T03:57:52.772Z",
-    "https://go.vansh.nyc/Dj": "2026-11-20T08:44:48.227Z",
     "canonical:1d355ab1120e7363": "2026-10-27T16:40:25.018Z",
     "https://go.vansh.nyc/Df": "2026-10-27T16:40:25.018Z",
     "canonical:400caa36a51b215c": "2026-10-30T20:46:46.798Z",
@@ -14323,9 +14159,6 @@
     "canonical:c2f4aabc13e9cb78": "2026-11-02T19:52:51.154Z",
     "https://go.vansh.nyc/DE": "2026-11-02T19:52:51.154Z",
     "role:micron technology:embedded engineer firmware": "2026-11-02T19:52:51.154Z",
-    "canonical:e1e3ae53f385d8a6": "2026-11-20T08:44:48.227Z",
-    "https://go.vansh.nyc/DG": "2026-11-20T08:44:48.227Z",
-    "role:kla:development embedded engineer firmware image master processing s software": "2026-11-20T08:44:48.227Z",
     "canonical:16b87719523de05c": "2026-10-31T00:14:23.994Z",
     "https://go.vansh.nyc/DJ": "2026-10-31T00:14:23.994Z",
     "canonical:7b145ddeb679e43f": "2026-11-03T16:42:41.649Z",
@@ -14433,7 +14266,6 @@
     "https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb": "2026-11-20T23:12:50.069Z",
     "ashby:ec82eb16-a5b4-46e7-827a-326b33d7d2cb": "2026-11-20T23:12:50.069Z",
     "role:skydio:and autonomy engineer hq infrastructure intern systems tools": "2026-11-20T23:12:50.069Z",
-    "role:walleye capital:developer intern quantic quantitative": "2026-10-26T21:43:17.836Z",
     "canonical:4957259c4e8d722c": "2026-10-27T16:40:25.018Z",
     "https://greenhouse.io/andurilindustries/jobs/5275431007?gh_jid=5275431007": "2026-10-27T11:14:53.951Z",
     "greenhouse:5275431007": "2026-10-27T16:40:25.018Z",
@@ -14508,7 +14340,6 @@
     "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Science-Intern--Data-and-AI-Team---Summer-2027_REF089883W-1": "2026-11-12T18:27:54.532Z",
     "https://go.vansh.nyc/UG": "2026-11-06T03:39:01.533Z",
     "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Foster-City-CA/Data-Science-Intern--Data-and-AI-Team---Summer-2027_REF089883W": "2026-11-06T11:28:25.060Z",
-    "role:visa:ai and data intern science team": "2026-11-23T00:31:25.949Z",
     "canonical:7ebd658eccd184c4": "2026-11-03T08:48:57.858Z",
     "https://apply.careers.microsoft.com/careers/job/1970393557045516": "2026-11-03T08:48:57.858Z",
     "req:microsoft:1970393557045516": "2026-11-03T08:48:57.858Z",
@@ -14525,7 +14356,6 @@
     "https://go.vansh.nyc/UX": "2026-11-01T08:22:35.097Z",
     "role:roblox:ai engineer foundation software": "2026-11-01T08:22:35.097Z",
     "https://jobs.ashbyhq.com/sierra/d0e78ab0-92ac-4fec-a667-837fa371b1db": "2026-11-06T11:28:25.060Z",
-    "canonical:cfc767303539ecd9": "2026-11-23T00:31:25.949Z",
     "canonical:e80728ed56bb904e": "2026-11-05T10:16:13.126Z",
     "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Denver-CO/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Highlands-Ranch_REF089880W": "2026-11-05T10:16:13.126Z",
     "https://go.vansh.nyc/VB": "2026-11-05T02:57:24.946Z",
@@ -14899,8 +14729,6 @@
     "https://go.vansh.nyc/102": "2026-10-30T20:46:46.798Z",
     "role:nvidia:compiler engineer intern software": "2026-11-18T13:53:57.878Z",
     "canonical:64e2e0582bf42a04": "2026-11-03T22:01:06.822Z",
-    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Systems-Software-Engineering-Intern---Summer-2027_JR2027170": "2026-11-25T07:03:29.213Z",
-    "workday:nvidia:JR2027170": "2026-11-25T07:03:29.213Z",
     "canonical:f2eb965ffdcf2ab7": "2026-11-15T20:22:22.680Z",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799": "2026-11-15T20:22:22.680Z",
     "workday:nvidia:JR2026799": "2026-11-15T20:22:22.680Z",
@@ -14960,7 +14788,6 @@
     "canonical:e1dbf875253857a5": "2026-11-04T17:29:54.633Z",
     "https://synopsys.avature.net/careers/JobDetail/19536": "2026-11-04T17:29:54.633Z",
     "role:synopsys:engineer intern technical": "2026-11-04T17:29:54.633Z",
-    "canonical:6098b2b4effafa9a": "2026-11-25T07:03:29.213Z",
     "canonical:d40b453f278d70af": "2026-11-02T19:52:51.154Z",
     "https://careers.roblox.com/jobs/8315883?gh_jid=8315883": "2026-11-02T19:52:51.154Z",
     "greenhouse:8315883": "2026-11-02T19:52:51.154Z",
@@ -15195,9 +15022,6 @@
     "canonical:a07823df33708381": "2026-11-11T06:53:39.915Z",
     "https://go.vansh.nyc/1dU": "2026-11-11T06:53:39.915Z",
     "role:kla:engineer master s software": "2026-11-11T06:53:39.915Z",
-    "canonical:3b666d7618de5227": "2026-11-23T00:31:25.949Z",
-    "https://go.vansh.nyc/1ea": "2026-11-23T00:31:25.949Z",
-    "role:nvidia:and architect gpu master s scheduling system": "2026-11-23T00:31:25.949Z",
     "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1": "2026-11-15T20:22:22.680Z",
     "workday:kla:2641562": "2026-11-15T20:22:22.680Z",
     "req:kla:2641562": "2026-11-15T20:22:22.680Z",
@@ -15212,6 +15036,10 @@
     "amazon:10522631": "2026-11-04T09:32:34.069Z",
     "https://amazon.jobs/en/jobs/10522631/sr-applied-scientist-amazon-cryptographic-libraries": "2026-11-04T09:32:34.069Z",
     "req:amazon:10522631": "2026-11-04T09:32:34.069Z",
+    "canonical:61329cb39d8ee5b8": "2026-11-25T17:56:08.390Z",
+    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/GPU-System-and-Scheduling-Architect---New-College-Grad-2026_JR2028824": "2026-11-25T17:56:08.390Z",
+    "workday:nvidia:JR2028824": "2026-11-25T17:56:08.390Z",
+    "role:nvidia:and architect gpu scheduling system": "2026-11-25T17:56:08.390Z",
     "canonical:d72489c9720a7025": "2026-11-09T22:16:24.685Z",
     "https://jobs.smartrecruiters.com/LinkedIn3/744000159509679": "2026-11-09T22:16:24.685Z",
     "smartrecruiters:744000159509679": "2026-11-09T22:16:24.685Z",
@@ -15256,7 +15084,6 @@
     "https://go.vansh.nyc/1hQ": "2026-11-15T20:22:22.680Z",
     "canonical:b8c054da8b9780b0": "2026-11-20T23:12:50.069Z",
     "role:waymo:detection engineer intern ms pedestrian perception phd precision systems": "2026-11-20T23:12:50.069Z",
-    "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e": "2026-11-25T07:03:29.213Z",
     "canonical:1d79d1768bfab664": "2026-11-23T00:31:25.949Z",
     "canonical:fe01594f31a5ceee": "2026-11-23T00:31:25.949Z",
     "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1": "2026-11-23T00:31:25.949Z",
@@ -15467,6 +15294,12 @@
     "greenhouse:8936403002": "2026-11-23T00:31:25.949Z",
     "req:brex:8936403002": "2026-11-23T00:31:25.949Z",
     "https://go.vansh.nyc/1uO": "2026-11-12T10:16:11.135Z",
+    "canonical:473d9f38e9c2d922": "2026-11-25T17:56:08.390Z",
+    "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1": "2026-11-25T17:56:08.390Z",
+    "workday:salesforce:JR368047": "2026-11-25T17:56:08.390Z",
+    "canonical:5b11e11621248c53": "2026-11-25T17:56:08.390Z",
+    "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047": "2026-11-25T17:56:08.390Z",
+    "role:salesforce:amts engineer grad new software": "2026-11-25T17:56:08.390Z",
     "canonical:835c26f26ca21ac1": "2026-11-23T00:31:25.949Z",
     "https://go.vansh.nyc/1uI": "2026-11-23T00:31:25.949Z",
     "canonical:7b93ccf37027763f": "2026-11-24T04:43:36.854Z",
@@ -15518,7 +15351,6 @@
     "https://go.vansh.nyc/1wR": "2026-11-23T00:31:25.949Z",
     "role:spacex:aerospace engineer grad new software starfall": "2026-11-23T00:31:25.949Z",
     "https://go.vansh.nyc/1xw": "2026-11-15T20:22:22.680Z",
-    "https://visa.wd5.myworkdayjobs.com/visa_talent_portal/job/US---Foster-City-CA/Data-Science-Intern--Data-and-AI-Team---Summer-2027_REF089883W-3": "2026-11-23T00:31:25.949Z",
     "canonical:3efb719dfc079059": "2026-11-15T20:22:22.680Z",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Software-Engineer_JR109692": "2026-11-15T20:22:22.680Z",
     "workday:micron:JR109692": "2026-11-15T20:22:22.680Z",
@@ -15570,10 +15402,6 @@
     "req:microsoft:1970393557073410": "2026-11-19T02:47:55.500Z",
     "role:microsoft:business engineer microsoft operations software": "2026-11-19T02:47:55.500Z",
     "role:marvell:bs center data engineer hardware intern op silicon": "2026-11-23T00:31:25.949Z",
-    "canonical:dbf3af4c6a7f49a1": "2026-11-25T07:03:29.213Z",
-    "https://postman.wd108.myworkdayjobs.com/careers/job/San-Francisco-CA-US/AI-Engineer--Intern_JR1000055": "2026-11-25T07:03:29.213Z",
-    "workday:postman:JR1000055": "2026-11-25T07:03:29.213Z",
-    "role:postman:ai engineer intern": "2026-11-25T07:03:29.213Z",
     "role:applied materials:bachelor ca clara data intern master s santa science": "2026-11-15T20:22:22.680Z",
     "https://www.google.com/about/careers/applications/jobs/results/139608513574773446-junior-cad-engineer-university-graduate-google-cloud?target_level=EARLY&target_level=INTERN&page=2": "2026-11-17T07:52:11.646Z",
     "https://www.google.com/about/careers/applications/jobs/results/103235350372983494-cloud-engineer-data-and-ai-google-cloud?target_level=EARLY&target_level=INTERN&page=4": "2026-11-17T00:12:36.632Z",
@@ -15608,6 +15436,7 @@
     "canonical:2b51485d15943a60": "2026-11-23T00:31:25.949Z",
     "https://go.vansh.nyc/1zZ": "2026-11-23T00:31:25.949Z",
     "role:spacex:engineer full software stack starlink": "2026-11-23T00:31:25.949Z",
+    "role:palantir:connectivity engineer intern platform product software": "2026-11-25T17:56:08.390Z",
     "canonical:2a35a6c9c5a88939": "2026-11-19T02:47:55.500Z",
     "https://www.google.com/about/careers/applications/jobs/results/109116638069957318-software-engineer-ii-early-career?target_level=EARLY&target_level=INTERN&page=5": "2026-11-19T02:47:55.500Z",
     "role:linkedin:ca engineer first intern mountain play software view": "2026-11-22T03:59:27.714Z",
@@ -15676,12 +15505,18 @@
     "https://www.google.com/about/careers/applications/jobs/results/135802586287481542-software-engineer-ii-publife-acquisitions-google-ads?target_level=EARLY&target_level=INTERN&page=2": "2026-11-24T15:17:42.561Z",
     "role:google:acquisitions ads engineer google ii publife software": "2026-11-24T15:17:42.561Z",
     "https://www.google.com/about/careers/applications/jobs/results/74264784496665286-software-engineer-ii-onprem-aitpu-infrastructure-google-cloud?target_level=EARLY&target_level=INTERN&page=3": "2026-11-24T15:17:42.561Z",
+    "canonical:8158ae4176f31516": "2026-11-25T17:56:08.390Z",
+    "https://jobs.lever.co/zoox/51838a63-2dde-44dc-9c3e-757f35b9690f/apply": "2026-11-25T17:56:08.390Z",
+    "lever:51838a63-2dde-44dc-9c3e-757f35b9690f": "2026-11-25T17:56:08.390Z",
+    "role:zoox:data manager program scientist": "2026-11-25T17:56:08.390Z",
     "canonical:8da9434c72066441": "2026-11-24T15:17:42.561Z",
     "https://go.vansh.nyc/1Eq": "2026-11-24T15:17:42.561Z",
     "role:cadence design systems:engineer ip software team verification": "2026-11-24T15:17:42.561Z",
-    "canonical:da7e3e968f91fe15": "2026-11-25T07:03:29.213Z",
-    "https://go.vansh.nyc/1F0": "2026-11-25T07:03:29.213Z",
-    "role:nvidia:dl engineer grad kernel libraries new software": "2026-11-25T07:03:29.213Z"
+    "canonical:6671355af245c0f4": "2026-11-25T17:56:08.390Z",
+    "https://greenhouse.io/imc/jobs/4982344101": "2026-11-25T17:56:08.390Z",
+    "greenhouse:4982344101": "2026-11-25T17:56:08.390Z",
+    "req:imc trading:4982344101": "2026-11-25T17:56:08.390Z",
+    "role:imc trading:intern learning machine syd": "2026-11-25T17:56:08.390Z"
   },
   "jobs": [
     {
@@ -16435,20 +16270,6 @@
       ]
     },
     {
-      "id": "canonical:6671355af245c0f4",
-      "title": "SYD - 2027  - Machine Learning Intern",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4982344101",
-      "location": "Sydney,  Australia",
-      "department": "",
-      "company": "IMC Trading",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:26f0c44e12c70093",
       "title": "Campus AI/ML Researcher (Intern)",
       "url": "https://www.jumptrading.com/hr/job?gh_jid=8027938",
@@ -16516,10 +16337,10 @@
       ]
     },
     {
-      "id": "canonical:92e7af06463e4163",
+      "id": "canonical:a1463d846fbcc734",
       "title": "Campus C++ Software Engineer (Intern)",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027860",
-      "location": "Hong Kong; Shanghai",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027946",
+      "location": "Singapore",
       "department": "",
       "company": "Jump Trading",
       "score": 85,
@@ -16529,10 +16350,10 @@
       ]
     },
     {
-      "id": "canonical:a1463d846fbcc734",
+      "id": "canonical:92e7af06463e4163",
       "title": "Campus C++ Software Engineer (Intern)",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027946",
-      "location": "Singapore",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027860",
+      "location": "Hong Kong; Shanghai",
       "department": "",
       "company": "Jump Trading",
       "score": 85,
@@ -16603,10 +16424,10 @@
       ]
     },
     {
-      "id": "canonical:bf170be0bb1ad317",
+      "id": "canonical:51b92253e4e72e9b",
       "title": "Campus Quantitative Researcher (Intern)",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027900",
-      "location": "Hong Kong; Shanghai",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027939",
+      "location": "Singapore",
       "department": "",
       "company": "Jump Trading",
       "score": 85,
@@ -16616,10 +16437,10 @@
       ]
     },
     {
-      "id": "canonical:51b92253e4e72e9b",
+      "id": "canonical:bf170be0bb1ad317",
       "title": "Campus Quantitative Researcher (Intern)",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027939",
-      "location": "Singapore",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027900",
+      "location": "Hong Kong; Shanghai",
       "department": "",
       "company": "Jump Trading",
       "score": 85,
@@ -16696,18 +16517,6 @@
       ]
     },
     {
-      "id": "canonical:2be710765affefcc",
-      "title": "Campus Systems Engineer (Intern)",
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8000323",
-      "location": "London; Amsterdam",
-      "department": "",
-      "company": "Jump Trading",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
       "id": "canonical:24ef0b094719348e",
       "title": "Campus Systems Engineer (Intern)",
       "url": "https://www.jumptrading.com/hr/job?gh_jid=8007788",
@@ -16727,6 +16536,18 @@
       "title": "Campus Systems Engineer (Intern)",
       "url": "https://www.jumptrading.com/hr/job?gh_jid=8027952",
       "location": "Singapore",
+      "department": "",
+      "company": "Jump Trading",
+      "score": 75,
+      "scoreReasons": [
+        "SWE-aligned"
+      ]
+    },
+    {
+      "id": "canonical:2be710765affefcc",
+      "title": "Campus Systems Engineer (Intern)",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8000323",
+      "location": "London; Amsterdam",
       "department": "",
       "company": "Jump Trading",
       "score": 75,
@@ -17803,10 +17624,10 @@
       ]
     },
     {
-      "id": "canonical:fc2dab6d3dbb22fc",
+      "id": "canonical:8d7d69128e29dfb4",
       "title": "Software Engineer - New Grad",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
-      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005",
+      "location": "Doha, Qatar ",
       "department": "",
       "company": "Scale AI",
       "score": 99,
@@ -17818,10 +17639,10 @@
       ]
     },
     {
-      "id": "canonical:8d7d69128e29dfb4",
+      "id": "canonical:fc2dab6d3dbb22fc",
       "title": "Software Engineer - New Grad",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005",
-      "location": "Doha, Qatar ",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
+      "location": "San Francisco, CA",
       "department": "",
       "company": "Scale AI",
       "score": 99,
@@ -17879,6 +17700,1060 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:dd954ac095268319",
+      "title": "Forward Deployed Infrastructure Engineer, New Grad - UK Government",
+      "url": "https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6",
+      "location": "London, United Kingdom",
+      "department": "Delta",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:7a187301654803f6",
+      "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
+      "url": "https://jobs.lever.co/palantir/33243fb5-6907-40c7-930c-968b25d825d0",
+      "location": "Palo Alto, CA",
+      "department": "Delta",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:410a962c07e976da",
+      "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
+      "url": "https://jobs.lever.co/palantir/5a28f3a5-8655-47f2-ab19-a79b8a319da8",
+      "location": "Washington, D.C.",
+      "department": "Delta",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:fa8fd988eca3fca8",
+      "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
+      "url": "https://jobs.lever.co/palantir/701a9307-0619-45d3-b077-cabe9897cd12",
+      "location": "Honolulu, HI",
+      "department": "Delta",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:d642f5df026ac60a",
+      "title": "Forward Deployed Infrastructure Engineer, New Grad - US Government",
+      "url": "https://jobs.lever.co/palantir/91117724-9389-48dc-912f-98e48d4d45d8",
+      "location": "New York, NY",
+      "department": "Delta",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:4c559bf2aa2f7510",
+      "title": "Forward Deployed Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a",
+      "location": "Paris, France",
+      "department": "Delta",
+      "company": "Palantir",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:399413da6b9bcfd8",
+      "title": "Forward Deployed Software Engineer, Internship - Commercial",
+      "url": "https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd",
+      "location": "Seoul, South Korea",
+      "department": "Delta",
+      "company": "Palantir",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:67c404c0bf6780fd",
+      "title": "Forward Deployed Software Engineer, Internship - France",
+      "url": "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f",
+      "location": "New York, NY",
+      "department": "Delta",
+      "company": "Palantir",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:8bc011fe30914481",
+      "title": "Forward Deployed Software Engineer, Internship - UK Government",
+      "url": "https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf",
+      "location": "London, United Kingdom",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "canonical:e6d2acd0830a25e8",
+        "https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:33718308010ce236",
+      "title": "Forward Deployed Software Engineer, Internship - US Government",
+      "url": "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e",
+      "location": "Honolulu, HI",
+      "department": "Delta",
+      "company": "Palantir",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:921c278eb9088217",
+      "title": "Forward Deployed Software Engineer, Internship - US Government",
+      "url": "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f",
+      "location": "New York, NY",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "canonical:ef1e8edbb9098d47",
+        "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:e7bf29f3e1c77b82",
+      "title": "Forward Deployed Software Engineer, Internship - US Government",
+      "url": "https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2",
+      "location": "Washington, D.C.",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:74eedebc1bdf12ae",
+      "title": "Forward Deployed Software Engineer, Internship - Warp Speed",
+      "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb",
+      "location": "New York, NY",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "https://go.vansh.nyc/fD",
+        "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:aa060c829270c9f5",
+      "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+      "url": "https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728",
+      "location": "New York, NY",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728/apply"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:fdfd243c2aa915ab",
+      "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+      "url": "https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253",
+      "location": "Seoul, South Korea",
+      "department": "Delta",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:e27c383aeb3d0028",
+      "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+      "url": "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40",
+      "location": "Chicago, IL",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40/apply"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:f1caff0804ce565f",
+      "title": "Forward Deployed Software Engineer, New Grad - UK Government",
+      "url": "https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a",
+      "location": "London, United Kingdom",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a/apply"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:0c31efe4f8ce7a76",
+      "title": "Forward Deployed Software Engineer, New Grad - US Government",
+      "url": "https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb",
+      "location": "Washington, D.C.",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "canonical:020652663292d29e",
+        "canonical:95975850f85cb0e5",
+        "https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb/apply",
+        "https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382",
+        "https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382/apply",
+        "lever:fbca0358-083a-4222-bdbb-3bd729b48382"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:4b45e912ca0feb5f",
+      "title": "Forward Deployed Software Engineer, New Grad - US Government",
+      "url": "https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca",
+      "location": "New York, NY",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "canonical:4833185584177cb1",
+        "canonical:dcccec2de897d021",
+        "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7",
+        "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7/apply",
+        "https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca/apply",
+        "lever:66b495eb-aaf9-4bf9-a759-41854534add7"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:a88363e205c781a0",
+      "title": "Information Security Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
+      "location": "New York, NY",
+      "department": "Information Security",
+      "company": "Palantir",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:d3d2584915f62c5c",
+      "title": "Privacy and Civil Liberties Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b",
+      "location": "New York, NY",
+      "department": "Engineering",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:73b3e437e0cda484",
+      "title": "Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1",
+      "location": "Singapore, Singapore",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:4e5b996bb8b33765",
+      "title": "Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249",
+      "location": "Denver, CO",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:567fb8d0979b48d0",
+      "title": "Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602",
+      "location": "London, United Kingdom",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:b8126a987455aba9",
+      "title": "Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:50a93aad750015fa",
+      "title": "Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0",
+      "location": "Washington, D.C.",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:f8be929efaebfcee",
+      "title": "Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
+      "location": "Palo Alto, CA",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:a8767b874a3031bf",
+      "title": "Software Engineer, Internship - Connectivity Platform and Product",
+      "url": "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:763ec1191f6e4181",
+      "title": "Software Engineer, Internship - Connectivity Platform and Product",
+      "url": "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e",
+      "location": "Denver, CO",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "canonical:6b9831264c07d669",
+        "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:90733b6626e38413",
+      "title": "Software Engineer, Internship - Data Connectors",
+      "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:c974de91418c0793",
+      "title": "Software Engineer, Internship - Defense Tech",
+      "url": "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:0c64c8f80022a356",
+      "title": "Software Engineer, Internship - Defense Tech",
+      "url": "https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d",
+      "location": "Palo Alto, CA",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:bf0306d776f6e620",
+      "title": "Software Engineer, Internship - Defense Tech",
+      "url": "https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7",
+      "location": "Washington, D.C.",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:d38be247a4498949",
+      "title": "Software Engineer, Internship - Infrastructure",
+      "url": "https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:2f50ac59b2aec718",
+      "title": "Software Engineer, Internship - Infrastructure",
+      "url": "https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4",
+      "location": "Palo Alto, CA",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:093c01e322f50a82",
+      "title": "Software Engineer, Internship - Infrastructure",
+      "url": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e",
+      "location": "London, United Kingdom",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:c6e0e5df6e2da286",
+      "title": "Software Engineer, Internship - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
+      "location": "Seattle, WA",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:643a53eedd716971",
+      "title": "Software Engineer, Internship - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:555f2e6a0fff0f40",
+      "title": "Software Engineer, Internship - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
+      "location": "Washington, D.C.",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:86304f7081ba341c",
+      "title": "Software Engineer, Internship - Query Engines",
+      "url": "https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963",
+      "location": "London, United Kingdom",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:439477bad90f6121",
+      "title": "Software Engineer, Internship - Query Engines",
+      "url": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://go.vansh.nyc/bJ",
+        "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:fb35b6ada0c3edb7",
+      "title": "Software Engineer, Internship - Sovereign AI Systems",
+      "url": "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e",
+      "location": "London, United Kingdom",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:d274b640800407af",
+      "title": "Software Engineer, Internship - Sovereign AI Systems",
+      "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:c935a14f481fc64b",
+      "title": "Software Engineer, New Grad",
+      "url": "https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e",
+      "location": "Singapore, Singapore",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:46153765859dcd67",
+      "title": "Software Engineer, New Grad",
+      "url": "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92/apply"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:97fb0d2139758128",
+      "title": "Software Engineer, New Grad",
+      "url": "https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29",
+      "location": "Denver, CO",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29/apply"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:805ca45acd3d2617",
+      "title": "Software Engineer, New Grad",
+      "url": "https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e",
+      "location": "London, United Kingdom",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e/apply"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:609d4375202c4a8f",
+      "title": "Software Engineer, New Grad - Defense",
+      "url": "https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278/apply"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:f594c68c959587ea",
+      "title": "Software Engineer, New Grad - Defense",
+      "url": "https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79",
+      "location": "Washington, D.C.",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79/apply"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:424f2004088cb742",
+      "title": "Software Engineer, New Grad - Defense",
+      "url": "https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3",
+      "location": "Palo Alto, CA",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3/apply"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:df5a2b86fcb3e345",
+      "title": "Software Engineer, New Grad - Infrastructure",
+      "url": "https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:50c4f1529a892234",
+      "title": "Software Engineer, New Grad - Infrastructure",
+      "url": "https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d",
+      "location": "Palo Alto, CA",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:5d37f731bddf0126",
+      "title": "Software Engineer, New Grad - Infrastructure",
+      "url": "https://jobs.lever.co/palantir/9265acce-12cd-4179-8c50-55d15963532b",
+      "location": "London, United Kingdom",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:098280625dc9323d",
+      "title": "Software Engineer, New Grad - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6",
+      "location": "Washington, D.C.",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:8031368f2a6c9083",
+      "title": "Software Engineer, New Grad - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af",
+      "location": "Seattle, WA",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:1adabb00bcdee2ad",
+      "title": "Software Engineer, New Grad - Production Infrastructure",
+      "url": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:01ef45fc44f749e7",
+      "title": "Software Engineer, New Grad - Query Engines",
+      "url": "https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa",
+      "location": "London, United Kingdom",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa/apply"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:3c8923970ccba45b",
+      "title": "Software Engineer, New Grad - Query Engines",
+      "url": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac/apply"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:dd80ad13d5031525",
+      "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
+      "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
+      "location": "Chicago, IL",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "canonical:1259f19d87d7deae",
+        "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:b351bb505161076d",
+      "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
+      "url": "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d",
+      "location": "New York, NY",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "canonical:2225501d249fb140",
+        "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:b36f0625cb0db659",
+      "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
+      "url": "https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019",
+      "location": "Washington, D.C.",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "canonical:6f2e0452784720f9",
+        "https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:80ac048bab3755ae",
+      "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
+      "url": "https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333",
+      "location": "New York, NY",
+      "department": "Delta",
+      "company": "Palantir",
+      "aliases": [
+        "canonical:40020701ed7ad672",
+        "https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:498dd379fab5ddbe",
+      "title": "Year at Palantir - Software Engineer, Internship",
+      "url": "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329",
+      "location": "New York, NY",
+      "department": "Dev",
+      "company": "Palantir",
+      "aliases": [
+        "canonical:22b1144b5645aaae",
+        "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329/apply"
+      ],
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:d12834bfabb2bc5d",
+      "title": "Cloud Support Associate Internship - April 2027 start, Support Engineering",
+      "url": "https://amazon.jobs/en/jobs/10567711/cloud-support-associate-internship-april-2027-start-support-engineering",
+      "location": "Dublin",
+      "department": "Operations, IT, & Support Engineering",
+      "company": "Amazon",
+      "score": 75,
+      "scoreReasons": [
+        "SWE-aligned"
       ]
     },
     {
@@ -18313,18 +19188,6 @@
       "title": "Cloud Support Associate Internship - April 2027 start, Support Engineering",
       "url": "https://amazon.jobs/en/jobs/10567708/cloud-support-associate-internship-april-2027-start-support-engineering",
       "location": "Cape Town",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:d12834bfabb2bc5d",
-      "title": "Cloud Support Associate Internship - April 2027 start, Support Engineering",
-      "url": "https://amazon.jobs/en/jobs/10567711/cloud-support-associate-internship-april-2027-start-support-engineering",
-      "location": "Dublin",
       "department": "Operations, IT, & Support Engineering",
       "company": "Amazon",
       "score": 75,
@@ -19148,10 +20011,10 @@
       ]
     },
     {
-      "id": "canonical:be3c87350cf50319",
+      "id": "canonical:12cfe386fecf1bb8",
       "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
-      "location": "Mountain View, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
+      "location": "San Francisco, CA, USA",
       "department": "",
       "company": "Waymo",
       "score": 85,
@@ -19161,10 +20024,10 @@
       ]
     },
     {
-      "id": "canonical:12cfe386fecf1bb8",
+      "id": "canonical:be3c87350cf50319",
       "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
-      "location": "San Francisco, CA, USA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8243556",
+      "location": "Mountain View, CA, USA",
       "department": "",
       "company": "Waymo",
       "score": 85,
@@ -19572,10 +20435,10 @@
       ]
     },
     {
-      "id": "canonical:8237c42c81e21e07",
-      "title": "Software Engineer Intern",
-      "url": "https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873",
-      "location": "Hybrid - Singapore",
+      "id": "canonical:0a0f3cb34ba6b045",
+      "title": "Security Engineer Intern",
+      "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
+      "location": "Hybrid - New York, NY",
       "department": "",
       "company": "Coinbase",
       "score": 85,
@@ -19601,6 +20464,19 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:8237c42c81e21e07",
+      "title": "Software Engineer Intern",
+      "url": "https://www.coinbase.com/careers/positions/8175873?gh_jid=8175873",
+      "location": "Hybrid - Singapore",
+      "department": "",
+      "company": "Coinbase",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
       ]
     },
     {
@@ -19944,6 +20820,22 @@
       ]
     },
     {
+      "id": "canonical:563919129bcd3752",
+      "title": "Machine Learning Engineer Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+      "location": "Toronto, ON, Canada",
+      "department": "AI/ML/Data",
+      "company": "Stripe",
+      "aliases": [
+        "canonical:fda18e47f55c2c30"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:aba8cadeba653015",
       "title": "Machine Learning Engineer Intern",
       "url": "https://stripe.com/jobs/search?gh_jid=8333074",
@@ -19964,14 +20856,14 @@
       ]
     },
     {
-      "id": "canonical:563919129bcd3752",
-      "title": "Machine Learning Engineer Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8333122",
-      "location": "Toronto, ON, Canada",
+      "id": "canonical:87df765ec2d80d82",
+      "title": "Data Scientist Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194283",
+      "location": "Seattle, WA / South SF / NYC",
       "department": "AI/ML/Data",
       "company": "Stripe",
       "aliases": [
-        "canonical:fda18e47f55c2c30"
+        "canonical:8dd38a0c2ce53487"
       ],
       "score": 85,
       "scoreReasons": [
@@ -19988,22 +20880,6 @@
       "company": "Stripe",
       "aliases": [
         "canonical:2c40ec8b098abbab"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:87df765ec2d80d82",
-      "title": "Data Scientist Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194283",
-      "location": "Seattle, WA / South SF / NYC",
-      "department": "AI/ML/Data",
-      "company": "Stripe",
-      "aliases": [
-        "canonical:8dd38a0c2ce53487"
       ],
       "score": 85,
       "scoreReasons": [
@@ -20140,11 +21016,11 @@
       ]
     },
     {
-      "id": "canonical:393d4afb3f9ec25c",
-      "title": "Software Engineer New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8157838",
-      "location": "Toronto, ON, Canada",
-      "department": "Software",
+      "id": "canonical:37c0c312310a33f8",
+      "title": "Software Engineer, New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8202299",
+      "location": "Taiwan",
+      "department": "",
       "company": "Stripe",
       "score": 91,
       "scoreReasons": [
@@ -20171,11 +21047,11 @@
       ]
     },
     {
-      "id": "canonical:813e5792c4ee4443",
-      "title": "Software Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
-      "location": "Dublin",
-      "department": "",
+      "id": "canonical:393d4afb3f9ec25c",
+      "title": "Software Engineer New Grad",
+      "url": "https://stripe.com/jobs/search?gh_jid=8157838",
+      "location": "Toronto, ON, Canada",
+      "department": "Software",
       "company": "Stripe",
       "score": 91,
       "scoreReasons": [
@@ -20185,10 +21061,10 @@
       ]
     },
     {
-      "id": "canonical:37c0c312310a33f8",
+      "id": "canonical:813e5792c4ee4443",
       "title": "Software Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8202299",
-      "location": "Taiwan",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
+      "location": "Dublin",
       "department": "",
       "company": "Stripe",
       "score": 91,
@@ -20569,10 +21445,10 @@
       ]
     },
     {
-      "id": "canonical:9e77b692c483a95e",
+      "id": "canonical:b0124f32ded1c9a6",
       "title": "Software Engineering Intern",
-      "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
-      "location": "Paris, France",
+      "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+      "location": "Madrid, Spain",
       "department": "",
       "company": "Datadog",
       "score": 85,
@@ -20582,10 +21458,10 @@
       ]
     },
     {
-      "id": "canonical:b0124f32ded1c9a6",
+      "id": "canonical:9e77b692c483a95e",
       "title": "Software Engineering Intern",
-      "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
-      "location": "Madrid, Spain",
+      "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+      "location": "Paris, France",
       "department": "",
       "company": "Datadog",
       "score": 85,
@@ -21940,21 +22816,6 @@
       ]
     },
     {
-      "id": "canonical:b2b48070c0d91da2",
-      "title": "New Graduate Engineer, Security Software (Starshield) ",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002",
-      "location": "Hawthorne, CA",
-      "department": "",
-      "company": "SpaceX",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:43d687b94e0ab208",
       "title": "New Graduate Engineer, Security Software (Starshield) ",
       "url": "https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002",
@@ -21970,54 +22831,9 @@
       ]
     },
     {
-      "id": "canonical:76aaa72949509efc",
-      "title": "New Graduate Engineer, Software  - '26/'27  (Starlink)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002",
-      "location": "Bastrop, TX",
-      "department": "",
-      "company": "SpaceX",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:ff94ce3e3a61871d",
-      "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002",
-      "location": "Redmond, WA",
-      "department": "",
-      "company": "SpaceX",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:65b7744d39e701da",
-      "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002",
-      "location": "Palo Alto, CA",
-      "department": "",
-      "company": "SpaceX",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:fb01bf97eeabc1a1",
-      "title": "New Graduate Engineer, Software (Application Software)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002",
+      "id": "canonical:b2b48070c0d91da2",
+      "title": "New Graduate Engineer, Security Software (Starshield) ",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002",
       "location": "Hawthorne, CA",
       "department": "",
       "company": "SpaceX",
@@ -22030,12 +22846,16 @@
       ]
     },
     {
-      "id": "canonical:84beb60eb4400bde",
-      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
-      "location": "Palo Alto, CA",
-      "department": "",
+      "id": "canonical:2cb879f2039b951e",
+      "title": "Software Engineer New Grad - Software - Starlink",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696097002",
+      "location": "Bastrop, TX",
+      "department": "Software",
       "company": "SpaceX",
+      "aliases": [
+        "canonical:76aaa72949509efc",
+        "https://greenhouse.io/spacex/jobs/8696097002?gh_jid=8696097002"
+      ],
       "score": 99,
       "scoreReasons": [
         "SWE-aligned",
@@ -22045,9 +22865,47 @@
       ]
     },
     {
-      "id": "canonical:9e3d2558ee1b8bbf",
-      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002",
+      "id": "canonical:1659145d5a3bb946",
+      "title": "Software Engineer New Grad - Software - Starlink",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696080002",
+      "location": "Palo Alto, CA",
+      "department": "Hardware",
+      "company": "SpaceX",
+      "aliases": [
+        "canonical:65b7744d39e701da",
+        "https://greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:6f052f41bfe12eb1",
+      "title": "Software Engineer New Grad - Software",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696058002",
+      "location": "Redmond, WA",
+      "department": "Hardware",
+      "company": "SpaceX",
+      "aliases": [
+        "canonical:ff94ce3e3a61871d",
+        "https://greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002"
+      ],
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:fb01bf97eeabc1a1",
+      "title": "New Graduate Engineer, Software (Application Software)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8730567002?gh_jid=8730567002",
       "location": "Hawthorne, CA",
       "department": "",
       "company": "SpaceX",
@@ -22075,10 +22933,40 @@
       ]
     },
     {
+      "id": "canonical:84beb60eb4400bde",
+      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002",
+      "location": "Palo Alto, CA",
+      "department": "",
+      "company": "SpaceX",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:5c783175efb2d21d",
       "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
       "url": "https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002",
       "location": "Bastrop, TX",
+      "department": "",
+      "company": "SpaceX",
+      "score": 99,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:9e3d2558ee1b8bbf",
+      "title": "New Graduate Engineer, Software Security - '26/'27 (Starlink)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002",
+      "location": "Hawthorne, CA",
       "department": "",
       "company": "SpaceX",
       "score": 99,
@@ -22170,6 +23058,19 @@
       ]
     },
     {
+      "id": "canonical:0d51b873d236b63f",
+      "title": "Machine Learning Intern",
+      "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
+      "location": "BLANK,BLANK,Multiple Locations",
+      "department": "",
+      "company": "Epic Games",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:12501bdb826e1e5f",
       "title": "Machine Learning Intern",
       "url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
@@ -22187,19 +23088,6 @@
       "title": "Machine Learning Intern",
       "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
       "location": "London,England,United Kingdom",
-      "department": "",
-      "company": "Epic Games",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:0d51b873d236b63f",
-      "title": "Machine Learning Intern",
-      "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
-      "location": "BLANK,BLANK,Multiple Locations",
       "department": "",
       "company": "Epic Games",
       "score": 85,
@@ -23256,62 +24144,6 @@
       ]
     },
     {
-      "id": "canonical:6f2e0452784720f9",
-      "title": "Year at Palantir Intern - Forward Deployed Software Engineer",
-      "url": "https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019/apply",
-      "location": "Washington, DC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:2225501d249fb140",
-      "title": "Year at Palantir Intern - Forward Deployed Software Engineer - Commercial",
-      "url": "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:22b1144b5645aaae",
-      "title": "Palantir Intern - Software Engineer",
-      "url": "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:40020701ed7ad672",
-      "title": "Year at Palantir Intern - Forward Deployed Software Engineer",
-      "url": "https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:5dfa07b9c9755703",
       "title": "Machine Learning Engineer Intern - Security-Data",
       "url": "https://jobs.bytedance.com/en/position/7641703558211586309/detail",
@@ -23500,34 +24332,6 @@
       ]
     },
     {
-      "id": "canonical:ef1e8edbb9098d47",
-      "title": "Forward Deployed Software Engineer Intern",
-      "url": "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:e7bf29f3e1c77b82",
-      "title": "Forward Deployed Software Engineer Intern - US Government",
-      "url": "https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2/apply",
-      "location": "Washington, DC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:f675f8273d9a1aff",
       "title": "Software Engineer Project Intern - Platform efficiency",
       "url": "https://lifeattiktok.com/search/7530513185797359880",
@@ -23544,90 +24348,6 @@
       ]
     },
     {
-      "id": "canonical:b8126a987455aba9",
-      "title": "Software Engineer Intern",
-      "url": "https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:4e5b996bb8b33765",
-      "title": "Software Engineer Intern",
-      "url": "https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249/apply",
-      "location": "Denver, CO",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:f8be929efaebfcee",
-      "title": "Software Engineer Intern",
-      "url": "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c/apply",
-      "location": "Palo Alto, CA",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:bf0306d776f6e620",
-      "title": "Software Engineer Intern - Defense Tech",
-      "url": "https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7/apply",
-      "location": "Washington, DC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:50a93aad750015fa",
-      "title": "Software Engineer Intern",
-      "url": "https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0/apply",
-      "location": "Washington, DC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:1259f19d87d7deae",
-      "title": "Palantir Software Engineer Intern - Forward Deployed Software Engineer - Commercial",
-      "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3/apply",
-      "location": "Chicago, IL",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:ca4f44300801a7f8",
       "title": "AI/ML Scientist Intern - AIMS AI Foundations",
       "url": "https://explore.jobs.netflix.net/careers/job/790316547536",
@@ -23638,20 +24358,6 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:d3d2584915f62c5c",
-      "title": "Privacy and Civil Liberties Software Engineer Intern",
-      "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
       ]
     },
     {
@@ -23666,47 +24372,6 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:0c64c8f80022a356",
-      "title": "Software Engineer Intern - Defense Tech",
-      "url": "https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d/apply",
-      "location": "Palo Alto, CA",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:c974de91418c0793",
-      "title": "Software Engineer Intern - Defense Tech",
-      "url": "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:352c458057ef4fcc",
-      "title": "Quantitative Strategy Developer Intern",
-      "url": "https://careers-sig.icims.com/jobs/11170/job?mobile=true&needsRedirect=false",
-      "location": "Philadelphia, PA",
-      "department": "Quant",
-      "company": "Susquehanna International Group (SIG)",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
       ]
     },
     {
@@ -23793,47 +24458,6 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:567fb8d0979b48d0",
-      "title": "Software Engineer Intern",
-      "url": "https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602/apply",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:e6d2acd0830a25e8",
-      "title": "Forward Deployed Software Engineer Intern",
-      "url": "https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf/apply",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:a271207f2510ab40",
-      "title": "Trading System Engineer Intern",
-      "url": "https://careers-sig.icims.com/jobs/11169/job?mobile=true&needsRedirect=false",
-      "location": "United States",
-      "department": "Quant",
-      "company": "Susquehanna International Group (SIG)",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
       ]
     },
     {
@@ -27465,38 +28089,6 @@
       ]
     },
     {
-      "id": "canonical:86304f7081ba341c",
-      "title": "Software Engineer Intern - Query Engines",
-      "url": "https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963/apply",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:439477bad90f6121",
-      "title": "Software Engineer Intern - Query Engines",
-      "url": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "aliases": [
-        "https://go.vansh.nyc/bJ",
-        "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13"
-      ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:16aa25feebc7acbd",
       "title": "Data Science – Forward Deployed Engineer: PhD Intern",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557040991",
@@ -27590,18 +28182,6 @@
       ]
     },
     {
-      "id": "canonical:be16b764859dae1e",
-      "title": "Edge AI and Display Hardware Architecture Development Engineering Intern - Interim Engineering Intern - Systems",
-      "url": "https://qualcomm.eightfold.ai/careers/job/446721661830",
-      "location": "Markham, ON, Canada",
-      "department": "Hardware",
-      "company": "Qualcomm",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
       "id": "canonical:4ecf532b22720eae",
       "title": "Business Operations Engineer Intern",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5271672007",
@@ -27667,24 +28247,6 @@
       "aliases": [
         "https://go.vansh.nyc/eS",
         "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd"
-      ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:74eedebc1bdf12ae",
-      "title": "Forward Deployed Software Engineer Intern - Warp Speed",
-      "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "aliases": [
-        "https://go.vansh.nyc/fD",
-        "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb"
       ],
       "score": 93,
       "scoreReasons": [
@@ -28060,37 +28622,6 @@
       ]
     },
     {
-      "id": "canonical:fb35b6ada0c3edb7",
-      "title": "Software Engineer Intern - Sovereign AI Systems",
-      "url": "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e/apply",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:d274b640800407af",
-      "title": "Software Engineer Intern - Sovereign AI Systems",
-      "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "aliases": [
-        "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312"
-      ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:d33e4b39f3d6782f",
       "title": "Software Engineer Intern - Software Systems",
       "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20/apply",
@@ -28283,58 +28814,6 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:6b9831264c07d669",
-      "title": "Software Engineer Intern - Connectivity Platform - Product",
-      "url": "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e/apply",
-      "location": "Denver, CO",
-      "department": "Software",
-      "company": "Palantir",
-      "aliases": [
-        "canonical:763ec1191f6e4181",
-        "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e"
-      ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:a8767b874a3031bf",
-      "title": "Software Engineer Intern - Connectivity Platform and Product",
-      "url": "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "aliases": [
-        "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743"
-      ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:90733b6626e38413",
-      "title": "Software Engineer Intern - Data Connectors",
-      "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "aliases": [
-        "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a"
-      ],
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
       ]
     },
     {
@@ -28539,6 +29018,20 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:dbf3af4c6a7f49a1",
+      "title": "AI Engineer Intern",
+      "url": "https://postman.wd108.myworkdayjobs.com/careers/job/San-Francisco-CA-US/AI-Engineer--Intern_JR1000055",
+      "location": "SF",
+      "department": "AI/ML/Data",
+      "company": "Postman",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
       ]
     },
     {
@@ -28858,6 +29351,19 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:c0c99a066785bdc2",
+      "title": "Research Intern - Machine Learning for Biology and Healthcare",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
+      "location": "Redmond, WA",
+      "department": "AI/ML/Data",
+      "company": "Microsoft",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
       ]
     },
     {
@@ -29321,18 +29827,6 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:9f77c31ffa73e80b",
-      "title": "AI Validation and Benchmarking Engineer Intern",
-      "url": "https://go.vansh.nyc/8X",
-      "location": "Foster City, CA",
-      "department": "",
-      "company": "Zoox",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
       ]
     },
     {
@@ -31307,44 +31801,6 @@
       ]
     },
     {
-      "id": "canonical:4833185584177cb1",
-      "title": "Forward Deployed Software Engineer New Grad",
-      "url": "https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "aliases": [
-        "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7/apply",
-        "lever:66b495eb-aaf9-4bf9-a759-41854534add7"
-      ],
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:020652663292d29e",
-      "title": "Forward Deployed Software Engineer New Grad",
-      "url": "https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb/apply",
-      "location": "Washington, DC",
-      "department": "Software",
-      "company": "Palantir",
-      "aliases": [
-        "https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382/apply",
-        "lever:fbca0358-083a-4222-bdbb-3bd729b48382"
-      ],
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:fb83d3fc1a7cb1b0",
       "title": "Software Engineer - Ctj - Poly",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393556860973",
@@ -31458,36 +31914,6 @@
       ]
     },
     {
-      "id": "canonical:e27c383aeb3d0028",
-      "title": "Forward Deployed Software Engineer New Grad - Commercial",
-      "url": "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40/apply",
-      "location": "Chicago, IL",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:f594c68c959587ea",
-      "title": "Software Engineer New Grad - Defense",
-      "url": "https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79/apply",
-      "location": "Washington, DC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:7591ca9a5e0227ae",
       "title": "Software Engineer - Starlink Mobile",
       "url": "https://boards.greenhouse.io/spacex/jobs/8567634002",
@@ -31551,51 +31977,6 @@
       ]
     },
     {
-      "id": "canonical:609d4375202c4a8f",
-      "title": "Software Engineer New Grad - Defense",
-      "url": "https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:424f2004088cb742",
-      "title": "Software Engineer New Grad - Defense",
-      "url": "https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3/apply",
-      "location": "Palo Alto, CA",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:aa060c829270c9f5",
-      "title": "Forward Deployed Software Engineer New Grad - Commercial",
-      "url": "https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:5c30c264b47ccd8f",
       "title": "Graduate Quantitative Researcher",
       "url": "https://www.optiver.com/join-us/jobs/8451763002/?gh_jid=8451763002",
@@ -31612,35 +31993,6 @@
         "SWE-aligned",
         "high-signal role",
         "new grad"
-      ]
-    },
-    {
-      "id": "canonical:dd45350830afd849",
-      "title": "Software Engineer",
-      "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011522",
-      "location": "California",
-      "department": "Software",
-      "company": "Palo Alto Networks",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:97fb0d2139758128",
-      "title": "Software Engineer New Grad",
-      "url": "https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29/apply",
-      "location": "Denver, CO",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
       ]
     },
     {
@@ -31846,36 +32198,6 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:f1caff0804ce565f",
-      "title": "Forward Deployed Software Engineer New Grad - UK Government",
-      "url": "https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a/apply",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:805ca45acd3d2617",
-      "title": "Software Engineer – New Grad",
-      "url": "https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e/apply",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
       ]
     },
     {
@@ -35195,20 +35517,6 @@
       ]
     },
     {
-      "id": "canonical:72b2a52a65f289ff",
-      "title": "Applied Machine Learning Engineer - AI for VLSI Design",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Machine-Learning-Engineer--AI-for-VLSI-Design---New-College-Grad-2026_JR2026576",
-      "location": "Santa Clara, CA",
-      "department": "AI/ML/Data",
-      "company": "NVIDIA",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:7219781709c446d5",
       "title": "Software Engineer New Grad - AI Entities",
       "url": "https://jobs.ashbyhq.com/evenup/19eb22cd-9540-49ed-840b-6422714413b5/application?embed=true",
@@ -35327,21 +35635,6 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:38afd63bcec143d0",
-      "title": "Research Scientist PhD New Grad - Autonomous Systems and Physical AI Research",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2026_JR2027551",
-      "location": "Santa Clara, CA",
-      "department": "AI/ML/Data",
-      "company": "NVIDIA",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
         "direct ATS"
       ]
     },
@@ -35623,6 +35916,19 @@
       ]
     },
     {
+      "id": "canonical:bc70006ba36bb5f5",
+      "title": "Staff Engineer - DataHub",
+      "url": "https://jobs.jobvite.com/nutanix/job/omPOAfwj?nl=1&nl=1&fr=false",
+      "location": "Vancouver, BC, Canada",
+      "department": "Software",
+      "company": "Nutanix",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:76776ec7774b8cb4",
       "title": "Software Engineer 1",
       "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-1/27595/102012325536",
@@ -35633,36 +35939,6 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:01ef45fc44f749e7",
-      "title": "Software Engineer New Grad - Query Engines",
-      "url": "https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa/apply",
-      "location": "London, UK",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:3c8923970ccba45b",
-      "title": "Software Engineer New Grad - Query Engines",
-      "url": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
       ]
     },
     {
@@ -35780,21 +36056,6 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:46153765859dcd67",
-      "title": "Software Engineer New Grad",
-      "url": "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92/apply",
-      "location": "NYC",
-      "department": "Software",
-      "company": "Palantir",
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
       ]
     },
     {
@@ -36096,19 +36357,6 @@
       ]
     },
     {
-      "id": "canonical:61329cb39d8ee5b8",
-      "title": "GPU System and Scheduling Architect",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/GPU-System-and-Scheduling-Architect---New-College-Grad-2026_JR2028824",
-      "location": "Canada / Santa Clara, CA / United States",
-      "department": "Hardware",
-      "company": "NVIDIA",
-      "score": 83,
-      "scoreReasons": [
-        "SWE-aligned",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:22e884df280567d5",
       "title": "Video/Image AI/ML Software Engineer Graduate - Video and Edge - Multimedia Lab",
       "url": "https://jobs.bytedance.com/en/position/7704089625815468293/detail",
@@ -36382,25 +36630,6 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:473d9f38e9c2d922",
-      "title": "Software Engineering AMTS New Grad",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1",
-      "location": "Palo Alto, CA / Seattle, WA / Indianapolis, IN / SF / Dallas, TX / NYC / Bellevue, WA",
-      "department": "Software",
-      "company": "Salesforce",
-      "aliases": [
-        "canonical:5b11e11621248c53",
-        "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047"
-      ],
-      "score": 99,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad",
-        "direct ATS"
       ]
     },
     {
@@ -36758,20 +36987,6 @@
       ]
     },
     {
-      "id": "canonical:8158ae4176f31516",
-      "title": "Data Scientist - Program Manager",
-      "url": "https://jobs.lever.co/zoox/51838a63-2dde-44dc-9c3e-757f35b9690f/apply",
-      "location": "Foster City, CA",
-      "department": "AI/ML/Data",
-      "company": "Zoox",
-      "score": 93,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "direct ATS"
-      ]
-    },
-    {
       "id": "canonical:bd7a218bb832ba26",
       "title": "Engineer 2 New Grad - Software - Autonomy Capabilities",
       "url": "https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec/application?embed=true",
@@ -36819,6 +37034,19 @@
       "location": "San Jose, CA",
       "department": "Software",
       "company": "TikTok",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:d394d682e672b5eb",
+      "title": "ASIC Digital Design Engineer",
+      "url": "https://synopsys.avature.net/careers/JobDetail/18860",
+      "location": "Canada",
+      "department": "Software",
+      "company": "Synopsys",
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -37353,6 +37581,20 @@
       ]
     },
     {
+      "id": "canonical:423779db49265a83",
+      "title": "New Grad 2027: Software Engineer",
+      "url": "https://go.vansh.nyc/Bj",
+      "location": "Gloucester, MA",
+      "department": "",
+      "company": "Applied Materials",
+      "score": 91,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad"
+      ]
+    },
+    {
       "id": "canonical:e82cbe189aa53522",
       "title": "New Grad 2027: Research Scientist Graduate",
       "url": "https://go.vansh.nyc/Dh",
@@ -37363,6 +37605,19 @@
       "scoreReasons": [
         "SWE-aligned",
         "new grad"
+      ]
+    },
+    {
+      "id": "canonical:cedae780be6dbedb",
+      "title": "Software Engineer 1",
+      "url": "https://go.vansh.nyc/Dj",
+      "location": "Ann Arbor, MI",
+      "department": "",
+      "company": "KLA",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
       ]
     },
     {
@@ -37385,6 +37640,19 @@
       "location": "New York, NY",
       "department": "",
       "company": "VAST Data",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:e1e3ae53f385d8a6",
+      "title": "Software Engineer - Embedded Software/Firmware Development - Embedded Image Processing (Master's)",
+      "url": "https://go.vansh.nyc/DG",
+      "location": "Ann Arbor, MI",
+      "department": "",
+      "company": "KLA",
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -39998,6 +40266,18 @@
       ]
     },
     {
+      "id": "canonical:3b666d7618de5227",
+      "title": "GPU System and Scheduling Architect (Master's)",
+      "url": "https://go.vansh.nyc/1ea",
+      "location": "Santa Clara, CA",
+      "department": "",
+      "company": "NVIDIA",
+      "score": 75,
+      "scoreReasons": [
+        "SWE-aligned"
+      ]
+    },
+    {
       "id": "canonical:6233a1fd04d301a7",
       "title": "New Grad 2027: Software Development Engineer (Embedded Systems)",
       "url": "https://go.vansh.nyc/1ec",
@@ -40267,6 +40547,20 @@
       ]
     },
     {
+      "id": "canonical:da7e3e968f91fe15",
+      "title": "New Grad 2027: Software Engineer, DL Kernel Libraries",
+      "url": "https://go.vansh.nyc/1F0",
+      "location": "Santa Clara, CA",
+      "department": "",
+      "company": "NVIDIA",
+      "score": 91,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "new grad"
+      ]
+    },
+    {
       "id": "canonical:70c0795ef2ff0f36",
       "title": "New Grad 2027: Security Engineer",
       "url": "https://go.vansh.nyc/1F6",
@@ -40348,9 +40642,9 @@
       ]
     },
     {
-      "id": "canonical:91f154106fe3cb49",
-      "title": "Research Intern - Research in Software Engineering - ML Systems - Agents",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
+      "id": "canonical:e500caa05035233e",
+      "title": "Software Engineer: Security & Identity Intern Opportunities for University Students - Redmond",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922930",
       "location": "Redmond, WA",
       "department": "",
       "company": "Microsoft",
@@ -40361,9 +40655,9 @@
       ]
     },
     {
-      "id": "canonical:e500caa05035233e",
-      "title": "Software Engineer: Security & Identity Intern Opportunities for University Students - Redmond",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556922930",
+      "id": "canonical:91f154106fe3cb49",
+      "title": "Research Intern - Research in Software Engineering - ML Systems - Agents",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
       "location": "Redmond, WA",
       "department": "",
       "company": "Microsoft",
@@ -40384,6 +40678,20 @@
       "scoreReasons": [
         "SWE-aligned",
         "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:482d14595fbefcc8",
+      "title": "2027 Intern - Software Engineer",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666",
+      "location": "San Francisco, CA +4",
+      "department": "",
+      "company": "Adobe",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
       ]
     },
     {
@@ -40496,6 +40804,34 @@
       ]
     },
     {
+      "id": "canonical:6098b2b4effafa9a",
+      "title": "AI Systems Software Engineering Intern – Summer 2027",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Systems-Software-Engineering-Intern---Summer-2027_JR2027170",
+      "location": "US, TX, Austin",
+      "department": "Data & ML/AI / Summer 2027",
+      "company": "NVIDIA",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:cfc767303539ecd9",
+      "title": "Data Science Intern, Data and AI Team – Summer 2027",
+      "url": "https://visa.wd5.myworkdayjobs.com/visa_talent_portal/job/US---Foster-City-CA/Data-Science-Intern--Data-and-AI-Team---Summer-2027_REF089883W-3",
+      "location": "US - Foster City, CA",
+      "department": "Data & ML/AI / Summer 2027",
+      "company": "Visa",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
       "id": "canonical:be02b793ee598dca",
       "title": "Flight Software Engineering Intern (Simulation/Hardware-In-The-Loop) - Spring & Summer 2027",
       "url": "https://jobs.lever.co/hermeus/78008094-ca81-4a0c-9a18-93b30f932acd",
@@ -40516,6 +40852,20 @@
       "location": "Atlanta, GA",
       "department": "Software / Summer 2027",
       "company": "Hermeus",
+      "score": 93,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role",
+        "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:222f0c62ed4ff4f8",
+      "title": "Software Engineering Intern, Dynamo - Fall 2026",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Dynamo---Fall-2026_JR2022295",
+      "location": "US, CA, Santa Clara",
+      "department": "Software / Fall 2026",
+      "company": "NVIDIA",
       "score": 93,
       "scoreReasons": [
         "SWE-aligned",
@@ -40572,10 +40922,6 @@
       "message": "greenhouse wayve: HTTP 404"
     },
     {
-      "company": "Palantir",
-      "message": "timed out after 20000ms"
-    },
-    {
       "company": "Nvidia",
       "message": "workday nvidia: HTTP 429"
     },
@@ -40626,10 +40972,6 @@
     {
       "company": "Spring Health",
       "message": "greenhouse springhealth66: HTTP 404"
-    },
-    {
-      "company": "Rappi",
-      "message": "workday rappi: HTTP 429"
     },
     {
       "company": "Solva",
