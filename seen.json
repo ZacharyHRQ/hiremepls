@@ -35,21 +35,21 @@
     "8002998",
     "8027955",
     "8027923",
-    "8027900",
     "8010307",
     "8027939",
+    "8027900",
     "8059384",
     "8027898",
     "8049938",
     "7982648",
     "8027952",
-    "8000323",
     "8007788",
+    "8000323",
     "8003019"
   ],
   "DRW": [
-    "7942281",
-    "8020364"
+    "8020364",
+    "7942281"
   ],
   "Akuna Capital": [
     "8018853"
@@ -87,8 +87,8 @@
     "8171692",
     "8171699",
     "8238451",
-    "8346891",
-    "8356747"
+    "8356747",
+    "8346891"
   ],
   "Old Mission": [],
   "Marshall Wace": [],
@@ -118,36 +118,36 @@
   ],
   "Scale AI": [
     "4735665005",
-    "4730834005",
     "4730845005",
+    "4730834005",
     "4730862005",
-    "4730851005",
     "4730836005",
+    "4730851005",
     "4736426005"
   ],
   "Replit": [],
   "Stripe": [
     "8241260",
-    "8333074",
     "8333122",
+    "8333074",
     "8194285",
     "8194283",
-    "8328664",
     "8328662",
+    "8328664",
     "8257892",
     "8212517",
-    "8130883",
     "8130867",
+    "8130883",
     "8130807",
     "8130805",
     "8128745",
     "8097801",
-    "8130930",
-    "8202299",
-    "8130922",
     "8128744",
     "8130881",
+    "8130922",
+    "8130930",
     "8157838",
+    "8202299",
     "8130927"
   ],
   "Databricks": [
@@ -181,8 +181,8 @@
     "8245211"
   ],
   "Datadog": [
-    "8114186",
-    "8114161"
+    "8114161",
+    "8114186"
   ],
   "Robinhood": [],
   "Ramp": [
@@ -240,8 +240,8 @@
   "Instacart": [],
   "Lyft": [
     "8797376002",
-    "8767723002",
     "8796124002",
+    "8767723002",
     "8767697002",
     "8817974002",
     "8767715002",
@@ -4749,7 +4749,6 @@
     "simplify:64766283-73d2-41e5-a7ca-3183a0b9677c",
     "simplify:60881082-3930-422a-9543-38028c8e9208",
     "simplify:2ffedaf1-5e57-4490-b50b-d2db5c9c049c",
-    "simplify:d4e3c76d-f9b8-472c-9d21-a01ad5a58623",
     "simplify:78d8d5da-98c6-4aa6-91a1-ef1a845b8f5d",
     "simplify:f17be7f7-aa03-46fd-b07c-3e0f4355223c",
     "simplify:35fa2d9c-f299-480e-9fe2-b35b1808c7aa",
@@ -5630,7 +5629,6 @@
     "simplify:f5a065b7-d9d0-4883-bfa5-ef1dbbae531e",
     "simplify:72b5942c-9dc6-4ec1-9a0c-c84205825459",
     "simplify:25d29951-f992-466b-8b3b-15611c4f89f3",
-    "simplify:a429667e-4913-40e2-8b6a-ff22e64696c8",
     "simplify:81cfb0db-2e35-4ab7-8ded-f4e7d0b805ea",
     "simplify:ec82affa-7a1c-4750-af20-7ed5c5aabcd6",
     "simplify:d064d6a0-7525-406b-8cfc-490eca3f6d09",
@@ -5668,6 +5666,7 @@
     "simplify:4457a3bc-0ce3-4869-9d13-4e66ef313c3b",
     "simplify:3cbca3ae-aa1c-41b7-81c8-5ecc4d2c1a55",
     "simplify:ae65d281-ff4a-4a87-abaf-19df4cf4a628",
+    "simplify:9b07113a-678a-41b9-bb98-fd8e35931087",
     "simplify:909a8be2-be56-4b49-afc5-12397e8e0576",
     "simplify:77f0d4c4-57a5-49b8-81ed-085e150c6551",
     "simplify:2e2c2c90-9468-4d9b-9ef0-1f63fc6e8032",
@@ -7315,7 +7314,6 @@
     "simplify:64766283-73d2-41e5-a7ca-3183a0b9677c",
     "simplify:60881082-3930-422a-9543-38028c8e9208",
     "simplify:2ffedaf1-5e57-4490-b50b-d2db5c9c049c",
-    "simplify:d4e3c76d-f9b8-472c-9d21-a01ad5a58623",
     "simplify:78d8d5da-98c6-4aa6-91a1-ef1a845b8f5d",
     "simplify:f17be7f7-aa03-46fd-b07c-3e0f4355223c",
     "simplify:35fa2d9c-f299-480e-9fe2-b35b1808c7aa",
@@ -8196,7 +8194,6 @@
     "simplify:f5a065b7-d9d0-4883-bfa5-ef1dbbae531e",
     "simplify:72b5942c-9dc6-4ec1-9a0c-c84205825459",
     "simplify:25d29951-f992-466b-8b3b-15611c4f89f3",
-    "simplify:a429667e-4913-40e2-8b6a-ff22e64696c8",
     "simplify:81cfb0db-2e35-4ab7-8ded-f4e7d0b805ea",
     "simplify:ec82affa-7a1c-4750-af20-7ed5c5aabcd6",
     "simplify:d064d6a0-7525-406b-8cfc-490eca3f6d09",
@@ -8234,6 +8231,7 @@
     "simplify:4457a3bc-0ce3-4869-9d13-4e66ef313c3b",
     "simplify:3cbca3ae-aa1c-41b7-81c8-5ecc4d2c1a55",
     "simplify:ae65d281-ff4a-4a87-abaf-19df4cf4a628",
+    "simplify:9b07113a-678a-41b9-bb98-fd8e35931087",
     "simplify:909a8be2-be56-4b49-afc5-12397e8e0576",
     "simplify:77f0d4c4-57a5-49b8-81ed-085e150c6551",
     "simplify:2e2c2c90-9468-4d9b-9ef0-1f63fc6e8032",
@@ -8723,7 +8721,6 @@
     "simplify:9e839f56-f79f-4ae6-964f-63b944963adf",
     "simplify:2aec360c-7d97-44c9-90e1-5ad25913c551",
     "simplify:f55b43ae-479e-40b6-89ae-203f3ae6b5f8",
-    "simplify:f3ff741f-77be-4b2a-b009-89ebdaa0cbec",
     "simplify:8673e698-fd13-4dcc-aef5-1ccc0e8dff9b",
     "simplify:70940fcd-5a16-43f2-a8b6-6d04d6592298",
     "simplify:3daf8975-d7c2-4997-a768-836ce9335cc6",
@@ -9722,7 +9719,6 @@
     "simplify:d1f50127-9dc7-4b88-a4ae-bffdc7c84812",
     "simplify:24187aee-3574-4cb9-8ac2-4a5b4d2b12d5",
     "simplify:4fa11d47-e066-4706-be18-9b9b784bcd1a",
-    "simplify:82c3e17d-b1b7-4c37-9aa1-e64089e53038",
     "simplify:baa00ee8-4fec-4f3e-9df3-703c01b4b803",
     "simplify:798b7c48-2d01-4bf9-84e8-e1b45ba8c797",
     "simplify:73485b89-ad04-45d3-be35-4e3601512083",
@@ -10119,7 +10115,6 @@
     "simplify:a62bfe3c-827f-4d3c-b91c-b3a6768bd499",
     "simplify:09189c3a-8701-428c-a334-fc2353eed8e3",
     "simplify:6f424929-8ec3-4853-902f-a11ffcc2f277",
-    "simplify:7e76f4ab-d701-446b-b1ee-ec844bfc91eb",
     "simplify:3dbb6972-d6ac-421f-a585-0e73f702f92a",
     "simplify:102184b9-d71f-4afa-8f8e-48699a21e735",
     "simplify:b25bfdc4-f51f-4a5c-8882-9efe6bc5b0d3",
@@ -10226,8 +10221,6 @@
     "simplify:f8280cc7-0c12-485c-b8d7-22a70575c15a",
     "simplify:2bfd33ca-a576-43cf-b83d-428a0f935f05",
     "simplify:ed076fcc-86be-4d0c-a1e3-ffb183abdf63",
-    "simplify:e269fc40-0943-4e09-bb96-e5d7ecdffddc",
-    "simplify:86dc48c7-e0e6-4e9c-ae41-b5cfea3fc7d1",
     "simplify:476b3885-29d1-46c2-9639-18d818a66d49",
     "simplify:7e6bd0d2-3a3d-4d2a-83f4-64033b6f59e2",
     "simplify:838a6e30-daf6-4038-a486-3294d8f1e0e7",
@@ -11353,9 +11346,9 @@
   ],
   "Epic Games": [
     "6251540004",
-    "6138134004",
-    "6138140004",
     "5708589004",
+    "6138140004",
+    "6138134004",
     "6232770004"
   ],
   "Calm": [],
@@ -11531,8 +11524,8 @@
     "8631180002",
     "8624424002",
     "7617953002",
-    "8624410002",
     "8551566002",
+    "8624410002",
     "5513756002"
   ],
   "DV Trading": [
@@ -11543,8 +11536,8 @@
     "4719126005",
     "4736603005",
     "4733138005",
-    "4719125005",
-    "4719119005"
+    "4719119005",
+    "4719125005"
   ],
   "Chicago Trading Company": [],
   "Geneva Trading": [],
