@@ -5,22 +5,9 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Calibrate Workday rate limit
-        run: |
-          echo "runner IP: $(curl -s https://api.ipify.org)"
-          url="https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs"
-          probe() {
-            code=$(curl -s -o /dev/null -w "%{http_code}" -X POST "$url" \
-              -H "Content-Type: application/json" -H "Accept: application/json" \
-              -H "Origin: https://shell.wd3.myworkdayjobs.com" \
-              -H "User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36" \
-              -d '{"appliedFacets":{},"limit":20,"offset":0,"searchText":""}')
-            printf "%s " "$code"
-          }
-          for rate in 8 4 2 1; do
-            echo "=== ${rate} req/s, 12 requests, then 20s recovery ==="
-            gap=$(awk "BEGIN{printf \"%.3f\", 1/$rate}")
-            for i in $(seq 1 12); do probe; sleep "$gap"; done
-            echo ""
-            sleep 20
-          done
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+      - run: npm install --no-audit --no-fund
+      - run: npx tsx scripts/probe-workday.ts
