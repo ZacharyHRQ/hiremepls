@@ -1,6 +1,6 @@
 # hireme
 
-**A self-hosted, zero-cost pipeline that watches 180+ company career pages so you don't have to, pings you the moment a relevant internship opens up.**
+**A self-hosted, zero-cost pipeline that watches 400 company career pages so you don't have to, pings you the moment a relevant internship opens up.**
 
 ## Why this exists
 
@@ -8,7 +8,7 @@ Every serious internship search hits the same wall: the good roles get buried fa
 
 `hireme` treats that as a data engineering problem instead of a chore. It's a small, dependency-light system that:
 
-- **integrates with 14 different ATS platforms** (Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Recruitee, Personio, and more) behind one common interface, so adding a new company is a one-line config entry, not a new scraper
+- **integrates with 17 different ATS platforms** (Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Recruitee, Personio, and more) behind one common interface, so adding a new company is a one-line config entry, not a new scraper
 - **classifies and scores** postings with a purpose-built heuristic engine to separate real SWE/new-grad roles from noise
 - **deduplicates** the same job when it's mirrored across multiple sources
 - **runs itself** on a 15-minute GitHub Actions cron with no server, no database, and no hosting cost — state lives in version-controlled JSON, and the workflow commits its own snapshots back to the repo
@@ -22,7 +22,7 @@ It's a compact example of building a resilient, low-maintenance data pipeline: m
 companies.json ──▶ ATS fetchers ──▶ filter ──▶ dedupe ──▶ score/rank ──▶ notify + snapshot
 ```
 
-1. **Fetch** — `companies.json` lists ~186 companies, each tagged with an ATS type (Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Recruitee, Personio, Amazon's internal board, Rippling/Algolia-backed boards, and a few GitHub-hosted markdown/JSON internship lists). A dedicated fetcher module per ATS in `src/ats/` normalizes each source into a common `Job` shape.
+1. **Fetch** — `companies.json` lists 400 companies, each tagged with an ATS type (Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Recruitee, Personio, Amazon's internal board, Rippling/Algolia-backed boards, and a few GitHub-hosted markdown/JSON internship lists). A dedicated fetcher module per ATS in `src/ats/` normalizes each source into a common `Job` shape.
 2. **Filter** — regex-based classifiers (`src/filter.ts`) identify internship/new-grad postings and, optionally, narrow to software-engineering-flavored roles (`SWE_ONLY=true`), with an explicit exclusion list for adjacent-but-irrelevant departments (sales, legal, marketing, etc.). An optional location filter can also be applied.
 3. **Dedupe** — `src/dedupe.ts` collapses duplicate postings that appear across multiple sources (e.g. a Greenhouse listing also mirrored on a GitHub-curated list) by normalizing company/title/location into a canonical hash and by stripping tracking params from URLs, merging metadata from whichever copy is more complete.
 4. **Score & rank** — `src/rank.ts` assigns a 0–100 relevance score based on role signal strength, source trustworthiness (direct ATS links outrank third-party aggregators), and recency signals like "new grad," so the most relevant roles surface first.
@@ -64,7 +64,7 @@ scripts/
                     on PATH; CI installs it via oven-sh/setup-bun)
   x-poll.ts        Scrapes ats: "xAccount" companies' X posts into
                     data/x-jobs.json — run locally only, see below
-companies.json     The tracked company list (~190 companies)
+companies.json     The tracked company list (400 companies)
 ```
 
 ## Running it
