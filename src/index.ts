@@ -93,6 +93,11 @@ const FETCH_TIMEOUT_MS = 20_000;
 // Webview-based sources drive a real headless browser through several pages
 // of a client-rendered SPA, which is far slower than a plain fetch().
 const WEBVIEW_TIMEOUT_MS = 90_000;
+// Workday paces itself now (one request at a time per host, plus backoff on
+// 429), so a multi-page board legitimately takes longer than a plain fetch.
+// Keep this above the adapter's own 180s budget so the adapter, not the outer
+// timeout, decides when to give up (and can return partial pages).
+const WORKDAY_TIMEOUT_MS = 200_000;
 
 function withTimeout<T>(promise: Promise<T>, ms: number): Promise<T> {
   return new Promise((resolve, reject) => {
@@ -121,7 +126,12 @@ async function fetchAllCompanies(
       const item = queue.shift();
       if (!item) return;
       try {
-        const timeout = item.company.ats === "webview" ? WEBVIEW_TIMEOUT_MS : FETCH_TIMEOUT_MS;
+        const timeout =
+          item.company.ats === "webview"
+            ? WEBVIEW_TIMEOUT_MS
+            : item.company.ats === "workday"
+              ? WORKDAY_TIMEOUT_MS
+              : FETCH_TIMEOUT_MS;
         const jobs = await withTimeout(fetchCompany(item.company), timeout);
         results[item.index] = { company: item.company, jobs };
       } catch (e) {
