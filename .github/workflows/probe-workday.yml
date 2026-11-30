@@ -5,17 +5,22 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Probe Workday over 4 minutes
+      - name: Calibrate Workday rate limit
         run: |
           echo "runner IP: $(curl -s https://api.ipify.org)"
           url="https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs"
-          for i in $(seq 1 24); do
-            code=$(curl -s -o /tmp/body -w "%{http_code}" -X POST "$url" \
+          probe() {
+            code=$(curl -s -o /dev/null -w "%{http_code}" -X POST "$url" \
               -H "Content-Type: application/json" -H "Accept: application/json" \
               -H "Origin: https://shell.wd3.myworkdayjobs.com" \
-              -H "Referer: https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/" \
               -H "User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36" \
               -d '{"appliedFacets":{},"limit":20,"offset":0,"searchText":""}')
-            echo "t=$((i*10))s status=$code retry-after=[$(curl -s -D- -o /dev/null -X POST "$url" -H 'Content-Type: application/json' -d '{}' | grep -i retry-after || true)] body=$(head -c 120 /tmp/body | tr -d '\n')"
-            sleep 10
+            printf "%s " "$code"
+          }
+          for rate in 8 4 2 1; do
+            echo "=== ${rate} req/s, 12 requests, then 20s recovery ==="
+            gap=$(awk "BEGIN{printf \"%.3f\", 1/$rate}")
+            for i in $(seq 1 12); do probe; sleep "$gap"; done
+            echo ""
+            sleep 20
           done
