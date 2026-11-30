@@ -1,19 +1,19 @@
-import { afterEach, beforeEach, describe, expect, mock, test } from "bun:test";
-import { fetchWorkday, workdayTiming } from "./workday.ts";
+import { afterEach, beforeEach, describe, expect, test } from "bun:test";
+import { fetchWorkday, workdayHttp, workdayTiming } from "./workday.ts";
 
-const realFetch = globalThis.fetch;
+const realPost = workdayHttp.post;
 const defaults = { ...workdayTiming };
 
 beforeEach(() => {
-  // Keep the pacing/backoff real in production but instant in tests.
-  workdayTiming.hostMinIntervalMs = 0;
+  // Keep pacing/backoff real in production but instant in tests.
+  workdayTiming.minIntervalMs = 0;
   workdayTiming.baseBackoffMs = 1;
   workdayTiming.maxBackoffMs = 5;
   workdayTiming.maxAttempts = 5;
 });
 
 afterEach(() => {
-  globalThis.fetch = realFetch;
+  workdayHttp.post = realPost;
   Object.assign(workdayTiming, defaults);
 });
 
@@ -21,95 +21,121 @@ function posting(n: number) {
   return { title: `Job ${n}`, externalPath: `/job/Somewhere/Job-${n}_R${n}`, locationsText: "Singapore" };
 }
 
-function jsonResponse(body: unknown) {
-  return new Response(JSON.stringify(body), {
+function ok(body: unknown) {
+  return {
     status: 200,
     headers: { "content-type": "application/json" },
-  });
+    body: JSON.stringify(body),
+  };
 }
+
+const trafigura = { name: "Trafigura", ats: "workday" as const, slug: "trafigura", cluster: "wd3", site: "Careers" };
+const shell = { name: "Shell", ats: "workday" as const, slug: "shell", cluster: "wd3", site: "ShellCareers" };
 
 describe("fetchWorkday", () => {
   test("keeps paging past the first page even though later pages report total 0", async () => {
     // Workday only fills in `total` on the first page.
     const all = Array.from({ length: 45 }, (_, i) => posting(i));
-    globalThis.fetch = mock(async (_url: string | URL | Request, init?: RequestInit) => {
-      const { offset, limit } = JSON.parse(String(init!.body)) as { offset: number; limit: number };
-      return jsonResponse({ total: offset === 0 ? all.length : 0, jobPostings: all.slice(offset, offset + limit) });
-    }) as unknown as typeof fetch;
+    workdayHttp.post = async (_url, _headers, body) => {
+      const { offset, limit } = JSON.parse(body) as { offset: number; limit: number };
+      return ok({ total: offset === 0 ? all.length : 0, jobPostings: all.slice(offset, offset + limit) });
+    };
 
-    const jobs = await fetchWorkday({ name: "Trafigura", ats: "workday", slug: "trafigura", cluster: "wd3", site: "Careers" });
-    expect(jobs).toHaveLength(45);
+    expect(await fetchWorkday(trafigura)).toHaveLength(45);
   });
 
   test("maps a hyphenated subdomain to its underscored tenant", async () => {
     const urls: string[] = [];
-    globalThis.fetch = mock(async (url: string | URL | Request) => {
-      urls.push(String(url));
-      return jsonResponse({ total: 1, jobPostings: [posting(1)] });
-    }) as unknown as typeof fetch;
+    workdayHttp.post = async (url) => {
+      urls.push(url);
+      return ok({ total: 1, jobPostings: [posting(1)] });
+    };
 
-    const [job] = await fetchWorkday({ name: "Castleton", ats: "workday", slug: "osv-cci", cluster: "wd1", site: "CCICareers" });
+    const castleton = { name: "Castleton", ats: "workday" as const, slug: "osv-cci", cluster: "wd1", site: "CCICareers" };
+    const [job] = await fetchWorkday(castleton);
     expect(urls[0]).toBe("https://osv-cci.wd1.myworkdayjobs.com/wday/cxs/osv_cci/CCICareers/jobs");
     expect(job!.url).toBe("https://osv-cci.wd1.myworkdayjobs.com/en-US/CCICareers/job/Somewhere/Job-1_R1");
   });
 
   test("retries a 429 instead of failing the whole board", async () => {
     let calls = 0;
-    globalThis.fetch = mock(async () => {
+    workdayHttp.post = async () => {
       calls++;
       if (calls === 1) {
-        return new Response("slow down", { status: 429, headers: { "retry-after": "0" } });
+        return { status: 429, headers: { "retry-after": "0" }, body: "slow down" };
       }
-      return jsonResponse({ total: 1, jobPostings: [posting(1)] });
-    }) as unknown as typeof fetch;
+      return ok({ total: 1, jobPostings: [posting(1)] });
+    };
 
-    const jobs = await fetchWorkday({ name: "Shell", ats: "workday", slug: "shell", cluster: "wd3", site: "ShellCareers" });
+    const jobs = await fetchWorkday(shell);
     expect(calls).toBe(2);
     expect(jobs).toHaveLength(1);
   });
 
   test("gives up after maxAttempts and reports the status", async () => {
     let calls = 0;
-    globalThis.fetch = mock(async () => {
+    workdayHttp.post = async () => {
       calls++;
-      return new Response("slow down", { status: 429 });
-    }) as unknown as typeof fetch;
+      return { status: 429, headers: {}, body: "slow down" };
+    };
 
-    await expect(
-      fetchWorkday({ name: "Shell", ats: "workday", slug: "shell", cluster: "wd3", site: "ShellCareers" }),
-    ).rejects.toThrow("workday shell: HTTP 429");
+    await expect(fetchWorkday(shell)).rejects.toThrow("workday shell: HTTP 429");
     expect(calls).toBe(workdayTiming.maxAttempts);
+  });
+
+  test("does not retry a 404", async () => {
+    let calls = 0;
+    workdayHttp.post = async () => {
+      calls++;
+      return { status: 404, headers: {}, body: "not found" };
+    };
+
+    await expect(fetchWorkday(shell)).rejects.toThrow("workday shell: HTTP 404");
+    expect(calls).toBe(1);
   });
 
   test("keeps the pages it already fetched when a later page is rate-limited", async () => {
     let calls = 0;
-    globalThis.fetch = mock(async (_url: string | URL | Request, init?: RequestInit) => {
+    workdayHttp.post = async (_url, _headers, body) => {
       calls++;
-      if (calls > 1) return new Response("slow down", { status: 429 });
-      const { offset, limit } = JSON.parse(String(init!.body)) as { offset: number; limit: number };
+      if (calls > 1) return { status: 429, headers: {}, body: "slow down" };
+      const { offset, limit } = JSON.parse(body) as { offset: number; limit: number };
       const all = Array.from({ length: 60 }, (_, i) => posting(i));
-      return jsonResponse({ total: 60, jobPostings: all.slice(offset, offset + limit) });
-    }) as unknown as typeof fetch;
+      return ok({ total: 60, jobPostings: all.slice(offset, offset + limit) });
+    };
 
-    const jobs = await fetchWorkday({ name: "Shell", ats: "workday", slug: "shell", cluster: "wd3", site: "ShellCareers" });
-    expect(jobs).toHaveLength(20);
+    expect(await fetchWorkday(shell)).toHaveLength(20);
   });
 
-  test("serializes requests to the same Workday host", async () => {
+  test("retries an HTML challenge served with a 200", async () => {
+    let calls = 0;
+    workdayHttp.post = async () => {
+      calls++;
+      if (calls === 1) {
+        return { status: 200, headers: { "content-type": "text/html" }, body: "<html>checking your browser</html>" };
+      }
+      return ok({ total: 1, jobPostings: [posting(1)] });
+    };
+
+    expect(await fetchWorkday(shell)).toHaveLength(1);
+    expect(calls).toBe(2);
+  });
+
+  test("serializes every Workday request, not just one subdomain", async () => {
     let inFlight = 0;
     let maxInFlight = 0;
-    globalThis.fetch = mock(async () => {
+    workdayHttp.post = async () => {
       inFlight++;
       maxInFlight = Math.max(maxInFlight, inFlight);
       await new Promise((r) => setTimeout(r, 5));
       inFlight--;
-      return jsonResponse({ total: 20, jobPostings: [posting(1)] });
-    }) as unknown as typeof fetch;
+      return ok({ total: 20, jobPostings: [posting(1)] });
+    };
 
-    // Two companies on the same cluster would previously race; now they queue.
+    // Different subdomains on the same CDN would previously race.
     await Promise.all([
-      fetchWorkday({ name: "Shell", ats: "workday", slug: "shell", cluster: "wd3", site: "ShellCareers" }),
-      fetchWorkday({ name: "Gunvor", ats: "workday", slug: "gunvor", cluster: "wd3", site: "Gunvor_Careers" }),
+      fetchWorkday(shell),
+      fetchWorkday({ name: "Gunvor", ats: "workday" as const, slug: "gunvor", cluster: "wd3", site: "Gunvor_Careers" }),
     ]);
     expect(maxInFlight).toBe(1);
   });
