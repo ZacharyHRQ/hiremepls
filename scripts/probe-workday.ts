@@ -1,72 +1,56 @@
-// Temporary diagnostic: is the 429 the client (Node/undici) or the runner IP?
+// Temporary diagnostic: which transport property gets through Cloudflare?
 const url = "https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs";
 const UA =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36";
 const body = JSON.stringify({ appliedFacets: {}, limit: 20, offset: 0, searchText: "" });
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+const headers = {
+  "Content-Type": "application/json",
+  Accept: "application/json",
+  "Accept-Language": "en-US,en;q=0.9",
+  Origin: "https://shell.wd3.myworkdayjobs.com",
+  Referer: "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/",
+  "User-Agent": UA,
+};
 
-async function nodeHit(extra: Record<string, string> = {}) {
-  const res = await fetch(url, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      Accept: "application/json",
-      "Accept-Language": "en-US,en;q=0.9",
-      Origin: "https://shell.wd3.myworkdayjobs.com",
-      Referer: "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/",
-      "User-Agent": UA,
-      ...extra,
-    },
-    body,
-  });
-  await res.text();
-  return res.status;
-}
-
-async function curlHit() {
+async function curlHit(h1: boolean) {
   const { execFile } = await import("node:child_process");
+  const args = ["-s", "-o", "/dev/null", "-w", "%{http_code} %{http_version}"];
+  if (h1) args.push("--http1.1");
+  args.push("-X", "POST", url, "-H", "Content-Type: application/json", "-H", "Accept: application/json",
+    "-H", "Origin: https://shell.wd3.myworkdayjobs.com",
+    "-H", "Referer: https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/",
+    "-H", `User-Agent: ${UA}`, "-d", body);
   return new Promise<string>((resolve) => {
-    execFile(
-      "curl",
-      ["-s", "-o", "/dev/null", "-w", "%{http_code}", "-X", "POST", url,
-       "-H", "Content-Type: application/json", "-H", "Accept: application/json",
-       "-H", `Origin: https://shell.wd3.myworkdayjobs.com`,
-       "-H", `Referer: https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/`,
-       "-H", `User-Agent: ${UA}`, "-d", body],
-      (_e, stdout) => resolve(stdout.trim()),
-    );
+    execFile("curl", args, (_e, stdout) => resolve(stdout.trim()));
   });
 }
 
 console.log("runner IP:", await (await fetch("https://api.ipify.org")).text());
 
-console.log("\n=== A: node fetch, 1 req/s x 12 ===");
-const a: number[] = [];
-for (let i = 0; i < 12; i++) { a.push(await nodeHit()); await sleep(1000); }
-console.log(a.join(" "));
-await sleep(20000);
+console.log("\n=== E: curl --http1.1, 1 req/s x 6 ===");
+const e: string[] = [];
+for (let i = 0; i < 6; i++) { e.push(await curlHit(true)); await sleep(1000); }
+console.log(e.join(" | "));
 
-console.log("\n=== B: curl, 1 req/s x 12 (same IP) ===");
-const b: string[] = [];
-for (let i = 0; i < 12; i++) { b.push(await curlHit()); await sleep(1000); }
-console.log(b.join(" "));
-await sleep(20000);
+console.log("\n=== F: curl default (h2), 1 req/s x 6 ===");
+const f: string[] = [];
+for (let i = 0; i < 6; i++) { f.push(await curlHit(false)); await sleep(1000); }
+console.log(f.join(" | "));
 
-console.log("\n=== C: node fetch, no Origin/Referer/Accept-Language, 1 req/s x 12 ===");
-const c: number[] = [];
-for (let i = 0; i < 12; i++) {
-  const res = await fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", "Accept": "application/json", "User-Agent": UA },
-    body,
-  });
-  await res.text();
-  c.push(res.status);
-  await sleep(1000);
+console.log("\n=== G: undici fetch with allowH2, 1 req/s x 6 ===");
+try {
+  const { Agent, fetch: undiciFetch } = await import("undici");
+  const dispatcher = new Agent({ allowH2: true, connect: { rejectUnauthorized: true } });
+  const g: number[] = [];
+  for (let i = 0; i < 6; i++) {
+    const res = await undiciFetch(url, { method: "POST", headers, body, dispatcher } as any);
+    await res.text();
+    g.push(res.status);
+    await sleep(1000);
+  }
+  console.log(g.join(" "));
+  await dispatcher.close();
+} catch (err) {
+  console.log("undici test skipped:", (err as Error).message);
 }
-console.log(c.join(" "));
-
-console.log("\n=== D: node, 0.5 req/s x 8 ===");
-const d: number[] = [];
-for (let i = 0; i < 8; i++) { d.push(await nodeHit()); await sleep(2000); }
-console.log(d.join(" "));

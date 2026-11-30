@@ -10,4 +10,5 @@ jobs:
         with:
           node-version: "24"
       - run: npm install --no-audit --no-fund
+      - run: npm install --no-save undici@6
       - run: npx tsx scripts/probe-workday.ts
