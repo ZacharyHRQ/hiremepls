@@ -2576,7 +2576,9 @@
     "vansh:2b73542c-f5bc-415d-adb2-fcffe1bdd787",
     "vansh:8084daef-c83e-4c3a-b3d1-b846bd3ae5b9",
     "vansh:9b0e52ad-732c-4306-ae85-556e8fd79c2d",
-    "vansh:137a6780-2fe9-4af0-bc21-c2776ff9df18"
+    "vansh:137a6780-2fe9-4af0-bc21-c2776ff9df18",
+    "vansh:a8ee367b-eee0-43ca-9ee6-696302163d5d",
+    "vansh:3b3d3909-6efc-4f0a-a339-725887d0c889"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -5308,6 +5310,7 @@
     "simplify:24826417-180f-4a45-aa6a-5a16f745a927",
     "simplify:956ebdb0-0f9f-4dbf-9e87-cc04a1c35594",
     "simplify:78f881bd-6ece-4393-aaf1-e81fd8596d88",
+    "simplify:f8f1d3de-c885-4d0f-b2bb-5d806c23fd4d",
     "simplify:90b5d92f-64d7-4ce9-a653-023885a5846a",
     "simplify:e52851d2-4cbb-4b17-a301-b49aa679fa4b",
     "simplify:bdd3a0f8-3d9c-4fba-9550-fba440691018",
@@ -5512,7 +5515,6 @@
     "simplify:4b186364-72dd-445a-aa47-b26731004b25",
     "simplify:a3af265e-5644-4b07-b4f4-d9b853106138",
     "simplify:46be2a82-673e-48b7-8b08-1d960420d797",
-    "simplify:09de125b-81fc-4aaf-abf4-9de34a890a79",
     "simplify:d5e85bac-e66d-4ac0-9624-4882e3634ade",
     "simplify:d2751e58-6e6b-4d56-89ff-009147539a34",
     "simplify:709f3b16-6eaa-4a0a-860f-b7256c4e9524",
@@ -5576,6 +5578,7 @@
     "simplify:c1b5275b-0bf4-44a0-8adb-dbfdc54127d3",
     "simplify:5253cc96-40f2-482a-872e-687d63e04ef1",
     "simplify:42470e9e-4775-417c-9438-d56977120c7e",
+    "simplify:3e95bd83-3d96-4d6d-b233-f8ff7fe4738b",
     "simplify:7b28eca7-bb38-4da1-90a6-5d35e1971877",
     "simplify:d8fa9795-d411-430a-b0a9-508801cbcd74",
     "simplify:94a3a584-cf38-420d-950f-5b00b26beb7b",
@@ -5968,7 +5971,14 @@
     "simplify:47254cbe-8e4e-4823-9498-2c31032a6739",
     "simplify:a6f10414-dfbf-4fec-8640-f1df227b5458",
     "simplify:7da3c280-040c-4a6b-bbdc-ccf7e3d9f527",
-    "simplify:c08ecf7c-eb88-4543-842e-7c86506772c7"
+    "simplify:c08ecf7c-eb88-4543-842e-7c86506772c7",
+    "simplify:1f106c83-8f75-413f-8c8a-c60c0dcadf47",
+    "simplify:21e5f93e-c355-40ee-9a8f-0065071b8782",
+    "simplify:1671cc1d-e232-4d35-84da-0a15a2189a9d",
+    "simplify:14de3c35-e9be-473f-8731-cc251ccaaa07",
+    "simplify:e2bd0c1c-7c99-4eef-aa2f-4340f5ea1b8c",
+    "simplify:8aff9184-5cc8-4994-994f-c6d82b5cb3cb",
+    "simplify:35ea42df-d69b-4926-b15d-6c676e955727"
   ],
   "DoorDash": [
     "8204111",
@@ -7764,6 +7774,7 @@
     "simplify:24826417-180f-4a45-aa6a-5a16f745a927",
     "simplify:956ebdb0-0f9f-4dbf-9e87-cc04a1c35594",
     "simplify:78f881bd-6ece-4393-aaf1-e81fd8596d88",
+    "simplify:f8f1d3de-c885-4d0f-b2bb-5d806c23fd4d",
     "simplify:90b5d92f-64d7-4ce9-a653-023885a5846a",
     "simplify:e52851d2-4cbb-4b17-a301-b49aa679fa4b",
     "simplify:bdd3a0f8-3d9c-4fba-9550-fba440691018",
@@ -7968,7 +7979,6 @@
     "simplify:4b186364-72dd-445a-aa47-b26731004b25",
     "simplify:a3af265e-5644-4b07-b4f4-d9b853106138",
     "simplify:46be2a82-673e-48b7-8b08-1d960420d797",
-    "simplify:09de125b-81fc-4aaf-abf4-9de34a890a79",
     "simplify:d5e85bac-e66d-4ac0-9624-4882e3634ade",
     "simplify:d2751e58-6e6b-4d56-89ff-009147539a34",
     "simplify:709f3b16-6eaa-4a0a-860f-b7256c4e9524",
@@ -8032,6 +8042,7 @@
     "simplify:c1b5275b-0bf4-44a0-8adb-dbfdc54127d3",
     "simplify:5253cc96-40f2-482a-872e-687d63e04ef1",
     "simplify:42470e9e-4775-417c-9438-d56977120c7e",
+    "simplify:3e95bd83-3d96-4d6d-b233-f8ff7fe4738b",
     "simplify:7b28eca7-bb38-4da1-90a6-5d35e1971877",
     "simplify:d8fa9795-d411-430a-b0a9-508801cbcd74",
     "simplify:94a3a584-cf38-420d-950f-5b00b26beb7b",
@@ -8424,7 +8435,14 @@
     "simplify:47254cbe-8e4e-4823-9498-2c31032a6739",
     "simplify:a6f10414-dfbf-4fec-8640-f1df227b5458",
     "simplify:7da3c280-040c-4a6b-bbdc-ccf7e3d9f527",
-    "simplify:c08ecf7c-eb88-4543-842e-7c86506772c7"
+    "simplify:c08ecf7c-eb88-4543-842e-7c86506772c7",
+    "simplify:1f106c83-8f75-413f-8c8a-c60c0dcadf47",
+    "simplify:21e5f93e-c355-40ee-9a8f-0065071b8782",
+    "simplify:1671cc1d-e232-4d35-84da-0a15a2189a9d",
+    "simplify:14de3c35-e9be-473f-8731-cc251ccaaa07",
+    "simplify:e2bd0c1c-7c99-4eef-aa2f-4340f5ea1b8c",
+    "simplify:8aff9184-5cc8-4994-994f-c6d82b5cb3cb",
+    "simplify:35ea42df-d69b-4926-b15d-6c676e955727"
   ],
   "Wintermute": [],
   "QCP": [
@@ -10079,7 +10097,6 @@
     "simplify:19c9469b-4c0e-4a88-9856-8040e5e5ecb5",
     "simplify:b2db4417-0386-4664-9ffc-25fa2ff7af11",
     "simplify:84db8e17-900f-400d-8947-fe2a4d952995",
-    "simplify:0b03f09e-f8ed-4344-8984-f9e750cc2440",
     "simplify:96d5032c-7603-4116-af57-e676879a678e",
     "simplify:2324a810-93c9-490d-bf45-95f28f9dda1f",
     "simplify:a90ed36b-6768-4c6a-9eca-82b729cc55ac",
@@ -11039,7 +11056,10 @@
     "vansh:b515dba3-5f6e-4281-afe0-0e6e731f4a62",
     "vansh:332e9711-bc9d-4656-b204-8e3e2f92dbe5",
     "vansh:139394fe-69e6-4e40-a970-a8d5dc809813",
-    "vansh:ec25440e-8e31-41ca-8c52-90becd34c299"
+    "vansh:ec25440e-8e31-41ca-8c52-90becd34c299",
+    "vansh:7f695f2a-f8c9-46fc-bc75-a5195548d497",
+    "vansh:57ae70ca-55a5-4f0e-bd8c-3e963eff841d",
+    "vansh:f5f04170-ad0a-45c8-b4c8-1d400dad324a"
   ],
   "Google": [
     "106511049988940486",
