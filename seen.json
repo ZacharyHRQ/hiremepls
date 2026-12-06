@@ -31,16 +31,16 @@
     "8027860",
     "8002998",
     "8027923",
-    "8027900",
     "8010307",
     "8027939",
+    "8027900",
     "8059384",
     "8027898",
     "8049938",
     "7982648",
-    "8000323",
     "8007788",
-    "8027952"
+    "8027952",
+    "8000323"
   ],
   "DRW": [
     "8020364",
@@ -111,22 +111,22 @@
   ],
   "Scale AI": [
     "4735665005",
-    "4730845005",
     "4730834005",
+    "4730845005",
+    "4730862005",
     "4730836005",
     "4730851005",
-    "4730862005",
     "4736426005"
   ],
   "Replit": [],
   "Stripe": [
     "8241260",
-    "8333122",
     "8333074",
+    "8333122",
     "8194285",
     "8194283",
-    "8328664",
     "8328662",
+    "8328664",
     "8257892",
     "8212517",
     "8130883",
@@ -135,11 +135,12 @@
     "8128745",
     "8130805",
     "8097801",
-    "8130930",
+    "8130876",
     "8128744",
     "8157838",
-    "8130922",
     "8130881",
+    "8130922",
+    "8130930",
     "8202299",
     "8130927"
   ],
@@ -174,8 +175,8 @@
     "8245211"
   ],
   "Datadog": [
-    "8114161",
-    "8114186"
+    "8114186",
+    "8114161"
   ],
   "Robinhood": [
     "8417735"
@@ -231,8 +232,8 @@
   "Instacart": [],
   "Lyft": [
     "8797376002",
-    "8767723002",
     "8796124002",
+    "8767723002",
     "8767697002",
     "8817974002",
     "8767715002",
@@ -2578,7 +2579,10 @@
     "vansh:9b0e52ad-732c-4306-ae85-556e8fd79c2d",
     "vansh:137a6780-2fe9-4af0-bc21-c2776ff9df18",
     "vansh:a8ee367b-eee0-43ca-9ee6-696302163d5d",
-    "vansh:3b3d3909-6efc-4f0a-a339-725887d0c889"
+    "vansh:3b3d3909-6efc-4f0a-a339-725887d0c889",
+    "vansh:a74c889b-7d8b-41b8-954c-7177432f7338",
+    "vansh:c39518fc-71d3-476b-93c0-f0b68d64d33e",
+    "vansh:8f4b479f-4f01-4e34-a874-aec61b53d9fa"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -4127,10 +4131,6 @@
     "simplify:40b99c31-78d9-4ae9-aff3-a7c300843b1c",
     "simplify:768502d1-3bb6-48fe-8605-2c02c23d8e9e",
     "simplify:7ae95eff-55e0-4665-83d8-efac629ebe48",
-    "simplify:41911f17-07a7-48d7-851e-c45ea9dc2e89",
-    "simplify:1e0ac563-c8ac-4d94-a5c6-f43115f22027",
-    "simplify:9c26a485-d943-4b6b-af9f-3c1abadde094",
-    "simplify:249dfb65-9e20-4363-a0e2-63f60ee6ee41",
     "simplify:b0648d71-d12b-4d3a-8b63-eb8af57bde8d",
     "simplify:8df7539c-d0c7-4783-8d10-a19510da93da",
     "simplify:a2379b29-b59b-4caf-b306-c75979e0bc9e",
@@ -5344,7 +5344,6 @@
     "simplify:c14846a9-b307-4b18-9d34-4bd6cf414db6",
     "simplify:23a3d989-578b-45f2-9c26-fa183ae2e6d1",
     "simplify:b59253fc-75f7-4661-9443-56c6ecfc928c",
-    "simplify:8173457e-4934-4a7a-9c04-0300dc3709e3",
     "simplify:50f373f0-86f6-4b75-bfae-95734aaa3f6e",
     "simplify:40b71b2b-e44f-4d99-a8b6-011a27a63466",
     "simplify:2650678d-3f99-42a2-abb7-04d07ba29368",
@@ -5941,7 +5940,6 @@
     "simplify:76b51087-c66e-4d41-84f0-b19d683f2e8a",
     "simplify:e48f9440-9bcc-4b3a-8972-a54fc764bbc1",
     "simplify:c7579e78-6287-4eb5-83d1-2fc8dcb2519e",
-    "simplify:8e2cbe53-f1e9-40ac-b13e-5525a58c8eb8",
     "simplify:f529b5df-4567-4deb-9583-3f13c03dd7f8",
     "simplify:c06aecd8-286c-4833-be8b-b435e8fbcb57",
     "simplify:9a0917ba-9e36-48af-9ee3-a77523dac5df",
@@ -5991,8 +5989,8 @@
     "8350832",
     "8214729",
     "8358262",
-    "8304574",
     "8243556",
+    "8304574",
     "8223735",
     "8279620",
     "8227411",
@@ -6591,10 +6589,6 @@
     "simplify:40b99c31-78d9-4ae9-aff3-a7c300843b1c",
     "simplify:768502d1-3bb6-48fe-8605-2c02c23d8e9e",
     "simplify:7ae95eff-55e0-4665-83d8-efac629ebe48",
-    "simplify:41911f17-07a7-48d7-851e-c45ea9dc2e89",
-    "simplify:1e0ac563-c8ac-4d94-a5c6-f43115f22027",
-    "simplify:9c26a485-d943-4b6b-af9f-3c1abadde094",
-    "simplify:249dfb65-9e20-4363-a0e2-63f60ee6ee41",
     "simplify:b0648d71-d12b-4d3a-8b63-eb8af57bde8d",
     "simplify:8df7539c-d0c7-4783-8d10-a19510da93da",
     "simplify:a2379b29-b59b-4caf-b306-c75979e0bc9e",
@@ -7808,7 +7802,6 @@
     "simplify:c14846a9-b307-4b18-9d34-4bd6cf414db6",
     "simplify:23a3d989-578b-45f2-9c26-fa183ae2e6d1",
     "simplify:b59253fc-75f7-4661-9443-56c6ecfc928c",
-    "simplify:8173457e-4934-4a7a-9c04-0300dc3709e3",
     "simplify:50f373f0-86f6-4b75-bfae-95734aaa3f6e",
     "simplify:40b71b2b-e44f-4d99-a8b6-011a27a63466",
     "simplify:2650678d-3f99-42a2-abb7-04d07ba29368",
@@ -8405,7 +8398,6 @@
     "simplify:76b51087-c66e-4d41-84f0-b19d683f2e8a",
     "simplify:e48f9440-9bcc-4b3a-8972-a54fc764bbc1",
     "simplify:c7579e78-6287-4eb5-83d1-2fc8dcb2519e",
-    "simplify:8e2cbe53-f1e9-40ac-b13e-5525a58c8eb8",
     "simplify:f529b5df-4567-4deb-9583-3f13c03dd7f8",
     "simplify:c06aecd8-286c-4833-be8b-b435e8fbcb57",
     "simplify:9a0917ba-9e36-48af-9ee3-a77523dac5df",
@@ -8527,7 +8519,6 @@
   "Solarisbank": [],
   "Deepset": [],
   "SimplifyJobs New Grad": [
-    "simplify:5578f27b-5b7f-4d4e-892f-d9a2667a2aa6",
     "simplify:9cb8a5fd-6975-4674-857b-4f0669ea0515",
     "simplify:4d3b608b-7d50-4226-ab3c-d8e8033c794c",
     "simplify:4463104a-5a74-418f-9f4a-2e821160e230",
@@ -9642,7 +9633,6 @@
     "simplify:3cb76e87-4978-48cf-88c2-baef50b5bc3a",
     "simplify:574ed495-74af-4f04-bd8a-3d57aa8a2151",
     "simplify:b5b550d8-07b7-48d1-a1ba-9aa09a1cc8c1",
-    "simplify:913c7106-5fff-4cfb-baa8-e22f46406cf1",
     "simplify:366fbb61-7a96-4f27-b9bd-bf5aa16fea31",
     "simplify:63acbea3-5828-4315-8daa-d1b33d6b868c",
     "simplify:527bab13-5dc2-4e1f-9314-b3c0b7d33c83",
@@ -11059,7 +11049,8 @@
     "vansh:ec25440e-8e31-41ca-8c52-90becd34c299",
     "vansh:7f695f2a-f8c9-46fc-bc75-a5195548d497",
     "vansh:57ae70ca-55a5-4f0e-bd8c-3e963eff841d",
-    "vansh:f5f04170-ad0a-45c8-b4c8-1d400dad324a"
+    "vansh:f5f04170-ad0a-45c8-b4c8-1d400dad324a",
+    "vansh:c444fec8-28b4-40f4-aa85-41ad15263332"
   ],
   "Google": [
     "106511049988940486",
@@ -11147,7 +11138,6 @@
   ],
   "Grab": [
     "744000163809639",
-    "744000163097779",
     "744000155671079"
   ],
   "Sea Limited": [
@@ -11200,9 +11190,9 @@
   ],
   "Epic Games": [
     "6251540004",
-    "6138140004",
     "6138134004",
-    "5708589004"
+    "5708589004",
+    "6138140004"
   ],
   "Calm": [],
   "Aquatic Capital Management": [
@@ -11352,16 +11342,16 @@
     "8631180002",
     "8624424002",
     "7617953002",
-    "8551566002",
     "8624410002",
+    "8551566002",
     "5513756002"
   ],
   "DV Trading": [
     "4736954005",
     "4733880005",
     "4732429005",
-    "4742955005",
     "4719126005",
+    "4742955005",
     "4736603005",
     "4733138005",
     "4719119005",
