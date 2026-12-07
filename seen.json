@@ -129,19 +129,19 @@
     "8328664",
     "8257892",
     "8212517",
-    "8130883",
     "8130867",
+    "8130883",
     "8130807",
-    "8128745",
     "8130805",
+    "8128745",
     "8097801",
-    "8130876",
-    "8128744",
+    "8202299",
     "8157838",
+    "8130876",
     "8130881",
     "8130922",
     "8130930",
-    "8202299",
+    "8128744",
     "8130927"
   ],
   "Databricks": [
@@ -175,8 +175,8 @@
     "8245211"
   ],
   "Datadog": [
-    "8114186",
-    "8114161"
+    "8114161",
+    "8114186"
   ],
   "Robinhood": [
     "8417735"
@@ -2582,7 +2582,9 @@
     "vansh:3b3d3909-6efc-4f0a-a339-725887d0c889",
     "vansh:a74c889b-7d8b-41b8-954c-7177432f7338",
     "vansh:c39518fc-71d3-476b-93c0-f0b68d64d33e",
-    "vansh:8f4b479f-4f01-4e34-a874-aec61b53d9fa"
+    "vansh:8f4b479f-4f01-4e34-a874-aec61b53d9fa",
+    "vansh:8922cf66-5e19-4511-a774-6b6132aef3a7",
+    "vansh:54665150-b3c3-4bdd-ab75-b979a7d33e9d"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2969,9 +2971,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:mongodb:8209134",
     "github-json:zshah101-summer-2027-fall-2026:workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR111861",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:langanengineeringandenvironmentalservicesllc:4451342009",
-    "github-json:zshah101-summer-2027-fall-2026:workday:aoins:/job/Bedford-NH/Software-Engineer-Intern_R_14465",
-    "github-json:zshah101-summer-2027-fall-2026:workday:freight:/job/FXF-USUSAFXFMHQMemphis-Headquarters/Intern-Data-Scientist_RC5660",
-    "github-json:zshah101-summer-2027-fall-2026:lever:palantir:b3d81928-6c26-432f-8a0a-36602c2eefcb",
     "github-json:zshah101-summer-2027-fall-2026:workday:cvshealth:/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Graduate-_R1081038",
     "github-json:zshah101-summer-2027-fall-2026:workday:cvshealth:/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Undergraduate-_R1081067",
     "github-json:zshah101-summer-2027-fall-2026:workday:cvshealth:/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Graduate_R1081128",
@@ -9633,6 +9632,7 @@
     "simplify:3cb76e87-4978-48cf-88c2-baef50b5bc3a",
     "simplify:574ed495-74af-4f04-bd8a-3d57aa8a2151",
     "simplify:b5b550d8-07b7-48d1-a1ba-9aa09a1cc8c1",
+    "simplify:913c7106-5fff-4cfb-baa8-e22f46406cf1",
     "simplify:366fbb61-7a96-4f27-b9bd-bf5aa16fea31",
     "simplify:63acbea3-5828-4315-8daa-d1b33d6b868c",
     "simplify:527bab13-5dc2-4e1f-9314-b3c0b7d33c83",
@@ -10354,7 +10354,11 @@
     "simplify:8b26914b-b550-4115-ab08-b1eb46a84c0e",
     "simplify:1a04f47b-5a75-4605-b380-2b6bd83744b5",
     "simplify:d3b1b57b-fec7-4885-88e4-b966925bde6e",
-    "simplify:892c38fe-a6cc-4f92-b1cb-c81c56239481"
+    "simplify:892c38fe-a6cc-4f92-b1cb-c81c56239481",
+    "simplify:5578f27b-5b7f-4d4e-892f-d9a2667a2aa6",
+    "simplify:edbf4aeb-48b7-49ac-8a65-ff792b907a33",
+    "simplify:53b82a60-3d5c-4c81-8b77-82124fd51ee5",
+    "simplify:d71cd200-2bb1-4962-a1e2-bb38d54cf3ce"
   ],
   "vanshb03 New Grad": [
     "vansh:5dac35b2-b148-49f8-b3f5-828ba68da99c",
@@ -11179,10 +11183,10 @@
     "8696058002",
     "8696080002",
     "8730567002",
-    "8696143002",
-    "8696158002",
     "8724316002",
     "8696156002",
+    "8696143002",
+    "8696158002",
     "8729121002",
     "8743362002",
     "8621756002",
