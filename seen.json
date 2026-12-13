@@ -114,22 +114,22 @@
     "8333074",
     "8194285",
     "8194283",
-    "8328664",
     "8328662",
+    "8328664",
     "8257892",
     "8212517",
     "8130867",
     "8130883",
     "8130807",
-    "8130805",
     "8128745",
+    "8130805",
     "8097801",
-    "8202299",
-    "8128744",
     "8130922",
-    "8130881",
+    "8202299",
     "8157838",
     "8130876",
+    "8130881",
+    "8128744",
     "8130927"
   ],
   "Databricks": [
@@ -2628,7 +2628,14 @@
     "vansh:e2beab96-a8fa-4554-9644-8c47d0b14d62",
     "vansh:e2055e60-f13a-4414-8e8d-47756f8eac5c",
     "vansh:fe0742eb-84dc-428f-8e77-7d3fdc6d13f1",
-    "vansh:03b90a8c-6699-4e25-9ebf-92933dbebd77"
+    "vansh:03b90a8c-6699-4e25-9ebf-92933dbebd77",
+    "vansh:94242bc8-4cca-4335-94a4-83f8f0fe4d66",
+    "vansh:3ce50d4e-8064-4808-a072-2fc1c93f8e6e",
+    "vansh:6141be70-4fe7-44f7-a6cd-46afd3c5b5df",
+    "vansh:ccce11cc-c4de-40a9-b2a2-d656f1a356a3",
+    "vansh:bdf97f56-00e2-41e6-b269-b4125bd9e6c1",
+    "vansh:a33ac699-2eec-4a1b-80bc-ca0336a0ab5b",
+    "vansh:34961985-fb5d-4719-a2cd-f53efe1749fe"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2655,7 +2662,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:celonis:8225282003",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:legendcareers:4762567005",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:legendcareers:4762580005",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:planetlabs:8448489",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:samsungresearchamericainternship:8976875002",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:smartsheetjobads:8473930",
     "github-json:zshah101-summer-2027-fall-2026:ashby:goaly:6839db90-003c-4d0c-811a-f1bfebca53db",
@@ -3770,7 +3776,6 @@
     "simplify:c76dbe61-c0f6-47a8-b05e-b219b4e28fb7",
     "simplify:28286b52-4c99-4d00-a870-d919c13d68c6",
     "simplify:767f1b1b-9676-407d-99db-e3582821b87a",
-    "simplify:4dc5f31e-e744-4c5c-ac98-baeb6b6f17f3",
     "simplify:140e7fe6-bc56-47a0-8415-282c3257e658",
     "simplify:f0aadc2c-2a47-404c-bc18-f3863ab3e456",
     "simplify:1cf14ab5-bc9d-4842-9fb3-7f423c965a86",
@@ -4535,6 +4540,7 @@
     "simplify:6be1a997-592a-4fed-98f8-f00887837e03",
     "simplify:956eedbe-799d-459b-8556-9184a7f7f706",
     "simplify:6e2de8e6-b0dd-45d3-915d-9fc952cc4a7f",
+    "simplify:93b4a798-697c-42d2-a104-cda1bb152b83",
     "simplify:d9b64d1c-51e8-4aa5-8275-aee5eb3a274e",
     "simplify:2a2027ea-3805-4463-8106-17eb9c36472c",
     "simplify:9bf08d62-9c59-4bdb-864f-47920799dc85",
@@ -5730,8 +5736,6 @@
     "simplify:8bef8833-ee66-4207-8b89-73a952f5d553",
     "simplify:76b51087-c66e-4d41-84f0-b19d683f2e8a",
     "simplify:e48f9440-9bcc-4b3a-8972-a54fc764bbc1",
-    "simplify:c7579e78-6287-4eb5-83d1-2fc8dcb2519e",
-    "simplify:8e2cbe53-f1e9-40ac-b13e-5525a58c8eb8",
     "simplify:f529b5df-4567-4deb-9583-3f13c03dd7f8",
     "simplify:c06aecd8-286c-4833-be8b-b435e8fbcb57",
     "simplify:9a0917ba-9e36-48af-9ee3-a77523dac5df",
@@ -5857,7 +5861,6 @@
     "simplify:1bf642ad-e8eb-455a-a6e7-3724a6858c5b",
     "simplify:befc3174-f77c-4bbe-9238-16c9a201134b",
     "simplify:7c373fdc-d1fa-4b6b-a1da-e05f92699bce",
-    "simplify:f6d3db40-4cc1-4bf9-b809-a3cc4fa9660b",
     "simplify:d7921e2b-0c8a-4d12-8423-ca53451054b6",
     "simplify:c4a06386-3bb3-43fb-9952-3b64ef117cc6",
     "simplify:5774c34f-d7bb-4224-ad92-641e5da1f0e6",
@@ -6208,7 +6211,6 @@
     "simplify:c76dbe61-c0f6-47a8-b05e-b219b4e28fb7",
     "simplify:28286b52-4c99-4d00-a870-d919c13d68c6",
     "simplify:767f1b1b-9676-407d-99db-e3582821b87a",
-    "simplify:4dc5f31e-e744-4c5c-ac98-baeb6b6f17f3",
     "simplify:140e7fe6-bc56-47a0-8415-282c3257e658",
     "simplify:f0aadc2c-2a47-404c-bc18-f3863ab3e456",
     "simplify:1cf14ab5-bc9d-4842-9fb3-7f423c965a86",
@@ -6973,6 +6975,7 @@
     "simplify:6be1a997-592a-4fed-98f8-f00887837e03",
     "simplify:956eedbe-799d-459b-8556-9184a7f7f706",
     "simplify:6e2de8e6-b0dd-45d3-915d-9fc952cc4a7f",
+    "simplify:93b4a798-697c-42d2-a104-cda1bb152b83",
     "simplify:d9b64d1c-51e8-4aa5-8275-aee5eb3a274e",
     "simplify:2a2027ea-3805-4463-8106-17eb9c36472c",
     "simplify:9bf08d62-9c59-4bdb-864f-47920799dc85",
@@ -7561,7 +7564,6 @@
     "simplify:544116be-478d-4efc-831f-4d65a7119a3f",
     "simplify:c5e5858a-87d2-49ff-91f2-2ce7702e9047",
     "simplify:de78a3fa-1e25-4041-a3a6-9ecbcdaac649",
-    "simplify:93fee1f3-52c2-4e39-b47d-88c9185693aa",
     "simplify:f2fa349c-adac-4aa0-be6b-a7ed56368028",
     "simplify:6ea63dd4-4190-48d9-ae8a-c266e90f3449",
     "simplify:12f65111-8cf7-40a0-b93e-b90f6b9ddaa1",
@@ -8169,8 +8171,6 @@
     "simplify:8bef8833-ee66-4207-8b89-73a952f5d553",
     "simplify:76b51087-c66e-4d41-84f0-b19d683f2e8a",
     "simplify:e48f9440-9bcc-4b3a-8972-a54fc764bbc1",
-    "simplify:c7579e78-6287-4eb5-83d1-2fc8dcb2519e",
-    "simplify:8e2cbe53-f1e9-40ac-b13e-5525a58c8eb8",
     "simplify:f529b5df-4567-4deb-9583-3f13c03dd7f8",
     "simplify:c06aecd8-286c-4833-be8b-b435e8fbcb57",
     "simplify:9a0917ba-9e36-48af-9ee3-a77523dac5df",
@@ -8296,7 +8296,6 @@
     "simplify:1bf642ad-e8eb-455a-a6e7-3724a6858c5b",
     "simplify:befc3174-f77c-4bbe-9238-16c9a201134b",
     "simplify:7c373fdc-d1fa-4b6b-a1da-e05f92699bce",
-    "simplify:f6d3db40-4cc1-4bf9-b809-a3cc4fa9660b",
     "simplify:d7921e2b-0c8a-4d12-8423-ca53451054b6",
     "simplify:c4a06386-3bb3-43fb-9952-3b64ef117cc6",
     "simplify:5774c34f-d7bb-4224-ad92-641e5da1f0e6",
@@ -8422,7 +8421,9 @@
     "simplify:b6f63e9c-9f87-4184-b8e2-d69657339474",
     "simplify:58077951-984f-4310-b0ce-55853074ed6e",
     "simplify:5d7f71ac-5019-4377-9a96-d95b20a6befe",
-    "simplify:8d682f24-8036-4fc0-898b-0a505cfe4336"
+    "simplify:8d682f24-8036-4fc0-898b-0a505cfe4336",
+    "simplify:55c29391-7472-4e4d-a26f-2f38c7efc55e",
+    "simplify:74c89fde-4677-4b10-b706-43f45065e8e4"
   ],
   "Wintermute": [],
   "QCP": [
@@ -8435,8 +8436,8 @@
     "99a38fdd-4250-42b9-a92b-5c0f48d563fd"
   ],
   "Flow Traders": [
-    "8213037",
     "8156203",
+    "8213037",
     "8266897"
   ],
   "Amber Group": [],
@@ -9408,7 +9409,6 @@
     "simplify:73485b89-ad04-45d3-be35-4e3601512083",
     "simplify:4c518734-270f-4880-8e0d-e971ed61550f",
     "simplify:78e80744-3ce1-4b18-b9ea-2404285d8fc8",
-    "simplify:b5a395ae-42f1-46ba-a288-7d34298231bc",
     "simplify:8a959203-1b7a-48ec-903b-fce305707642",
     "simplify:77ad5970-6566-4dd2-a2ba-443fdd8e38a9",
     "simplify:4b7d9212-ac43-4c9a-8377-465403c23615",
@@ -9725,6 +9725,7 @@
     "simplify:7f130807-a283-464e-bc70-343196c30308",
     "simplify:12e1fe90-2686-45e5-a2cb-28ea043f4489",
     "simplify:9e9618c5-cc03-438e-a758-3e5a6d379c79",
+    "simplify:1b06d46c-1d95-462b-a362-76624d029916",
     "simplify:20102156-230a-4d18-a3eb-dcc6a46d3a14",
     "simplify:93653740-1b17-4398-9636-83230c035a55",
     "simplify:a51fd528-2971-4d22-9b34-736913586603",
@@ -9986,7 +9987,6 @@
     "simplify:2376dac8-17ba-4686-b74d-7e91d323e43e",
     "simplify:208cdd3d-13f7-4546-9b3e-5c76be89cbe1",
     "simplify:90ef67d5-a23f-49e8-b43b-9793ee0b966d",
-    "simplify:62efb85f-02c0-4ff5-b78b-81de93931067",
     "simplify:a2799120-9f46-4b31-b4da-12df7a0ad473",
     "simplify:391de615-39fc-4794-b7c0-f0b22faa90a5",
     "simplify:f4969341-a56d-4a94-a7ef-4d56814dd36f",
@@ -10308,12 +10308,12 @@
     "simplify:59c0aef8-33e8-4682-8905-508f98a1e1cf",
     "simplify:e660a39a-5321-40ed-b8e3-faaf848c2305",
     "simplify:083d3c3d-2c2a-4b76-b862-7134e9c9a2f5",
-    "simplify:26ddf86f-5920-4ac5-bd66-96e5fc11194a",
     "simplify:c7538d3d-b204-4319-a4ee-0aaa95dac1cc",
     "simplify:f24645a1-ab9d-4fd5-8bbe-dd84d887feaa",
     "simplify:59caea59-bda5-463f-87d3-5482d5221d4f",
     "simplify:17c55633-7262-4c24-99b6-90524a31f66c",
-    "simplify:d5730234-520c-47e0-af2e-389f5f675a12"
+    "simplify:d5730234-520c-47e0-af2e-389f5f675a12",
+    "simplify:cd59c8ab-bb78-4dc8-bd88-7203bb950533"
   ],
   "vanshb03 New Grad": [
     "vansh:5dac35b2-b148-49f8-b3f5-828ba68da99c",
@@ -11110,8 +11110,7 @@
     "790318904468"
   ],
   "Grab": [
-    "744000163809639",
-    "744000155671079"
+    "744000163809639"
   ],
   "Sea Limited": [
     "J02195534",
@@ -11125,7 +11124,13 @@
     "/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1",
     "/job/China-Shanghai/Systems-Infrastructure-Software-Engineer---New-College-Graduate-2027_JR2030291",
     "/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2031194",
-    "/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524"
+    "/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+    "/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+    "/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1",
+    "/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742",
+    "/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+    "/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120",
+    "/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593"
   ],
   "Character.AI": [],
   "Mercor": [
