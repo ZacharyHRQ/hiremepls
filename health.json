@@ -1,126 +1,141 @@
 {
   "Old Mission": {
-    "consecutiveFailures": 206,
+    "consecutiveFailures": 207,
     "lastError": "greenhouse oldmissioncapital: HTTP 404",
     "alerted": true
   },
   "Susquehanna (SIG)": {
-    "consecutiveFailures": 4,
+    "consecutiveFailures": 5,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
+  "Microsoft": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 90000ms",
+    "alerted": false
+  },
   "Mistral": {
-    "consecutiveFailures": 131,
+    "consecutiveFailures": 132,
     "lastError": "lever mistral: HTTP 404",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 475,
+    "consecutiveFailures": 476,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 312,
+    "consecutiveFailures": 313,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
   "xAI": {
-    "consecutiveFailures": 38,
+    "consecutiveFailures": 39,
     "lastError": "greenhouse xai: HTTP 404",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 288,
+    "consecutiveFailures": 289,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Cribl": {
-    "consecutiveFailures": 23,
+    "consecutiveFailures": 24,
     "lastError": "greenhouse cribl: HTTP 404",
     "alerted": true
   },
   "Postman": {
-    "consecutiveFailures": 403,
+    "consecutiveFailures": 404,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "Chroma": {
-    "consecutiveFailures": 37,
+    "consecutiveFailures": 38,
     "lastError": "ashby trychroma: HTTP 404",
     "alerted": true
   },
+  "Zilliz": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 20000ms",
+    "alerted": false
+  },
   "World Labs": {
-    "consecutiveFailures": 437,
+    "consecutiveFailures": 438,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 275,
+    "consecutiveFailures": 276,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 275,
+    "consecutiveFailures": 276,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 275,
+    "consecutiveFailures": 276,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
+  "Crypto.com": {
+    "consecutiveFailures": 1,
+    "lastError": "timed out after 20000ms",
+    "alerted": false
+  },
   "LayerZero Labs": {
-    "consecutiveFailures": 11,
+    "consecutiveFailures": 12,
     "lastError": "greenhouse layerzerolabs: HTTP 404",
     "alerted": true
   },
   "Axiom": {
-    "consecutiveFailures": 56,
+    "consecutiveFailures": 57,
     "lastError": "ashby axiom: HTTP 404",
     "alerted": true
   },
   "Ventuals": {
-    "consecutiveFailures": 170,
+    "consecutiveFailures": 171,
     "lastError": "ashby ventuals: HTTP 404",
     "alerted": true
   },
   "Browserbase": {
-    "consecutiveFailures": 83,
+    "consecutiveFailures": 84,
     "lastError": "ashby browserbase: HTTP 404",
     "alerted": true
   },
   "Hex": {
-    "consecutiveFailures": 308,
+    "consecutiveFailures": 309,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 313,
+    "consecutiveFailures": 314,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   },
   "Domu": {
-    "consecutiveFailures": 41,
+    "consecutiveFailures": 42,
     "lastError": "ashby domu: HTTP 404",
     "alerted": true
   },
   "Conductor": {
-    "consecutiveFailures": 22,
+    "consecutiveFailures": 23,
     "lastError": "ashby conductor: HTTP 404",
     "alerted": true
   },
   "Solva": {
-    "consecutiveFailures": 237,
+    "consecutiveFailures": 238,
     "lastError": "ashby solva: HTTP 404",
     "alerted": true
   },
   "Fleetline": {
-    "consecutiveFailures": 109,
+    "consecutiveFailures": 110,
     "lastError": "ashby fleetline: HTTP 404",
     "alerted": true
   },
   "Hyperspell": {
-    "consecutiveFailures": 195,
+    "consecutiveFailures": 196,
     "lastError": "ashby hyperspell: HTTP 404",
     "alerted": true
   }
