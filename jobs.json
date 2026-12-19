@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T20:41:56.563Z",
+  "generatedAt": "2026-12-19T23:31:08.194Z",
   "companyCount": 400,
   "okCount": 373,
-  "jobCount": 1810,
+  "jobCount": 1754,
   "firstSeen": {
     "canonical:3eb4989c5bbff1fa": "2026-09-11T15:11:20.808Z",
     "https://www.google.com/about/careers/applications/jobs/results/80119160196997830-software-engineer-google-ads-team?target_level=EARLY&target_level=INTERN&page=5": "2026-09-11T15:11:20.808Z",
@@ -512,9 +512,9 @@
     "https://amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom": "2026-09-21T19:23:21.311Z",
     "amazon:10554586": "2026-09-21T19:23:21.311Z",
     "canonical:1a1b1656bf79d345": "2026-09-18T17:21:36.962Z",
-    "https://amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can": "2026-09-18T17:21:36.962Z",
-    "canonical:52e4f967667918ac": "2026-09-18T17:21:36.962Z",
-    "amazon:10553947": "2026-09-18T17:21:36.962Z",
+    "https://amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can": "2026-09-18T00:31:04.057Z",
+    "canonical:52e4f967667918ac": "2026-09-18T00:31:04.057Z",
+    "amazon:10553947": "2026-09-18T00:31:04.057Z",
     "canonical:a284cfd4bfec93f4": "2026-09-18T00:31:04.057Z",
     "https://amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa": "2026-09-18T00:31:04.057Z",
     "canonical:bed5bdf4cfb72900": "2026-09-18T00:31:04.057Z",
@@ -2416,7 +2416,7 @@
     "req:amazon:10554706": "2026-09-22T11:32:18.603Z",
     "req:amazon:10554652": "2026-09-21T19:23:21.311Z",
     "req:amazon:10554586": "2026-09-21T19:23:21.311Z",
-    "req:amazon:10553947": "2026-09-18T17:21:36.962Z",
+    "req:amazon:10553947": "2026-09-18T00:31:04.057Z",
     "req:amazon:10552937": "2026-09-18T00:31:04.057Z",
     "req:amazon:10544261": "2026-09-16T12:55:32.693Z",
     "req:amazon:10529546": "2026-09-04T06:51:14.708Z",
@@ -5003,17 +5003,17 @@
     "req:lyft:8817974002": "2026-10-06T21:22:28.571Z",
     "role:lyft:engineer intern learning machine phd software": "2026-10-06T21:22:28.571Z",
     "canonical:327a3121ef341feb": "2026-10-07T00:51:34.835Z",
-    "https://amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa": "2026-10-07T00:51:34.835Z",
-    "amazon:10571374": "2026-10-07T00:51:34.835Z",
-    "req:amazon:10571374": "2026-10-07T00:51:34.835Z",
+    "https://amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa": "2026-10-02T19:39:14.065Z",
+    "amazon:10571374": "2026-10-02T19:39:14.065Z",
+    "req:amazon:10571374": "2026-10-02T19:39:14.065Z",
     "role:amazon:amazon development embedded engineer intern leo software systems usa": "2026-10-07T00:51:34.835Z",
     "canonical:27b250d73ace79cb": "2026-10-06T21:22:28.571Z",
     "role:affirm:career early engineer nyc software": "2026-10-06T21:22:28.571Z",
     "canonical:37493926a99b30b6": "2026-10-06T21:22:28.571Z",
     "role:affirm:career early engineer sf software": "2026-10-06T21:22:28.571Z",
-    "canonical:0d349a736127ca56": "2026-10-07T00:51:34.835Z",
-    "canonical:bd8aad76f100b2cc": "2026-10-07T00:51:34.835Z",
-    "https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa": "2026-10-07T00:51:34.835Z",
+    "canonical:0d349a736127ca56": "2026-10-02T19:39:14.065Z",
+    "canonical:bd8aad76f100b2cc": "2026-10-02T19:39:14.065Z",
+    "https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa": "2026-10-02T19:39:14.065Z",
     "canonical:56464404e19df2eb": "2026-10-06T21:22:28.571Z",
     "role:affirm:1 engineer grad new software": "2026-10-06T21:22:28.571Z",
     "canonical:7f5fdcd5509c68f3": "2026-10-06T21:22:28.571Z",
@@ -5036,7 +5036,7 @@
     "role:marvell:engineer intern security validation verification": "2026-10-07T13:55:11.594Z",
     "canonical:0f84d1c46cb3e0b1": "2026-10-07T19:38:18.521Z",
     "role:google:cad cloud engineer google graduate junior university": "2026-10-07T19:38:18.521Z",
-    "https://www.amazon.jobs/jobs/10571374/apply": "2026-10-07T00:51:34.835Z",
+    "https://www.amazon.jobs/jobs/10571374/apply": "2026-10-02T19:39:14.065Z",
     "canonical:f56d375e89ffdac2": "2026-10-07T19:38:18.521Z",
     "https://amazon.jobs/en/jobs/10568017/2027-software-dev-engineer-intern-netherlands": "2026-10-07T19:38:18.521Z",
     "amazon:10568017": "2026-10-07T19:38:18.521Z",
@@ -6350,7 +6350,7 @@
     "amazon:10588762": "2026-10-26T17:19:47.448Z",
     "req:amazon:10588762": "2026-10-26T17:19:47.448Z",
     "role:amazon:dev engineer intern learning machine software uk": "2026-10-26T17:19:47.448Z",
-    "https://go.vansh.nyc/IN": "2026-09-18T17:21:36.962Z",
+    "https://go.vansh.nyc/IN": "2026-09-18T00:31:04.057Z",
     "https://go.vansh.nyc/G7": "2026-10-07T23:48:26.205Z",
     "https://go.vansh.nyc/G9": "2026-09-15T05:19:58.382Z",
     "https://go.vansh.nyc/Mt": "2026-09-08T22:23:49.237Z",
@@ -6579,9 +6579,9 @@
     "req:schonfeld:8171692": "2026-10-26T21:43:17.836Z",
     "role:schonfeld:data intern science": "2026-10-26T21:43:17.836Z",
     "canonical:30312d00a0b344a0": "2026-10-26T21:43:17.836Z",
-    "https://amazon.jobs/en/jobs/10588998/2027-software-dev-engineer-intern-embedded-systems-uk": "2026-10-26T21:43:17.836Z",
-    "amazon:10588998": "2026-10-26T21:43:17.836Z",
-    "req:amazon:10588998": "2026-10-26T21:43:17.836Z",
+    "https://amazon.jobs/en/jobs/10588998/2027-software-dev-engineer-intern-embedded-systems-uk": "2026-10-02T19:39:14.065Z",
+    "amazon:10588998": "2026-10-02T19:39:14.065Z",
+    "req:amazon:10588998": "2026-10-02T19:39:14.065Z",
     "role:amazon:dev embedded engineer intern software systems uk": "2026-10-26T21:43:17.836Z",
     "canonical:0d458866e37f9927": "2026-09-29T05:38:43.484Z",
     "https://go.vansh.nyc/Ht": "2026-09-29T05:38:43.484Z",
@@ -6627,7 +6627,7 @@
     "ashby:ec82eb16-a5b4-46e7-827a-326b33d7d2cb": "2026-10-26T21:43:17.836Z",
     "role:skydio:and autonomy engineer hq infrastructure intern systems tools": "2026-10-26T21:43:17.836Z",
     "canonical:8b208dd9b3d0b5d4": "2026-10-26T17:19:47.448Z",
-    "canonical:45b3c787380c3685": "2026-10-26T21:43:17.836Z",
+    "canonical:45b3c787380c3685": "2026-10-02T19:39:14.065Z",
     "https://jobs.ashbyhq.com/skydio/6f5caf41-fa1d-4208-9bdc-82c72e5d3f17/application?embed=true": "2026-10-26T17:19:47.448Z",
     "ashby:6f5caf41-fa1d-4208-9bdc-82c72e5d3f17": "2026-10-26T17:19:47.448Z",
     "canonical:6126b77b433578ff": "2026-10-27T00:50:29.469Z",
@@ -7947,9 +7947,9 @@
     "req:man group:4978868101": "2026-11-05T18:08:32.270Z",
     "role:man group:engineer graduate programme python software technology": "2026-11-05T18:08:32.270Z",
     "canonical:ae5060ffca2fb2c5": "2026-11-05T18:08:32.270Z",
-    "https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us": "2026-11-05T18:08:32.270Z",
-    "amazon:10597803": "2026-11-05T18:08:32.270Z",
-    "req:amazon:10597803": "2026-11-05T18:08:32.270Z",
+    "https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us": "2026-08-17T16:14:31.608Z",
+    "amazon:10597803": "2026-08-17T16:14:31.608Z",
+    "req:amazon:10597803": "2026-08-17T16:14:31.608Z",
     "role:amazon:amazon career development early engineer leo software us": "2026-11-05T18:08:32.270Z",
     "canonical:b8c054da8b9780b0": "2026-09-28T19:45:15.071Z",
     "role:waymo:detection engineer intern ms pedestrian perception phd precision systems": "2026-09-28T19:45:15.071Z",
@@ -7968,12 +7968,12 @@
     "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312": "2026-11-05T23:35:29.997Z",
     "lever:cd64bcd4-50bb-4aeb-a135-4e0487ffd312": "2026-11-05T23:35:29.997Z",
     "canonical:b2a3eecea3af3545": "2026-11-05T23:35:29.997Z",
-    "https://amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us": "2026-11-05T23:35:29.997Z",
-    "amazon:10598021": "2026-11-05T23:35:29.997Z",
-    "req:amazon:10598021": "2026-11-05T23:35:29.997Z",
-    "canonical:5b227c7a3d651b93": "2026-11-05T23:35:29.997Z",
+    "https://amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us": "2026-11-03T22:01:06.822Z",
+    "amazon:10598021": "2026-11-03T22:01:06.822Z",
+    "req:amazon:10598021": "2026-11-03T22:01:06.822Z",
+    "canonical:5b227c7a3d651b93": "2026-11-03T22:01:06.822Z",
     "role:amazon:amazon career development early embedded engineer leo software systems us": "2026-11-05T23:35:29.997Z",
-    "canonical:f173fb6710d21069": "2026-11-05T18:08:32.270Z",
+    "canonical:f173fb6710d21069": "2026-08-17T16:14:31.608Z",
     "canonical:1d79d1768bfab664": "2026-11-04T17:29:54.633Z",
     "canonical:9c3b5cbd0bff43db": "2026-11-05T23:35:29.997Z",
     "https://qualcomm.eightfold.ai/careers/job/446721989047": "2026-11-05T23:35:29.997Z",
@@ -10268,10 +10268,10 @@
     "amazon:10627155": "2026-11-02T19:52:51.154Z",
     "req:amazon:10627155": "2026-11-02T19:52:51.154Z",
     "canonical:ecd23547603eb6fd": "2026-09-18T17:21:36.962Z",
-    "https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh": "2026-09-18T17:21:36.962Z",
-    "amazon:10626930": "2026-09-18T17:21:36.962Z",
-    "req:amazon:10626930": "2026-09-18T17:21:36.962Z",
-    "canonical:fe180d302666b629": "2026-09-18T17:21:36.962Z",
+    "https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh": "2026-09-18T00:31:04.057Z",
+    "amazon:10626930": "2026-09-18T00:31:04.057Z",
+    "req:amazon:10626930": "2026-09-18T00:31:04.057Z",
+    "canonical:fe180d302666b629": "2026-09-18T00:31:04.057Z",
     "role:amazon:dev edinburgh engineer intern software": "2026-09-18T17:21:36.962Z",
     "role:mongodb:amer engineer intern software": "2026-10-23T17:19:26.860Z",
     "https://go.vansh.nyc/1Xk": "2026-12-11T09:51:18.141Z",
@@ -10992,7 +10992,8 @@
     "canonical:745dac56756aed21": "2026-12-19T20:41:56.563Z",
     "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Houston---Traf-Office/Associate-Forward-Deployed-Engineer---Houston_R-019223": "2026-12-19T20:41:56.563Z",
     "workday:trafigura:R-019223": "2026-12-19T20:41:56.563Z",
-    "role:trafigura:associate deployed engineer forward": "2026-12-19T20:41:56.563Z"
+    "role:trafigura:associate deployed engineer forward": "2026-12-19T20:41:56.563Z",
+    "role:amazon:development engineer intern systems": "2026-11-26T19:16:38.710Z"
   },
   "lastSeen": {
     "https://www.google.com/about/careers/applications/jobs/results/80119160196997830-software-engineer-google-ads-team?target_level=EARLY&target_level=INTERN&page=5": "2026-11-30T02:52:12.091Z",
@@ -11141,17 +11142,47 @@
     "https://jobs.lever.co/palantir/2aa14e4f-d406-486e-9aa8-6ff3358d70a0": "2026-11-23T08:11:47.355Z",
     "https://jobs.lever.co/palantir/2aa14e4f-d406-486e-9aa8-6ff3358d70a0/apply": "2026-11-23T08:11:47.355Z",
     "lever:2aa14e4f-d406-486e-9aa8-6ff3358d70a0": "2026-11-23T08:11:47.355Z",
+    "canonical:1f8668bfb3baa616": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10555873/2027-software-dev-engineer-intern-poland": "2026-12-19T20:41:56.563Z",
+    "amazon:10555873": "2026-12-19T20:41:56.563Z",
+    "canonical:af99f3ab2ee8cd47": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10555855/2027-software-dev-engineer-intern-spain": "2026-12-19T20:41:56.563Z",
+    "amazon:10555855": "2026-12-19T20:41:56.563Z",
+    "canonical:a0cbbe411dc9bb25": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10554706/2027-software-dev-engineer-intern-luxembourg": "2026-12-19T20:41:56.563Z",
+    "amazon:10554706": "2026-12-19T20:41:56.563Z",
     "canonical:e46e2fdec96b8e8a": "2026-12-08T03:46:52.465Z",
     "https://amazon.jobs/en/jobs/10554652/2027-software-dev-engineer-intern-ia-i-romania": "2026-12-08T03:46:52.465Z",
     "amazon:10554652": "2026-12-08T03:46:52.465Z",
+    "canonical:4f5875e24ec2cbc3": "2026-12-19T20:41:56.563Z",
+    "canonical:1a1b1656bf79d345": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa": "2026-12-19T20:41:56.563Z",
     "canonical:43f24f58cd921f29": "2026-12-01T03:09:14.996Z",
     "https://amazon.jobs/en/jobs/10544261/software-developer-intern-field-innovation-security-search-and-observability-sso": "2026-12-01T03:09:14.996Z",
     "amazon:10544261": "2026-12-01T03:09:14.996Z",
+    "canonical:40f675b7d2c04fd2": "2026-12-19T20:41:56.563Z",
     "canonical:29db48d1be8f8e14": "2026-12-01T03:09:14.996Z",
     "https://amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineers-amazon-international-stores": "2026-12-01T03:09:14.996Z",
+    "amazon:10503558": "2026-12-19T20:41:56.563Z",
+    "canonical:22b0039bb659c527": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10510140/new-graduate-or-entry-level-engineer-0-2-years": "2026-12-19T20:41:56.563Z",
+    "amazon:10510140": "2026-12-19T20:41:56.563Z",
+    "canonical:35622f06b328b842": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10496564/software-development-engineer-early-career-2027-shanghai": "2026-12-19T20:41:56.563Z",
+    "amazon:10496564": "2026-12-19T20:41:56.563Z",
+    "canonical:7821da087a146895": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10493864/software-development-engineer-early-career-2027-beijing": "2026-12-19T20:41:56.563Z",
+    "amazon:10493864": "2026-12-19T20:41:56.563Z",
+    "canonical:82e7224c7c7bdcff": "2026-12-19T20:41:56.563Z",
+    "canonical:cdd94c56950c8d4f": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10418355/2027-software-dev-engineer-intern": "2026-12-19T20:41:56.563Z",
+    "amazon:10418355": "2026-12-19T20:41:56.563Z",
     "canonical:2f5adda0b74dca34": "2026-12-09T13:02:05.087Z",
     "https://amazon.jobs/en/jobs/3139827/software-development-engineer-internship-vaga-para-mulheres-ies-latech": "2026-12-09T13:02:05.087Z",
     "amazon:3139827": "2026-12-09T13:02:05.087Z",
+    "canonical:e529b51d5a59d5ff": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10399403/new-graduate-or-entry-level-engineer-0-2-years": "2026-12-19T20:41:56.563Z",
+    "amazon:10399403": "2026-12-19T20:41:56.563Z",
     "canonical:2953dd255ba658b6": "2026-11-26T19:16:38.710Z",
     "canonical:4eb2e105f6b81da1": "2026-11-30T15:44:04.822Z",
     "https://careers.withwaymo.com/jobs?gh_jid=8214729": "2026-12-07T14:31:08.223Z",
@@ -11642,9 +11673,18 @@
     "req:scale ai:4730845005": "2026-12-17T19:53:04.685Z",
     "req:scale ai:4730846005": "2026-11-23T08:11:47.355Z",
     "req:scale ai:4730862005": "2026-12-14T10:20:07.044Z",
+    "req:amazon:10555873": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10555855": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10554706": "2026-12-19T20:41:56.563Z",
     "req:amazon:10554652": "2026-12-08T03:46:52.465Z",
     "req:amazon:10544261": "2026-12-01T03:09:14.996Z",
+    "req:amazon:10503558": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10510140": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10496564": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10493864": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10418355": "2026-12-19T20:41:56.563Z",
     "req:amazon:3139827": "2026-12-09T13:02:05.087Z",
+    "req:amazon:10399403": "2026-12-19T20:41:56.563Z",
     "req:lyft:8797376002": "2026-12-14T10:20:07.044Z",
     "req:lyft:8767715002": "2026-12-08T15:00:21.007Z",
     "req:lyft:8796054002": "2026-12-02T16:29:48.011Z",
@@ -11800,9 +11840,21 @@
     "role:aquatic capital management:engineer intern software": "2026-12-04T09:45:57.793Z",
     "role:palantir:deployed engineer forward government grad infrastructure new us": "2026-11-29T21:30:01.093Z",
     "role:palantir:aus deployed engineer forward government intern software": "2026-11-24T04:43:36.854Z",
+    "role:amazon:dev engineer intern software spain": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dev engineer intern poland software": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dev engineer intern luxembourg software": "2026-12-19T20:41:56.563Z",
     "role:amazon:dev engineer iasi intern romania software": "2026-12-08T03:46:52.465Z",
+    "role:amazon:dev engineer intern kingdom software united": "2026-12-19T20:41:56.563Z",
+    "role:amazon:can development engineer intern software": "2026-12-19T20:41:56.563Z",
+    "role:amazon:development engineer intern software usa": "2026-12-19T20:41:56.563Z",
     "role:amazon:and developer field innovation intern observability search security software sso": "2026-12-01T03:09:14.996Z",
+    "role:amazon:amazon career development early engineer leo software": "2026-12-19T20:41:56.563Z",
     "role:amazon:2028 2029 amazon and class development engineers intern international of software stores": "2026-12-01T03:09:14.996Z",
+    "role:amazon:0 2 engineer entry graduate level new or years": "2026-12-19T20:41:56.563Z",
+    "role:amazon:career development early engineer shanghai software": "2026-12-19T20:41:56.563Z",
+    "role:amazon:beijing career development early engineer software": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dev engineer germany intern software": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dev engineer intern software": "2026-12-19T20:41:56.563Z",
     "role:amazon:development engineer ies intern latech mulheres para software vaga": "2026-12-09T13:02:05.087Z",
     "req:waymo:8223735": "2026-12-18T02:31:52.743Z",
     "role:waymo:engineer intern learning machine ms phd": "2026-12-18T02:31:52.743Z",
@@ -12118,6 +12170,9 @@
     "canonical:e7641cdd1de3fe5d": "2026-12-16T14:40:28.371Z",
     "https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7": "2026-11-30T02:52:12.091Z",
     "ashby:2b587e66-deac-421a-a824-9415ba78b5a7": "2026-11-30T02:52:12.091Z",
+    "canonical:05a06450f673ae60": "2026-12-19T20:41:56.563Z",
+    "role:amazon:amazon development engineer intern leo software usa": "2026-12-19T20:41:56.563Z",
+    "role:amazon:adc amazon cloud dedicated development engineer intern software usa": "2026-12-19T20:41:56.563Z",
     "canonical:647a0d04b222dbe7": "2026-11-30T02:52:12.091Z",
     "https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7/application?embed=true": "2026-11-30T02:52:12.091Z",
     "canonical:7396ef804346b9dc": "2026-12-17T02:36:42.092Z",
@@ -12140,6 +12195,11 @@
     "canonical:cfe3f0e9b7b22b58": "2026-12-10T04:04:15.070Z",
     "role:waymo:and autonomous diagnostics engineer intern networks systems vehicle": "2026-12-10T04:04:15.070Z",
     "canonical:27f536b5afc2106d": "2026-12-14T10:20:07.044Z",
+    "canonical:90310ab3edd996b9": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10561488/data-center-engineering-operations-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10561488": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10561488": "2026-12-19T20:41:56.563Z",
+    "role:amazon:center data engineer intern operations": "2026-12-19T20:41:56.563Z",
     "https://careers.withwaymo.com/jobs?gh_jid=8234670": "2026-11-20T23:12:50.069Z",
     "greenhouse:8234670": "2026-11-20T23:12:50.069Z",
     "req:waymo:8234670": "2026-11-20T23:12:50.069Z",
@@ -12168,6 +12228,7 @@
     "role:nvidia:ai fundamental generative research scientist": "2026-12-18T19:54:03.072Z",
     "role:formlabs:engineer integration robotic sla sls systems": "2026-12-08T15:00:21.007Z",
     "canonical:c9291a53575e4809": "2026-12-08T15:00:21.007Z",
+    "role:amazon:aws database development engineer intern software us": "2026-12-19T20:41:56.563Z",
     "canonical:4aece38d96e82c06": "2026-12-19T07:49:14.768Z",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2641572": "2026-12-19T07:49:14.768Z",
     "workday:kla:2641572": "2026-12-19T07:49:14.768Z",
@@ -12237,8 +12298,37 @@
     "canonical:8ba134364586495e": "2026-11-23T08:11:47.355Z",
     "https://jobs.jobvite.com/nutanix/job/oZPOAfwW?nl=1&nl=1&fr=false": "2026-11-23T08:11:47.355Z",
     "role:nutanix:2 bachelor engineer grad master new s software": "2026-11-23T08:11:47.355Z",
+    "canonical:777d4c2d106b7186": "2026-12-19T20:41:56.563Z",
     "role:google:deployed engineer forward intern": "2026-11-23T08:11:47.355Z",
+    "canonical:bd205a40461f0a06": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10567818/physical-security-specialist-intern-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10567818": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10567818": "2026-12-19T20:41:56.563Z",
+    "role:amazon:intern physical security specialist": "2026-12-19T20:41:56.563Z",
+    "canonical:cae133b923afdb01": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10567770/data-center-technician-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10567770": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10567770": "2026-12-19T20:41:56.563Z",
+    "role:amazon:center data intern technician": "2026-12-19T20:41:56.563Z",
+    "canonical:d4a821fdf65aef51": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10567769/physical-security-specialist-intern-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10567769": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10567769": "2026-12-19T20:41:56.563Z",
+    "canonical:3b9848d1def6a342": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10567712/data-center-engineering-operations-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10567712": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10567712": "2026-12-19T20:41:56.563Z",
+    "canonical:d12834bfabb2bc5d": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10567711/cloud-support-associate-internship-april-2027-start-support-engineering": "2026-12-19T20:41:56.563Z",
+    "amazon:10567711": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10567711": "2026-12-19T20:41:56.563Z",
+    "role:amazon:april associate cloud engineer intern start support": "2026-12-19T20:41:56.563Z",
+    "canonical:bd28c45f55188198": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10567708/cloud-support-associate-internship-april-2027-start-support-engineering": "2026-12-19T20:41:56.563Z",
+    "amazon:10567708": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10567708": "2026-12-19T20:41:56.563Z",
     "canonical:5774763754e02802": "2026-12-15T07:49:01.759Z",
+    "role:amazon:development embedded engineer intern software systems usa": "2026-12-19T20:41:56.563Z",
     "canonical:8d605812c67fc179": "2026-11-30T15:44:04.822Z",
     "https://greenhouse.io/xai/jobs/5252108007": "2026-11-30T15:44:04.822Z",
     "greenhouse:5252108007": "2026-11-30T15:44:04.822Z",
@@ -12336,6 +12426,8 @@
     "amazon:10456239": "2026-12-08T15:00:21.007Z",
     "req:amazon:10456239": "2026-12-08T15:00:21.007Z",
     "role:amazon:amazon applied intern international learning machine recommender science systems": "2026-12-08T15:00:21.007Z",
+    "canonical:18df1234f30c853c": "2026-12-19T20:41:56.563Z",
+    "role:amazon:data intern masters or phd science states student united": "2026-12-19T20:41:56.563Z",
     "canonical:bfdb581ddd7cdf1e": "2026-12-15T07:49:01.759Z",
     "https://careers.withwaymo.com/jobs?gh_jid=8227411": "2026-12-15T07:49:01.759Z",
     "greenhouse:8227411": "2026-12-15T07:49:01.759Z",
@@ -12392,6 +12484,11 @@
     "https://jobs.ashbyhq.com/aurora-operations-inc/eb7ed3f2-a8f5-416d-b880-4ed7c930f9c3/application?embed=true": "2026-12-10T19:33:27.675Z",
     "ashby:eb7ed3f2-a8f5-416d-b880-4ed7c930f9c3": "2026-12-10T19:33:27.675Z",
     "role:aurora innovation:applied researcher": "2026-12-10T19:33:27.675Z",
+    "amazon:10554701": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10554701/2027-software-dev-engineer-intern-germany": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10554701": "2026-12-19T20:41:56.563Z",
+    "canonical:327a3121ef341feb": "2026-12-19T20:41:56.563Z",
+    "role:amazon:amazon development embedded engineer intern leo software systems usa": "2026-12-19T20:41:56.563Z",
     "role:affirm:career early engineer nyc software": "2026-12-18T08:44:56.587Z",
     "role:affirm:career early engineer sf software": "2026-12-18T08:44:56.587Z",
     "canonical:0155660cf919fa36": "2026-11-24T15:17:42.561Z",
@@ -12400,7 +12497,13 @@
     "req:anduril:5255902007": "2026-11-24T15:17:42.561Z",
     "canonical:ae792051817bb00f": "2026-12-07T14:31:08.223Z",
     "role:marvell:engineer intern security validation verification": "2026-12-07T14:31:08.223Z",
+    "canonical:f56d375e89ffdac2": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10568017/2027-software-dev-engineer-intern-netherlands": "2026-12-19T20:41:56.563Z",
+    "amazon:10568017": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10568017": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dev engineer intern netherlands software": "2026-12-19T20:41:56.563Z",
     "https://greenhouse.io/andurilindustries/jobs/5255902007": "2026-11-24T15:17:42.561Z",
+    "role:amazon:data engineer intern us": "2026-12-19T20:41:56.563Z",
     "canonical:7004a332ab09f7ae": "2026-12-18T23:13:56.421Z",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--AI-Aided-Engineering---2027_JR2026940": "2026-12-18T23:13:56.421Z",
     "workday:nvidia:JR2026940": "2026-12-18T23:13:56.421Z",
@@ -12417,6 +12520,18 @@
     "role:kla:applications development engineer intern": "2026-12-19T07:49:14.768Z",
     "https://apply.careers.microsoft.com/careers/job/1970393556986141": "2026-11-28T10:40:33.880Z",
     "req:microsoft:1970393556986141": "2026-11-28T10:40:33.880Z",
+    "canonical:de3e452db3629735": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10573018/physical-security-specialist-intern-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10573018": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10573018": "2026-12-19T20:41:56.563Z",
+    "canonical:932e1598d8792b4a": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10573017/data-center-engineering-operations-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10573017": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10573017": "2026-12-19T20:41:56.563Z",
+    "canonical:c6574ff6415705b5": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10574402/physical-security-specialist-intern-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10574402": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10574402": "2026-12-19T20:41:56.563Z",
     "canonical:fcddaa137b1b1703": "2026-12-11T09:51:18.141Z",
     "https://www.mongodb.com/careers/job/?gh_jid=8258279": "2026-12-11T09:51:18.141Z",
     "greenhouse:8258279": "2026-12-11T09:51:18.141Z",
@@ -12471,6 +12586,11 @@
     "https://jobs.ea.com/en_US/careers/JobDetail/Data-AI-Engineering-Intern-Summer-2027/216238": "2026-12-08T03:46:52.465Z",
     "req:electronic arts:216238": "2026-12-08T03:46:52.465Z",
     "role:electronic arts:ai and data engineer intern": "2026-12-08T03:46:52.465Z",
+    "canonical:26bcec26552c1f62": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10576864/2027-software-dev-engineer-intern-zaf": "2026-12-19T20:41:56.563Z",
+    "amazon:10576864": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10576864": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dev engineer intern software zaf": "2026-12-19T20:41:56.563Z",
     "canonical:5d08caa208c5ca8c": "2026-12-04T18:32:25.340Z",
     "https://careers.withwaymo.com/jobs?gh_jid=8265868": "2026-12-04T18:32:25.340Z",
     "greenhouse:8265868": "2026-12-04T18:32:25.340Z",
@@ -12521,6 +12641,11 @@
     "https://jobs.ashbyhq.com/skydio/ffc665c1-2aa6-4c2f-b04b-93a6fb7b5feb/application?embed=true": "2026-12-07T14:31:08.223Z",
     "ashby:ffc665c1-2aa6-4c2f-b04b-93a6fb7b5feb": "2026-12-07T14:31:08.223Z",
     "role:skydio:engineer intern manufacturing software": "2026-12-07T14:31:08.223Z",
+    "canonical:2a3d3d7ab6b9c38e": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10579407/control-engineer-intern-aws-data-center-controls-deployment-services-team": "2026-12-19T20:41:56.563Z",
+    "amazon:10579407": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10579407": "2026-12-19T20:41:56.563Z",
+    "role:amazon:and aws center control controls data deployment engineer intern services team": "2026-12-19T20:41:56.563Z",
     "canonical:77e8356a0562c685": "2026-12-16T22:20:03.530Z",
     "https://greenhouse.io/figureai/jobs/4722086006": "2026-12-16T22:20:03.530Z",
     "greenhouse:4722086006": "2026-12-16T22:20:03.530Z",
@@ -12600,6 +12725,11 @@
     "https://qualcomm.eightfold.ai/careers/job/446721615591": "2026-12-17T23:15:40.554Z",
     "req:qualcomm:446721615591": "2026-12-17T23:15:40.554Z",
     "role:qualcomm:automotive engineer intern": "2026-12-17T23:15:40.554Z",
+    "canonical:7e1c2c5d5de1c281": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering": "2026-12-19T20:41:56.563Z",
+    "amazon:10507775": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10507775": "2026-12-19T20:41:56.563Z",
+    "role:amazon:center colocation data engineer infrastructure intern regional": "2026-12-19T20:41:56.563Z",
     "canonical:52aa66f3d0a85101": "2026-11-23T08:11:47.355Z",
     "canonical:3c4295ac7bcc0673": "2026-12-02T16:29:48.011Z",
     "canonical:9f77c31ffa73e80b": "2026-11-25T17:56:08.390Z",
@@ -12608,6 +12738,10 @@
     "greenhouse:7609197002": "2026-12-15T07:49:01.759Z",
     "req:point72:7609197002": "2026-12-15T07:49:01.759Z",
     "https://greenhouse.io/point72/jobs/7609197002?gh_jid=7609197002": "2026-12-15T07:49:01.759Z",
+    "canonical:144610a321c6f9a4": "2026-12-19T20:41:56.563Z",
+    "role:amazon:career development early engineer software us": "2026-12-19T20:41:56.563Z",
+    "canonical:26d827f717a0d884": "2026-12-19T20:41:56.563Z",
+    "role:amazon:can career development early engineer software": "2026-12-19T20:41:56.563Z",
     "canonical:e03ac0e68c3a1ba2": "2026-12-10T19:33:27.675Z",
     "https://qualcomm.eightfold.ai/careers/job/446721636765": "2026-11-20T17:18:26.809Z",
     "req:qualcomm:446721636765": "2026-11-20T17:18:26.809Z",
@@ -12724,6 +12858,11 @@
     "https://apply.careers.microsoft.com/careers/job/1970393557044765": "2026-11-27T19:55:22.241Z",
     "req:microsoft:1970393557044765": "2026-11-27T19:55:22.241Z",
     "role:voloridge:developer graduate new quantitative university": "2026-12-16T14:40:28.371Z",
+    "canonical:b45f34a3677e0dda": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10585775/associate-delivery-consultant-intern-national-security-aws-professional-services": "2026-12-19T20:41:56.563Z",
+    "amazon:10585775": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10585775": "2026-12-19T20:41:56.563Z",
+    "role:amazon:associate aws consultant delivery intern national professional security services": "2026-12-19T20:41:56.563Z",
     "canonical:0148da53d3649f26": "2026-12-14T10:20:07.044Z",
     "https://qualcomm.eightfold.ai/careers/job/446721686396": "2026-12-14T10:20:07.044Z",
     "req:qualcomm:446721686396": "2026-12-14T10:20:07.044Z",
@@ -12859,6 +12998,8 @@
     "https://go.vansh.nyc/BX": "2026-12-13T07:03:18.459Z",
     "role:affirm:engineer grad i instruments new software": "2026-12-13T07:03:18.459Z",
     "https://www.google.com/about/careers/applications/jobs/results/139608513574773446-junior-cad-engineer-university-graduate-google-cloud?target_level=EARLY&target_level=INTERN&page=3": "2026-11-30T12:36:59.504Z",
+    "canonical:e9279bf011e2df00": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dev engineer intern learning machine software uk": "2026-12-19T20:41:56.563Z",
     "https://go.vansh.nyc/Mw": "2026-12-18T19:54:03.072Z",
     "https://go.vansh.nyc/IO": "2026-12-07T14:31:08.223Z",
     "https://go.vansh.nyc/GB": "2026-11-20T23:12:50.069Z",
@@ -12926,6 +13067,8 @@
     "greenhouse:8171692": "2026-12-08T15:00:21.007Z",
     "req:schonfeld:8171692": "2026-12-08T15:00:21.007Z",
     "role:schonfeld:data intern science": "2026-12-08T15:00:21.007Z",
+    "canonical:30312d00a0b344a0": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dev embedded engineer intern software systems uk": "2026-12-19T20:41:56.563Z",
     "canonical:0d458866e37f9927": "2026-11-30T15:44:04.822Z",
     "https://go.vansh.nyc/Ht": "2026-11-30T15:44:04.822Z",
     "canonical:088dd4e908a93fdb": "2026-12-17T19:53:04.685Z",
@@ -12961,6 +13104,11 @@
     "canonical:cfc767303539ecd9": "2026-12-12T02:57:19.902Z",
     "role:micron technology:engineer intern product software yield": "2026-11-23T00:31:25.949Z",
     "role:applied materials:bachelors clara degree engineer intern santa software": "2026-12-17T19:53:04.685Z",
+    "canonical:84caeee9c26ac684": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10590368/network-development-engineer-intern-2027-summer": "2026-12-19T20:41:56.563Z",
+    "amazon:10590368": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10590368": "2026-12-19T20:41:56.563Z",
+    "role:amazon:development engineer intern network": "2026-12-19T20:41:56.563Z",
     "canonical:17dd414d72dad504": "2026-11-23T00:31:25.949Z",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Yield-Software-Engineer_JR115864": "2026-11-23T00:31:25.949Z",
     "workday:micron:JR115864": "2026-11-23T00:31:25.949Z",
@@ -13084,6 +13232,16 @@
     "role:google:engineer implementation network wireless": "2026-12-02T16:29:48.011Z",
     "canonical:c4e66e025fa1b2b1": "2026-12-08T03:46:52.465Z",
     "https://jobs.apple.com/en-us/details/200692236-5487/internship-machine-learning-research-speech-to-speech-translation?team=STDNT": "2026-12-08T03:46:52.465Z",
+    "canonical:feaae9662cdd6964": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10592105/2027-software-dev-engineer-intern-haifa-israel": "2026-12-19T20:41:56.563Z",
+    "amazon:10592105": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10592105": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dev engineer haifa intern israel software": "2026-12-19T20:41:56.563Z",
+    "canonical:5ea9b9ee33d8302f": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel": "2026-12-19T20:41:56.563Z",
+    "amazon:10592104": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10592104": "2026-12-19T20:41:56.563Z",
+    "role:amazon:aviv dev engineer intern israel software tel": "2026-12-19T20:41:56.563Z",
     "canonical:764a94223ae4b704": "2026-12-16T14:40:28.371Z",
     "role:affirm:career early engineer i london software": "2026-12-16T14:40:28.371Z",
     "canonical:935d36790e7a2f37": "2026-11-23T00:31:25.949Z",
@@ -13110,6 +13268,7 @@
     "canonical:73c0a34c224fa1bb": "2026-11-27T19:55:22.241Z",
     "https://go.vansh.nyc/Zb": "2026-11-27T19:55:22.241Z",
     "role:intel:eda engineer software tools": "2026-11-27T19:55:22.241Z",
+    "https://amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast": "2026-12-19T20:41:56.563Z",
     "canonical:8d7fe2055a1cf611": "2026-12-08T15:00:21.007Z",
     "https://qualcomm.eightfold.ai/careers/job/446721862429": "2026-12-08T15:00:21.007Z",
     "req:qualcomm:446721862429": "2026-12-08T15:00:21.007Z",
@@ -13135,12 +13294,15 @@
     "https://apply.workable.com/qcp-group/j/35303820C3/": "2026-12-13T22:47:27.148Z",
     "workable:35303820C3": "2026-12-13T22:47:27.148Z",
     "role:qcp:engineer intern jan jun qa software": "2026-12-13T22:47:27.148Z",
+    "role:amazon:automated development engineer intern learning machine reasoning software": "2026-12-19T20:41:56.563Z",
     "https://careers.formlabs.com/job/8241436/apply/?gh_jid=8241436": "2026-12-08T15:00:21.007Z",
     "greenhouse:8241436": "2026-12-08T15:00:21.007Z",
     "req:formlabs:8241436": "2026-12-08T15:00:21.007Z",
     "canonical:405c42ae326646ab": "2026-12-17T15:28:58.225Z",
     "canonical:c0c3b9d50510e3d2": "2026-12-09T13:02:05.087Z",
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607": "2026-12-09T13:02:05.087Z",
+    "canonical:db9642ab255614c7": "2026-12-19T20:41:56.563Z",
+    "role:amazon:career database development early engineer software us": "2026-12-19T20:41:56.563Z",
     "canonical:488d274983a3b4a0": "2026-12-17T19:53:04.685Z",
     "canonical:9e661e7a32681181": "2026-11-28T02:22:13.454Z",
     "canonical:ca82be61cc033951": "2026-12-18T02:31:52.743Z",
@@ -13228,9 +13390,11 @@
     "canonical:535cb306f72159e7": "2026-12-09T13:02:05.087Z",
     "https://jobs.apple.com/en-us/details/200692642-0215/internship-machine-learning-research-recurrent-models-generative-models-interpretability?team=STDNT": "2026-12-02T16:29:48.011Z",
     "role:apple:generative intern interpretability learning machine models recurrent research": "2026-12-09T13:02:05.087Z",
+    "canonical:00c6b7bb047ddda4": "2026-12-19T20:41:56.563Z",
     "https://amazon.jobs/en/jobs/10594714/associate-engagement-manager-intern-national-security-aws-professional-services": "2026-12-10T04:04:15.070Z",
     "amazon:10594714": "2026-12-10T04:04:15.070Z",
     "req:amazon:10594714": "2026-12-10T04:04:15.070Z",
+    "role:amazon:associate aws engagement intern manager national professional security services": "2026-12-19T20:41:56.563Z",
     "canonical:c166012235ddea87": "2026-11-20T08:44:48.227Z",
     "https://databricks.com/company/careers/open-positions/job?gh_jid=6866549002": "2026-11-20T08:44:48.227Z",
     "greenhouse:6866549002": "2026-11-20T08:44:48.227Z",
@@ -13283,6 +13447,8 @@
     "greenhouse:8350719": "2026-11-20T17:18:26.809Z",
     "req:schonfeld:8350719": "2026-11-20T17:18:26.809Z",
     "role:schonfeld:and delta emerging intern markets one quantitative researcher strat": "2026-11-20T17:18:26.809Z",
+    "canonical:0fe7574d4e0835a8": "2026-12-19T20:41:56.563Z",
+    "role:amazon:career development early embedded engineer software systems us": "2026-12-19T20:41:56.563Z",
     "canonical:1b36a6b6b0e75ae2": "2026-12-15T07:49:01.759Z",
     "https://go.vansh.nyc/1dK": "2026-12-01T20:54:25.716Z",
     "role:arrowstreet capital:engineer intern software": "2026-12-15T07:49:01.759Z",
@@ -13340,12 +13506,16 @@
     "greenhouse:4978868101": "2026-12-14T10:20:07.044Z",
     "req:man group:4978868101": "2026-12-14T10:20:07.044Z",
     "role:man group:engineer graduate programme python software technology": "2026-12-14T10:20:07.044Z",
+    "canonical:ae5060ffca2fb2c5": "2026-12-19T20:41:56.563Z",
+    "role:amazon:amazon career development early engineer leo software us": "2026-12-19T20:41:56.563Z",
     "canonical:b8c054da8b9780b0": "2026-11-20T23:12:50.069Z",
     "role:waymo:detection engineer intern ms pedestrian perception phd precision systems": "2026-11-20T23:12:50.069Z",
     "canonical:a1a19bbf64955ae5": "2026-11-30T02:52:12.091Z",
     "https://www.google.com/about/careers/applications/jobs/results/93868335938052806": "2026-11-30T02:52:12.091Z",
     "req:google:93868335938052806": "2026-11-30T02:52:12.091Z",
     "role:google:2 career developer early software": "2026-11-30T02:52:12.091Z",
+    "canonical:b2a3eecea3af3545": "2026-12-19T20:41:56.563Z",
+    "role:amazon:amazon career development early embedded engineer leo software systems us": "2026-12-19T20:41:56.563Z",
     "canonical:1d79d1768bfab664": "2026-12-19T13:42:01.434Z",
     "canonical:fe01594f31a5ceee": "2026-12-19T07:49:14.768Z",
     "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1": "2026-12-19T07:49:14.768Z",
@@ -13393,6 +13563,11 @@
     "https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a/955d48ad-9380-4621-91f4-51f3f093ac10/application?embed=true": "2026-11-23T08:11:47.355Z",
     "https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a/e4ac2482-6da7-4ab9-bab8-7bccbf3f6ae7/application?embed=true": "2026-11-23T08:11:47.355Z",
     "https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a/e7cb113f-9656-452c-a214-40241dfc04b0/application?embed=true": "2026-11-23T08:11:47.355Z",
+    "canonical:45a6296b823e8190": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10599510/robotics-applied-scientist-ii-intern-co-op-2027-robotics-perception-manipulation-locomotion-planning-hri-and-more-amazon-development-center-taiwan": "2026-12-19T20:41:56.563Z",
+    "amazon:10599510": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10599510": "2026-12-19T20:41:56.563Z",
+    "role:amazon:amazon and applied center development hri ii intern locomotion manipulation more op perception planning robotics scientist taiwan": "2026-12-19T20:41:56.563Z",
     "https://jobs.ashbyhq.com/Crusoe/07a8a6a9-975e-471c-ac31-b5aaa97f9af5": "2026-11-20T17:18:26.809Z",
     "https://www.google.com/about/careers/applications/jobs/results/80119160196997830-software-engineer-google-ads-team?target_level=EARLY&target_level=INTERN&page=4": "2026-11-30T12:36:59.504Z",
     "canonical:97fd7db07f97ac8d": "2026-12-14T10:20:07.044Z",
@@ -13427,6 +13602,10 @@
     "canonical:eb5ac38a98b820bf": "2026-12-01T03:09:14.996Z",
     "https://go.vansh.nyc/1ul": "2026-12-01T03:09:14.996Z",
     "https://www.google.com/about/careers/applications/jobs/results/138342971396235974-customer-solutions-engineer-compute-google-cloud?target_level=EARLY&target_level=INTERN&page=3": "2026-11-24T15:17:42.561Z",
+    "canonical:ec33eff1eef8c47d": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10602204/data-engineer-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10602204": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10602204": "2026-12-19T20:41:56.563Z",
     "canonical:9cb74e6e33031373": "2026-12-18T19:54:03.072Z",
     "https://greenhouse.io/andurilindustries/jobs/5270839007?gh_jid=5270839007": "2026-12-18T19:54:03.072Z",
     "greenhouse:5270839007": "2026-12-18T19:54:03.072Z",
@@ -13489,6 +13668,7 @@
     "https://go.vansh.nyc/1wR": "2026-11-30T15:44:04.822Z",
     "role:spacex:aerospace engineer grad new software starfall": "2026-11-30T15:44:04.822Z",
     "https://visa.wd5.myworkdayjobs.com/visa_talent_portal/job/US---Foster-City-CA/Data-Science-Intern--Data-and-AI-Team---Summer-2027_REF089883W-3": "2026-12-12T02:57:19.902Z",
+    "https://amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us": "2026-12-19T20:41:56.563Z",
     "canonical:3efb719dfc079059": "2026-12-02T16:29:48.011Z",
     "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Software-Engineer_JR109692": "2026-12-02T16:29:48.011Z",
     "workday:micron:JR109692": "2026-12-02T16:29:48.011Z",
@@ -13519,6 +13699,10 @@
     "smartrecruiters:744000161548289": "2026-12-03T18:23:05.827Z",
     "req:servicenow:744000161548289": "2026-12-03T18:23:05.827Z",
     "role:servicenow:ai engineer intern security": "2026-12-03T18:23:05.827Z",
+    "canonical:d1d2420ff5dbea49": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east": "2026-12-19T20:41:56.563Z",
+    "canonical:fa11d3ea6e5c0c1b": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast": "2026-12-19T20:41:56.563Z",
     "role:marvell:bs center data engineer hardware intern op silicon": "2026-12-17T02:36:42.092Z",
     "role:applied materials:bachelor ca clara data intern master s santa science": "2026-12-17T19:53:04.685Z",
     "canonical:c4c6c30b137c83b0": "2026-12-03T18:23:05.827Z",
@@ -13578,9 +13762,64 @@
     "https://go.vansh.nyc/1C6": "2026-12-02T16:29:48.011Z",
     "https://jobs.ashbyhq.com/Abridge/aab11857-7ed3-4fc5-aab3-35256601117e": "2026-12-07T14:31:08.223Z",
     "role:linkedin:ca engineer first intern mountain play software view": "2026-11-22T03:59:27.714Z",
+    "canonical:0803fe72d48ae1ee": "2026-12-19T20:41:56.563Z",
     "https://amazon.jobs/en/jobs/10576779/data-center-infra-engineer-2027-internship": "2026-11-23T08:11:47.355Z",
     "amazon:10576779": "2026-11-23T08:11:47.355Z",
     "req:amazon:10576779": "2026-11-23T08:11:47.355Z",
+    "role:amazon:center data engineer infra intern": "2026-12-19T20:41:56.563Z",
+    "canonical:2d8fe13fcdcfb653": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10574530/data-center-technician-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10574530": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10574530": "2026-12-19T20:41:56.563Z",
+    "canonical:19fc29d7859a6732": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10574531/data-center-engineering-operations-2027-internship-dceo": "2026-12-19T20:41:56.563Z",
+    "amazon:10574531": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10574531": "2026-12-19T20:41:56.563Z",
+    "role:amazon:center data dceo engineer intern operations": "2026-12-19T20:41:56.563Z",
+    "canonical:35628a0f39cbe416": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10567698/data-center-technician-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10567698": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10567698": "2026-12-19T20:41:56.563Z",
+    "canonical:1cc7b396059f8eaa": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10573268/data-center-technician-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10573268": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10573268": "2026-12-19T20:41:56.563Z",
+    "canonical:b651ccc4a9d63cd5": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10573069/data-center-engineering-operations-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10573069": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10573069": "2026-12-19T20:41:56.563Z",
+    "canonical:8993f1c4e4baec1e": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10566414/data-center-engineering-operations-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10566414": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10566414": "2026-12-19T20:41:56.563Z",
+    "canonical:2975a735d72da31f": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10576777/physical-security-specialist-intern-2027-internship-dub-west": "2026-12-19T20:41:56.563Z",
+    "amazon:10576777": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10576777": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dub intern physical security specialist west": "2026-12-19T20:41:56.563Z",
+    "canonical:76c7c02378357a11": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10577611/physical-security-specialist-intern-2027-internship-dc-security": "2026-12-19T20:41:56.563Z",
+    "amazon:10577611": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10577611": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dc intern physical security specialist": "2026-12-19T20:41:56.563Z",
+    "canonical:2252d6bc46c47556": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10573267/physical-security-specialist-intern-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10573267": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10573267": "2026-12-19T20:41:56.563Z",
+    "canonical:f4582a5f92c25bcc": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10570218/data-center-engineering-operations-technician-2027-internship-dceo": "2026-12-19T20:41:56.563Z",
+    "amazon:10570218": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10570218": "2026-12-19T20:41:56.563Z",
+    "role:amazon:center data dceo engineer intern operations technician": "2026-12-19T20:41:56.563Z",
+    "canonical:988052273ea6768c": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10576974/data-center-engineering-operations-technician-2027-internship-dceo": "2026-12-19T20:41:56.563Z",
+    "amazon:10576974": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10576974": "2026-12-19T20:41:56.563Z",
+    "canonical:903745f89fe6bf8b": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10581365/data-center-technician-2027-internship-data-center-operations": "2026-12-19T20:41:56.563Z",
+    "amazon:10581365": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10581365": "2026-12-19T20:41:56.563Z",
+    "role:amazon:center data intern operations technician": "2026-12-19T20:41:56.563Z",
     "canonical:762df3ac33ef6649": "2026-11-23T08:11:47.355Z",
     "https://jobs.ashbyhq.com/snowflake/185d165c-09c7-4b57-9281-ff7c2c541907": "2026-11-23T08:11:47.355Z",
     "ashby:185d165c-09c7-4b57-9281-ff7c2c541907": "2026-11-23T08:11:47.355Z",
@@ -13688,6 +13927,9 @@
     "https://www.google.com/about/careers/applications/jobs/results/136306987246723782-software-engineering-associate-greach-program-for-people-with-disabilities-japanese?target_level=EARLY&target_level=INTERN&page=2": "2026-11-26T01:22:25.828Z",
     "role:google:associate disabilities engineer for greach japanese people program software with": "2026-11-26T01:22:25.828Z",
     "https://www.google.com/about/careers/applications/jobs/results/74264784496665286-software-engineer-ii-onprem-aitpu-infrastructure-google-cloud?target_level=EARLY&target_level=INTERN&page=3": "2026-11-24T15:17:42.561Z",
+    "https://amazon.jobs/en/jobs/10612531/data-center-infra-engineer-2027-internship": "2026-12-19T20:41:56.563Z",
+    "amazon:10612531": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10612531": "2026-12-19T20:41:56.563Z",
     "canonical:8158ae4176f31516": "2026-11-25T17:56:08.390Z",
     "https://jobs.lever.co/zoox/51838a63-2dde-44dc-9c3e-757f35b9690f/apply": "2026-11-25T17:56:08.390Z",
     "lever:51838a63-2dde-44dc-9c3e-757f35b9690f": "2026-11-25T17:56:08.390Z",
@@ -13696,6 +13938,7 @@
     "https://go.vansh.nyc/1Eq": "2026-12-18T19:54:03.072Z",
     "role:cadence design systems:engineer ip software team verification": "2026-12-18T19:54:03.072Z",
     "https://www.google.com/about/careers/applications/jobs/results/111448128854336198-data-engineer?target_level=EARLY&target_level=INTERN&page=4": "2026-11-30T12:36:59.504Z",
+    "role:amazon:end engineer front intern us": "2026-12-19T20:41:56.563Z",
     "https://www.amazon.jobs/jobs/10606968/apply": "2026-12-12T17:40:24.247Z",
     "canonical:d07b624197def956": "2026-12-09T13:02:05.087Z",
     "canonical:6671355af245c0f4": "2026-11-25T17:56:08.390Z",
@@ -13723,6 +13966,18 @@
     "canonical:8762a4e9f421cc05": "2026-12-01T03:09:14.996Z",
     "role:tiktok:and language models research safety scientist trust vision": "2026-12-01T03:09:14.996Z",
     "https://www.google.com/about/careers/applications/jobs/results/107701525802820294-software-engineering-associate-greach-program?target_level=EARLY&target_level=INTERN&page=4": "2026-11-30T02:52:12.091Z",
+    "canonical:82db1a861b3d5787": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10612415/software-development-engineer-intern-2027-beijing": "2026-12-19T20:41:56.563Z",
+    "amazon:10612415": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10612415": "2026-12-19T20:41:56.563Z",
+    "role:amazon:beijing development engineer intern software": "2026-12-19T20:41:56.563Z",
+    "canonical:af4571d566e112d9": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2": "2026-12-19T20:41:56.563Z",
+    "amazon:10615428": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10615428": "2026-12-19T20:41:56.563Z",
+    "role:amazon:aws dev ec2 engineer intern software": "2026-12-19T20:41:56.563Z",
+    "canonical:980728689231856e": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dev engineer intern system": "2026-12-19T20:41:56.563Z",
     "role:tiktok:engineer friending intern social software tiktok": "2026-12-08T03:46:52.465Z",
     "canonical:4d8f2a9b4e2fd33f": "2026-12-02T16:29:48.011Z",
     "https://www.google.com/about/careers/applications/jobs/results/101733892083327686-software-engineer-ii-full-stack?target_level=EARLY&target_level=INTERN": "2026-12-02T16:29:48.011Z",
@@ -13751,6 +14006,8 @@
     "workday:cadence:R57179": "2026-11-30T02:52:12.091Z",
     "canonical:b0aa28ab5e5a22b0": "2026-12-01T20:54:25.716Z",
     "https://amazon.jobs/en/jobs/10616206/2029-graduates-non-tech-business-developer-intern-aws-data-center": "2026-12-01T20:54:25.716Z",
+    "amazon:10616206": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10616206": "2026-12-19T20:41:56.563Z",
     "role:amazon:2029 aws business center data developer graduates intern non tech": "2026-12-01T20:54:25.716Z",
     "canonical:5affa61aeae36a1e": "2026-12-01T03:09:14.996Z",
     "https://www.google.com/about/careers/applications/jobs/results/93654512064963270-software-engineer-ii-site-reliability-engineering?target_level=EARLY&target_level=INTERN&page=2": "2026-11-30T12:36:59.504Z",
@@ -13759,6 +14016,11 @@
     "https://www.google.com/about/careers/applications/jobs/results/74726914387780294-metro-network-deployment-engineer?target_level=EARLY&target_level=INTERN&page=5": "2026-11-30T12:36:59.504Z",
     "https://www.google.com/about/careers/applications/jobs/results/117552394073449158-network-implementation-engineer-network-delivery-implementation?target_level=EARLY&target_level=INTERN&page=5": "2026-11-30T12:36:59.504Z",
     "https://www.google.com/about/careers/applications/jobs/results/107900969756304070-software-engineer-greach-program-for-people-with-disabilities-english-mandarin?target_level=EARLY&target_level=INTERN&page=5": "2026-11-30T12:36:59.504Z",
+    "canonical:b31ea49dfe5ba664": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10616252/critical-infrastructure-engineer-intern-fielding-engineering": "2026-12-19T20:41:56.563Z",
+    "amazon:10616252": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10616252": "2026-12-19T20:41:56.563Z",
+    "role:amazon:critical engineer fielding infrastructure intern": "2026-12-19T20:41:56.563Z",
     "https://www.google.com/about/careers/applications/jobs/results/93654512064963270-software-engineer-ii-site-reliability-engineering?target_level=EARLY&target_level=INTERN": "2026-12-01T03:09:14.996Z",
     "canonical:c2405d7a8118df87": "2026-12-02T16:29:48.011Z",
     "https://www.google.com/about/careers/applications/jobs/results/121182603511243462-software-engineer-ii-google-cloud?target_level=EARLY&target_level=INTERN": "2026-12-02T16:29:48.011Z",
@@ -13806,6 +14068,7 @@
     "workday:cadence:R57251": "2026-12-18T19:54:03.072Z",
     "role:cadence design systems:circuit engineer intern simulation software": "2026-12-18T19:54:03.072Z",
     "role:marvell:ai development engineer intern ms native platform": "2026-12-17T19:53:04.685Z",
+    "canonical:5fef0d98d7878363": "2026-12-19T20:41:56.563Z",
     "canonical:0dcd85d23e8aacd1": "2026-12-16T03:18:45.619Z",
     "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120": "2026-12-16T03:18:45.619Z",
     "workday:nvidia:JR2029120": "2026-12-16T03:18:45.619Z",
@@ -13828,6 +14091,11 @@
     "canonical:1b9fddd49d1b9a40": "2026-12-03T18:23:05.827Z",
     "https://www.google.com/about/careers/applications/jobs/results/116546120816960198-software-engineer-ii-youtube?target_level=EARLY&target_level=INTERN": "2026-12-03T18:23:05.827Z",
     "role:google:engineer ii software youtube": "2026-12-03T18:23:05.827Z",
+    "canonical:5d6272bc25029f12": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10617526/data-center-operations-tech-intern": "2026-12-19T20:41:56.563Z",
+    "amazon:10617526": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10617526": "2026-12-19T20:41:56.563Z",
+    "role:amazon:center data intern operations tech": "2026-12-19T20:41:56.563Z",
     "canonical:d6844107f0226d6f": "2026-12-15T07:49:01.759Z",
     "https://greenhouse.io/engelhart/jobs/8429849": "2026-12-15T07:49:01.759Z",
     "greenhouse:8429849": "2026-12-15T07:49:01.759Z",
@@ -13854,10 +14122,19 @@
     "req:microsoft:1970393556922923": "2026-12-08T03:46:52.465Z",
     "role:anduril:aes business engineer intern systems": "2026-12-03T18:23:05.827Z",
     "role:microsoft:engineer experiences intern opportunities software teamwork": "2026-12-01T20:54:25.716Z",
-    "canonical:554682ba495d3b56": "2026-12-19T17:54:31.331Z",
-    "role:netflix:ai intern learning machine phd scientist": "2026-12-19T17:54:31.331Z",
-    "canonical:8069edc26799af13": "2026-12-19T17:54:31.331Z",
-    "role:netflix:ai engineer intern learning machine master or phd s": "2026-12-19T17:54:31.331Z",
+    "canonical:881cbc6d8b72a5c4": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10618961/2027-data-center-engineering-operations-technician-intern-data-center-engineering-operations": "2026-12-19T20:41:56.563Z",
+    "amazon:10618961": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10618961": "2026-12-19T20:41:56.563Z",
+    "role:amazon:center data engineer intern operations technician": "2026-12-19T20:41:56.563Z",
+    "canonical:9b4fb4607495fdad": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations": "2026-12-19T20:41:56.563Z",
+    "amazon:10618734": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10618734": "2026-12-19T20:41:56.563Z",
+    "role:amazon:aws center data engineer infrastructure intern operations": "2026-12-19T20:41:56.563Z",
+    "canonical:52bbd28a9c5a650c": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10616206/class-of-2029-internship-business-developer-intern-aws-data-center": "2026-12-19T20:41:56.563Z",
+    "role:amazon:2029 aws business center class data developer intern of": "2026-12-19T20:41:56.563Z",
     "canonical:acff8a3ca3c65d70": "2026-12-16T22:20:03.530Z",
     "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern--AI-SoC-Performance---2027_JR2030743-1": "2026-12-16T22:20:03.530Z",
     "workday:nvidia:JR2030743": "2026-12-16T22:20:03.530Z",
@@ -13889,6 +14166,10 @@
     "canonical:51c613da1addf9ec": "2026-12-17T02:36:42.092Z",
     "https://www.google.com/about/careers/applications/jobs/results/75046531895304902-platform-customer-engineer-smb-google-cloud?target_level=EARLY&target_level=INTERN": "2026-12-17T02:36:42.092Z",
     "role:google:cloud customer engineer google platform smb": "2026-12-17T02:36:42.092Z",
+    "canonical:541df5e1168e786f": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10619929/data-engineer-intern": "2026-12-19T20:41:56.563Z",
+    "amazon:10619929": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10619929": "2026-12-19T20:41:56.563Z",
     "canonical:1541d0e497d867ea": "2026-12-17T15:28:58.225Z",
     "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447": "2026-12-17T15:28:58.225Z",
     "workday:nvidia:JR2030447": "2026-12-19T07:49:14.768Z",
@@ -13901,6 +14182,13 @@
     "role:microsoft:engineer red software team": "2026-12-04T09:45:57.793Z",
     "canonical:a3cd40e1f7777c17": "2026-12-11T09:51:18.141Z",
     "https://go.vansh.nyc/1PT": "2026-12-11T09:51:18.141Z",
+    "canonical:8278d5525ff259fc": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027": "2026-12-19T20:41:56.563Z",
+    "amazon:10620592": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10620592": "2026-12-19T20:41:56.563Z",
+    "role:amazon:admin engineer intern robotics system": "2026-12-19T20:41:56.563Z",
+    "role:netflix:artificial intelligence intern learning machine scientist": "2026-12-19T20:41:56.563Z",
+    "role:netflix:engineer intern learning machine": "2026-12-19T20:41:56.563Z",
     "canonical:bb19af571bf8b242": "2026-12-18T23:13:56.421Z",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242": "2026-12-18T23:13:56.421Z",
     "workday:nvidia:JR2021242": "2026-12-18T23:13:56.421Z",
@@ -13974,6 +14262,9 @@
     "canonical:08f7bb741eb16bc4": "2026-12-05T09:21:38.635Z",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661": "2026-12-05T09:21:38.635Z",
     "workday:nvidia:JR2027661": "2026-12-05T09:21:38.635Z",
+    "canonical:91aae32e4f9e5fb9": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineer-amazon-international-stores": "2026-12-19T20:41:56.563Z",
+    "role:amazon:2028 2029 amazon and class development engineer intern international of software stores": "2026-12-19T20:41:56.563Z",
     "canonical:b70718f9d193b155": "2026-12-18T23:13:56.421Z",
     "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524": "2026-12-18T23:13:56.421Z",
     "canonical:4d1d6e9391792a16": "2026-12-19T07:49:14.768Z",
@@ -13998,6 +14289,21 @@
     "canonical:9ae73042b4565ad2": "2026-12-07T03:56:12.791Z",
     "https://go.vansh.nyc/1Sj": "2026-12-07T03:56:12.791Z",
     "role:visa:associate cybersecurity engineer intern": "2026-12-07T03:56:12.791Z",
+    "canonical:12e54a314a634b26": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10621841/risk-specialist-intern-2027": "2026-12-19T20:41:56.563Z",
+    "amazon:10621841": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10621841": "2026-12-19T20:41:56.563Z",
+    "role:amazon:intern risk specialist": "2026-12-19T20:41:56.563Z",
+    "canonical:ab7961e216acbe14": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen": "2026-12-19T20:41:56.563Z",
+    "amazon:10621716": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10621716": "2026-12-19T20:41:56.563Z",
+    "role:amazon:development engineer intern shenzhen software": "2026-12-19T20:41:56.563Z",
+    "canonical:997303bf0d8655b0": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai": "2026-12-19T20:41:56.563Z",
+    "amazon:10621714": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10621714": "2026-12-19T20:41:56.563Z",
+    "role:amazon:development engineer intern shanghai software": "2026-12-19T20:41:56.563Z",
     "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration-_R57246": "2026-12-07T14:31:08.223Z",
     "workday:cadence:R57246": "2026-12-07T14:31:08.223Z",
     "canonical:a41944bc46123fc0": "2026-12-09T01:16:30.358Z",
@@ -14053,6 +14359,10 @@
     "role:wayve:and intern learning models reinforcement research reward scientist": "2026-12-16T03:18:45.619Z",
     "role:linkedin:and ca engineer infrastructure intern masters mountain systems view": "2026-12-09T01:16:30.358Z",
     "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178": "2026-12-09T13:02:05.087Z",
+    "canonical:12efada6ef7c0666": "2026-12-19T20:41:56.563Z",
+    "role:amazon:aws career cleared deployed early engineer forward gov sde us": "2026-12-19T20:41:56.563Z",
+    "canonical:1d2472fbec4e876a": "2026-12-19T20:41:56.563Z",
+    "role:amazon:aws career deployed early engineer forward sde us": "2026-12-19T20:41:56.563Z",
     "canonical:9288ff3e875995c2": "2026-12-19T02:09:45.483Z",
     "https://careers.withwaymo.com/jobs?gh_jid=8465430": "2026-12-19T02:09:45.483Z",
     "greenhouse:8465430": "2026-12-19T02:09:45.483Z",
@@ -14136,6 +14446,16 @@
     "https://apply.careers.microsoft.com/careers/job/1970393557113270": "2026-12-15T07:49:01.759Z",
     "req:microsoft:1970393557113270": "2026-12-15T07:49:01.759Z",
     "role:microsoft:engineer operations software": "2026-12-15T07:49:01.759Z",
+    "canonical:f6985cdb1a950219": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us": "2026-12-19T20:41:56.563Z",
+    "amazon:10627336": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10627336": "2026-12-19T20:41:56.563Z",
+    "role:amazon:career development early engineer systems us": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services": "2026-12-19T20:41:56.563Z",
+    "amazon:10627155": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10627155": "2026-12-19T20:41:56.563Z",
+    "canonical:ecd23547603eb6fd": "2026-12-19T20:41:56.563Z",
+    "role:amazon:dev edinburgh engineer intern software": "2026-12-19T20:41:56.563Z",
     "role:mongodb:amer engineer intern software": "2026-12-12T02:57:19.902Z",
     "role:spacex:engineer graduate new software starshield": "2026-12-18T23:13:56.421Z",
     "canonical:21b85212090ca094": "2026-12-18T23:13:56.421Z",
@@ -14144,21 +14464,7 @@
     "req:kla:2643014": "2026-12-12T02:57:19.902Z",
     "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-2": "2026-12-12T02:57:19.902Z",
     "role:marvell:engineer firmware intern ms": "2026-12-12T17:40:24.247Z",
-    "role:amazon:embedded engineer intern software systems": "2026-12-13T07:03:18.459Z",
-    "role:amazon:developer intern software": "2026-12-13T07:03:18.459Z",
-    "role:amazon:data intern science": "2026-12-13T07:03:18.459Z",
-    "role:amazon:aws database engineer intern software": "2026-12-13T07:03:18.459Z",
-    "role:amazon:developer intern learning machine software": "2026-12-13T07:03:18.459Z",
-    "role:amazon:developer engineer intern software": "2026-12-13T07:03:18.459Z",
-    "role:amazon:automated engineer intern learning machine reasoning software": "2026-12-13T07:03:18.459Z",
-    "role:amazon:career early engineer software": "2026-12-13T07:03:18.459Z",
-    "role:amazon:career development early engineer software": "2026-12-13T07:03:18.459Z",
     "role:amazon:career data early engineer": "2026-12-17T19:53:04.685Z",
-    "role:amazon:database development engineer software": "2026-12-13T07:03:18.459Z",
-    "role:amazon:career development early embedded engineer software systems": "2026-12-13T07:03:18.459Z",
-    "role:amazon:amazon career cloud dedicated development early engineer software": "2026-12-13T07:03:18.459Z",
-    "role:amazon:aws career deployed early engineer forward sde": "2026-12-13T07:03:18.459Z",
-    "role:amazon:career deployed early engineer forward software": "2026-12-13T07:03:18.459Z",
     "canonical:b57a26614d4fc429": "2026-12-18T19:54:03.072Z",
     "https://go.vansh.nyc/1E1": "2026-12-18T19:54:03.072Z",
     "role:micron technology:ai engineer innovation master research s": "2026-12-18T19:54:03.072Z",
@@ -14190,6 +14496,10 @@
     "role:nvidia:architect computer deep grad learning new": "2026-12-15T07:49:01.759Z",
     "canonical:668a45dff0c5ef4d": "2026-12-17T19:53:04.685Z",
     "role:nvidia:ai fundamental generative grad new research scientist": "2026-12-17T19:53:04.685Z",
+    "canonical:0e7a92877e84641b": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10629362/data-center-engineering-operations-technician-2027-internship-dceo": "2026-12-19T20:41:56.563Z",
+    "amazon:10629362": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10629362": "2026-12-19T20:41:56.563Z",
     "canonical:86bbf076c14b37f5": "2026-12-16T03:18:45.619Z",
     "https://amazon.jobs/en/jobs/10629217/2027-software-dev-engineer-intern-amman-jordan": "2026-12-16T03:18:45.619Z",
     "amazon:10629217": "2026-12-16T03:18:45.619Z",
@@ -14228,6 +14538,8 @@
     "role:nvidia:ai and autonomous grad new physical research scientist systems": "2026-12-19T13:42:01.434Z",
     "canonical:56c31b6123800bfa": "2026-12-18T08:44:56.587Z",
     "https://amazon.jobs/en/jobs/10631867/software-dev-engineer-intern": "2026-12-18T08:44:56.587Z",
+    "amazon:10631867": "2026-12-19T20:41:56.563Z",
+    "req:amazon:10631867": "2026-12-19T20:41:56.563Z",
     "canonical:6f70443277e0dc88": "2026-12-17T19:53:04.685Z",
     "https://go.vansh.nyc/1bI": "2026-12-17T19:53:04.685Z",
     "role:micron technology:engineer hbm intern system": "2026-12-17T19:53:04.685Z",
@@ -14260,14 +14572,9 @@
     "role:marvell:bs engineer intern software sram": "2026-12-17T19:53:04.685Z",
     "role:man group:6 cycle intern month off quant researcher systematic": "2026-12-17T19:53:04.685Z",
     "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821": "2026-12-19T07:49:14.768Z",
-    "canonical:a220d17786ab273e": "2026-12-19T17:54:31.331Z",
-    "https://explore.jobs.netflix.net/careers/job/790320171999": "2026-12-19T17:54:31.331Z",
-    "req:netflix:790320171999": "2026-12-19T17:54:31.331Z",
-    "role:netflix:and control edge intern internet measurement openconnect research traffic": "2026-12-19T17:54:31.331Z",
-    "canonical:1092e6f92104125e": "2026-12-19T17:54:31.331Z",
-    "https://explore.jobs.netflix.net/careers/job/790320138886": "2026-12-19T17:54:31.331Z",
-    "req:netflix:790320138886": "2026-12-19T17:54:31.331Z",
-    "role:netflix:algorithms and intern media systems video": "2026-12-19T17:54:31.331Z",
+    "canonical:60b7a2d4d8643bef": "2026-12-19T20:41:56.563Z",
+    "https://amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift": "2026-12-19T20:41:56.563Z",
+    "role:amazon:database dbs dev engineer intern redshift software": "2026-12-19T20:41:56.563Z",
     "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1": "2026-12-18T19:54:03.072Z",
     "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1": "2026-12-19T07:49:14.768Z",
     "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953": "2026-12-18T23:13:56.421Z",
@@ -15911,6 +16218,79 @@
       ]
     },
     {
+      "id": "canonical:a220d17786ab273e",
+      "title": "Internet Measurement Research Intern - OpenConnect Edge & Traffic Control,  Summer 2027",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320171999",
+      "location": "Los Gatos,California,United States of America",
+      "department": "Engineering",
+      "company": "Netflix",
+      "score": 75,
+      "scoreReasons": [
+        "SWE-aligned"
+      ]
+    },
+    {
+      "id": "canonical:1092e6f92104125e",
+      "title": "Video Algorithms & Media Systems Intern, Spring/Summer 2027",
+      "url": "https://explore.jobs.netflix.net/careers/job/790320138886",
+      "location": "Los Gatos,California,United States of America",
+      "department": "Engineering",
+      "company": "Netflix",
+      "score": 75,
+      "scoreReasons": [
+        "SWE-aligned"
+      ]
+    },
+    {
+      "id": "canonical:8069edc26799af13",
+      "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
+      "location": "Los Gatos,California,United States of America",
+      "department": "Engineering",
+      "company": "Netflix",
+      "aliases": [
+        "canonical:525d1954dcfadc3b"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:554682ba495d3b56",
+      "title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
+      "location": "Los Gatos,California,United States of America",
+      "department": "Engineering",
+      "company": "Netflix",
+      "aliases": [
+        "canonical:2f74139a34581645"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:08e23c82c640a609",
+      "title": "Software Engineer Intern - Summer 2027",
+      "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
+      "location": "Los Gatos,California,United States of America",
+      "department": "Engineering",
+      "company": "Netflix",
+      "aliases": [
+        "canonical:8a4f6dc3cea2ddd7",
+        "https://go.vansh.nyc/BN"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:da4471ae04ff885b",
       "title": "Intern [GIP] - Offensive Security Engineer",
       "url": "https://jobs.smartrecruiters.com/Grab/744000167800229",
@@ -17192,1306 +17572,6 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
-      ]
-    },
-    {
-      "id": "canonical:99ce2d9462259ff5",
-      "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027",
-      "url": "https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
-      "location": "Seattle",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:2109562e1aef48ff",
-        "https://go.vansh.nyc/10y",
-        "https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
-        "https://www.amazon.jobs/jobs/10593521/apply"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:60b7a2d4d8643bef",
-      "title": "Software Dev Engineer Internship, Database,  DBS Redshift",
-      "url": "https://amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift",
-      "location": "Berlin",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:0e7a92877e84641b",
-      "title": "Data Center Engineering Operations Technician - 2027 Internship, DCEO",
-      "url": "https://amazon.jobs/en/jobs/10629362/data-center-engineering-operations-technician-2027-internship-dceo",
-      "location": "Tel Aviv",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:bd205a40461f0a06",
-      "title": "(Physical) Security Specialist Intern -  2027 Internship",
-      "url": "https://amazon.jobs/en/jobs/10567818/physical-security-specialist-intern-2027-internship",
-      "location": "Paris",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:d4a821fdf65aef51",
-      "title": "(Physical) Security Specialist Intern -  2027 Internship",
-      "url": "https://amazon.jobs/en/jobs/10567769/physical-security-specialist-intern-2027-internship",
-      "location": "Zaragoza",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:c6574ff6415705b5",
-      "title": "(Physical) Security Specialist Intern -  2027 Internship",
-      "url": "https://amazon.jobs/en/jobs/10574402/physical-security-specialist-intern-2027-internship",
-      "location": "Riyadh",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:903745f89fe6bf8b",
-      "title": "Data Center Technician - 2027 Internship, Data Center Operations",
-      "url": "https://amazon.jobs/en/jobs/10581365/data-center-technician-2027-internship-data-center-operations",
-      "location": "Slough",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:2252d6bc46c47556",
-      "title": "(Physical) Security Specialist Intern - 2027 Internship",
-      "url": "https://amazon.jobs/en/jobs/10573267/physical-security-specialist-intern-2027-internship",
-      "location": "Frankfurt",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:feaae9662cdd6964",
-      "title": "2027 Software Dev Engineer Intern - Haifa, Israel",
-      "url": "https://amazon.jobs/en/jobs/10592105/2027-software-dev-engineer-intern-haifa-israel",
-      "location": "Haifa",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:5ea9b9ee33d8302f",
-      "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
-      "url": "https://amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel",
-      "location": "Tel Aviv",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:8993f1c4e4baec1e",
-      "title": "Data Center Engineering Operations - 2027 Internship",
-      "url": "https://amazon.jobs/en/jobs/10566414/data-center-engineering-operations-2027-internship",
-      "location": "Cape Town",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:b31ea49dfe5ba664",
-      "title": "Critical Infrastructure Engineer Intern, Fielding Engineering",
-      "url": "https://amazon.jobs/en/jobs/10616252/critical-infrastructure-engineer-intern-fielding-engineering",
-      "location": "Jakarta",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:11f816e6ddb37057",
-      "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
-      "url": "https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
-      "location": "Boston",
-      "department": "Data Science",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:e6cd66352e34d930",
-        "https://go.vansh.nyc/22V",
-        "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence"
-      ],
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:12e54a314a634b26",
-      "title": "Risk Specialist Intern 2027",
-      "url": "https://amazon.jobs/en/jobs/10621841/risk-specialist-intern-2027",
-      "location": "Amsterdam",
-      "department": "Systems, Quality, & Security Engineering",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:1a1b1656bf79d345",
-      "title": "Software Development Engineer Intern - Summer 2027 (CAN)",
-      "url": "https://amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can",
-      "location": "Vancouver",
-      "department": "Administrative Support",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:52e4f967667918ac",
-        "https://go.vansh.nyc/IN"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:26d827f717a0d884",
-      "title": "Software Development Engineer, Early Career - 2027 (CAN)",
-      "url": "https://amazon.jobs/en/jobs/10583004/software-development-engineer-early-career-2027-can",
-      "location": "Vancouver",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:527a7657667956db"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:90310ab3edd996b9",
-      "title": "Data Center Engineering Operations - 2027 Internship ",
-      "url": "https://amazon.jobs/en/jobs/10561488/data-center-engineering-operations-2027-internship",
-      "location": "Västerås",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:30312d00a0b344a0",
-      "title": "2027 Software Dev Engineer Intern (Embedded Systems) - UK",
-      "url": "https://amazon.jobs/en/jobs/10588998/2027-software-dev-engineer-intern-embedded-systems-uk",
-      "location": "London",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:45b3c787380c3685"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:1cc7b396059f8eaa",
-      "title": "Data Center Technician - 2027 Internship",
-      "url": "https://amazon.jobs/en/jobs/10573268/data-center-technician-2027-internship",
-      "location": "Riyadh",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:af99f3ab2ee8cd47",
-      "title": "2027 Software Dev Engineer Intern - Spain",
-      "url": "https://amazon.jobs/en/jobs/10555855/2027-software-dev-engineer-intern-spain",
-      "location": "Madrid",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:1f8668bfb3baa616",
-      "title": "2027 Software Dev Engineer Intern - Poland",
-      "url": "https://amazon.jobs/en/jobs/10555873/2027-software-dev-engineer-intern-poland",
-      "location": "Gdansk",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:cae133b923afdb01",
-      "title": "Data Center Technician - 2027 Internship ",
-      "url": "https://amazon.jobs/en/jobs/10567770/data-center-technician-2027-internship",
-      "location": "Zaragoza",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:4f5875e24ec2cbc3",
-      "title": "2027 Software Dev Engineer Intern - United Kingdom",
-      "url": "https://amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom",
-      "location": "London",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:adc34276cd1478cb"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:af4571d566e112d9",
-      "title": "2027 Software Dev Engineer Internship, AWS EC2",
-      "url": "https://amazon.jobs/en/jobs/10615428/2027-software-dev-engineer-internship-aws-ec2",
-      "location": "Berlin",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:3b9848d1def6a342",
-      "title": "Data Center Engineering Operations - 2027 Internship ",
-      "url": "https://amazon.jobs/en/jobs/10567712/data-center-engineering-operations-2027-internship",
-      "location": "Zaragoza",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:932e1598d8792b4a",
-      "title": "Data Center Engineering Operations - 2027 Internship ",
-      "url": "https://amazon.jobs/en/jobs/10573017/data-center-engineering-operations-2027-internship",
-      "location": "Milan",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:980728689231856e",
-      "title": "System Dev Engineer Internship 2027",
-      "url": "https://amazon.jobs/en/jobs/10535149/system-dev-engineer-internship-2027",
-      "location": "Cambridge",
-      "department": "Systems, Quality, & Security Engineering",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:135bdbd0a24dd3c1"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:84caeee9c26ac684",
-      "title": "Network Development Engineer Intern, 2027 Summer",
-      "url": "https://amazon.jobs/en/jobs/10590368/network-development-engineer-intern-2027-summer",
-      "location": "Seattle",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:327a3121ef341feb",
-      "title": "Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA)",
-      "url": "https://amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
-      "location": "Redmond",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:0d349a736127ca56",
-        "canonical:bd8aad76f100b2cc",
-        "https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
-        "https://www.amazon.jobs/jobs/10571374/apply"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:5e11e69c696c8a0a",
-      "title": "Security Engineer Internship – 2027 (US)",
-      "url": "https://amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us",
-      "location": "Seattle",
-      "department": "Systems, Quality, & Security Engineering",
-      "company": "Amazon",
-      "aliases": [
-        "https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:a70274df78c8939f",
-      "title": "Data Engineer Internship ",
-      "url": "https://amazon.jobs/en/jobs/10602219/data-engineer-internship",
-      "location": "London",
-      "department": "Business Intelligence",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:f6985cdb1a950219",
-      "title": "Systems Development Engineer, Early Career – 2027 (US)",
-      "url": "https://amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us",
-      "location": "Seattle",
-      "department": "Systems, Quality, & Security Engineering",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:00c6b7bb047ddda4",
-      "title": "Associate Engagement Manager Intern- National Security, AWS Professional Services",
-      "url": "https://amazon.jobs/en/jobs/10627155/associate-engagement-manager-intern-national-security-aws-professional-services",
-      "location": "Arlington",
-      "department": "Solutions Architect",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:ecd23547603eb6fd",
-      "title": "2027 Software Dev Engineer Intern - Edinburgh",
-      "url": "https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
-      "location": "Edinburgh",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:fe180d302666b629"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:a284cfd4bfec93f4",
-      "title": "Software Development Engineer Intern - Summer 2027 (USA)",
-      "url": "https://amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa",
-      "location": "Seattle",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:bed5bdf4cfb72900",
-        "https://amazon.jobs/en/jobs/10552937/software-development-engineer-internship-summer-2027-usa",
-        "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa",
-        "https://www.amazon.jobs/jobs/10552937/apply"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:144610a321c6f9a4",
-      "title": "Software Development Engineer, Early Career - 2027 (US)",
-      "url": "https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us",
-      "location": "Seattle",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:618d6d2d13a8b4cf"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:12efada6ef7c0666",
-      "title": "Forward Deployed Engineer, AWS SDE Early Career - (US Gov Cleared) 2027",
-      "url": "https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027",
-      "location": "Arlington",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:36a6ac974fb505a5"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:1d2472fbec4e876a",
-      "title": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027",
-      "url": "https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027",
-      "location": "New York City",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:c515fadacadbad9d"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:de2b905556b0d2a1",
-      "title": "Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA)",
-      "url": "https://amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
-      "location": "Seattle",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:30f71b3d8755d001",
-        "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
-        "https://www.amazon.jobs/jobs/10567914/apply"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:b2a3eecea3af3545",
-      "title": "Software Development Engineer (Embedded systems), Amazon Leo, Early Career - 2027 (US)",
-      "url": "https://amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us",
-      "location": "Redmond",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:5b227c7a3d651b93"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:fa11d3ea6e5c0c1b",
-      "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast",
-      "url": "https://amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
-      "location": "Umatilla",
-      "department": "Facilities, Maintenance, & Real Estate",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:c93da9f3e3bd598d",
-        "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:f3956da75dffc0f1",
-      "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
-      "url": "https://amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
-      "location": "Austin",
-      "department": "Facilities, Maintenance, & Real Estate",
-      "company": "Amazon",
-      "aliases": [
-        "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:d1d2420ff5dbea49",
-      "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - East",
-      "url": "https://amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east",
-      "location": "Herndon",
-      "department": "Facilities, Maintenance, & Real Estate",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:9c7b6088c1c23dec",
-        "https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:ab7961e216acbe14",
-      "title": "Software Development Engineer Intern - 2027, Shenzhen",
-      "url": "https://amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen",
-      "location": "Shenzhen",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:997303bf0d8655b0",
-      "title": "Software Development Engineer Intern - 2027, Shanghai",
-      "url": "https://amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai",
-      "location": "Shanghai",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:777d4c2d106b7186",
-      "title": "Software Development Engineer, Amazon Dedicated Cloud, Early Career - 2026, Amazon Dedicated Cloud (ADC)",
-      "url": "https://amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc",
-      "location": "Seattle",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "amazon:10601956",
-        "canonical:08f308b97180a618",
-        "canonical:d802878babcfd90a",
-        "https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc",
-        "req:amazon:10601956"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:b45f34a3677e0dda",
-      "title": "Associate Delivery Consultant Intern, National Security, AWS Professional Services",
-      "url": "https://amazon.jobs/en/jobs/10585775/associate-delivery-consultant-intern-national-security-aws-professional-services",
-      "location": "Arlington",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:8278d5525ff259fc",
-      "title": "Robotics - System Admin Engineer Intern 2027",
-      "url": "https://amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027",
-      "location": "Austin",
-      "department": "Administrative Support",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:541df5e1168e786f",
-      "title": "Data Engineer Intern",
-      "url": "https://amazon.jobs/en/jobs/10619929/data-engineer-intern",
-      "location": "Tel Aviv",
-      "department": "Business Intelligence",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:881cbc6d8b72a5c4",
-      "title": "2027 Data Center Engineering Operations Technician Intern,  Data Center Engineering Operations",
-      "url": "https://amazon.jobs/en/jobs/10618961/2027-data-center-engineering-operations-technician-intern-data-center-engineering-operations",
-      "location": "Paris",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:9b4fb4607495fdad",
-      "title": "Data Center Engineering Operations Intern, AWS Infrastructure Operations",
-      "url": "https://amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations",
-      "location": "Kuala Lumpur",
-      "department": "Administrative Support",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:91aae32e4f9e5fb9",
-      "title": "【Class of 2028 & 2029 | Internship】Software Development Engineer, Amazon International Stores",
-      "url": "https://amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineer-amazon-international-stores",
-      "location": "Tokyo",
-      "department": "Systems, Quality, & Security Engineering",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:52bbd28a9c5a650c",
-      "title": "【Class of 2029 | Internship】Business Developer Intern, AWS Data Center",
-      "url": "https://amazon.jobs/en/jobs/10616206/class-of-2029-internship-business-developer-intern-aws-data-center",
-      "location": "Tokyo",
-      "department": "Facilities, Maintenance, & Real Estate",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:5d6272bc25029f12",
-      "title": "Data Center Operations Tech Intern",
-      "url": "https://amazon.jobs/en/jobs/10617526/data-center-operations-tech-intern",
-      "location": "Kuala Lumpur",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:5fef0d98d7878363",
-      "title": "Software Dev Engineer Intern",
-      "url": "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
-      "location": "San Jose",
-      "department": "Administrative Support",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:44747c200989da6c"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:82db1a861b3d5787",
-      "title": "Software Development Engineer Intern - 2027, Beijing",
-      "url": "https://amazon.jobs/en/jobs/10612415/software-development-engineer-intern-2027-beijing",
-      "location": "Beijing",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:82e7224c7c7bdcff",
-      "title": "2027 Software Dev Engineer Intern - Germany",
-      "url": "https://amazon.jobs/en/jobs/10554701/2027-software-dev-engineer-intern-germany",
-      "location": "Berlin",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:d12834bfabb2bc5d",
-      "title": "Cloud Support Associate Internship - April 2027 start, Support Engineering",
-      "url": "https://amazon.jobs/en/jobs/10567711/cloud-support-associate-internship-april-2027-start-support-engineering",
-      "location": "Dublin",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:7db20ea52a04e3b1",
-      "title": "Front-End Engineer Internship – 2027 (US)",
-      "url": "https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
-      "location": "Seattle",
-      "department": "Systems, Quality, & Security Engineering",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:3308d0b63706f499",
-        "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
-        "https://www.amazon.jobs/jobs/10609992/apply"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:0803fe72d48ae1ee",
-      "title": "Data Center Infra Engineer  - 2027 Internship ",
-      "url": "https://amazon.jobs/en/jobs/10612531/data-center-infra-engineer-2027-internship",
-      "location": "Dubai",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:2d8fe13fcdcfb653",
-      "title": "Data Center Technician - 2027 Internship",
-      "url": "https://amazon.jobs/en/jobs/10574530/data-center-technician-2027-internship",
-      "location": "Dubai",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:19fc29d7859a6732",
-      "title": "Data Center Engineering Operations - 2027 Internship , DCEO ",
-      "url": "https://amazon.jobs/en/jobs/10574531/data-center-engineering-operations-2027-internship-dceo",
-      "location": "Dubai",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:de3e452db3629735",
-      "title": "(Physical) Security Specialist Intern -  2027 Internship",
-      "url": "https://amazon.jobs/en/jobs/10573018/physical-security-specialist-intern-2027-internship",
-      "location": "Milan",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:35628a0f39cbe416",
-      "title": "Data Center Technician - 2027 Internship ",
-      "url": "https://amazon.jobs/en/jobs/10567698/data-center-technician-2027-internship",
-      "location": "Milan",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:b651ccc4a9d63cd5",
-      "title": "Data Center Engineering Operations - 2027 Internship ",
-      "url": "https://amazon.jobs/en/jobs/10573069/data-center-engineering-operations-2027-internship",
-      "location": "Riyadh",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:2975a735d72da31f",
-      "title": "(Physical) Security Specialist Intern - 2027 Internship, DUB West",
-      "url": "https://amazon.jobs/en/jobs/10576777/physical-security-specialist-intern-2027-internship-dub-west",
-      "location": "Dublin",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:76c7c02378357a11",
-      "title": "(Physical) Security Specialist Intern - 2027 Internship, DC Security",
-      "url": "https://amazon.jobs/en/jobs/10577611/physical-security-specialist-intern-2027-internship-dc-security",
-      "location": "London",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:f4582a5f92c25bcc",
-      "title": "Data Center Engineering Operations Technician - 2027 Internship, DCEO",
-      "url": "https://amazon.jobs/en/jobs/10570218/data-center-engineering-operations-technician-2027-internship-dceo",
-      "location": "Frankfurt",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:988052273ea6768c",
-      "title": "Data Center Engineering Operations Technician - 2027 Internship, DCEO",
-      "url": "https://amazon.jobs/en/jobs/10576974/data-center-engineering-operations-technician-2027-internship-dceo",
-      "location": "Hemel Hempstead",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:0fe7574d4e0835a8",
-      "title": "Software Development Engineer (Embedded Systems) Early Career - 2027 (US)",
-      "url": "https://amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us",
-      "location": "Seattle",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:da92bd395affeb33"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:45a6296b823e8190",
-      "title": "Robotics - Applied Scientist II Intern / Co-op - 2027 (Robotics, Perception, Manipulation, Locomotion, Planning, HRI and more), Amazon Development Center Taiwan",
-      "url": "https://amazon.jobs/en/jobs/10599510/robotics-applied-scientist-ii-intern-co-op-2027-robotics-perception-manipulation-locomotion-planning-hri-and-more-amazon-development-center-taiwan",
-      "location": "Hsinchu City",
-      "department": "Applied Science",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:e9279bf011e2df00",
-      "title": "2027 Software Dev Engineer Intern (Machine Learning) - UK",
-      "url": "https://amazon.jobs/en/jobs/10588762/2027-software-dev-engineer-intern-machine-learning-uk",
-      "location": "London",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:8b208dd9b3d0b5d4"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:bd28c45f55188198",
-      "title": "Cloud Support Associate Internship - April 2027 start, Support Engineering",
-      "url": "https://amazon.jobs/en/jobs/10567708/cloud-support-associate-internship-april-2027-start-support-engineering",
-      "location": "Cape Town",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:a0cbbe411dc9bb25",
-      "title": "2027 Software Dev Engineer Intern - Luxembourg",
-      "url": "https://amazon.jobs/en/jobs/10554706/2027-software-dev-engineer-intern-luxembourg",
-      "location": "Luxembourg",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:ec33eff1eef8c47d",
-      "title": "Data Engineer Internship ",
-      "url": "https://amazon.jobs/en/jobs/10602204/data-engineer-internship",
-      "location": "Luxembourg",
-      "department": "Business Intelligence",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:2ef8fc4f768e1b05",
-      "title": "Software Development Engineer Intern, AWS Database - 2027 (US)",
-      "url": "https://amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us",
-      "location": "Seattle",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:a24d03dc9a9962b1",
-        "https://go.vansh.nyc/gJ",
-        "https://www.amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us",
-        "https://www.amazon.jobs/jobs/10565667/apply"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:7e1c2c5d5de1c281",
-      "title": "Data Center Infrastructure Engineering Intern, Colocation Regional Engineering",
-      "url": "https://amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering",
-      "location": "Singapore",
-      "department": "Administrative Support",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:ae5060ffca2fb2c5",
-      "title": "Software Development Engineer, Amazon Leo, Early Career - 2027 (US)",
-      "url": "https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us",
-      "location": "Redmond",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:f173fb6710d21069"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:a7d8fc50d6d00943",
-      "title": "Software Development Engineer Intern - Summer 2027 (USA) , Amazon Dedicated Cloud (ADC)",
-      "url": "https://amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc",
-      "location": "Seattle",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:8f584eddce13a9ef",
-        "https://www.amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc",
-        "https://www.amazon.jobs/jobs/10559746/apply"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:26bcec26552c1f62",
-      "title": "2027 Software Dev Engineer Intern - ZAF",
-      "url": "https://amazon.jobs/en/jobs/10576864/2027-software-dev-engineer-intern-zaf",
-      "location": "Cape Town",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:db9642ab255614c7",
-      "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
-      "url": "https://amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us",
-      "location": "Seattle",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:09d8c55913397c07"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:40f675b7d2c04fd2",
-      "title": "Software Development Engineer, Amazon Leo, Early Career - 2026",
-      "url": "https://amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026",
-      "location": "Redmond",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:e1e5d825608a57bb"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:2a3d3d7ab6b9c38e",
-      "title": "Control Engineer Intern, AWS Data Center Controls Deployment & Services team",
-      "url": "https://amazon.jobs/en/jobs/10579407/control-engineer-intern-aws-data-center-controls-deployment-services-team",
-      "location": "Singapore",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:05a06450f673ae60",
-      "title": "Software Development Engineer Intern, Amazon Leo - Summer 2027 (USA)",
-      "url": "https://amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
-      "location": "Redmond",
-      "department": "Software Development",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:82702ee71b0c9e3a",
-        "canonical:b86b0883387c6adf",
-        "https://www.amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
-        "https://www.amazon.jobs/jobs/10587999/apply"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:25238797d71e222b",
-      "title": "Data Engineer Internship - 2027 (US)",
-      "url": "https://amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us",
-      "location": "Seattle",
-      "department": "Operations, IT, & Support Engineering",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:25a4ab0507e3ddcc",
-        "https://go.vansh.nyc/G7",
-        "https://www.amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:f56d375e89ffdac2",
-      "title": "2027 Software Dev Engineer Intern - Netherlands",
-      "url": "https://amazon.jobs/en/jobs/10568017/2027-software-dev-engineer-intern-netherlands",
-      "location": "Amsterdam",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:cdd94c56950c8d4f",
-      "title": "2027 Software Dev Engineer Intern",
-      "url": "https://amazon.jobs/en/jobs/10418355/2027-software-dev-engineer-intern",
-      "location": "Dublin",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:18df1234f30c853c",
-      "title": "2027 Data Science Internship - United States, PhD or Masters Student",
-      "url": "https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student",
-      "location": "Seattle",
-      "department": "Data Science",
-      "company": "Amazon",
-      "aliases": [
-        "canonical:9328d71e0c05a4fb"
-      ],
-      "score": 75,
-      "scoreReasons": [
-        "SWE-aligned"
-      ]
-    },
-    {
-      "id": "canonical:22b0039bb659c527",
-      "title": "软件开发工程师, 上海, (New graduate or Entry-level Engineer, 0-2 Years)",
-      "url": "https://amazon.jobs/en/jobs/10510140/new-graduate-or-entry-level-engineer-0-2-years",
-      "location": "Shanghai",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 91,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad"
-      ]
-    },
-    {
-      "id": "canonical:35622f06b328b842",
-      "title": "Software Development Engineer, Early Career - 2027, Shanghai",
-      "url": "https://amazon.jobs/en/jobs/10496564/software-development-engineer-early-career-2027-shanghai",
-      "location": "Shanghai",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:7821da087a146895",
-      "title": "Software Development Engineer, Early Career - 2027, Beijing",
-      "url": "https://amazon.jobs/en/jobs/10493864/software-development-engineer-early-career-2027-beijing",
-      "location": "Beijing",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:e529b51d5a59d5ff",
-      "title": "软件开发工程师, (New graduate or Entry-level Engineer, 0-2 Years)",
-      "url": "https://amazon.jobs/en/jobs/10399403/new-graduate-or-entry-level-engineer-0-2-years",
-      "location": "Beijing",
-      "department": "Software Development",
-      "company": "Amazon",
-      "score": 91,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role",
-        "new grad"
       ]
     },
     {
@@ -25065,6 +24145,40 @@
       ]
     },
     {
+      "id": "canonical:bed5bdf4cfb72900",
+      "title": "Software Development Engineer Intern - Summer",
+      "url": "https://amazon.jobs/en/jobs/10552937/software-development-engineer-internship-summer-2027-usa",
+      "location": "Seattle, WA / Arlington County, Arlington, VA",
+      "department": "Software",
+      "company": "Amazon",
+      "aliases": [
+        "canonical:a284cfd4bfec93f4",
+        "https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa",
+        "https://www.amazon.jobs/jobs/10552937/apply"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:52e4f967667918ac",
+      "title": "Software Development Engineer Intern - Summer 2027",
+      "url": "https://amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can",
+      "location": "Vancouver, BC, Canada",
+      "department": "Software",
+      "company": "Amazon",
+      "aliases": [
+        "https://go.vansh.nyc/IN"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:8a7c374fc468d254",
       "title": "Machine Learning Intern",
       "url": "https://campus-americas.icims.com/jobs/26268/machine-learning-intern%2c-2027-summer-u.s./job",
@@ -25192,6 +24306,24 @@
       ]
     },
     {
+      "id": "canonical:8f584eddce13a9ef",
+      "title": "Software Engineer Intern",
+      "url": "https://amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc",
+      "location": "Seattle, WA / Jessup, MD / Arlington County, Arlington, VA / Denver, CO",
+      "department": "Software",
+      "company": "Amazon",
+      "aliases": [
+        "canonical:a7d8fc50d6d00943",
+        "https://www.amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc",
+        "https://www.amazon.jobs/jobs/10559746/apply"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:3202a83d4c7e1335",
       "title": "Business Intelligence Engineer Intern",
       "url": "https://amazon.jobs/en/jobs/10567687/business-intelligence-intern-london",
@@ -25253,6 +24385,24 @@
       ]
     },
     {
+      "id": "canonical:bd8aad76f100b2cc",
+      "title": "Software Engineer Intern - Embedded Systems",
+      "url": "https://amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
+      "location": "Redmond, WA / Northridge, LA",
+      "department": "Hardware",
+      "company": "Amazon",
+      "aliases": [
+        "canonical:0d349a736127ca56",
+        "https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
+        "https://www.amazon.jobs/jobs/10571374/apply"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:f4406e5f3c78ae43",
       "title": "Firmware Engineer Intern",
       "url": "https://job-boards.greenhouse.io/figureai/jobs/4601309006",
@@ -25304,6 +24454,24 @@
       "location": "Seattle, WA",
       "department": "AI/ML/Data",
       "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:25a4ab0507e3ddcc",
+      "title": "Data Engineer Intern",
+      "url": "https://amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us",
+      "location": "Seattle, WA",
+      "department": "AI/ML/Data",
+      "company": "Amazon",
+      "aliases": [
+        "canonical:25238797d71e222b",
+        "https://go.vansh.nyc/G7",
+        "https://www.amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us"
+      ],
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -25444,23 +24612,6 @@
       ]
     },
     {
-      "id": "canonical:8a4f6dc3cea2ddd7",
-      "title": "Software Engineer Intern",
-      "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
-      "location": "LA / Los Gatos, CA",
-      "department": "Software",
-      "company": "Netflix",
-      "aliases": [
-        "canonical:08e23c82c640a609",
-        "https://go.vansh.nyc/BN"
-      ],
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
       "id": "canonical:6561384d8e53186d",
       "title": "Research Intern - Machine Learning for Biology and Healthcare",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
@@ -25586,6 +24737,19 @@
       "aliases": [
         "https://go.vansh.nyc/aQ"
       ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:adc34276cd1478cb",
+      "title": "Software Developer Intern",
+      "url": "https://amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom",
+      "location": "London, UK / Edinburgh, UK / Bristol, UK / Cambridge, UK",
+      "department": "Software",
+      "company": "Amazon",
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -25753,6 +24917,19 @@
       ]
     },
     {
+      "id": "canonical:9328d71e0c05a4fb",
+      "title": "Data Science Intern",
+      "url": "https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student",
+      "location": "Seattle, WA",
+      "department": "AI/ML/Data",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:3bceb8389b7c6223",
       "title": "Applied Science Intern - Recommender Systems/ Information Retrieval - Machine Learning",
       "url": "https://amazon.jobs/en/jobs/10564598/2027-applied-science-internship-recommender-systems-information-retrieval-machine-learning-united-states-phd-student-science-recruiting",
@@ -25792,12 +24969,67 @@
       ]
     },
     {
+      "id": "canonical:a24d03dc9a9962b1",
+      "title": "Software Engineer Intern - AWS Database",
+      "url": "https://amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us",
+      "location": "United States",
+      "department": "Software",
+      "company": "Amazon",
+      "aliases": [
+        "canonical:2ef8fc4f768e1b05",
+        "https://go.vansh.nyc/gJ",
+        "https://www.amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us",
+        "https://www.amazon.jobs/jobs/10565667/apply"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:35c9c7e17e1d3654",
       "title": "Applied Scientist Intern - Reinforcement Learning & Optimization - Machine Learning",
       "url": "https://amazon.jobs/en/jobs/10564597/2027-applied-science-internship-reinforcement-learning-optimization-machine-learning-united-states-phd-student-science-recruiting",
       "location": "Palo Alto, CA / Boston, MA / Seattle, WA / Santa Clara, CA / Arlington County, Arlington, VA / NYC / Bellevue, WA / San Diego, CA",
       "department": "AI/ML/Data",
       "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:30f71b3d8755d001",
+      "title": "Software Engineer Intern - Embedded Systems",
+      "url": "https://amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
+      "location": "United States",
+      "department": "Hardware",
+      "company": "Amazon",
+      "aliases": [
+        "canonical:de2b905556b0d2a1",
+        "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
+        "https://www.amazon.jobs/jobs/10567914/apply"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:b86b0883387c6adf",
+      "title": "Software Engineer Intern",
+      "url": "https://amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
+      "location": "Redmond, WA",
+      "department": "Software",
+      "company": "Amazon",
+      "aliases": [
+        "canonical:82702ee71b0c9e3a",
+        "https://www.amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
+        "https://www.amazon.jobs/jobs/10587999/apply"
+      ],
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -25847,6 +25079,32 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:45b3c787380c3685",
+      "title": "Software Engineer Intern - Embedded Systems",
+      "url": "https://amazon.jobs/en/jobs/10588998/2027-software-dev-engineer-intern-embedded-systems-uk",
+      "location": "United Kingdom",
+      "department": "Hardware",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:8b208dd9b3d0b5d4",
+      "title": "Software Developer Intern - Machine Learning",
+      "url": "https://amazon.jobs/en/jobs/10588762/2027-software-dev-engineer-intern-machine-learning-uk",
+      "location": "United Kingdom",
+      "department": "Software",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
       ]
     },
     {
@@ -26296,6 +25554,19 @@
       ]
     },
     {
+      "id": "canonical:a70274df78c8939f",
+      "title": "Data Engineer Intern",
+      "url": "https://amazon.jobs/en/jobs/10602219/data-engineer-internship",
+      "location": "London, UK",
+      "department": "AI/ML/Data",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:31eaa90683ab95e5",
       "title": "Machine Learning Engineer Intern",
       "url": "https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771",
@@ -26623,6 +25894,24 @@
       ]
     },
     {
+      "id": "canonical:3308d0b63706f499",
+      "title": "Front-End Engineer Intern",
+      "url": "https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
+      "location": "Seattle, WA / Chicago, IL / Bellevue, WA",
+      "department": "Software",
+      "company": "Amazon",
+      "aliases": [
+        "canonical:7db20ea52a04e3b1",
+        "https://www.amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
+        "https://www.amazon.jobs/jobs/10609992/apply"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:c0c99a066785bdc2",
       "title": "Research Intern - Machine Learning for Biology and Healthcare",
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
@@ -26718,6 +26007,19 @@
       ]
     },
     {
+      "id": "canonical:44747c200989da6c",
+      "title": "Software Developer Engineer Intern",
+      "url": "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
+      "location": "San Jose, CA / San José Province, San José, Costa Rica",
+      "department": "Software",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:e4dd86957aaab155",
       "title": "Software Engineer Intern - CIS",
       "url": "https://jobs.bytedance.com/en/position/7713877957139810613/detail",
@@ -26793,32 +26095,6 @@
       "location": "Somerville, MA",
       "department": "Software",
       "company": "Formlabs",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:2f74139a34581645",
-      "title": "Machine Learning/Artificial Intelligence Scientist Intern",
-      "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
-      "location": "LA / Los Gatos, CA / NYC",
-      "department": "AI/ML/Data",
-      "company": "Netflix",
-      "score": 85,
-      "scoreReasons": [
-        "SWE-aligned",
-        "high-signal role"
-      ]
-    },
-    {
-      "id": "canonical:525d1954dcfadc3b",
-      "title": "Machine Learning Engineer Intern",
-      "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
-      "location": "LA / Los Gatos, CA / NYC",
-      "department": "AI/ML/Data",
-      "company": "Netflix",
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -26981,6 +26257,19 @@
       ]
     },
     {
+      "id": "canonical:fe180d302666b629",
+      "title": "Software Development Engineer Intern",
+      "url": "https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
+      "location": "Edinburgh, UK",
+      "department": "Software",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:7eb92729b072341f",
       "title": "Research Scientist Intern-E-commerce Recommendation - LLM Applications",
       "url": "https://lifeattiktok.com/search/7629188397976586501",
@@ -27103,6 +26392,19 @@
       ]
     },
     {
+      "id": "canonical:135bdbd0a24dd3c1",
+      "title": "Systems Development Engineer Intern",
+      "url": "https://amazon.jobs/en/jobs/10535149/system-dev-engineer-internship-2027",
+      "location": "Cambridge, UK",
+      "department": "AI/ML/Data",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:d46d1a85523026e0",
       "title": "AI Engineering Intern",
       "url": "https://synopsys.avature.net/careers/JobDetail/20043",
@@ -27167,6 +26469,24 @@
       "company": "TikTok",
       "aliases": [
         "https://go.vansh.nyc/22F"
+      ],
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:e6cd66352e34d930",
+      "title": "NLP Engineer Intern - Artificial General Intelligence",
+      "url": "https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+      "location": "Boston, MA",
+      "department": "AI/ML/Data",
+      "company": "Amazon",
+      "aliases": [
+        "canonical:11f816e6ddb37057",
+        "https://go.vansh.nyc/22V",
+        "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence"
       ],
       "score": 85,
       "scoreReasons": [
@@ -28348,6 +27668,25 @@
       "location": "Austin, TX",
       "department": "",
       "company": "NVIDIA",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:2109562e1aef48ff",
+      "title": "Software Engineer Intern - Machine Learning/Automated Reasoning",
+      "url": "https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
+      "location": "Boston, MA / Seattle, WA / Austin, TX / Irvine, CA / Arlington County, Arlington, VA / NYC / Bellevue, WA / Sunnyvale, CA / San Diego, CA",
+      "department": "Software",
+      "company": "Amazon",
+      "aliases": [
+        "canonical:99ce2d9462259ff5",
+        "https://go.vansh.nyc/10y",
+        "https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
+        "https://www.amazon.jobs/jobs/10593521/apply"
+      ],
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -32514,6 +31853,19 @@
       ]
     },
     {
+      "id": "canonical:e1e5d825608a57bb",
+      "title": "Software Development Engineer - Amazon Leo",
+      "url": "https://amazon.jobs/en/jobs/10513110/software-development-engineer-amazon-leo-early-career-2026",
+      "location": "Redmond, WA / Northridge, LA",
+      "department": "Software",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:2e5fcbe61f674322",
       "title": "Machine Learning Engineer Graduate - E-Commerce Risk Control - PhD",
       "url": "https://jobs.bytedance.com/en/position/7675473897004861749/detail",
@@ -33297,6 +32649,19 @@
       ]
     },
     {
+      "id": "canonical:08f308b97180a618",
+      "title": "Software Development Engineer – Early Career - Amazon Dedicated Cloud - ADC",
+      "url": "https://amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc",
+      "location": "Seattle, WA / Jessup, MD / Arlington County, Arlington, VA / Denver, CO / Herndon, VA",
+      "department": "Software",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:a911e3bbe585612f",
       "title": "Mission Software Engineer - Undersea Reconnaissance & Strike",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5226471007",
@@ -33755,6 +33120,19 @@
       ]
     },
     {
+      "id": "canonical:618d6d2d13a8b4cf",
+      "title": "Software Engineer – Early Career",
+      "url": "https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us",
+      "location": "Madison, WI / Boston, MA / Seattle, WA / Austin, TX / Detroit, MI / Santa Clara, CA / Arlington County, Arlington, VA / Minneapolis, MN / Denver, CO",
+      "department": "Software",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:33d9f506279113cf",
       "title": "AI Engineer",
       "url": "https://job-boards.greenhouse.io/schonfeld/jobs/7843962",
@@ -33866,6 +33244,19 @@
       "title": "System Development Engineer - Region Reliability Engineering",
       "url": "https://amazon.jobs/en/jobs/10550753/system-development-engineer-region-reliability-engineering",
       "location": "Denver, CO",
+      "department": "Software",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:527a7657667956db",
+      "title": "Software Development Engineer – Early Career",
+      "url": "https://amazon.jobs/en/jobs/10583004/software-development-engineer-early-career-2027-can",
+      "location": "Vancouver, BC, Canada",
       "department": "Software",
       "company": "Amazon",
       "score": 85,
@@ -34092,6 +33483,19 @@
       ]
     },
     {
+      "id": "canonical:09d8c55913397c07",
+      "title": "Software Development Engineer - Database",
+      "url": "https://amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us",
+      "location": "Boston, MA / Seattle, WA / Austin, TX / Redmond, WA / East Palo Alto, CA",
+      "department": "Software",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:b3d8f29776698e6f",
       "title": "Cellular Power Optimization Software Engineer - Wireless Technologies & Ecosystems",
       "url": "https://jobs.apple.com/en-us/details/200692907",
@@ -34120,6 +33524,19 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:da92bd395affeb33",
+      "title": "Software Development Engineer – Early Career - Embedded Systems",
+      "url": "https://amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us",
+      "location": "Seattle, WA / Cupertino, CA / United States",
+      "department": "Hardware",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
       ]
     },
     {
@@ -34183,6 +33600,32 @@
       "location": "Canada",
       "department": "AI/ML/Data",
       "company": "Atlassian",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:5b227c7a3d651b93",
+      "title": "Software Development Engineer – Early Career - Embedded Systems",
+      "url": "https://amazon.jobs/en/jobs/10598021/software-development-engineer-embedded-systems-amazon-leo-early-career-2027-us",
+      "location": "Redmond, WA / Northridge, LA",
+      "department": "Hardware",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:f173fb6710d21069",
+      "title": "Software Development Engineer – Early Career",
+      "url": "https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us",
+      "location": "Redmond, WA",
+      "department": "Software",
+      "company": "Amazon",
       "score": 85,
       "scoreReasons": [
         "SWE-aligned",
@@ -34331,6 +33774,19 @@
         "high-signal role",
         "new grad",
         "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:d802878babcfd90a",
+      "title": "Software Development Engineer Early Career - Amazon Dedicated Cloud",
+      "url": "https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc",
+      "location": "Seattle, WA / Jessup, MD / Arlington County, Arlington, VA / Denver, CO / Herndon, VA",
+      "department": "Software",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
       ]
     },
     {
@@ -35116,6 +34572,32 @@
         "SWE-aligned",
         "high-signal role",
         "new grad"
+      ]
+    },
+    {
+      "id": "canonical:c515fadacadbad9d",
+      "title": "Forward Deployed Engineer - AWS SDE Early Career",
+      "url": "https://amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027",
+      "location": "Boston, MA / Seattle, WA / East Palo Alto, CA / NYC",
+      "department": "Software",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:36a6ac974fb505a5",
+      "title": "Forward Deployed Engineer – Software Engineer Early Career",
+      "url": "https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027",
+      "location": "Seattle, WA / Arlington County, Arlington, VA",
+      "department": "Software",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
       ]
     },
     {
@@ -40247,6 +39729,32 @@
       ]
     },
     {
+      "id": "canonical:c93da9f3e3bd598d",
+      "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast",
+      "url": "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
+      "location": "Umatilla, Oregon, USA",
+      "department": "Data & ML/AI / Summer 2027",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
+      "id": "canonical:9c7b6088c1c23dec",
+      "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - East",
+      "url": "https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east",
+      "location": "Herndon, Virginia, USA",
+      "department": "Data & ML/AI / Summer 2027",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:abfb71c1ca5f42f3",
       "title": "AI Engineering Intern, Operational Safety [Summer 2027]",
       "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
@@ -40258,6 +39766,19 @@
         "SWE-aligned",
         "high-signal role",
         "direct ATS"
+      ]
+    },
+    {
+      "id": "canonical:f3956da75dffc0f1",
+      "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
+      "url": "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
+      "location": "Austin, Texas, USA",
+      "department": "Data & ML/AI / Summer 2027",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
       ]
     },
     {
@@ -40289,6 +39810,19 @@
       ]
     },
     {
+      "id": "canonical:5e11e69c696c8a0a",
+      "title": "Security Engineer Internship – 2027 (US)",
+      "url": "https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us",
+      "location": "Seattle, Washington, USA",
+      "department": "Security / Summer 2027",
+      "company": "Amazon",
+      "score": 85,
+      "scoreReasons": [
+        "SWE-aligned",
+        "high-signal role"
+      ]
+    },
+    {
       "id": "canonical:d1299831c12f4c9d",
       "title": "Software Engineering Intern (HIL) - Spring/Summer 2027",
       "url": "https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b",
@@ -40313,10 +39847,6 @@
       "message": "timed out after 90000ms"
     },
     {
-      "company": "Netflix",
-      "message": "webview netflix: netflix: start 0 — 10 of 111\nnetflix: start 10 — 10 of 111\n31 | \n32 | async function fetchPage(start: number): Promise<EightfoldResponse> {\n33 |   const params = new URLSearchParams({ domain: DOMAIN, start: String(start), num: String(PAGE_SIZE), sort_by: \"relevance\" });\n34 |   for (const t of TEAMS) params.append(\"Teams\", t);\n35 |   const res = await fetch(`${HOST}/api/apply/v2/jobs?${params}`, { headers: { Accept: \"application/json\" } });\n36 |   if (!res.ok) throw new Error(`netflix: HTTP ${res.status} at start=${start}`);\n                              ^\nerror: netflix: HTTP 429 at start=20\n      at fetchPage (/home/runner/work/hiremepls/hiremepls/scripts/webview/netflix.ts:36:26)\n      at async main (/home/runner/work/hiremepls/hiremepls/scripts/webview/netflix.ts:47:24)"
-    },
-    {
       "company": "Microsoft",
       "message": "timed out after 90000ms"
     },
@@ -40331,6 +39861,10 @@
     {
       "company": "Wayve",
       "message": "greenhouse wayve: HTTP 404"
+    },
+    {
+      "company": "Amazon",
+      "message": "amazon: HTTP 503"
     },
     {
       "company": "xAI",
