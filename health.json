@@ -1,131 +1,126 @@
 {
   "Old Mission": {
-    "consecutiveFailures": 209,
+    "consecutiveFailures": 210,
     "lastError": "greenhouse oldmissioncapital: HTTP 404",
     "alerted": true
   },
   "Susquehanna (SIG)": {
-    "consecutiveFailures": 7,
-    "lastError": "timed out after 90000ms",
-    "alerted": true
-  },
-  "Microsoft": {
-    "consecutiveFailures": 3,
+    "consecutiveFailures": 8,
     "lastError": "timed out after 90000ms",
     "alerted": true
   },
   "Mistral": {
-    "consecutiveFailures": 134,
+    "consecutiveFailures": 135,
     "lastError": "lever mistral: HTTP 404",
     "alerted": true
   },
   "DeepMind": {
-    "consecutiveFailures": 478,
+    "consecutiveFailures": 479,
     "lastError": "greenhouse deepmind: HTTP 404",
     "alerted": true
   },
   "Wayve": {
-    "consecutiveFailures": 315,
+    "consecutiveFailures": 316,
     "lastError": "greenhouse wayve: HTTP 404",
     "alerted": true
   },
   "xAI": {
-    "consecutiveFailures": 41,
+    "consecutiveFailures": 42,
     "lastError": "greenhouse xai: HTTP 404",
     "alerted": true
   },
   "HubSpot": {
-    "consecutiveFailures": 291,
+    "consecutiveFailures": 292,
     "lastError": "greenhouse hubspot: HTTP 404",
     "alerted": true
   },
   "Cribl": {
-    "consecutiveFailures": 26,
+    "consecutiveFailures": 27,
     "lastError": "greenhouse cribl: HTTP 404",
     "alerted": true
   },
   "Postman": {
-    "consecutiveFailures": 406,
+    "consecutiveFailures": 407,
     "lastError": "greenhouse postman: HTTP 404",
     "alerted": true
   },
   "Chroma": {
-    "consecutiveFailures": 40,
+    "consecutiveFailures": 41,
     "lastError": "ashby trychroma: HTTP 404",
     "alerted": true
   },
   "World Labs": {
-    "consecutiveFailures": 440,
+    "consecutiveFailures": 441,
     "lastError": "greenhouse worldlabs: HTTP 404",
     "alerted": true
   },
   "Scalable Capital": {
-    "consecutiveFailures": 278,
+    "consecutiveFailures": 279,
     "lastError": "personio scalablecapital: HTTP 404",
     "alerted": true
   },
   "Trade Republic": {
-    "consecutiveFailures": 278,
+    "consecutiveFailures": 279,
     "lastError": "personio traderepublic: HTTP 404",
     "alerted": true
   },
   "Deepset": {
-    "consecutiveFailures": 278,
+    "consecutiveFailures": 279,
     "lastError": "personio deepset: HTTP 404",
     "alerted": true
   },
   "LayerZero Labs": {
-    "consecutiveFailures": 14,
+    "consecutiveFailures": 15,
     "lastError": "greenhouse layerzerolabs: HTTP 404",
     "alerted": true
   },
   "Axiom": {
-    "consecutiveFailures": 59,
+    "consecutiveFailures": 60,
     "lastError": "ashby axiom: HTTP 404",
     "alerted": true
   },
   "Ventuals": {
-    "consecutiveFailures": 173,
+    "consecutiveFailures": 174,
     "lastError": "ashby ventuals: HTTP 404",
     "alerted": true
   },
   "Browserbase": {
-    "consecutiveFailures": 86,
+    "consecutiveFailures": 87,
     "lastError": "ashby browserbase: HTTP 404",
     "alerted": true
   },
   "Hex": {
-    "consecutiveFailures": 311,
+    "consecutiveFailures": 312,
     "lastError": "greenhouse hextechnologies: HTTP 404",
     "alerted": true
   },
   "Spring Health": {
-    "consecutiveFailures": 316,
+    "consecutiveFailures": 317,
     "lastError": "greenhouse springhealth66: HTTP 404",
     "alerted": true
   },
   "Domu": {
-    "consecutiveFailures": 44,
+    "consecutiveFailures": 45,
     "lastError": "ashby domu: HTTP 404",
     "alerted": true
   },
   "Conductor": {
-    "consecutiveFailures": 25,
+    "consecutiveFailures": 26,
     "lastError": "ashby conductor: HTTP 404",
     "alerted": true
   },
   "Solva": {
-    "consecutiveFailures": 240,
+    "consecutiveFailures": 241,
     "lastError": "ashby solva: HTTP 404",
     "alerted": true
   },
   "Fleetline": {
-    "consecutiveFailures": 112,
+    "consecutiveFailures": 113,
     "lastError": "ashby fleetline: HTTP 404",
     "alerted": true
   },
   "Hyperspell": {
-    "consecutiveFailures": 198,
+    "consecutiveFailures": 199,
     "lastError": "ashby hyperspell: HTTP 404",
     "alerted": true
   }
