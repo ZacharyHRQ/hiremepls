@@ -29,8 +29,8 @@
     "8007788"
   ],
   "DRW": [
-    "8020364",
-    "7942281"
+    "7942281",
+    "8020364"
   ],
   "Akuna Capital": [],
   "AQR": [
@@ -60,9 +60,9 @@
   "Schonfeld": [
     "8171696",
     "8238451",
+    "8498389",
     "8346891",
-    "8356747",
-    "8498389"
+    "8356747"
   ],
   "Old Mission": [],
   "Marshall Wace": [],
@@ -99,26 +99,26 @@
   "Replit": [],
   "Stripe": [
     "8241260",
-    "8333122",
     "8333074",
-    "8194283",
+    "8333122",
     "8194285",
-    "8328662",
+    "8194283",
     "8328664",
+    "8328662",
     "8257892",
     "8212517",
-    "8130883",
     "8130867",
+    "8130883",
     "8130807",
-    "8130805",
     "8128745",
+    "8130805",
     "8097801",
-    "8128744",
-    "8202299",
     "8157838",
-    "8130876",
-    "8130881",
     "8130922",
+    "8202299",
+    "8130881",
+    "8130876",
+    "8128744",
     "8130927"
   ],
   "Databricks": [
@@ -185,9 +185,9 @@
   "Elastic": [],
   "Twilio": [],
   "Asana": [
+    "8443434",
     "8443370",
-    "8443383",
-    "8443434"
+    "8443383"
   ],
   "Airtable": [],
   "Webflow": [],
@@ -3498,6 +3498,11 @@
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155555",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155561",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155562",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5210813007",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5210942007",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5211595007",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5213881007",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5219131007",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155522",
     "github-json:zshah101-summer-2027-fall-2026:workday:globalfoundries:/job/USA---New-York---Malta/Cybersecurity-Intern--Summer-2027-_JR-2604459",
     "github-json:zshah101-summer-2027-fall-2026:workday:thehartford:/job/Columbus-OH/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Columbus-_R2626610",
@@ -3534,7 +3539,6 @@
     "github-json:zshah101-summer-2027-fall-2026:workday:gdit:/job/USA-VA-Falls-Church/Summer-2027-AI-Machine-Learning-Internship--DC-Metro-Area_RQ225912",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:thenuclearcompany:5383231008",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:thenuclearcompany:5383236008",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:thenuclearcompany:5383244008",
     "github-json:zshah101-summer-2027-fall-2026:workday:gdit:/job/USA-MD-Annapolis-Junction/Summer-2027-Software-Developer-Internship_RQ225450-1",
     "github-json:zshah101-summer-2027-fall-2026:workday:gdit:/job/USA-MD-Annapolis-Junction/Summer-2027-Software-Developer-Internship_RQ225456-1",
     "github-json:zshah101-summer-2027-fall-2026:workday:gdit:/job/USA-MD-Annapolis-Junction/Summer-2027-Software-Developer-Internship_RQ225469-1",
@@ -6081,8 +6085,8 @@
     "8464008",
     "8257205",
     "8350832",
-    "8243556",
     "8304574",
+    "8243556",
     "8279620",
     "8358262",
     "8234161",
@@ -8541,8 +8545,8 @@
     "99a38fdd-4250-42b9-a92b-5c0f48d563fd"
   ],
   "Flow Traders": [
-    "8156203",
     "8213037",
+    "8156203",
     "8266897"
   ],
   "Amber Group": [],
@@ -11146,7 +11150,8 @@
     "vansh:47b28436-8277-4b18-8046-94aee518fa63",
     "vansh:e6a33b34-7e64-4a19-a489-22e752ce5129",
     "vansh:ca597731-d93b-454c-a375-78478ff2ce14",
-    "vansh:d743ca31-82e2-43c4-9983-a68597688fd5"
+    "vansh:d743ca31-82e2-43c4-9983-a68597688fd5",
+    "vansh:b9c41ef4-4f98-4398-b43f-da89713dbad2"
   ],
   "Google": [
     "72173392047809222",
@@ -11275,10 +11280,10 @@
     "8696058002",
     "8696080002",
     "8730567002",
-    "8696143002",
-    "8724316002",
     "8696158002",
     "8696156002",
+    "8696143002",
+    "8724316002",
     "8854394002",
     "8729121002",
     "8743362002",
@@ -11288,9 +11293,9 @@
   ],
   "Epic Games": [
     "6251540004",
-    "5708589004",
     "6138134004",
-    "6138140004"
+    "6138140004",
+    "5708589004"
   ],
   "Calm": [],
   "Aquatic Capital Management": [
@@ -11336,8 +11341,8 @@
     "github-md:speedyapply:e0035bef75cf",
     "github-md:speedyapply:b1c4bce91420",
     "github-md:speedyapply:c432624995ca",
-    "github-md:speedyapply:139dcebf6dff",
     "github-md:speedyapply:99ffbc63337d",
+    "github-md:speedyapply:139dcebf6dff",
     "github-md:speedyapply:cc6ba8049778",
     "github-md:speedyapply:3639d9517ccc",
     "github-md:speedyapply:60157452d6a2",
