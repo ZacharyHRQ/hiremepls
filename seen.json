@@ -29,8 +29,8 @@
     "8007788"
   ],
   "DRW": [
-    "7942281",
-    "8020364"
+    "8020364",
+    "7942281"
   ],
   "Akuna Capital": [],
   "AQR": [
@@ -60,9 +60,9 @@
   "Schonfeld": [
     "8171696",
     "8238451",
-    "8498389",
     "8346891",
-    "8356747"
+    "8356747",
+    "8498389"
   ],
   "Old Mission": [],
   "Marshall Wace": [],
@@ -99,26 +99,25 @@
   "Replit": [],
   "Stripe": [
     "8241260",
-    "8333122",
     "8333074",
-    "8194283",
+    "8333122",
     "8194285",
-    "8328662",
+    "8194283",
     "8328664",
+    "8328662",
     "8257892",
     "8212517",
-    "8130883",
     "8130867",
+    "8130883",
     "8130807",
-    "8128745",
     "8130805",
+    "8128745",
     "8097801",
-    "8130876",
-    "8130922",
+    "8202299",
     "8130881",
+    "8130922",
     "8157838",
     "8128744",
-    "8202299",
     "8130927"
   ],
   "Databricks": [
@@ -150,11 +149,10 @@
     "8245211"
   ],
   "Datadog": [
-    "8114161",
-    "8114186"
+    "8114186",
+    "8114161"
   ],
   "Robinhood": [
-    "8142961",
     "8417735"
   ],
   "Ramp": [
@@ -185,9 +183,9 @@
   "Elastic": [],
   "Twilio": [],
   "Asana": [
-    "8443434",
     "8443370",
-    "8443383"
+    "8443383",
+    "8443434"
   ],
   "Airtable": [],
   "Webflow": [],
@@ -2710,7 +2708,10 @@
     "vansh:34759b06-6303-4eda-b2bd-f0fda633be39",
     "vansh:0a6b520c-c2cb-4b0a-babf-8bd4317d4878",
     "vansh:0ec292db-bcc8-44af-9377-dbd5966ca9e2",
-    "vansh:9906b9d0-61dc-480e-aa42-8162ba4a457c"
+    "vansh:9906b9d0-61dc-480e-aa42-8162ba4a457c",
+    "vansh:5153c339-fd53-452c-94b5-ebf851391450",
+    "vansh:241a5662-6790-4ed7-b79d-ed052f6169e7",
+    "vansh:b41a981e-205b-4439-a860-80f36ca76fec"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2892,6 +2893,7 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:pacificfusion:4505668009",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10605132",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10605141",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:iconiqhandshake:8386455",
     "github-json:zshah101-summer-2027-fall-2026:workday:dtna:/job/Mount-Holly-NC-US/IT-Developer-Analyst-Intern_DT-20681-1",
     "github-json:zshah101-summer-2027-fall-2026:ashby:atalanta:52011b21-df9a-4304-81a9-005a79f55335",
     "github-json:zshah101-summer-2027-fall-2026:ashby:reliable-robotics:cbd31c94-5a83-4d1e-8252-de67a5e594ed",
@@ -2988,11 +2990,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:raft:6239819004",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:raft:6240549004",
     "github-json:zshah101-summer-2027-fall-2026:ashby:shield:a28e047a-ee12-452c-883b-ecd995d1b6b2",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:hearst:4466334009",
-    "github-json:zshah101-summer-2027-fall-2026:lever:palantir:cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
-    "github-json:zshah101-summer-2027-fall-2026:oracle:iadugs.fa.ocs.oraclecloud.com:1809",
-    "github-json:zshah101-summer-2027-fall-2026:workday:ilitch:/job/Detroit-MI/Intern--Cyber-Security_R9669",
-    "github-json:zshah101-summer-2027-fall-2026:workday:ilitch:/job/Detroit-MI/Intern--Developer-IT_R9677",
     "github-json:zshah101-summer-2027-fall-2026:workday:paypal:/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
     "github-json:zshah101-summer-2027-fall-2026:workday:paypal:/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
     "github-json:zshah101-summer-2027-fall-2026:workday:snc:/job/Sparks-NV/Firmware-Engineer-Intern--Summer-2027-_R0031233",
@@ -3161,6 +3158,7 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:courierhealth:5258913007",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:purestorage:8249749",
     "github-json:zshah101-summer-2027-fall-2026:workday:globalhr:/job/US-IA-CEDAR-RAPIDS-124--400-Collins-Rd-NE--BLDG-124/Software-Engineering-Intern--Summer-2027-_01871884",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:wehrtyou:8257369",
     "github-json:zshah101-summer-2027-fall-2026:oracle:hdhl.fa.us6.oraclecloud.com:1008180",
     "github-json:zshah101-summer-2027-fall-2026:workday:jainglobal:/job/New-York-New-York/Data-Engineer-Intern_JR100605-1",
     "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00193914",
@@ -4134,7 +4132,6 @@
     "simplify:222db458-975e-451f-8e50-02fed5bc0583",
     "simplify:fa15def7-0f05-40dd-be86-fa6ef407a9ef",
     "simplify:efda5b68-f0b9-4264-a302-c0a1b654d7ec",
-    "simplify:0520e2cb-e59c-4d5a-a2a8-9dbd3e17a76a",
     "simplify:335f80f5-c466-4364-a041-7daa9748daa0",
     "simplify:f7f7fa98-cacf-4225-9118-d40ad3288633",
     "simplify:58e64075-6609-418d-a437-22d5c25dd225",
@@ -4294,7 +4291,6 @@
     "simplify:b8b44917-e950-4ffd-96b3-06c801348283",
     "simplify:716fd175-ba44-46d7-a0b6-0d77bf93b7c4",
     "simplify:c19ee2fa-0e58-4623-b3ce-9f2afa6f2b21",
-    "simplify:1db1012e-71c6-49b5-9a0e-3399dce55cea",
     "simplify:7f72ef87-208f-40f9-9375-4c3aa13839b1",
     "simplify:5706c82d-18c1-4911-8a1f-12fc88d1ab9a",
     "simplify:e772b664-062b-4315-9007-69460c23019c",
@@ -5028,7 +5024,6 @@
     "simplify:544116be-478d-4efc-831f-4d65a7119a3f",
     "simplify:c5e5858a-87d2-49ff-91f2-2ce7702e9047",
     "simplify:de78a3fa-1e25-4041-a3a6-9ecbcdaac649",
-    "simplify:93fee1f3-52c2-4e39-b47d-88c9185693aa",
     "simplify:f2fa349c-adac-4aa0-be6b-a7ed56368028",
     "simplify:6ea63dd4-4190-48d9-ae8a-c266e90f3449",
     "simplify:12f65111-8cf7-40a0-b93e-b90f6b9ddaa1",
@@ -5716,7 +5711,6 @@
     "simplify:2b316c6c-284c-4ad3-b34f-858a9bffd772",
     "simplify:c2323a35-fd04-4724-ad64-f1ae8032c2ac",
     "simplify:d3b51286-997e-456f-b2f4-39ccea2f27cb",
-    "simplify:76fb01b5-3efd-46dc-9a74-2111ad2b30b1",
     "simplify:a8bf103a-59db-46dd-90f4-bc7bbc2686d2",
     "simplify:c4157ca6-6683-4211-a89c-4017ce63e8bf",
     "simplify:70becc30-f817-4f97-8c29-6199657a38bf",
@@ -6018,8 +6012,6 @@
     "simplify:1959e6c8-365c-409a-9262-0893c1fb0f49",
     "simplify:e1362021-90d4-482b-bf69-5e4114b5f1f5",
     "simplify:81e5aff1-fee6-4713-a22b-29dfb879bd42",
-    "simplify:824818a5-4410-4f46-b9e2-5c1ac74ea90c",
-    "simplify:2fb8216a-906a-4b5f-a731-81778b96edfe",
     "simplify:f2c170d2-4a72-45cf-bdb0-2f4a6bcc56ff",
     "simplify:c0e32206-7044-4342-9623-9b10a5010afe",
     "simplify:4fd88fc7-1ee2-4106-a046-2112be57bfae",
@@ -6086,8 +6078,8 @@
     "8464008",
     "8257205",
     "8350832",
-    "8304574",
     "8243556",
+    "8304574",
     "8279620",
     "8358262",
     "8234161",
@@ -6597,7 +6589,6 @@
     "simplify:222db458-975e-451f-8e50-02fed5bc0583",
     "simplify:fa15def7-0f05-40dd-be86-fa6ef407a9ef",
     "simplify:efda5b68-f0b9-4264-a302-c0a1b654d7ec",
-    "simplify:0520e2cb-e59c-4d5a-a2a8-9dbd3e17a76a",
     "simplify:335f80f5-c466-4364-a041-7daa9748daa0",
     "simplify:f7f7fa98-cacf-4225-9118-d40ad3288633",
     "simplify:58e64075-6609-418d-a437-22d5c25dd225",
@@ -6757,7 +6748,6 @@
     "simplify:b8b44917-e950-4ffd-96b3-06c801348283",
     "simplify:716fd175-ba44-46d7-a0b6-0d77bf93b7c4",
     "simplify:c19ee2fa-0e58-4623-b3ce-9f2afa6f2b21",
-    "simplify:1db1012e-71c6-49b5-9a0e-3399dce55cea",
     "simplify:7f72ef87-208f-40f9-9375-4c3aa13839b1",
     "simplify:5706c82d-18c1-4911-8a1f-12fc88d1ab9a",
     "simplify:e772b664-062b-4315-9007-69460c23019c",
@@ -7491,7 +7481,6 @@
     "simplify:544116be-478d-4efc-831f-4d65a7119a3f",
     "simplify:c5e5858a-87d2-49ff-91f2-2ce7702e9047",
     "simplify:de78a3fa-1e25-4041-a3a6-9ecbcdaac649",
-    "simplify:93fee1f3-52c2-4e39-b47d-88c9185693aa",
     "simplify:f2fa349c-adac-4aa0-be6b-a7ed56368028",
     "simplify:6ea63dd4-4190-48d9-ae8a-c266e90f3449",
     "simplify:12f65111-8cf7-40a0-b93e-b90f6b9ddaa1",
@@ -8179,7 +8168,6 @@
     "simplify:2b316c6c-284c-4ad3-b34f-858a9bffd772",
     "simplify:c2323a35-fd04-4724-ad64-f1ae8032c2ac",
     "simplify:d3b51286-997e-456f-b2f4-39ccea2f27cb",
-    "simplify:76fb01b5-3efd-46dc-9a74-2111ad2b30b1",
     "simplify:a8bf103a-59db-46dd-90f4-bc7bbc2686d2",
     "simplify:c4157ca6-6683-4211-a89c-4017ce63e8bf",
     "simplify:70becc30-f817-4f97-8c29-6199657a38bf",
@@ -8481,8 +8469,6 @@
     "simplify:1959e6c8-365c-409a-9262-0893c1fb0f49",
     "simplify:e1362021-90d4-482b-bf69-5e4114b5f1f5",
     "simplify:81e5aff1-fee6-4713-a22b-29dfb879bd42",
-    "simplify:824818a5-4410-4f46-b9e2-5c1ac74ea90c",
-    "simplify:2fb8216a-906a-4b5f-a731-81778b96edfe",
     "simplify:f2c170d2-4a72-45cf-bdb0-2f4a6bcc56ff",
     "simplify:c0e32206-7044-4342-9623-9b10a5010afe",
     "simplify:4fd88fc7-1ee2-4106-a046-2112be57bfae",
@@ -8548,8 +8534,8 @@
     "99a38fdd-4250-42b9-a92b-5c0f48d563fd"
   ],
   "Flow Traders": [
-    "8213037",
     "8156203",
+    "8213037",
     "8266897"
   ],
   "Amber Group": [],
@@ -11153,7 +11139,8 @@
     "vansh:e6a33b34-7e64-4a19-a489-22e752ce5129",
     "vansh:ca597731-d93b-454c-a375-78478ff2ce14",
     "vansh:d743ca31-82e2-43c4-9983-a68597688fd5",
-    "vansh:b9c41ef4-4f98-4398-b43f-da89713dbad2"
+    "vansh:b9c41ef4-4f98-4398-b43f-da89713dbad2",
+    "vansh:8aaab31b-e87e-4b2f-bb7a-dab6bd09f636"
   ],
   "Google": [
     "72173392047809222",
@@ -11243,7 +11230,6 @@
     "744000167800229"
   ],
   "Sea Limited": [
-    "J02195534",
     "J02211894",
     "J02164189",
     "J02180598"
@@ -11279,13 +11265,13 @@
     "8802897002",
     "8802882002",
     "8696097002",
-    "8696058002",
     "8696080002",
+    "8696058002",
     "8730567002",
-    "8696158002",
     "8696156002",
-    "8696143002",
     "8724316002",
+    "8696158002",
+    "8696143002",
     "8854394002",
     "8729121002",
     "8743362002",
@@ -11295,9 +11281,9 @@
   ],
   "Epic Games": [
     "6251540004",
+    "5708589004",
     "6138134004",
-    "6138140004",
-    "5708589004"
+    "6138140004"
   ],
   "Calm": [],
   "Aquatic Capital Management": [
