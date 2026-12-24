@@ -24,8 +24,8 @@
     "8027860",
     "8002998",
     "8059384",
-    "8027952",
-    "8007788"
+    "8007788",
+    "8027952"
   ],
   "DRW": [
     "8020364",
@@ -37,8 +37,8 @@
   ],
   "Tower Research Capital": [
     "8126667",
-    "8138524",
     "7011493",
+    "8138524",
     "8044334",
     "8168750",
     "8168634",
@@ -52,16 +52,19 @@
     "8885299002",
     "8885733002",
     "7302611002",
+    "8999287002",
+    "8486835002",
     "7586061002",
+    "8999284002",
     "7297657002",
     "7297666002"
   ],
   "Schonfeld": [
     "8171696",
     "8238451",
-    "8356747",
     "8498389",
-    "8346891"
+    "8346891",
+    "8356747"
   ],
   "Old Mission": [],
   "Marshall Wace": [],
@@ -93,8 +96,8 @@
   "Scale AI": [
     "4735665005",
     "4730834005",
-    "4730851005",
-    "4730836005"
+    "4730836005",
+    "4730851005"
   ],
   "Replit": [],
   "Stripe": [
@@ -111,10 +114,10 @@
     "8128745",
     "8130805",
     "8097801",
-    "8130881",
-    "8157838",
-    "8202299",
     "8128744",
+    "8130881",
+    "8202299",
+    "8157838",
     "8130922",
     "8130927"
   ],
@@ -147,8 +150,8 @@
     "8245211"
   ],
   "Datadog": [
-    "8114161",
-    "8114186"
+    "8114186",
+    "8114161"
   ],
   "Robinhood": [
     "8417735"
@@ -181,9 +184,9 @@
   "Elastic": [],
   "Twilio": [],
   "Asana": [
+    "8443434",
     "8443370",
-    "8443383",
-    "8443434"
+    "8443383"
   ],
   "Airtable": [],
   "Webflow": [],
@@ -2710,7 +2713,15 @@
     "vansh:5e15e468-935d-4d4b-aec4-0b6d08333b39",
     "vansh:f2e4a42b-4782-4e63-b28b-89c42b10b4a3",
     "vansh:d79e2198-3bf8-44a8-a9c7-6bedc0b6790c",
-    "vansh:f729196f-2a15-42da-9f49-13dbbaf7332b"
+    "vansh:f729196f-2a15-42da-9f49-13dbbaf7332b",
+    "vansh:99d8510a-bc70-4bfd-84e9-2bb81a53f286",
+    "vansh:ec9e2ac4-9609-4894-a43f-999ed116b9bd",
+    "vansh:40586374-ffda-4ae0-b258-147860e55d85",
+    "vansh:3832bd2f-133d-4084-8dc0-138dda407ba0",
+    "vansh:8eed4cea-fe2c-4d51-8148-9e99ba609ed9",
+    "vansh:9dcd726f-f054-4810-801e-6f8668029604",
+    "vansh:86c9c298-8e85-4a4f-a09a-ab366ff4bbfe",
+    "vansh:91fe0596-b083-4113-a494-419ce4a17f0a"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2728,6 +2739,7 @@
   "Cohere": [],
   "Wayve": [],
   "zshah101 Summer 2027/Fall 2026": [
+    "github-json:zshah101-summer-2027-fall-2026:workable:evolv-technology:D87892FB3B",
     "github-json:zshah101-summer-2027-fall-2026:ashby:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8",
     "github-json:zshah101-summer-2027-fall-2026:workable:evolv-technology:46D1F60503",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:queracomputinginc:5519208008",
@@ -2892,7 +2904,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:pacificfusion:4505668009",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10605132",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10605141",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:iconiqhandshake:8386455",
     "github-json:zshah101-summer-2027-fall-2026:workday:dtna:/job/Mount-Holly-NC-US/IT-Developer-Analyst-Intern_DT-20681-1",
     "github-json:zshah101-summer-2027-fall-2026:ashby:atalanta:52011b21-df9a-4304-81a9-005a79f55335",
     "github-json:zshah101-summer-2027-fall-2026:ashby:reliable-robotics:cbd31c94-5a83-4d1e-8252-de67a5e594ed",
@@ -3154,7 +3165,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:courierhealth:5258913007",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:purestorage:8249749",
     "github-json:zshah101-summer-2027-fall-2026:workday:globalhr:/job/US-IA-CEDAR-RAPIDS-124--400-Collins-Rd-NE--BLDG-124/Software-Engineering-Intern--Summer-2027-_01871884",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:wehrtyou:8257369",
     "github-json:zshah101-summer-2027-fall-2026:oracle:hdhl.fa.us6.oraclecloud.com:1008180",
     "github-json:zshah101-summer-2027-fall-2026:workday:jainglobal:/job/New-York-New-York/Data-Engineer-Intern_JR100605-1",
     "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00193914",
@@ -3487,11 +3497,6 @@
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155555",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155561",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155562",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5210813007",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5210942007",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5211595007",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5213881007",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5219131007",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155522",
     "github-json:zshah101-summer-2027-fall-2026:workday:globalfoundries:/job/USA---New-York---Malta/Cybersecurity-Intern--Summer-2027-_JR-2604459",
     "github-json:zshah101-summer-2027-fall-2026:workday:thehartford:/job/Columbus-OH/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Columbus-_R2626610",
@@ -3634,6 +3639,7 @@
   "Spotify": [],
   "The Trade Desk": [],
   "Amazon": [
+    "10637561",
     "10574531",
     "10631867",
     "10636370",
@@ -5342,7 +5348,6 @@
     "simplify:7d4f8705-ebbb-4b61-9c33-5a5ca5b0c16f",
     "simplify:881e0fd8-4e57-4368-bf12-8091121232b1",
     "simplify:7dc94eef-d79d-40c6-9fcf-d32245e76c0c",
-    "simplify:6a09d1f5-a983-4dd7-8ce6-f9d07492dd77",
     "simplify:b707b649-61fb-4fec-ba41-0a5d1f80ed4c",
     "simplify:ea567e46-a89a-4049-9f04-cee54039f57e",
     "simplify:81705cb3-3207-47c1-8ad7-1e199da95254",
@@ -6029,7 +6034,10 @@
     "simplify:639b2689-416a-4683-8570-abcadc6c7cee",
     "simplify:29e18478-ec42-4070-b1fd-954f81cf4bd5",
     "simplify:53883556-0b11-4354-ab2f-0e548e2f9806",
-    "simplify:b1c3c16e-394b-437f-ba7d-f13b219bd1f1"
+    "simplify:b1c3c16e-394b-437f-ba7d-f13b219bd1f1",
+    "simplify:8a941886-758f-4606-838c-624e65db1f94",
+    "simplify:0faab56f-dd55-4f60-adb7-19e64b54f097",
+    "simplify:b17f92a4-c691-445c-a192-006917440423"
   ],
   "DoorDash": [
     "8204111",
@@ -6040,8 +6048,8 @@
   "Waymo": [
     "8257205",
     "8350832",
-    "8304574",
     "8243556",
+    "8304574",
     "8464008",
     "8508232",
     "8279620",
@@ -7764,7 +7772,6 @@
     "simplify:7d4f8705-ebbb-4b61-9c33-5a5ca5b0c16f",
     "simplify:881e0fd8-4e57-4368-bf12-8091121232b1",
     "simplify:7dc94eef-d79d-40c6-9fcf-d32245e76c0c",
-    "simplify:6a09d1f5-a983-4dd7-8ce6-f9d07492dd77",
     "simplify:b707b649-61fb-4fec-ba41-0a5d1f80ed4c",
     "simplify:ea567e46-a89a-4049-9f04-cee54039f57e",
     "simplify:81705cb3-3207-47c1-8ad7-1e199da95254",
@@ -8451,7 +8458,10 @@
     "simplify:639b2689-416a-4683-8570-abcadc6c7cee",
     "simplify:29e18478-ec42-4070-b1fd-954f81cf4bd5",
     "simplify:53883556-0b11-4354-ab2f-0e548e2f9806",
-    "simplify:b1c3c16e-394b-437f-ba7d-f13b219bd1f1"
+    "simplify:b1c3c16e-394b-437f-ba7d-f13b219bd1f1",
+    "simplify:8a941886-758f-4606-838c-624e65db1f94",
+    "simplify:0faab56f-dd55-4f60-adb7-19e64b54f097",
+    "simplify:b17f92a4-c691-445c-a192-006917440423"
   ],
   "Wintermute": [],
   "QCP": [],
@@ -9424,7 +9434,6 @@
     "simplify:213245fd-01d7-48ad-8a63-d1e7934925ff",
     "simplify:0677bed5-1b8f-4820-a49a-46cc1a4965c2",
     "simplify:a2dc3660-4c67-4466-aabf-0f6d39125974",
-    "simplify:0e95c4d8-4cf7-4cd4-b75a-f3de798448de",
     "simplify:2f51e800-8122-447f-905e-203d26f17fb1",
     "simplify:fe5b9568-d263-4e88-88b2-c64e0df91511",
     "simplify:d64a3add-2995-4b47-a628-2b3289b6047e",
@@ -9982,7 +9991,6 @@
     "simplify:13fb5e80-f22c-4b62-952c-4b89814f72dd",
     "simplify:1f5d85a5-73a4-4681-a032-d86420cf4482",
     "simplify:44d70b0a-7b5a-4640-94eb-d96e7d3a7769",
-    "simplify:59ab30d4-aa03-4792-91e7-fae29394a4ed",
     "simplify:aefd4461-4a5e-4662-b8ec-244ffd308dbd",
     "simplify:c155346a-4780-446f-a1bc-c204beac9127",
     "simplify:1c2c0fd1-4c1b-4a1b-a756-0b7d56e7aea3",
@@ -10210,10 +10218,8 @@
     "simplify:9a59975b-cd42-4af1-bd66-a32948e47183",
     "simplify:1b0ab6a6-fabd-4105-a213-f5c5cb52880d",
     "simplify:a8350902-0f34-40bd-9063-886ed9f35b6e",
-    "simplify:ded1e354-2f79-4b61-8ca7-9b119715431d",
     "simplify:89974596-3f08-4697-b7f7-a4e707a77aad",
     "simplify:689ad122-ae50-4900-b5d1-2256e25eb65a",
-    "simplify:6bffde57-eadd-479a-a932-d6e0d43430e1",
     "simplify:07f5953b-5a2f-446a-8d8a-2bb62b6f47ad",
     "simplify:4f326c9c-6ba6-49ce-8255-2d9903e43c84",
     "simplify:9548272f-11ce-4e09-908a-bad97f0ca3ff",
@@ -10343,7 +10349,18 @@
     "simplify:b3bd372a-d89e-445a-80f6-3ecdc12ef078",
     "simplify:0c071038-d579-49bb-b55c-ab016f9cf005",
     "simplify:2810c644-a759-4d73-83c3-e04f2baf4ea1",
-    "simplify:cf7f0af9-72b1-4a8f-92de-4ae2cf082a07"
+    "simplify:4d50ab84-2e27-449b-92e4-a7f9c6de56a2",
+    "simplify:303c1941-f966-4e5d-9703-a4b909e05680",
+    "simplify:e9c53504-1955-4eb3-8a88-a5d2ff408aad",
+    "simplify:f6d54aca-6632-406e-abdf-4a81a54b7b22",
+    "simplify:94e7c647-34b8-4895-aaf0-ee2f377d3673",
+    "simplify:b4eb3690-1952-4c20-aa5d-0a7c9598b57c",
+    "simplify:0914b43b-29c6-489d-848f-3782886769c3",
+    "simplify:f6654a77-b51c-496f-b98b-f9864688b6a7",
+    "simplify:3abd3bd5-083c-4dc3-86b1-e1af174f33f1",
+    "simplify:42a06841-fb86-40b0-8e14-39d18fd989ca",
+    "simplify:2d9efac5-2cba-499c-88a8-94d66e3665cd",
+    "simplify:9bb6de6a-b21e-4db2-bf00-bf515d122b99"
   ],
   "vanshb03 New Grad": [
     "vansh:5dac35b2-b148-49f8-b3f5-828ba68da99c",
@@ -11097,7 +11114,6 @@
     "111448128854336198",
     "113098495807627974",
     "110667750476522182",
-    "74726914387780294",
     "96475915810153158",
     "112374322177155782",
     "91377141089739462",
@@ -11193,28 +11209,28 @@
   "SpaceX": [
     "8939697002",
     "8893406002",
-    "8802897002",
     "8802882002",
+    "8802897002",
     "8696097002",
     "8696080002",
     "8696058002",
     "8730567002",
-    "8724316002",
-    "8696158002",
     "8696156002",
     "8696143002",
+    "8724316002",
+    "8696158002",
     "8854394002",
-    "8743362002",
     "8729121002",
+    "8743362002",
     "8743440002",
     "8621756002",
     "8621757002"
   ],
   "Epic Games": [
     "6251540004",
+    "5708589004",
     "6138134004",
-    "6138140004",
-    "5708589004"
+    "6138140004"
   ],
   "Calm": [],
   "Aquatic Capital Management": [
@@ -11344,8 +11360,8 @@
   "Quadrature Capital": [],
   "XTX Markets": [],
   "Virtu Financial": [
-    "8624424002",
     "7617953002",
+    "8624424002",
     "8551566002",
     "5513756002",
     "6440066002"
@@ -11354,12 +11370,12 @@
     "4736954005",
     "4733880005",
     "4732429005",
-    "4719126005",
     "4742955005",
+    "4719126005",
     "4736603005",
     "4733138005",
-    "4719125005",
-    "4719119005"
+    "4719119005",
+    "4719125005"
   ],
   "Chicago Trading Company": [],
   "Geneva Trading": [],
