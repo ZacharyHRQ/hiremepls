@@ -24,8 +24,8 @@
     "8027860",
     "8002998",
     "8059384",
-    "8007788",
-    "8027952"
+    "8027952",
+    "8007788"
   ],
   "DRW": [
     "8020364",
@@ -37,8 +37,8 @@
   ],
   "Tower Research Capital": [
     "8126667",
-    "7011493",
     "8138524",
+    "7011493",
     "8044334",
     "8168750",
     "8168634",
@@ -52,19 +52,19 @@
     "8885299002",
     "8885733002",
     "7302611002",
+    "8999284002",
     "8999287002",
     "8486835002",
     "7586061002",
-    "8999284002",
     "7297657002",
     "7297666002"
   ],
   "Schonfeld": [
     "8171696",
     "8238451",
+    "8356747",
     "8498389",
-    "8346891",
-    "8356747"
+    "8346891"
   ],
   "Old Mission": [],
   "Marshall Wace": [],
@@ -96,8 +96,8 @@
   "Scale AI": [
     "4735665005",
     "4730834005",
-    "4730836005",
-    "4730851005"
+    "4730851005",
+    "4730836005"
   ],
   "Replit": [],
   "Stripe": [
@@ -114,10 +114,10 @@
     "8128745",
     "8130805",
     "8097801",
-    "8128744",
     "8130881",
-    "8202299",
     "8157838",
+    "8202299",
+    "8128744",
     "8130922",
     "8130927"
   ],
@@ -184,8 +184,8 @@
   "Elastic": [],
   "Twilio": [],
   "Asana": [
-    "8443434",
     "8443370",
+    "8443434",
     "8443383"
   ],
   "Airtable": [],
@@ -2690,7 +2690,6 @@
     "vansh:393ac784-a3d1-4e5f-9d78-17a0dffb00b0",
     "vansh:e7665161-924e-44d9-a84e-0f405498b618",
     "vansh:8ab0abf1-03c2-4f97-aead-eb80a16d42fa",
-    "vansh:7c7095e2-91ed-411f-9814-b9f43ae88217",
     "vansh:eeba3f30-b506-4fc2-b152-deb74a398032",
     "vansh:8472358d-8988-4ea7-b0cc-910de1653b62",
     "vansh:04c2f1ba-1d5b-43fa-92df-64f05e6c54bd",
@@ -2721,7 +2720,8 @@
     "vansh:8eed4cea-fe2c-4d51-8148-9e99ba609ed9",
     "vansh:9dcd726f-f054-4810-801e-6f8668029604",
     "vansh:86c9c298-8e85-4a4f-a09a-ab366ff4bbfe",
-    "vansh:91fe0596-b083-4113-a494-419ce4a17f0a"
+    "vansh:91fe0596-b083-4113-a494-419ce4a17f0a",
+    "vansh:c38105fc-a1f7-47d4-b73a-d82d701245a6"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2742,7 +2742,6 @@
     "github-json:zshah101-summer-2027-fall-2026:workable:evolv-technology:D87892FB3B",
     "github-json:zshah101-summer-2027-fall-2026:ashby:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8",
     "github-json:zshah101-summer-2027-fall-2026:workable:evolv-technology:46D1F60503",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:queracomputinginc:5519208008",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:samsungresearchamericainternship:8993554002",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:samsungresearchamericainternship:8994178002",
     "github-json:zshah101-summer-2027-fall-2026:smartrecruiters:Wavestone1:744000168797987",
@@ -4222,6 +4221,7 @@
     "simplify:ce1351e2-a67e-44f2-8744-faae77603b53",
     "simplify:9cc55cbc-fba7-49ae-b6d2-47025e62558b",
     "simplify:467747f9-b1d3-4d5d-8d2c-9adc3c068739",
+    "simplify:0e443d9f-684b-4ad6-9e92-c3345bc5332d",
     "simplify:8c38dae4-969d-4c95-83c5-685fd048d556",
     "simplify:8761cb91-c8d1-4411-9c25-3b8a7577c9c6",
     "simplify:4a704151-2d2c-4e76-bc7f-ba706ce80c55",
@@ -6037,7 +6037,9 @@
     "simplify:b1c3c16e-394b-437f-ba7d-f13b219bd1f1",
     "simplify:8a941886-758f-4606-838c-624e65db1f94",
     "simplify:0faab56f-dd55-4f60-adb7-19e64b54f097",
-    "simplify:b17f92a4-c691-445c-a192-006917440423"
+    "simplify:b17f92a4-c691-445c-a192-006917440423",
+    "simplify:d47a9501-40ef-41d7-80a2-ed7021181e6d",
+    "simplify:6441abf1-2023-4cda-8934-a9ec73b5394a"
   ],
   "DoorDash": [
     "8204111",
@@ -6048,8 +6050,8 @@
   "Waymo": [
     "8257205",
     "8350832",
-    "8243556",
     "8304574",
+    "8243556",
     "8464008",
     "8508232",
     "8279620",
@@ -6646,6 +6648,7 @@
     "simplify:ce1351e2-a67e-44f2-8744-faae77603b53",
     "simplify:9cc55cbc-fba7-49ae-b6d2-47025e62558b",
     "simplify:467747f9-b1d3-4d5d-8d2c-9adc3c068739",
+    "simplify:0e443d9f-684b-4ad6-9e92-c3345bc5332d",
     "simplify:8c38dae4-969d-4c95-83c5-685fd048d556",
     "simplify:8761cb91-c8d1-4411-9c25-3b8a7577c9c6",
     "simplify:4a704151-2d2c-4e76-bc7f-ba706ce80c55",
@@ -8461,7 +8464,9 @@
     "simplify:b1c3c16e-394b-437f-ba7d-f13b219bd1f1",
     "simplify:8a941886-758f-4606-838c-624e65db1f94",
     "simplify:0faab56f-dd55-4f60-adb7-19e64b54f097",
-    "simplify:b17f92a4-c691-445c-a192-006917440423"
+    "simplify:b17f92a4-c691-445c-a192-006917440423",
+    "simplify:d47a9501-40ef-41d7-80a2-ed7021181e6d",
+    "simplify:6441abf1-2023-4cda-8934-a9ec73b5394a"
   ],
   "Wintermute": [],
   "QCP": [],
@@ -10229,7 +10234,6 @@
     "simplify:0112e571-6500-4aa8-b0c3-ce2bcdd18ffd",
     "simplify:7fb641c7-7c13-4db8-87e8-0fce73ae9aea",
     "simplify:9f31cf95-c8b7-4bd3-94cc-6cd739a03b27",
-    "simplify:ae9dd466-2e6b-4902-a67b-c2ff7e7b75c4",
     "simplify:d31ecdc9-7b95-47ca-b2b0-be65fe847a81",
     "simplify:0f779852-50d8-443a-920f-c846effd5992",
     "simplify:4328c9b6-6b3b-4e1f-a8e7-79765391ce26",
@@ -10360,7 +10364,11 @@
     "simplify:3abd3bd5-083c-4dc3-86b1-e1af174f33f1",
     "simplify:42a06841-fb86-40b0-8e14-39d18fd989ca",
     "simplify:2d9efac5-2cba-499c-88a8-94d66e3665cd",
-    "simplify:9bb6de6a-b21e-4db2-bf00-bf515d122b99"
+    "simplify:9bb6de6a-b21e-4db2-bf00-bf515d122b99",
+    "simplify:508b2abd-c90b-447f-8804-f3826e073ed2",
+    "simplify:cb14e7cf-055b-4eff-9e10-ec0e6f3ef684",
+    "simplify:c09a7d6a-caaa-4820-98b7-82469a8a1b19",
+    "simplify:7de77e2e-f66a-4c7d-b1b9-55f9dd376d67"
   ],
   "vanshb03 New Grad": [
     "vansh:5dac35b2-b148-49f8-b3f5-828ba68da99c",
@@ -11094,7 +11102,9 @@
     "vansh:79f73be8-7fc0-447f-92c4-a1cd19025aa5",
     "vansh:db7b710c-03b9-41c3-ac88-47a945abd884",
     "vansh:f7893bc5-0b29-4605-b6f6-5af76116cd9b",
-    "vansh:e40fabff-9a4b-4580-a968-ac02aa6f74da"
+    "vansh:e40fabff-9a4b-4580-a968-ac02aa6f74da",
+    "vansh:8482c110-98f3-4730-88a3-96768eb6e228",
+    "vansh:0a7d38bd-5261-4940-a95b-d871b8dae125"
   ],
   "Google": [
     "132961163699724998",
@@ -11190,7 +11200,8 @@
     "/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603",
     "/job/Vietnam-Ho-Chi-Minh-City/AI-Engineering-Intern--Speech-Recognition_JR2031298-1",
     "/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453",
-    "/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1"
+    "/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1",
+    "/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2031194"
   ],
   "Character.AI": [],
   "Mercor": [
@@ -11215,22 +11226,22 @@
     "8696080002",
     "8696058002",
     "8730567002",
-    "8696156002",
-    "8696143002",
     "8724316002",
+    "8696156002",
     "8696158002",
+    "8696143002",
     "8854394002",
-    "8729121002",
     "8743362002",
+    "8729121002",
     "8743440002",
     "8621756002",
     "8621757002"
   ],
   "Epic Games": [
     "6251540004",
-    "5708589004",
     "6138134004",
-    "6138140004"
+    "6138140004",
+    "5708589004"
   ],
   "Calm": [],
   "Aquatic Capital Management": [
@@ -11360,8 +11371,8 @@
   "Quadrature Capital": [],
   "XTX Markets": [],
   "Virtu Financial": [
-    "7617953002",
     "8624424002",
+    "7617953002",
     "8551566002",
     "5513756002",
     "6440066002"
@@ -11370,12 +11381,12 @@
     "4736954005",
     "4733880005",
     "4732429005",
-    "4742955005",
     "4719126005",
+    "4742955005",
     "4736603005",
     "4733138005",
-    "4719119005",
-    "4719125005"
+    "4719125005",
+    "4719119005"
   ],
   "Chicago Trading Company": [],
   "Geneva Trading": [],
