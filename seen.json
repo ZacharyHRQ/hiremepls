@@ -2738,7 +2738,9 @@
     "vansh:1a4caa56-f596-4436-8674-637a067dd068",
     "vansh:f4829cc5-f718-4c22-b94c-a6e905086b53",
     "vansh:8c83d038-9f70-4c2f-a6b8-83340f13f9f0",
-    "vansh:6a3e9674-9967-4fbb-9ab4-235c20cecb10"
+    "vansh:6a3e9674-9967-4fbb-9ab4-235c20cecb10",
+    "vansh:5a29abc3-0315-43e9-82ff-dadc10f737d2",
+    "vansh:d2f28aae-f09c-4cca-b0b9-ffd531e8c440"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2919,7 +2921,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:pacificfusion:4505668009",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10605132",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10605141",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:iconiqhandshake:8386455",
     "github-json:zshah101-summer-2027-fall-2026:workday:dtna:/job/Mount-Holly-NC-US/IT-Developer-Analyst-Intern_DT-20681-1",
     "github-json:zshah101-summer-2027-fall-2026:ashby:atalanta:52011b21-df9a-4304-81a9-005a79f55335",
     "github-json:zshah101-summer-2027-fall-2026:ashby:reliable-robotics:cbd31c94-5a83-4d1e-8252-de67a5e594ed",
@@ -2966,17 +2967,11 @@
     "github-json:zshah101-summer-2027-fall-2026:ashby:skydio:c85af510-9fe4-4167-a914-c3ab344bef03",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:minitab:8200356003",
     "github-json:zshah101-summer-2027-fall-2026:smartrecruiters:WesternDigital:744000160975819",
-    "github-json:zshah101-summer-2027-fall-2026:workday:tsys:/job/COLUMBUS-GEORGIA/CyberSecurity-Intern_R0077068",
-    "github-json:zshah101-summer-2027-fall-2026:ashby:regent:9f25824f-486e-4d3a-b444-116b474619d7",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:addepar1:8927531002",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:addepar1:8927543002",
-    "github-json:zshah101-summer-2027-fall-2026:lever:palantir:eb496d6a-a960-43d3-a09b-e3843052f54e",
     "github-json:zshah101-summer-2027-fall-2026:workday:generalmotors:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--Embodied-AI_JR-202624034",
     "github-json:zshah101-summer-2027-fall-2026:workday:tmobile:/job/Philadelphia-Pennsylvania/Summer-2027-T-Ads-Software-Engineering-Internship_REQ381219",
     "github-json:zshah101-summer-2027-fall-2026:workday:tmobile:/job/Philadelphia-Pennsylvania/Summer-2027-T-Ads-Software-Engineering-Internship_REQ381225",
-    "github-json:zshah101-summer-2027-fall-2026:workday:trimble:/job/US---TN-Knoxville/Software-Engineering-Intern_R58120",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:celonis:8198760003",
-    "github-json:zshah101-summer-2027-fall-2026:ashby:regent:1da518a0-9030-48d1-a58c-15d1f88f0eaa",
     "github-json:zshah101-summer-2027-fall-2026:ashby:illumio:2bcba5c3-c6e7-407c-92b2-73027594789e",
     "github-json:zshah101-summer-2027-fall-2026:lever:pivotal:3a80913d-886a-4d22-bf5e-9a011b157ec4",
     "github-json:zshah101-summer-2027-fall-2026:workday:caci:/job/Sterling-VA-US/Cyber-Security-Intern---Summer-2027_334812",
@@ -3175,7 +3170,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:courierhealth:5258913007",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:purestorage:8249749",
     "github-json:zshah101-summer-2027-fall-2026:workday:globalhr:/job/US-IA-CEDAR-RAPIDS-124--400-Collins-Rd-NE--BLDG-124/Software-Engineering-Intern--Summer-2027-_01871884",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:wehrtyou:8257369",
     "github-json:zshah101-summer-2027-fall-2026:oracle:hdhl.fa.us6.oraclecloud.com:1008180",
     "github-json:zshah101-summer-2027-fall-2026:workday:jainglobal:/job/New-York-New-York/Data-Engineer-Intern_JR100605-1",
     "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00193914",
@@ -9989,7 +9983,6 @@
     "simplify:d9f3f34d-35aa-4d1f-833f-71728fed4a1d",
     "simplify:5c2a2c7d-778c-41cb-b429-18f64a9e6331",
     "simplify:b4da1054-8bb0-4994-ab28-a7d8190f5116",
-    "simplify:44325c51-6951-4d2c-99a0-dce267a3de41",
     "simplify:e85e893e-f310-407a-af83-a9f333559ca7",
     "simplify:061af54f-dfd8-4cd1-a5a0-ebc1f12eb635",
     "simplify:6237ff2d-7436-4949-9292-43ad6ca97359",
@@ -10600,7 +10593,8 @@
     "simplify:93c2418e-0e06-49af-b78e-da0a5a99b7ed",
     "simplify:30102191-94b7-45ad-9592-48e9255f3d60",
     "simplify:4afa9cea-0ac3-4aa6-a7da-2361217ebeda",
-    "simplify:9210cf1f-6213-4b01-abb0-cb8369ea8af3"
+    "simplify:9210cf1f-6213-4b01-abb0-cb8369ea8af3",
+    "simplify:8beaef2a-df88-4b26-93d9-43c4b47f627d"
   ],
   "vanshb03 New Grad": [
     "vansh:5dac35b2-b148-49f8-b3f5-828ba68da99c",
@@ -11433,8 +11427,7 @@
     "/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603",
     "/job/Vietnam-Ho-Chi-Minh-City/AI-Engineering-Intern--Speech-Recognition_JR2031298-1",
     "/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453",
-    "/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1",
-    "/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2031194"
+    "/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1"
   ],
   "Character.AI": [],
   "Mercor": [
