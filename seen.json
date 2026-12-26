@@ -2765,7 +2765,9 @@
     "vansh:56ae29bf-2272-446b-91e1-4237e6667719",
     "vansh:8985011c-6782-4154-8467-3eb5cee52f07",
     "vansh:b30c2cec-c10a-475e-9634-8c6c432c3cac",
-    "vansh:06015a9f-fa13-440b-93f1-a6af2bcaa2f3"
+    "vansh:06015a9f-fa13-440b-93f1-a6af2bcaa2f3",
+    "vansh:f25ae88f-74e5-4633-82da-4e97e21ade56",
+    "vansh:540a7a93-58d6-4259-8acb-17f9a0fc049a"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2821,6 +2823,7 @@
     "github-json:zshah101-summer-2027-fall-2026:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42941",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:156200",
     "github-json:zshah101-summer-2027-fall-2026:ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:summer_intern_program:4534389009",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:figureai:4736955006",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:figureai:4736969006",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:planetlabs:8458657",
@@ -2829,6 +2832,7 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:terrapowerllc:4557005009",
     "github-json:zshah101-summer-2027-fall-2026:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732",
     "github-json:zshah101-summer-2027-fall-2026:smartrecruiters:Intuitive:744000167342199",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:imanage:4551811009",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10622146",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:corcepttherapeutics:6290310004",
     "github-json:zshah101-summer-2027-fall-2026:lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c",
@@ -2840,6 +2844,8 @@
     "github-json:zshah101-summer-2027-fall-2026:oracle:eeho.fa.us2.oraclecloud.com:353769",
     "github-json:zshah101-summer-2027-fall-2026:ashby:rescale:e8cc3cce-efc0-4d25-82a1-da198842248f",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:blueskyinnovators:5509134008",
+    "github-json:zshah101-summer-2027-fall-2026:ashby:cypherpunk:79b9582a-87bb-4540-86b9-06d2b4f30df5",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:enfos:4547269009",
     "github-json:zshah101-summer-2027-fall-2026:ashby:winklevosscapital:993a02c3-0169-40e9-90d9-89ab73a4ec28",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:celonis:8225282003",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:legendcareers:4762567005",
@@ -3025,6 +3031,7 @@
     "github-json:zshah101-summer-2027-fall-2026:workday:tmobile:/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380917",
     "github-json:zshah101-summer-2027-fall-2026:workday:tmobile:/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ380734",
     "github-json:zshah101-summer-2027-fall-2026:workday:tmobile:/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ380739",
+    "github-json:zshah101-summer-2027-fall-2026:oracle:eodr.fa.us2.oraclecloud.com:2603028291",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:studentprogram:5286753007",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:raft:6239819004",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:raft:6240549004",
@@ -3189,6 +3196,7 @@
     "github-json:zshah101-summer-2027-fall-2026:workday:motorolasolutions:/job/Westminster-CO/Software-Engineer---Summer-2027-Internship_R68997",
     "github-json:zshah101-summer-2027-fall-2026:workday:motorolasolutions:/job/Chicago-IL/GenAI---Machine-Learning---2027-Summer-Internship--Chicago-Hybrid-_R68929",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10571374",
+    "github-json:zshah101-summer-2027-fall-2026:oracle:fda.fa.us1.oraclecloud.com:3330",
     "github-json:zshah101-summer-2027-fall-2026:workday:abb:/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714",
     "github-json:zshah101-summer-2027-fall-2026:workday:abb:/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711",
     "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Arlington-VA/Data-Science-Intern_R-00193937",
@@ -5835,7 +5843,6 @@
     "simplify:517c0cd9-55c8-4547-a9ea-9b2b7bf83dd0",
     "simplify:ef8f841a-4240-4ebd-8a29-b19e60115b87",
     "simplify:ed630fe4-1dba-4e5c-b050-e63d4a0628d9",
-    "simplify:bd869e43-56d8-4d28-8d64-f036b03e469b",
     "simplify:3128349e-83eb-4367-a9d9-e1965ff305f4",
     "simplify:13994ae1-e484-4b8d-857a-36fdc5cddde3",
     "simplify:2d530cf6-fd18-4b0f-9174-844a8558e292",
@@ -6255,7 +6262,11 @@
     "simplify:1dd95005-bf5a-45d4-b770-ad207b979af6",
     "simplify:b4d79311-ed03-454f-a458-da55749ab23d",
     "simplify:2a45e24d-f12b-456a-923f-6f1df0063031",
-    "simplify:a80253a1-b48f-444f-8738-ec15667b4902"
+    "simplify:a80253a1-b48f-444f-8738-ec15667b4902",
+    "simplify:942d59a4-d3cc-440a-abfd-64e521a978c1",
+    "simplify:a63a3a7d-47ef-4e36-9d51-def99541d2d8",
+    "simplify:af64a356-c178-4d3d-b73c-28725643fd0e",
+    "simplify:1bb6e98f-b06e-44a9-9faa-c377484226e0"
   ],
   "DoorDash": [
     "8204111",
@@ -8438,7 +8449,6 @@
     "simplify:517c0cd9-55c8-4547-a9ea-9b2b7bf83dd0",
     "simplify:ef8f841a-4240-4ebd-8a29-b19e60115b87",
     "simplify:ed630fe4-1dba-4e5c-b050-e63d4a0628d9",
-    "simplify:bd869e43-56d8-4d28-8d64-f036b03e469b",
     "simplify:3128349e-83eb-4367-a9d9-e1965ff305f4",
     "simplify:13994ae1-e484-4b8d-857a-36fdc5cddde3",
     "simplify:2d530cf6-fd18-4b0f-9174-844a8558e292",
@@ -8858,7 +8868,11 @@
     "simplify:1dd95005-bf5a-45d4-b770-ad207b979af6",
     "simplify:b4d79311-ed03-454f-a458-da55749ab23d",
     "simplify:2a45e24d-f12b-456a-923f-6f1df0063031",
-    "simplify:a80253a1-b48f-444f-8738-ec15667b4902"
+    "simplify:a80253a1-b48f-444f-8738-ec15667b4902",
+    "simplify:942d59a4-d3cc-440a-abfd-64e521a978c1",
+    "simplify:a63a3a7d-47ef-4e36-9d51-def99541d2d8",
+    "simplify:af64a356-c178-4d3d-b73c-28725643fd0e",
+    "simplify:1bb6e98f-b06e-44a9-9faa-c377484226e0"
   ],
   "Wintermute": [],
   "QCP": [],
@@ -10894,7 +10908,10 @@
     "simplify:3321ff58-32a8-4109-99e6-fd22bf1c7ad7",
     "simplify:87ebb9e4-267e-4b9c-a928-cfc331afa5ad",
     "simplify:f0c6d0cf-c580-4ef0-a4a4-3930cf685e1a",
-    "simplify:239f47b2-00ac-41d1-b7a7-e7c8f9b28daf"
+    "simplify:239f47b2-00ac-41d1-b7a7-e7c8f9b28daf",
+    "simplify:e6c2365c-4774-4f7d-acce-78707f23bcae",
+    "simplify:b022b520-bfd3-423b-b5e9-2ac7f4be4067",
+    "simplify:c64223fa-b4dd-471a-822a-6dd2cccd085e"
   ],
   "vanshb03 New Grad": [
     "vansh:5dac35b2-b148-49f8-b3f5-828ba68da99c",
