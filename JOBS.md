@@ -1,11 +1,10 @@
 # Open Internships
 
-**1796** internships across **372/400** companies — last updated 2026-12-27.
+**1771** internships across **370/400** companies — last updated 2026-12-27.
 
 ## Companies
 
 - [Abridge](#abridge) (1)
-- [Adobe](#adobe) (2)
 - [Affirm](#affirm) (7)
 - [AfterQuery](#afterquery) (1)
 - [Airbnb](#airbnb) (1)
@@ -15,9 +14,9 @@
 - [Anduril](#anduril) (21)
 - [Anthrogen](#anthrogen) (1)
 - [Anthropic](#anthropic) (1)
-- [Apple](#apple) (58)
+- [Apple](#apple) (37)
 - [Applied Intuition](#applied-intuition) (3)
-- [Applied Materials](#applied-materials) (2)
+- [Applied Materials](#applied-materials) (3)
 - [AQR Capital Management](#aqr-capital-management) (1)
 - [Aquatic Capital Management](#aquatic-capital-management) (1)
 - [Asana](#asana) (3)
@@ -31,7 +30,6 @@
 - [Benchling](#benchling) (1)
 - [Brex](#brex) (1)
 - [ByteDance](#bytedance) (213)
-- [Cadence Design Systems](#cadence-design-systems) (1)
 - [Candid Health](#candid-health) (1)
 - [Cerebras](#cerebras) (3)
 - [Chalk](#chalk) (2)
@@ -83,23 +81,20 @@
 - [HUD](#hud) (1)
 - [IMC Trading](#imc-trading) (9)
 - [Instacart](#instacart) (3)
-- [Intel](#intel) (2)
 - [Intuit](#intuit) (5)
 - [Jane Street](#jane-street) (8)
 - [Jump Trading](#jump-trading) (6)
 - [K2 Space](#k2-space) (3)
 - [Keyrock](#keyrock) (1)
-- [KLA](#kla) (8)
-- [KLA Corporation](#kla-corporation) (2)
+- [KLA](#kla) (9)
 - [LinkedIn](#linkedin) (5)
 - [Luminance](#luminance) (4)
-- [Lyft](#lyft) (16)
+- [Lyft](#lyft) (15)
 - [Mako](#mako) (1)
 - [Man Group](#man-group) (3)
 - [Marshall Wace](#marshall-wace) (1)
-- [Marvell](#marvell) (3)
 - [Mercor](#mercor) (4)
-- [Micron Technology](#micron-technology) (6)
+- [Micron Technology](#micron-technology) (7)
 - [Microsoft](#microsoft) (41)
 - [Millennium](#millennium) (3)
 - [Modal](#modal) (1)
@@ -109,8 +104,8 @@
 - [Northwood Space](#northwood-space) (1)
 - [Notion](#notion) (8)
 - [Nutanix](#nutanix) (2)
-- [Nvidia](#nvidia) (8)
-- [NVIDIA](#nvidia) (25)
+- [Nvidia](#nvidia) (9)
+- [NVIDIA](#nvidia) (30)
 - [Old Mission](#old-mission) (3)
 - [Optiver](#optiver) (3)
 - [Oracle](#oracle) (14)
@@ -145,7 +140,6 @@
 - [Schonfeld](#schonfeld) (5)
 - [Sea Limited](#sea-limited) (3)
 - [Semgrep](#semgrep) (1)
-- [Shell](#shell) (1)
 - [Shield AI](#shield-ai) (15)
 - [Shopify](#shopify) (1)
 - [Sierra](#sierra) (8)
@@ -178,7 +172,7 @@
 - [Verition Fund Management LLC](#verition-fund-management-llc) (1)
 - [Verkada](#verkada) (9)
 - [Virtu Financial](#virtu-financial) (8)
-- [Visa](#visa) (2)
+- [Visa](#visa) (1)
 - [Voloridge](#voloridge) (1)
 - [Warp](#warp) (1)
 - [Waymo](#waymo) (23)
@@ -194,13 +188,6 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Research Scientist Intern](https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6) | 83 | NYC Office | Builder | 2026-12-24 |
-
-## Adobe
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) | 93 | San Jose, CA | Software | 2026-12-25 |
-| [Research Scientist Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345) | 93 | London, UK | AI/ML/Data | 2026-11-13 |
 
 ## Affirm
 
@@ -488,49 +475,28 @@
 | --- | --- | --- | --- | --- |
 | [Data Science Intern - Data Science and Evaluation Methods, Siri Agentic Evaluation](https://jobs.apple.com/en-us/details/200701681) | 85 | Cambridge, UK | AI/ML/Data | 2026-12-18 |
 | [Software Engineer Intern - AI & Data Platforms](https://jobs.apple.com/en-us/details/200699899) | 85 | London, UK | Software | 2026-12-18 |
-| [Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation](https://jobs.apple.com/en-us/details/200701681-1251/internship-data-science-and-evaluation-methods-siri-agentic-evaluation?team=STDNT) | 75 | Cambridge | — | 2026-12-18 |
 | [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) | 85 | Cupertino, CA | AI/ML/Data | 2026-12-17 |
 | [AI/ML Resident - Machine Learning Research](https://jobs.apple.com/en-us/details/200700410) | 85 | SF | AI/ML/Data | 2026-12-17 |
-| [AI Developer Intern - LLM](https://jobs.apple.com/en-us/details/200698698-3715/ai-developer-intern-llm?team=STDNT) | 75 | Shanghai | — | 2026-12-17 |
-| [Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding](https://jobs.apple.com/en-us/details/200698170-4170/machine-learning-engineer-intern-speech-synthesis-and-audio-understanding?team=STDNT) | 85 | Zurich | — | 2026-12-16 |
 | [Embedded Systems Engineer](https://jobs.apple.com/en-us/details/200698884) | 75 | Austin, TX | Hardware | 2026-12-15 |
 | [AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software](https://jobs.apple.com/en-us/details/200698930) | 85 | Sunnyvale, CA | Software | 2026-12-11 |
 | [Applied ML Intern - Applied Machine Learning - Developer Publications Intelligence](https://jobs.apple.com/en-us/details/200698078) | 85 | London, UK | AI/ML/Data | 2026-12-07 |
-| [Software Engineering Intern - AI Tools for Hardware Engineering PM](https://jobs.apple.com/en-us/details/200695874-3715/software-engineering-intern-ai-tools-for-hardware-engineering-pm?team=STDNT) | 85 | Shanghai | — | 2026-11-25 |
 | [Software Engineer Intern - App Intelligence Experience](https://jobs.apple.com/en-us/details/200696199) | 85 | Cambridge, UK | Software | 2026-11-20 |
-| [Software Engineering Intern, App Intelligence Experience](https://jobs.apple.com/en-us/details/200696199-1251/software-engineering-intern-app-intelligence-experience?team=STDNT) | 85 | Cambridge | — | 2026-11-20 |
-| [Graphics Tooling and Rendering Engineering Intern](https://jobs.apple.com/en-us/details/200694482-2911/graphics-tooling-and-rendering-engineering-intern?team=STDNT) | 75 | Paris | — | 2026-11-20 |
 | [AR/VR Software Engineer - Spatial System UI - Vision Products Software](https://jobs.apple.com/en-us/details/200696147) | 85 | Sunnyvale, CA / Boulder, CO | Software | 2026-11-20 |
 | [OS Software Engineer - Evaluation](https://jobs.apple.com/en-us/details/200688625) | 85 | Cupertino, CA | Software | 2026-11-19 |
-| [Software Engineering Intern (Full-Stack & AI Integration) - Shanghai](https://jobs.apple.com/en-us/details/200695373-3715/software-engineering-intern-full-stack-ai-integration-shanghai?team=STDNT) | 85 | Shanghai | — | 2026-11-18 |
-| [Software Engineering Intern, File Previewing & Editing (Quick Look and Preview)](https://jobs.apple.com/en-us/details/200695428-2911/software-engineering-intern-file-previewing-editing-quick-look-and-preview?team=STDNT) | 85 | Paris | — | 2026-11-17 |
-| [Cellular RF Receiver System Engineer Intern](https://jobs.apple.com/en-us/details/200695289-4265/cellular-rf-receiver-system-engineer-intern?team=STDNT) | 75 | Linz | — | 2026-11-17 |
 | [Framebuffer Driver Engineer Intern](https://jobs.apple.com/en-us/details/200694489) | 85 | London, UK | Software | 2026-11-12 |
 | [CAD Virtuoso Engineer Intern](https://jobs.apple.com/en-us/details/200693133) | 85 | Swindon, UK | Software | 2026-11-11 |
 | [Machine Learning Engineer Intern - Personal Agentic Search](https://jobs.apple.com/en-us/details/200694037) | 85 | Cambridge, UK | AI/ML/Data | 2026-11-11 |
 | [Virtualisation Software Engineer Intern - Core OS](https://jobs.apple.com/en-us/details/200694316) | 85 | London, UK | Software | 2026-11-11 |
-| [RFHW Systems Engineer Intern - Shanghai or Shenzhen](https://jobs.apple.com/en-us/details/200694023-3715/rfhw-systems-engineer-intern-shanghai-or-shenzhen?team=STDNT) | 75 | Shanghai | — | 2026-11-10 |
-| [Software Engineer Intern (Full-Stack & AI Agents) - Shanghai](https://jobs.apple.com/en-us/details/200690042-3715/software-engineer-intern-full-stack-ai-agents-shanghai?team=STDNT) | 85 | Shanghai | — | 2026-11-04 |
 | [Machine Learning and Artificial Intelligence Undergrad Intern](https://go.vansh.nyc/19Z) | 85 | United States | — | 2026-11-03 |
 | [Swift Runtime Engineer Intern - Swift Runtimes](https://jobs.apple.com/en-us/details/200692438) | 85 | London, UK | Software | 2026-10-30 |
-| [Subject Matter Expert - Data Science, Intern](https://jobs.apple.com/en-us/details/200689651-3435/subject-matter-expert-data-science-intern?team=STDNT) | 75 | Shenzhen | — | 2026-10-29 |
-| [Engineering Intern (AI/ML & Automation) for Hardware - Shanghai](https://jobs.apple.com/en-us/details/200688974-3715/engineering-intern-ai-ml-automation-for-hardware-shanghai?team=STDNT) | 85 | Shanghai | — | 2026-10-27 |
 | [Compiler Engineering Intern](https://jobs.apple.com/en-us/details/200690664) | 85 | London, UK | Software | 2026-10-22 |
 | [Software Engineer - SoC Level Validation Engineer](https://jobs.apple.com/en-us/details/200690790) | 85 | Austin, TX / Beaverton, OR / Waltham, MA / Cupertino, CA / San Diego, CA | Hardware | 2026-10-21 |
-| [Research Scientist Intern – Human-Centric Generative AI](https://jobs.apple.com/en-us/details/200690377-1731/research-scientist-intern-human-centric-generative-ai?team=STDNT) | 75 | Munich | — | 2026-10-20 |
-| [Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE](https://jobs.apple.com/en-us/details/200689711-1731/internship-software-engineering-ai-assisted-baseband-debugging-evaluation-wte?team=STDNT) | 85 | Munich | — | 2026-10-19 |
-| [Intern - Full Stack Engineer](https://jobs.apple.com/en-us/details/200688776-2611/intern-full-stack-engineer?team=STDNT) | 75 | Prague | — | 2026-10-14 |
 | [Front-End Implementation Engineer - Synthesis](https://jobs.apple.com/en-us/details/200688187) | 75 | London, UK | Hardware | 2026-10-10 |
-| [Mac Hardware System Design Engineer Intern (AI Tools for Hardware Engineering)](https://jobs.apple.com/en-us/details/200686707-3715/mac-hardware-system-design-engineer-intern-ai-tools-for-hardware-engineering?team=STDNT) | 75 | Shanghai | — | 2026-10-08 |
-| [Internship - Machine Learning Research](https://jobs.apple.com/en-us/details/200697022-2911/internship-machine-learning-research?team=STDNT) | 85 | Paris | — | 2026-10-05 |
 | [Machine Learning and Artificial Intelligence Intern](https://jobs.apple.com/en-us/details/200664221) | 85 | United States | AI/ML/Data | 2026-10-05 |
 | [Machine Learning and Artificial Intelligence PhD Intern](https://jobs.apple.com/en-us/details/200664223) | 85 | United States | AI/ML/Data | 2026-10-05 |
 | [Machine Learning and Artificial Intelligence Undergraduate Intern](https://jobs.apple.com/en-us/details/200664780) | 85 | United States | AI/ML/Data | 2026-10-05 |
 | [Machine Learning Intern](https://www.apple.com) | 85 | San Francisco, CA | — | 2026-10-05 |
 | [Hardware Systems Engineer - Board Design](https://jobs.apple.com/en-us/details/200683615) | 75 | Cupertino, CA | Hardware | 2026-09-15 |
-| [Software Engineer Intern(Core OS)-Shanghai](https://jobs.apple.com/en-us/details/200494844-3715/software-engineer-intern-core-os-shanghai?team=STDNT) | 85 | Shanghai | — | 2026-09-07 |
-| [Software Engineering Intern – AI Tools for Hardware Engineering](https://jobs.apple.com/en-us/details/200688946-3715/software-engineering-intern-ai-tools-for-hardware-engineering?team=STDNT) | 85 | Shanghai | — | 2026-09-07 |
-| [Software Engineering Intern – AI Tools for Hardware Engineering](https://jobs.apple.com/en-us/details/200688942-3435/software-engineering-intern-ai-tools-for-hardware-engineering?team=STDNT) | 85 | Shenzhen | — | 2026-09-07 |
 | [CAD Automation and Mixed-Signal Simulation Engineer](https://jobs.apple.com/en-us/details/200680375) | 85 | Sunnyvale, CA | Software | 2026-09-03 |
 | [Cellular Layer-1 Control Software Development Engineer - Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200681316) | 85 | Sunnyvale, CA | Hardware | 2026-09-02 |
 | [Cellular Power Optimization Software Engineer - Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200692907) | 85 | San Diego, CA | Hardware | 2026-08-26 |
@@ -557,6 +523,7 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Systems Engineer 2](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer-II_R2632499) | 83 | Santa Clara, CA | Hardware | 2026-12-27 |
 | [AI Engineer/Data Scientist](https://go.vansh.nyc/1Lx) | 85 | Santa Clara, CA | — | 2026-11-28 |
 | [Software Engineer](https://go.vansh.nyc/1Tv) | 85 | Santa Clara, CA | — | 2026-09-21 |
 
@@ -884,12 +851,6 @@
 | [Software Engineer Intern - Distributed NoSQL Database Systems](https://jobs.bytedance.com/en/position/7668374190764050741/detail) | 85 | San Jose, CA | Software | 2026-08-03 |
 | [Software Engineer Intern, Distributed NoSQL Database Systems](https://go.vansh.nyc/5W) | 85 | Seattle, WA | — | 2026-08-03 |
 | [Student Researcher Intern](https://jobs.bytedance.com/en/position/7623552947364317445/detail) | 85 | Seattle, WA | AI/ML/Data | 2026-06-03 |
-
-## Cadence Design Systems
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Software Engineer Intern - Circuit Simulation](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1) | 93 | Austin, TX | Software | 2026-11-30 |
 
 ## Candid Health
 
@@ -1334,13 +1295,6 @@
 | [Machine Learning Engineer PhD Intern](https://instacart.careers/job/?gh_jid=8487902) | 85 | Remote in USA | AI/ML/Data | 2026-12-16 |
 | [Machine Learning PhD Intern - Economics](https://instacart.careers/job/?gh_jid=8487972) | 85 | Remote in USA | AI/ML/Data | 2026-12-16 |
 
-## Intel
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [AI Data Science / Software Engineering PhD Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/AI-Data-Science---Software-Engineering-PhD-Intern-New-2027_JR0288136) | 93 | Hillsboro, OR | AI/ML/Data | 2026-10-20 |
-| [Compiler Engineering Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933) | 93 | Toronto, ON, Canada | Software | 2026-10-15 |
-
 ## Intuit
 
 | Title | Score | Location | Department | First seen |
@@ -1393,21 +1347,15 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
-| [Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804) | 93 | Ann Arbor, MI | AI/ML/Data | 2026-12-10 |
-| [Software Applications Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337) | 93 | Milpitas, CA | AI/ML/Data | 2026-12-10 |
-| [System Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2642445) | 83 | Milpitas, CA | Hardware | 2026-12-10 |
+| [Software Engineer Intern - Tooling Analytics & Automation](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1) | 93 | Ann Arbor, MI / Phoenix, AZ | Software | 2026-12-15 |
+| [System Engineer Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/System-Engineering-Intern_2642445-1) | 83 | Milpitas, CA | Hardware | 2026-12-10 |
 | [Engineering AI Analytics for Robotics Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387) | 93 | Milpitas, CA | AI/ML/Data | 2026-12-08 |
-| [Applications Engineer Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Applications-Engineering-Intern_2642296-1) | 93 | Ann Arbor, MI | AI/ML/Data | 2026-11-05 |
-| [Algorithm Engineer Intern - GPU/CUDA](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044-2) | 93 | Milpitas, CA | AI/ML/Data | 2026-10-13 |
-| [Algorithm Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Algorithm-Engineering-Intern_2641512-1) | 93 | Ann Arbor, MI | AI/ML/Data | 2026-09-23 |
-| [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953) | 93 | Milpitas, CA | Software | 2026-07-21 |
-
-## KLA Corporation
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Optical Systems Student Engineer Intern](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1) | 83 | Milpitas, CA | Hardware | 2026-11-05 |
-| [Algorithm Engineering Intern](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2) | 93 | Milpitas, CA | AI/ML/Data | 2026-09-23 |
+| [Systems Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2) | 83 | Milpitas, CA | Hardware | 2026-12-06 |
+| [Software Engineering Intern, C++ and Unix](https://go.vansh.nyc/13b) | 85 | Milpitas, CA | — | 2026-11-01 |
+| [Software Engineering Intern, AI/ML for Diagnostics & Calibration](https://go.vansh.nyc/gN) | 85 | Milpitas, CA | — | 2026-10-23 |
+| [AI Engineer - Computer Vision/Signal Processing](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-Engineer--Computer-Vision-Signal-Processing_2638582) | 93 | Milpitas, CA | AI/ML/Data | 2026-08-25 |
+| [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) | 93 | Ann Arbor, MI | Software | 2026-07-21 |
+| [Software Engineer Intern](https://go.vansh.nyc/YS) | 85 | Milpitas, CA | — | 2026-07-21 |
 
 ## LinkedIn
 
@@ -1435,10 +1383,9 @@
 | [Android Software Engineer - Lyft Urban Solutions](https://app.careerpuck.com/job-board/lyft/job/8743513002?gh_jid=8743513002) | 85 | Montreal, QC, Canada | Software | 2026-11-19 |
 | [Software Engineer, Backend](https://go.vansh.nyc/1h1) | 85 | Toronto, Canada | — | 2026-11-04 |
 | [PhD Machine Learning Software Engineer Intern](https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002) | 85 | SF | AI/ML/Data | 2026-10-06 |
-| [Data Science Intern - Algorithms](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) | 85 | NYC | AI/ML/Data | 2026-10-05 |
 | [Data Science Intern - Algorithms](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) | 85 | SF | AI/ML/Data | 2026-10-05 |
+| [Data Science Intern - Algorithms](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) | 85 | NYC | AI/ML/Data | 2026-10-05 |
 | [Data Science Intern - Algorithms](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) | 85 | Toronto, ON, Canada | AI/ML/Data | 2026-10-05 |
-| [Applied Scientist Intern](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | 85 | SF | AI/ML/Data | 2026-09-29 |
 | [Software Engineer Intern - Machine Learning](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) | 85 | Toronto, ON, Canada | AI/ML/Data | 2026-09-17 |
 | [Data Engineer Intern](https://go.vansh.nyc/Ql) | 85 | Toronto, Canada | — | 2026-09-11 |
 | [Software Engineer Intern - Fullstack](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) | 85 | Toronto, ON, Canada | Software | 2026-09-11 |
@@ -1469,14 +1416,6 @@
 | --- | --- | --- | --- | --- |
 | [Quant Developer - Quant Association Programme](https://job-boards.greenhouse.io/mw-tech-grad/jobs/8646947002) | 93 | London, UK | Quant | 2026-09-22 |
 
-## Marvell
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Applied AI/ML Research Scientist Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847) | 93 | Santa Clara, CA | AI/ML/Data | 2026-12-21 |
-| [Firmware Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513) | 83 | Santa Clara, CA | Hardware | 2026-09-04 |
-| [Firmware Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461-1) | 83 | Santa Clara, CA / Westlake Village, CA | Hardware | 2026-09-04 |
-
 ## Mercor
 
 | Title | Score | Location | Department | First seen |
@@ -1494,6 +1433,7 @@
 | [Data Science Intern, SMAI](https://go.vansh.nyc/1Ap) | 75 | Boise, ID | — | 2026-11-17 |
 | [Software Engineer](https://go.vansh.nyc/1C3) | 85 | Boise, ID | — | 2026-11-12 |
 | [Engineer, Edge Systems Architecture](https://go.vansh.nyc/1dv) | 75 | Boise, ID | — | 2026-11-03 |
+| [Engineer New Grad - Edge Systems Architecture](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad--Engineer--Edge-Systems-Architecture_JR116433) | 89 | Boise, ID | Hardware | 2026-11-03 |
 | [Embedded Software Engineering Intern](https://go.vansh.nyc/XX) | 85 | Boise, ID | — | 2026-10-28 |
 | [AI Engineer Platform Intern](https://go.vansh.nyc/1z5) | 85 | Boise, ID | — | 2026-10-27 |
 
@@ -1614,6 +1554,7 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Advanced Cooling Research Intern, Data Center Engineering - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Advanced-Cooling-Research-Intern--Data-Center-Engineering---Summer-2027_JR2031616) | 83 | 3 Locations | — | 2026-12-17 |
+| [PhD Research Intern, Agentic Cybersecurity - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797) | 83 | US, CA, Santa Clara | — | 2026-12-17 |
 | [Software Engineering Intern, Cosmos Engineering - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Vietnam-Hanoi/Software-Engineering-Intern--Cosmos-Engineering---2027_JR2031549) | 93 | 2 Locations | — | 2026-12-16 |
 | [Developer Relations Intern, Physical AI - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603) | 83 | US, CA, Santa Clara | — | 2026-12-16 |
 | [Software Engineer Intern, AI Agent Platform - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453) | 93 | 2 Locations | — | 2026-12-11 |
@@ -1626,31 +1567,36 @@
 
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
+| [Software Engineer New Grad - Full Stack](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) | 99 | United States | Software | 2026-12-23 |
 | [New Grad 2027: Software Engineer, Full Stack](https://go.vansh.nyc/27W) | 91 | Santa Clara, CA | — | 2026-12-23 |
+| [Postdoctoral Researcher New Grad - Quantum Simulation and AI Research](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Postdoctoral-Researcher--Quantum-Simulation-and-AI-Research---New-College-Grad-2027_JR2032089) | 99 | Austin, TX / Santa Clara, CA | AI/ML/Data | 2026-12-22 |
+| [Research Scientist - LLM and Foundation Model](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) | 93 | Santa Clara, CA / Westford, MA / United States | AI/ML/Data | 2026-12-22 |
+| [System Software Engineer New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) | 99 | United States | Software | 2026-12-22 |
 | [New Grad 2027: System Software Engineer](https://go.vansh.nyc/27q) | 91 | Santa Clara, CA | — | 2026-12-22 |
 | [Developer Technology Engineer, AI (Master's)](https://go.vansh.nyc/24k) | 75 | Santa Clara, CA / Austin, TX / Durham, NC / Boulder, CO / Redmond, WA / Salt Lake City, UT | — | 2026-12-18 |
 | [New Grad 2027: Software Verification Engineer](https://go.vansh.nyc/23Y) | 91 | Westford, MA | — | 2026-12-17 |
-| [PhD Research Intern - Agentic Cybersecurity](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797) | 93 | Canada / Santa Clara, CA / United States | AI/ML/Data | 2026-12-17 |
+| [Research Scientist New Grad - Advanced Packaging](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378) | 89 | Santa Clara, CA / United States | Hardware | 2026-12-17 |
+| [Research Scientist New Grad - Autonomous Systems and Physical AI Research](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1) | 99 | Canada / Santa Clara, CA / United States | AI/ML/Data | 2026-12-17 |
 | [Systems Software Engineer (Master's)](https://go.vansh.nyc/22f) | 85 | Hillsboro, OR | — | 2026-12-16 |
 | [Developer Relations Intern, Physical AI](https://go.vansh.nyc/23v) | 75 | Santa Clara, CA | — | 2026-12-16 |
-| [Agentic AI Engineer Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) | 93 | Canada / Santa Clara, CA / United States | Software | 2026-12-05 |
+| [Deep Learning Computer Architect New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Computer-Architect---New-College-Grad-2027_JR2030918) | 89 | Redmond, WA / Santa Clara, CA | Hardware | 2026-12-15 |
 | [New Grad 2027: Developer Technology Engineer, Compute Compression and Data Processing (Master's)](https://go.vansh.nyc/1Sd) | 81 | Santa Clara, CA | — | 2026-12-04 |
 | [New Grad 2027: AI and Quant DevTech Engineer (Master's)](https://go.vansh.nyc/1S8) | 91 | Santa Clara, CA / New York, NY | — | 2026-12-04 |
 | [New Grad 2027: Applied AI Engineer, Hardware Infrastructure](https://go.vansh.nyc/1S6) | 91 | Santa Clara, CA | — | 2026-12-04 |
 | [New Grad 2027: C++ Software Engineer, Chip Design Tools](https://go.vansh.nyc/1S7) | 91 | Santa Clara, CA | — | 2026-12-04 |
-| [Software Engineer Intern - AI Inference Systems](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | 93 | Canada / Remote in Canada | AI/ML/Data | 2026-12-03 |
 | [Backend Compiler Engineer](https://go.vansh.nyc/1Ps) | 85 | Santa Clara, CA | — | 2026-12-03 |
 | [Software Engineering Intern, AI Inference Systems](https://go.vansh.nyc/1Pq) | 85 | Toronto, Canada | — | 2026-12-03 |
-| [Hardware Applications Engineer Intern - Physical AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) | 83 | Santa Clara, CA | Hardware | 2026-12-01 |
 | [Software Engineering Intern, Simulation Technology](https://go.vansh.nyc/1J0) | 85 | Santa Clara, CA | — | 2026-11-25 |
 | [Developer Technology Intern, AI](https://go.vansh.nyc/1Im) | 75 | Santa Clara, CA | — | 2026-11-24 |
-| [AI Systems Software Engineering Intern – Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Systems-Software-Engineering-Intern---Summer-2027_JR2027170) | 93 | US, TX, Austin | Data & ML/AI / Summer 2027 | 2026-10-29 |
 | [AI Systems Software Engineering Intern](https://go.vansh.nyc/10o) | 85 | Austin, TX | — | 2026-10-29 |
 | [Applied Machine Learning Engineer, AI for VLSI Design (Master's)](https://go.vansh.nyc/11n) | 85 | Santa Clara, CA | — | 2026-10-26 |
 | [Applied Systems Engineering Rotation Engineer](https://go.vansh.nyc/11r) | 75 | Santa Clara, CA | — | 2026-10-26 |
+| [Research Scientist - Fundamental Generative AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2026739) | 93 | Santa Clara, CA | AI/ML/Data | 2026-09-30 |
+| [Developer Technology Engineer New Grad - AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) | 99 | Salt Lake City, UT / Austin, TX / Redmond, WA / Santa Clara, CA / Durham, NC / Boulder, CO | AI/ML/Data | 2026-08-31 |
 | [Software Engineering Intern](https://go.vansh.nyc/12g) | 85 | Santa Clara, CA | — | 2026-08-28 |
 | [Systems Software Engineering Intern](https://go.vansh.nyc/Ro) | 85 | Santa Clara, CA | — | 2026-08-19 |
-| [Software Engineering Intern, Dynamo - Fall 2026](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Dynamo---Fall-2026_JR2022295) | 93 | US, CA, Santa Clara | Software / Fall 2026 | 2026-08-10 |
+| [Research Scientist New Grad - Electronic Design Automation](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Electronic-Design-Automation---New-College-Grad-2026_JR2012979) | 99 | Santa Clara, CA | AI/ML/Data | 2026-08-17 |
+| [Research Scientist - Physical AI - Foundation Models](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032) | 93 | Canada / Santa Clara, CA / United States | AI/ML/Data | 2026-08-17 |
 
 ## Old Mission
 
@@ -2071,12 +2017,6 @@
 | --- | --- | --- | --- | --- |
 | [Software Engineer Intern](https://jobs.ashbyhq.com/semgrep/8e64dc7f-e925-4361-86d5-b01ee518c987) | 93 | San Francisco Office | Engineering Org | 2026-09-09 |
 
-## Shell
-
-| Title | Score | Location | Department | First seen |
-| --- | --- | --- | --- | --- |
-| [Information & Digital Technology (IDT) - Shell Graduate Programme 2027 - United Kingdom](https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/London---Shell-Centre/Information---Digital-Technology--IDT----Shell-Graduate-Programme-2027---United-Kingdom_R210016) | 89 | London - Shell Centre | — | 2026-10-05 |
-
 ## Shield AI
 
 | Title | Score | Location | Department | First seen |
@@ -2220,10 +2160,10 @@
 | [Software Engineer - Starlink Mobile](https://boards.greenhouse.io/spacex/jobs/8568939002) | 93 | Redmond, WA | Software | 2026-09-22 |
 | [New Graduate Engineer, Security Software (Starshield)](https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002) | 99 | Washington, DC | — | 2026-09-21 |
 | [New Graduate Engineer, Security Software (Starshield)](https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002) | 99 | Hawthorne, CA | — | 2026-09-21 |
-| [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002) | 99 | Bastrop, TX | — | 2026-09-21 |
-| [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002) | 99 | Redmond, WA | — | 2026-09-21 |
-| [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002) | 99 | Palo Alto, CA | — | 2026-09-21 |
 | [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002) | 99 | Hawthorne, CA | — | 2026-09-21 |
+| [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002) | 99 | Redmond, WA | — | 2026-09-21 |
+| [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002) | 99 | Bastrop, TX | — | 2026-09-21 |
+| [New Graduate Engineer, Software Security - '26/'27 (Starlink)](https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002) | 99 | Palo Alto, CA | — | 2026-09-21 |
 | [Software Engineer New Grad - Software](https://boards.greenhouse.io/spacex/jobs/8696058002) | 99 | Redmond, WA | Hardware | 2026-09-03 |
 | [Software Engineer New Grad - Software](https://boards.greenhouse.io/spacex/jobs/8729121002) | 99 | Brownsville, TX | Software | 2026-09-03 |
 | [Software Engineer New Grad - Software](https://boards.greenhouse.io/spacex/jobs/8743440002) | 99 | Hawthorne, CA | Hardware | 2026-09-03 |
@@ -2813,7 +2753,6 @@
 | Title | Score | Location | Department | First seen |
 | --- | --- | --- | --- | --- |
 | [Associate Cybersecurity Engineer Intern](https://go.vansh.nyc/1Sj) | 75 | Ashburn, VA | — | 2026-12-07 |
-| [Software Engineer Intern](https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/GB---Cambridge-United-Kingdom/Software-Engineer-Intern_REF090467W-3) | 93 | Cambridge, UK | Software | 2026-09-17 |
 
 ## Voloridge
 
@@ -2907,6 +2846,7 @@
 
 ## Errors this run
 
+- **Apple**: timed out after 90000ms
 - **Old Mission**: greenhouse oldmissioncapital: HTTP 404
 - **Susquehanna (SIG)**: timed out after 90000ms
 - **Microsoft**: timed out after 90000ms
@@ -2935,3 +2875,4 @@
 - **Solva**: ashby solva: HTTP 404
 - **Fleetline**: ashby fleetline: HTTP 404
 - **Hyperspell**: ashby hyperspell: HTTP 404
+- **Gunvor**: workday gunvor: HTTP 429
