@@ -2767,7 +2767,11 @@
     "vansh:b30c2cec-c10a-475e-9634-8c6c432c3cac",
     "vansh:06015a9f-fa13-440b-93f1-a6af2bcaa2f3",
     "vansh:f25ae88f-74e5-4633-82da-4e97e21ade56",
-    "vansh:540a7a93-58d6-4259-8acb-17f9a0fc049a"
+    "vansh:540a7a93-58d6-4259-8acb-17f9a0fc049a",
+    "vansh:b34013db-435c-4c74-91a4-a8d764ebc9f8",
+    "vansh:54a6ae07-6477-415d-9aa9-c9fecf5bd47c",
+    "vansh:61a932ab-818b-438e-888b-582ae75504f9",
+    "vansh:5931c8f9-0888-4b82-aa24-4a01b7adf8ea"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2952,7 +2956,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:pacificfusion:4505668009",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10605132",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10605141",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:iconiqhandshake:8386455",
     "github-json:zshah101-summer-2027-fall-2026:workday:dtna:/job/Mount-Holly-NC-US/IT-Developer-Analyst-Intern_DT-20681-1",
     "github-json:zshah101-summer-2027-fall-2026:ashby:atalanta:52011b21-df9a-4304-81a9-005a79f55335",
     "github-json:zshah101-summer-2027-fall-2026:ashby:reliable-robotics:cbd31c94-5a83-4d1e-8252-de67a5e594ed",
@@ -3204,7 +3207,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:courierhealth:5258913007",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:purestorage:8249749",
     "github-json:zshah101-summer-2027-fall-2026:workday:globalhr:/job/US-IA-CEDAR-RAPIDS-124--400-Collins-Rd-NE--BLDG-124/Software-Engineering-Intern--Summer-2027-_01871884",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:wehrtyou:8257369",
     "github-json:zshah101-summer-2027-fall-2026:oracle:hdhl.fa.us6.oraclecloud.com:1008180",
     "github-json:zshah101-summer-2027-fall-2026:workday:jainglobal:/job/New-York-New-York/Data-Engineer-Intern_JR100605-1",
     "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00193914",
@@ -3537,11 +3539,6 @@
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155555",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155561",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155562",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5210813007",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5210942007",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5211595007",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5213881007",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5219131007",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155522",
     "github-json:zshah101-summer-2027-fall-2026:workday:globalfoundries:/job/USA---New-York---Malta/Cybersecurity-Intern--Summer-2027-_JR-2604459",
     "github-json:zshah101-summer-2027-fall-2026:workday:thehartford:/job/Columbus-OH/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Columbus-_R2626610",
@@ -6266,7 +6263,11 @@
     "simplify:942d59a4-d3cc-440a-abfd-64e521a978c1",
     "simplify:a63a3a7d-47ef-4e36-9d51-def99541d2d8",
     "simplify:af64a356-c178-4d3d-b73c-28725643fd0e",
-    "simplify:1bb6e98f-b06e-44a9-9faa-c377484226e0"
+    "simplify:1bb6e98f-b06e-44a9-9faa-c377484226e0",
+    "simplify:500b12c8-fe59-46ee-977d-30dfd503eca2",
+    "simplify:cf99ce21-0d24-44ad-bd85-406293e20cb7",
+    "simplify:571e087e-716f-4487-bf9f-c09142157347",
+    "simplify:cde765d9-c93d-44d6-90ce-b197ae2c4ab8"
   ],
   "DoorDash": [
     "8204111",
@@ -8872,7 +8873,11 @@
     "simplify:942d59a4-d3cc-440a-abfd-64e521a978c1",
     "simplify:a63a3a7d-47ef-4e36-9d51-def99541d2d8",
     "simplify:af64a356-c178-4d3d-b73c-28725643fd0e",
-    "simplify:1bb6e98f-b06e-44a9-9faa-c377484226e0"
+    "simplify:1bb6e98f-b06e-44a9-9faa-c377484226e0",
+    "simplify:500b12c8-fe59-46ee-977d-30dfd503eca2",
+    "simplify:cf99ce21-0d24-44ad-bd85-406293e20cb7",
+    "simplify:571e087e-716f-4487-bf9f-c09142157347",
+    "simplify:cde765d9-c93d-44d6-90ce-b197ae2c4ab8"
   ],
   "Wintermute": [],
   "QCP": [],
@@ -10911,7 +10916,12 @@
     "simplify:239f47b2-00ac-41d1-b7a7-e7c8f9b28daf",
     "simplify:e6c2365c-4774-4f7d-acce-78707f23bcae",
     "simplify:b022b520-bfd3-423b-b5e9-2ac7f4be4067",
-    "simplify:c64223fa-b4dd-471a-822a-6dd2cccd085e"
+    "simplify:c64223fa-b4dd-471a-822a-6dd2cccd085e",
+    "simplify:2ef21775-ab13-4abd-a33c-3bfbb4d5d18f",
+    "simplify:70afa913-db89-4628-8864-09665fd6e0af",
+    "simplify:f2a1e927-c441-408c-813f-f69537e25f9b",
+    "simplify:80041309-8172-42d8-b57f-1a2ab9fbe826",
+    "simplify:8e242020-2d94-4220-851a-85be8755a785"
   ],
   "vanshb03 New Grad": [
     "vansh:5dac35b2-b148-49f8-b3f5-828ba68da99c",
@@ -11650,7 +11660,9 @@
     "vansh:52a51c71-f376-4709-8c23-5a24c9a28768",
     "vansh:e7658413-1c44-47c6-9c52-8362b67a4b07",
     "vansh:9a815a51-7227-4316-a588-da1c8910f798",
-    "vansh:53dfd7e8-f3c1-4c79-90d4-82c5224f11fd"
+    "vansh:53dfd7e8-f3c1-4c79-90d4-82c5224f11fd",
+    "vansh:43c1cf5e-d82d-4d66-a00f-ccf74933bcaf",
+    "vansh:e834c7ea-fa90-47b3-bf3c-b6849be889e2"
   ],
   "Google": [
     "132961163699724998",
@@ -11773,11 +11785,11 @@
     "8730567002",
     "8724316002",
     "8696156002",
-    "8696158002",
     "8696143002",
+    "8696158002",
     "8854394002",
-    "8743362002",
     "8729121002",
+    "8743362002",
     "8743440002",
     "8621756002",
     "8621757002"
