@@ -24,8 +24,8 @@
     "8027860",
     "8002998",
     "8059384",
-    "8007788",
-    "8027952"
+    "8027952",
+    "8007788"
   ],
   "DRW": [
     "8020364",
@@ -37,8 +37,8 @@
   ],
   "Tower Research Capital": [
     "8126667",
-    "7011493",
     "8138524",
+    "7011493",
     "8044334",
     "8168750",
     "8168634",
@@ -52,19 +52,19 @@
     "8885299002",
     "8885733002",
     "7302611002",
+    "8999284002",
     "8999287002",
     "8486835002",
     "7586061002",
-    "8999284002",
     "7297657002",
     "7297666002"
   ],
   "Schonfeld": [
     "8171696",
     "8238451",
+    "8356747",
     "8498389",
-    "8346891",
-    "8356747"
+    "8346891"
   ],
   "Old Mission": [],
   "Marshall Wace": [],
@@ -102,23 +102,23 @@
   "Replit": [],
   "Stripe": [
     "8241260",
-    "8333074",
     "8333122",
+    "8333074",
     "8328664",
     "8328662",
     "8257892",
     "8212517",
-    "8130883",
     "8130867",
+    "8130883",
     "8130807",
     "8128745",
     "8130805",
     "8097801",
-    "8157838",
     "8128744",
-    "8130922",
     "8130881",
+    "8157838",
     "8202299",
+    "8130922",
     "8130927"
   ],
   "Databricks": [
@@ -150,8 +150,8 @@
     "8245211"
   ],
   "Datadog": [
-    "8114186",
-    "8114161"
+    "8114161",
+    "8114186"
   ],
   "Robinhood": [
     "8417735"
@@ -185,8 +185,8 @@
   "Twilio": [],
   "Asana": [
     "8443370",
-    "8443383",
-    "8443434"
+    "8443434",
+    "8443383"
   ],
   "Airtable": [],
   "Webflow": [],
@@ -210,8 +210,8 @@
     "8487972"
   ],
   "Lyft": [
-    "8767723002",
     "8796124002",
+    "8767723002",
     "8767697002",
     "8817974002",
     "8797819002",
@@ -2772,7 +2772,8 @@
     "vansh:5ae6a78c-a8bf-4a4b-b412-11152a2acda5",
     "vansh:e1adf800-09cd-4234-9b9c-581a1c28057f",
     "vansh:f0e55a6a-69ef-4895-8546-43dccf680e98",
-    "vansh:b230ae64-3746-4e13-8934-eca7652de3b4"
+    "vansh:b230ae64-3746-4e13-8934-eca7652de3b4",
+    "vansh:f65e4b76-d8c0-45dd-a83f-5603eda793ff"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -4517,8 +4518,6 @@
     "simplify:7f1252c2-2dd8-4334-9c9c-8ace10b21273",
     "simplify:e458bd10-4f0d-449d-9f51-dcb595087eb9",
     "simplify:c9c49f01-51e4-4d6b-99a4-24bad0192c34",
-    "simplify:f8e5913f-abf8-4eed-838d-d784c5b7907b",
-    "simplify:fc5e6607-4ac0-4e9c-9d0d-429cb1076eee",
     "simplify:341ad57c-d6c1-47e3-97ae-3056b177f31e",
     "simplify:5d67cf04-fc5c-491b-9cb4-99484583ff17",
     "simplify:6511499a-c146-43e7-82d8-17e2afce0bdc",
@@ -5083,7 +5082,6 @@
     "simplify:7ac51b74-981b-4412-913b-a2f9f3411878",
     "simplify:3dfa0fc8-0607-42b8-b7e9-8d05ad28e891",
     "simplify:7e6b380e-ef69-43cd-a4de-89c7773ae701",
-    "simplify:cfdccbd3-a69e-4b33-a025-344e263dac2d",
     "simplify:90f83c10-7dfd-4e63-a95c-5a362f8e27a7",
     "simplify:ef469032-ac28-42a0-b8a3-09bac01d9a2b",
     "simplify:6b8e3394-dd09-4734-be54-025c5d544c77",
@@ -5402,7 +5400,6 @@
     "simplify:bb96c2ff-3c41-4a41-8347-fec53e23dea8",
     "simplify:d4ead39b-0538-4ca5-a4e9-c6892b0ac882",
     "simplify:423e873b-759f-43e5-a329-b9daf5763c5c",
-    "simplify:b3ecba47-0df2-4ed4-9de3-1ced40538176",
     "simplify:ab80ed99-0315-4cd0-8ae7-e9d2c2018794",
     "simplify:7062bb13-13d7-4109-b40b-bc61812957a2",
     "simplify:6164999a-50b1-4fb7-ab68-840a19ac376f",
@@ -5847,7 +5844,6 @@
     "simplify:9b8c1081-f65f-499e-b357-e281fc2a4676",
     "simplify:99d6c7ec-5296-4d7e-8985-d22dc7e1851e",
     "simplify:9603052b-7458-4f4d-acf0-a95e127b4e26",
-    "simplify:921e1cb2-1427-4a31-b163-872df75c61c8",
     "simplify:8e681b5c-c521-40e4-a535-69fa07742503",
     "simplify:8ddf59b7-b42c-4118-8298-15293992d364",
     "simplify:88fbea40-e83c-4282-b349-ee92bb29be3f",
@@ -5857,10 +5853,6 @@
     "simplify:36a7d4f0-ea52-4f1b-9c46-6dffe52d51ad",
     "simplify:2edcde1a-522f-4519-a2aa-ebabc150d61d",
     "simplify:2ba0d5ff-5d06-4faa-9343-fe526c198827",
-    "simplify:10d97092-5e54-461c-a8fd-5bb2b7cf3b4d",
-    "simplify:0ce79688-8ef5-4ade-977c-c1f9f962eb71",
-    "simplify:0833e02a-b108-45fd-979b-26a8b08ffebb",
-    "simplify:030aed57-0dbd-4ea7-b5b6-8a988f47f20c",
     "simplify:f42b1092-da53-437e-b4bf-be0383fdc5ba",
     "simplify:8fb1250c-b479-46f9-b252-d919fd611859",
     "simplify:7466f99f-3aaa-41a2-890b-9de442779959",
@@ -6261,7 +6253,14 @@
     "simplify:1019488b-b98c-449c-b169-9ebcc6a1d9c5",
     "simplify:0f6b86d9-4675-4785-95d0-5e1eb7c60a7b",
     "simplify:f3e708b5-ce6e-4a3c-91f6-6cf8b45c4d95",
-    "simplify:d8cc37e5-d2e4-4fa4-9601-269381ecdeb5"
+    "simplify:d8cc37e5-d2e4-4fa4-9601-269381ecdeb5",
+    "simplify:8f3d3468-d27d-4356-8404-217ad00dc252",
+    "simplify:80eaab51-77f1-42e0-9db9-048ce1c49c95",
+    "simplify:21fbe1d3-4d63-4d59-91d6-de82a3d5a070",
+    "simplify:10a1e568-ea80-43d2-af6d-8451898ab047",
+    "simplify:0df282c0-28e8-4136-a6fc-b70537eac449",
+    "simplify:0271454a-0de4-4c24-9fd7-c5446dca30fd",
+    "simplify:017b0d15-3231-4e23-a099-01d684661e6e"
   ],
   "DoorDash": [
     "8204111",
@@ -6272,8 +6271,8 @@
   "Waymo": [
     "8257205",
     "8350832",
-    "8243556",
     "8304574",
+    "8243556",
     "8464008",
     "8508232",
     "8279620",
@@ -7132,8 +7131,6 @@
     "simplify:7f1252c2-2dd8-4334-9c9c-8ace10b21273",
     "simplify:e458bd10-4f0d-449d-9f51-dcb595087eb9",
     "simplify:c9c49f01-51e4-4d6b-99a4-24bad0192c34",
-    "simplify:f8e5913f-abf8-4eed-838d-d784c5b7907b",
-    "simplify:fc5e6607-4ac0-4e9c-9d0d-429cb1076eee",
     "simplify:341ad57c-d6c1-47e3-97ae-3056b177f31e",
     "simplify:5d67cf04-fc5c-491b-9cb4-99484583ff17",
     "simplify:6511499a-c146-43e7-82d8-17e2afce0bdc",
@@ -7698,7 +7695,6 @@
     "simplify:7ac51b74-981b-4412-913b-a2f9f3411878",
     "simplify:3dfa0fc8-0607-42b8-b7e9-8d05ad28e891",
     "simplify:7e6b380e-ef69-43cd-a4de-89c7773ae701",
-    "simplify:cfdccbd3-a69e-4b33-a025-344e263dac2d",
     "simplify:90f83c10-7dfd-4e63-a95c-5a362f8e27a7",
     "simplify:ef469032-ac28-42a0-b8a3-09bac01d9a2b",
     "simplify:6b8e3394-dd09-4734-be54-025c5d544c77",
@@ -8017,7 +8013,6 @@
     "simplify:bb96c2ff-3c41-4a41-8347-fec53e23dea8",
     "simplify:d4ead39b-0538-4ca5-a4e9-c6892b0ac882",
     "simplify:423e873b-759f-43e5-a329-b9daf5763c5c",
-    "simplify:b3ecba47-0df2-4ed4-9de3-1ced40538176",
     "simplify:ab80ed99-0315-4cd0-8ae7-e9d2c2018794",
     "simplify:7062bb13-13d7-4109-b40b-bc61812957a2",
     "simplify:6164999a-50b1-4fb7-ab68-840a19ac376f",
@@ -8462,7 +8457,6 @@
     "simplify:9b8c1081-f65f-499e-b357-e281fc2a4676",
     "simplify:99d6c7ec-5296-4d7e-8985-d22dc7e1851e",
     "simplify:9603052b-7458-4f4d-acf0-a95e127b4e26",
-    "simplify:921e1cb2-1427-4a31-b163-872df75c61c8",
     "simplify:8e681b5c-c521-40e4-a535-69fa07742503",
     "simplify:8ddf59b7-b42c-4118-8298-15293992d364",
     "simplify:88fbea40-e83c-4282-b349-ee92bb29be3f",
@@ -8472,10 +8466,6 @@
     "simplify:36a7d4f0-ea52-4f1b-9c46-6dffe52d51ad",
     "simplify:2edcde1a-522f-4519-a2aa-ebabc150d61d",
     "simplify:2ba0d5ff-5d06-4faa-9343-fe526c198827",
-    "simplify:10d97092-5e54-461c-a8fd-5bb2b7cf3b4d",
-    "simplify:0ce79688-8ef5-4ade-977c-c1f9f962eb71",
-    "simplify:0833e02a-b108-45fd-979b-26a8b08ffebb",
-    "simplify:030aed57-0dbd-4ea7-b5b6-8a988f47f20c",
     "simplify:f42b1092-da53-437e-b4bf-be0383fdc5ba",
     "simplify:8fb1250c-b479-46f9-b252-d919fd611859",
     "simplify:7466f99f-3aaa-41a2-890b-9de442779959",
@@ -8876,7 +8866,14 @@
     "simplify:1019488b-b98c-449c-b169-9ebcc6a1d9c5",
     "simplify:0f6b86d9-4675-4785-95d0-5e1eb7c60a7b",
     "simplify:f3e708b5-ce6e-4a3c-91f6-6cf8b45c4d95",
-    "simplify:d8cc37e5-d2e4-4fa4-9601-269381ecdeb5"
+    "simplify:d8cc37e5-d2e4-4fa4-9601-269381ecdeb5",
+    "simplify:8f3d3468-d27d-4356-8404-217ad00dc252",
+    "simplify:80eaab51-77f1-42e0-9db9-048ce1c49c95",
+    "simplify:21fbe1d3-4d63-4d59-91d6-de82a3d5a070",
+    "simplify:10a1e568-ea80-43d2-af6d-8451898ab047",
+    "simplify:0df282c0-28e8-4136-a6fc-b70537eac449",
+    "simplify:0271454a-0de4-4c24-9fd7-c5446dca30fd",
+    "simplify:017b0d15-3231-4e23-a099-01d684661e6e"
   ],
   "Wintermute": [],
   "QCP": [],
@@ -10253,7 +10250,6 @@
     "simplify:bf8b8cc1-6071-489b-bd4c-12cb81329952",
     "simplify:7f7f51e4-52e1-483f-a7a1-25e315a8e02c",
     "simplify:4543b576-50c9-46be-aa59-39507b658fd6",
-    "simplify:110829df-10c7-436a-8641-6a53adc4d02e",
     "simplify:e96bd83d-c8d8-4a21-87e7-169c8157aabc",
     "simplify:a4a50f13-d5c0-4c3c-8838-fd8925858fd4",
     "simplify:8dc42db9-d943-4f51-aef6-3e698f090ce6",
@@ -10691,7 +10687,6 @@
     "simplify:35d13256-2877-45bc-b286-19999d397f0b",
     "simplify:34f32049-2374-433d-b2ee-0b284deebc99",
     "simplify:a3aaac34-990e-41b5-8e86-a32a0b3beae0",
-    "simplify:d7f77a23-ce75-47a4-8cf4-c9f143a06fc4",
     "simplify:f611ea58-154b-46b4-b432-75ce50130362",
     "simplify:6c4b22ee-51ba-421a-9de9-085ca84deb26",
     "simplify:d66cd60d-b39a-4db1-a633-63220427b693",
@@ -11055,7 +11050,6 @@
     "vansh:c59cc707-f62e-4890-b68f-2c0ebec66976",
     "vansh:2541203b-4a3a-49a8-9544-4f31c9d39e0c",
     "vansh:33731457-31e2-43b6-9c75-cfdadc3f8ffb",
-    "vansh:19fb59e3-45a8-4121-9d00-53830ff8c9b0",
     "vansh:209dcde4-6307-48f8-88d0-0e98d3e9a207",
     "vansh:3b1e027e-9c66-42a8-b533-f8979e79dfbc",
     "vansh:97be3f32-1123-4871-9b7a-0d1d9b2aad27",
@@ -11688,10 +11682,8 @@
     "95697963015119558",
     "125659654872015558",
     "106511049988940486",
-    "82556746068828870",
     "140203213000188614",
     "73687587062981318",
-    "117552394073449158",
     "111448128854336198",
     "113098495807627974",
     "110667750476522182",
@@ -11699,7 +11691,6 @@
     "112374322177155782",
     "91377141089739462",
     "139608513574773446",
-    "80119160196997830",
     "80313547497579206",
     "111182182432547526",
     "123365080841495238",
@@ -11764,6 +11755,7 @@
     "J02180598"
   ],
   "Nvidia": [
+    "/job/Taiwan-Taipei/Enterprise-Software-Test-Development-Engineer--RDSS-Intern-_JR2032342",
     "/job/US-CA-Santa-Clara/Advanced-Cooling-Research-Intern--Data-Center-Engineering---Summer-2027_JR2031616",
     "/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797",
     "/job/Vietnam-Hanoi/Software-Engineering-Intern--Cosmos-Engineering---2027_JR2031549",
@@ -11771,8 +11763,7 @@
     "/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603",
     "/job/Vietnam-Ho-Chi-Minh-City/AI-Engineering-Intern--Speech-Recognition_JR2031298-1",
     "/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453",
-    "/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1",
-    "/job/Taiwan-Taipei/System-Software-Engineer--RDSS-Intern-_JR2031194"
+    "/job/Poland-Warsaw/Deep-Learning-Algorithm-Engineering-Intern---2027_JR2031053-1"
   ],
   "Character.AI": [],
   "Mercor": [
@@ -11791,28 +11782,28 @@
   "SpaceX": [
     "8939697002",
     "8893406002",
-    "8802897002",
     "8802882002",
+    "8802897002",
     "8696097002",
     "8696058002",
     "8696080002",
     "8730567002",
     "8724316002",
-    "8696156002",
     "8696143002",
     "8696158002",
+    "8696156002",
     "8854394002",
-    "8729121002",
     "8743362002",
+    "8729121002",
     "8743440002",
     "8621756002",
     "8621757002"
   ],
   "Epic Games": [
     "6251540004",
-    "5708589004",
     "6138134004",
-    "6138140004"
+    "6138140004",
+    "5708589004"
   ],
   "Calm": [],
   "Aquatic Capital Management": [
@@ -11939,8 +11930,8 @@
   "Quadrature Capital": [],
   "XTX Markets": [],
   "Virtu Financial": [
-    "7617953002",
     "8624424002",
+    "7617953002",
     "8551566002",
     "5513756002",
     "6440066002"
@@ -11949,12 +11940,12 @@
     "4736954005",
     "4733880005",
     "4732429005",
-    "4742955005",
     "4719126005",
+    "4742955005",
     "4736603005",
     "4733138005",
-    "4719119005",
-    "4719125005"
+    "4719125005",
+    "4719119005"
   ],
   "Chicago Trading Company": [],
   "Geneva Trading": [],
