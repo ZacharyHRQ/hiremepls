@@ -28,8 +28,8 @@
     "8027952"
   ],
   "DRW": [
-    "7942281",
-    "8020364"
+    "8020364",
+    "7942281"
   ],
   "Akuna Capital": [],
   "AQR": [
@@ -52,9 +52,9 @@
     "8885299002",
     "8885733002",
     "7302611002",
+    "8999287002",
     "8999284002",
     "8486835002",
-    "8999287002",
     "7586061002",
     "7297657002",
     "7297666002"
@@ -104,8 +104,8 @@
   "Replit": [],
   "Stripe": [
     "8241260",
-    "8333074",
     "8333122",
+    "8333074",
     "8328662",
     "8328664",
     "8257892",
@@ -113,13 +113,13 @@
     "8130867",
     "8130883",
     "8130807",
-    "8130805",
     "8128745",
+    "8130805",
     "8097801",
-    "8130881",
     "8202299",
-    "8157838",
     "8130922",
+    "8130881",
+    "8157838",
     "8128744",
     "8130927"
   ],
@@ -187,8 +187,8 @@
   "Twilio": [],
   "Asana": [
     "8443370",
-    "8443434",
-    "8443383"
+    "8443383",
+    "8443434"
   ],
   "Airtable": [],
   "Webflow": [],
@@ -1885,12 +1885,10 @@
     "vansh:5b8b1df7-4310-40a3-a578-953d732ad4dd",
     "vansh:612f587a-4810-472a-a35e-962a5e884343",
     "vansh:ab2c277d-fb7f-4489-9362-8b3564df12d4",
-    "vansh:50469634-ed2c-40d6-8f94-7a87c926d2a9",
     "vansh:8abfab90-31e3-46f6-8335-0aae4865282b",
     "vansh:b23a10eb-44bc-4b89-85ec-e9994b5636f0",
     "vansh:69f376c5-1111-4564-97ac-145bf231a955",
     "vansh:e7d65f2c-8ec5-4a65-98a0-c4c92858e5fa",
-    "vansh:54415431-1d13-4eaf-a0ac-3efde7604afb",
     "vansh:6d2a29a1-31e7-4c8a-893a-bd930263c719",
     "vansh:e9b2c4d5-efbb-496c-b6d0-eb2f0f5c5264",
     "vansh:352c1fb7-dbd6-40c8-baeb-0d62c6f5fdea",
@@ -1904,7 +1902,6 @@
     "vansh:7acbbd39-a292-4c96-a1a0-1e7bdde798a2",
     "vansh:e7e44c87-62a5-4821-9b08-cb2b24fa6f39",
     "vansh:211962ec-9e82-492b-b4e4-95c43f595840",
-    "vansh:26c26a8f-75b1-498b-a095-4192908e8b31",
     "vansh:38075853-84d1-4661-b7de-b5c05974406d",
     "vansh:f67f152e-6809-4737-a601-b243cdc87619",
     "vansh:35b6ba17-3110-4346-bacc-4657d9952371",
@@ -1936,7 +1933,6 @@
     "vansh:0dc592d8-6980-40bb-8eba-e6d394e9325c",
     "vansh:12c7cb65-d63a-4388-a4b8-09f756ffb199",
     "vansh:624a2381-0137-4f17-8e65-2561ea925642",
-    "vansh:23a08c38-0deb-4255-885d-6cb68e182363",
     "vansh:9bc3a3e8-3129-409b-a8e7-5ab59d93b941",
     "vansh:f2318c7e-d873-4967-8deb-3dd625522395",
     "vansh:ff017a5b-bb09-4715-ad01-20b88978e273",
@@ -6309,7 +6305,8 @@
     "simplify:bef4e2f1-349b-4c78-b45e-43faba182baa",
     "simplify:1f848145-7080-4e90-93d2-c9aa90a18448",
     "simplify:aa7b0a07-5766-463b-ac3f-4d6cc2eba1cf",
-    "simplify:93c391b7-a30b-4d2c-a2eb-6e6f6ec9a998"
+    "simplify:93c391b7-a30b-4d2c-a2eb-6e6f6ec9a998",
+    "simplify:d7ecef97-ba2c-44a0-a1f5-510f8aebcdf9"
   ],
   "DoorDash": [
     "8204111",
@@ -6319,8 +6316,8 @@
   ],
   "Waymo": [
     "8257205",
-    "8304574",
     "8243556",
+    "8304574",
     "8464008",
     "8508232",
     "8279620",
@@ -8946,7 +8943,8 @@
     "simplify:bef4e2f1-349b-4c78-b45e-43faba182baa",
     "simplify:1f848145-7080-4e90-93d2-c9aa90a18448",
     "simplify:aa7b0a07-5766-463b-ac3f-4d6cc2eba1cf",
-    "simplify:93c391b7-a30b-4d2c-a2eb-6e6f6ec9a998"
+    "simplify:93c391b7-a30b-4d2c-a2eb-6e6f6ec9a998",
+    "simplify:d7ecef97-ba2c-44a0-a1f5-510f8aebcdf9"
   ],
   "Wintermute": [],
   "QCP": [],
@@ -9027,7 +9025,6 @@
   "Solarisbank": [],
   "Deepset": [],
   "SimplifyJobs New Grad": [
-    "simplify:65849b96-f8c1-491c-a19f-a23719bc19ce",
     "simplify:d84c25e4-c5e3-470f-ad8d-f37b18a2020a",
     "simplify:816b6401-29da-4109-981f-7fba192d31cc",
     "simplify:cc07e63b-ac37-458d-83b1-c40ed9af146f",
@@ -9675,6 +9672,7 @@
     "simplify:6521a00f-8b47-4195-a3ce-bdb80befcc30",
     "simplify:aba193fc-7583-4aee-b734-cd9b12003e8c",
     "simplify:d8b0a818-ae8f-42a9-b552-3d61c1542683",
+    "simplify:792e817b-1338-4f44-9ec4-56c90fffb455",
     "simplify:a4b5b77d-a239-413e-93f4-da80bbf4bc8a",
     "simplify:3ecd14db-e4e2-468a-9cdf-c4007834664b",
     "simplify:23dfd8e4-f91c-43b3-87fc-4ea57c85e129",
@@ -10063,6 +10061,7 @@
     "simplify:02f41834-2a2e-4964-8780-2ad1148d6a18",
     "simplify:648dc7ad-8b3e-4c59-b691-a9223a156a3f",
     "simplify:b6f8c62c-4d2c-44f5-8147-cca845fe05d3",
+    "simplify:8d9f37dc-7e91-4b54-8583-f266af7d0c8a",
     "simplify:ac1b1e21-ab83-4904-a0cf-7d1d4ff23c17",
     "simplify:ecdbd017-708f-4b53-8587-6d05535c32c2",
     "simplify:e1bbc0a6-ec75-452e-ad67-008b6abeeca0",
@@ -10092,7 +10091,6 @@
     "simplify:3ba606a9-3ddd-4ac3-80bb-bbaa8dc36bf2",
     "simplify:2fb4039c-dae9-4b64-9adc-cdb64d4760ab",
     "simplify:24aa7d52-aa9b-4268-b17e-c1ea6c59be22",
-    "simplify:60ba5d46-1da9-4411-9d8c-797c4a1811f2",
     "simplify:48a0be91-2b9f-4979-b445-a40ae86eb9c4",
     "simplify:d7b77c3f-65ce-4841-90b8-a047706110c7",
     "simplify:c89cb23a-35c0-4ed1-96d9-a1fc5925ab1d",
@@ -10225,6 +10223,7 @@
     "simplify:b31a4a0a-6189-4a4f-acc5-ae743252b7a5",
     "simplify:b3468972-56ab-4076-a1ee-c523f1a719cd",
     "simplify:7144d3f5-2136-4096-8ad3-54c3376e858e",
+    "simplify:2826d282-8f4d-4136-ac55-8b63c5942327",
     "simplify:2be0835e-fbfd-4ad1-8ee5-e83ce56a660b",
     "simplify:09da3dd8-927e-4026-9b1d-ef76a8121304",
     "simplify:b84e71f0-da1d-40e1-809e-312f13a0dd2c",
@@ -10742,7 +10741,6 @@
     "simplify:f611ea58-154b-46b4-b432-75ce50130362",
     "simplify:6c4b22ee-51ba-421a-9de9-085ca84deb26",
     "simplify:d66cd60d-b39a-4db1-a633-63220427b693",
-    "simplify:18acb3ba-d391-4e79-9cb3-69d162301d5a",
     "simplify:56c56225-9bfe-4b36-952b-d2b4a874a11e",
     "simplify:3bb9d1f0-efc9-44ab-8adb-f47d192cad84",
     "simplify:82de73f2-2156-4192-b53f-44970cc9da4c",
@@ -10777,7 +10775,6 @@
     "simplify:bfb95fdf-8a36-4810-819a-5d319dc47a82",
     "simplify:97bc312e-0688-43f5-ae19-feaee3963f4e",
     "simplify:1299ea67-9d01-45e7-8a79-050b247c9fdc",
-    "simplify:17ab38bf-40f6-40f0-be3f-313e9c8c4654",
     "simplify:9b2f86a1-f316-46c9-a13f-5878390ee0e0",
     "simplify:6c797693-8552-44a6-9b4b-f5c7b9ac34f9",
     "simplify:b0151780-3626-4e59-8346-81bd39748cda",
@@ -11786,12 +11783,13 @@
     "vansh:09f6e9e5-fd69-492c-a6c7-a3cf778b3acc",
     "vansh:04d3139a-61f8-492b-8b87-72eac60328a5",
     "vansh:485784fc-326d-478c-b4b6-bdea28c83383",
-    "vansh:9c2c4898-d346-4da7-b011-6f121f47126f"
+    "vansh:9c2c4898-d346-4da7-b011-6f121f47126f",
+    "vansh:f5c212f1-da74-4519-a7fd-33be57f50fb4"
   ],
   "Google": [
+    "137245359217746630",
     "112532942030283462",
     "113715810383340230",
-    "137245359217746630",
     "74757914387980998",
     "132961163699724998",
     "88935756050899654",
@@ -11901,8 +11899,8 @@
   "SpaceX": [
     "8939697002",
     "8893406002",
-    "8802882002",
     "8802897002",
+    "8802882002",
     "8696097002",
     "8696080002",
     "8696058002",
@@ -11912,17 +11910,17 @@
     "8696143002",
     "8696158002",
     "8854394002",
-    "8743362002",
     "8729121002",
+    "8743362002",
     "8743440002",
     "8621756002",
     "8621757002"
   ],
   "Epic Games": [
     "6251540004",
+    "5708589004",
     "6138134004",
-    "6138140004",
-    "5708589004"
+    "6138140004"
   ],
   "Calm": [],
   "Aquatic Capital Management": [
@@ -12048,8 +12046,8 @@
   "Quadrature Capital": [],
   "XTX Markets": [],
   "Virtu Financial": [
-    "8624424002",
     "7617953002",
+    "8624424002",
     "8551566002",
     "5513756002",
     "6440066002"
@@ -12058,12 +12056,11 @@
     "4736954005",
     "4733880005",
     "4732429005",
-    "4719126005",
     "4742955005",
-    "4736603005",
+    "4719126005",
     "4733138005",
-    "4719125005",
-    "4719119005"
+    "4719119005",
+    "4719125005"
   ],
   "Chicago Trading Company": [],
   "Geneva Trading": [],
@@ -12265,7 +12262,9 @@
   "Gunvor": [],
   "Freepoint Commodities": [],
   "Castleton Commodities": [],
-  "Shell": [],
+  "Shell": [
+    "/job/London---Shell-Centre/Information---Digital-Technology--IDT----Shell-Graduate-Programme-2027---United-Kingdom_R210016"
+  ],
   "Trayport": [],
   "Engelhart": [],
   "Gelber Group": [],
