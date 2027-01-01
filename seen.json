@@ -69,7 +69,6 @@
   "Old Mission": [],
   "Marshall Wace": [],
   "Man Group": [
-    "5082551101",
     "4978867101",
     "4978868101"
   ],
@@ -2529,8 +2528,6 @@
     "vansh:bc45793b-ae3e-49c5-8f78-631f31e8c96e",
     "vansh:79bd05be-2dc5-4fc2-a278-d37a084e9318",
     "vansh:7cf47631-10d6-4be6-bc02-22b2c904cd10",
-    "vansh:99d7fe1c-a6e7-4bb4-92c5-8ef63cb7e6da",
-    "vansh:7fa629e0-acbf-4983-aeec-b7e413d51f07",
     "vansh:296ac33f-b083-43ab-9089-f4c9cdd999f0",
     "vansh:2971174f-17a5-43c2-93ae-8d2e0dcbaba5",
     "vansh:48be6fc8-ac28-4aff-b509-d4fe728b76f1",
@@ -2776,7 +2773,8 @@
     "vansh:0c46beb4-6807-4190-a3e6-e7b034fbc3c3",
     "vansh:46b97ded-4b5b-4338-a17d-ee94822bbe13",
     "vansh:8743bc36-7ea2-4f62-b9a0-a4ebabb6e242",
-    "vansh:f8f841a3-8bf6-4996-ab05-32fd0fdf3a02"
+    "vansh:f8f841a3-8bf6-4996-ab05-32fd0fdf3a02",
+    "vansh:7858177a-a2a7-403d-94ea-a805d346cb9b"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2909,6 +2907,7 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:minitab:8222281003",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:podium81:8396524",
     "github-json:zshah101-summer-2027-fall-2026:smartrecruiters:AbbVie:3743990017189496",
+    "github-json:zshah101-summer-2027-fall-2026:oracle:ebfr.fa.us2.oraclecloud.com:11988",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:crypticvector:4529162009",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:bandwidth:8432223",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:moloco:8220100003",
@@ -2966,6 +2965,7 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:pacificfusion:4505668009",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10605132",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10605141",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:iconiqhandshake:8386455",
     "github-json:zshah101-summer-2027-fall-2026:ashby:atalanta:52011b21-df9a-4304-81a9-005a79f55335",
     "github-json:zshah101-summer-2027-fall-2026:ashby:reliable-robotics:cbd31c94-5a83-4d1e-8252-de67a5e594ed",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:muonspace:5293973007",
@@ -3347,7 +3347,6 @@
     "github-json:zshah101-summer-2027-fall-2026:ashby:base-power:5353ea33-57d4-46fa-9a96-e392a3f841bc",
     "github-json:zshah101-summer-2027-fall-2026:ashby:base-power:a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7",
     "github-json:zshah101-summer-2027-fall-2026:ashby:cyvl:8bfc4116-b0bb-47f8-bca1-7069a37db328",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:robinhood:8142959",
     "github-json:zshah101-summer-2027-fall-2026:workday:costar:/job/US-VA-Arlington/Security-Engineer-Intern---Arlington--VA_R39727",
     "github-json:zshah101-summer-2027-fall-2026:workday:costar:/job/US-VA-Richmond/Security-Engineer-Intern---Richmond--VA_R39726",
     "github-json:zshah101-summer-2027-fall-2026:workday:oshkoshcorporation:/job/Huntersville-North-Carolina-United-States/Software-Engineer-Intern---Summer-2027_R50321",
@@ -5773,7 +5772,6 @@
     "simplify:f1a35b4e-b0c7-404f-8247-62deb4004156",
     "simplify:7ddb3ebe-b2de-4d77-bb03-d436bec77820",
     "simplify:6d354e0a-328f-45e9-9ede-a49c31decb3f",
-    "simplify:8cd254e1-9099-4af8-a331-a9475b7f7884",
     "simplify:b5087396-d94a-46f5-a870-f6ee2ae9c2ac",
     "simplify:79d950d9-cc26-47c8-87b5-27ce92cb0ae5",
     "simplify:a3a94ea7-96a7-4b23-a014-229e4e35596f",
@@ -5981,7 +5979,6 @@
     "simplify:14940adb-94de-4cd6-a44e-3c170fdf7deb",
     "simplify:53388657-0874-4904-999e-f019afd2287e",
     "simplify:9729293c-2900-498c-a362-e48f4a061e30",
-    "simplify:ebf025b4-6031-4aa7-a036-944573ae9d12",
     "simplify:c3e1acbd-1c7b-475b-8da4-bb8ee009549b",
     "simplify:2311c51e-a9c9-47b7-9b08-d98196a50f2e",
     "simplify:1e0634ab-a75b-474d-89e0-0245c66f538a",
@@ -6231,7 +6228,8 @@
     "simplify:57e1cb46-bc10-4cc6-88e0-851a4f8068de",
     "simplify:3323a04b-d78e-4fcf-b2b3-fdeec81e0569",
     "simplify:f7487d0b-6f1f-4df8-ae6c-3f999309caae",
-    "simplify:c593c83f-767e-418e-a4c1-2099e353db44"
+    "simplify:c593c83f-767e-418e-a4c1-2099e353db44",
+    "simplify:29d31f2c-0bd6-4ee9-9614-b0e230a67e1e"
   ],
   "DoorDash": [
     "8204111",
@@ -8365,7 +8363,6 @@
     "simplify:f1a35b4e-b0c7-404f-8247-62deb4004156",
     "simplify:7ddb3ebe-b2de-4d77-bb03-d436bec77820",
     "simplify:6d354e0a-328f-45e9-9ede-a49c31decb3f",
-    "simplify:8cd254e1-9099-4af8-a331-a9475b7f7884",
     "simplify:b5087396-d94a-46f5-a870-f6ee2ae9c2ac",
     "simplify:79d950d9-cc26-47c8-87b5-27ce92cb0ae5",
     "simplify:a3a94ea7-96a7-4b23-a014-229e4e35596f",
@@ -8573,7 +8570,6 @@
     "simplify:14940adb-94de-4cd6-a44e-3c170fdf7deb",
     "simplify:53388657-0874-4904-999e-f019afd2287e",
     "simplify:9729293c-2900-498c-a362-e48f4a061e30",
-    "simplify:ebf025b4-6031-4aa7-a036-944573ae9d12",
     "simplify:c3e1acbd-1c7b-475b-8da4-bb8ee009549b",
     "simplify:2311c51e-a9c9-47b7-9b08-d98196a50f2e",
     "simplify:1e0634ab-a75b-474d-89e0-0245c66f538a",
@@ -8823,7 +8819,8 @@
     "simplify:57e1cb46-bc10-4cc6-88e0-851a4f8068de",
     "simplify:3323a04b-d78e-4fcf-b2b3-fdeec81e0569",
     "simplify:f7487d0b-6f1f-4df8-ae6c-3f999309caae",
-    "simplify:c593c83f-767e-418e-a4c1-2099e353db44"
+    "simplify:c593c83f-767e-418e-a4c1-2099e353db44",
+    "simplify:29d31f2c-0bd6-4ee9-9614-b0e230a67e1e"
   ],
   "Wintermute": [],
   "QCP": [],
@@ -8904,8 +8901,6 @@
   "Solarisbank": [],
   "Deepset": [],
   "SimplifyJobs New Grad": [
-    "simplify:816b6401-29da-4109-981f-7fba192d31cc",
-    "simplify:cc07e63b-ac37-458d-83b1-c40ed9af146f",
     "simplify:3b0e24f6-2154-493b-9917-855a53ab3daf",
     "simplify:948069a6-1ba7-4d4e-a5ad-e2910de7f5f1",
     "simplify:8c444c74-c1a6-46ae-95a3-eccb1ea203df",
@@ -8916,7 +8911,6 @@
     "simplify:593cdf6b-06d9-4ca9-b9d9-af5ded32300d",
     "simplify:485c1542-a323-4709-ac14-7c87c55175e9",
     "simplify:9e839f56-f79f-4ae6-964f-63b944963adf",
-    "simplify:8673e698-fd13-4dcc-aef5-1ccc0e8dff9b",
     "simplify:3daf8975-d7c2-4997-a768-836ce9335cc6",
     "simplify:fb8993b6-84c3-4607-801f-ed29b702f2f8",
     "simplify:c3e93a0e-9546-4834-a84e-c61e744502c2",
@@ -9363,6 +9357,7 @@
     "simplify:076b67e3-3500-43b8-9900-446ce4075cec",
     "simplify:8a3a0dcf-1c80-43e6-ae6d-c6eff9c94667",
     "simplify:4bc5fed9-a7d9-4e52-95c2-02e5be647274",
+    "simplify:40036615-7d95-4f3b-8105-226ddc924626",
     "simplify:fb7e29be-e0f0-40a5-be98-43d4039b42fe",
     "simplify:54d9998f-cf2a-4804-85a0-d291481832df",
     "simplify:d7e65685-8813-46da-b5c4-3ea47be63759",
@@ -10282,7 +10277,6 @@
     "simplify:5578f27b-5b7f-4d4e-892f-d9a2667a2aa6",
     "simplify:d71cd200-2bb1-4962-a1e2-bb38d54cf3ce",
     "simplify:01be2107-628e-452c-8aaa-2e2adf5e2556",
-    "simplify:a205b1c1-7868-488e-a537-af133025b629",
     "simplify:2f81c247-0b75-4cad-993d-2d21a5e6eec6",
     "simplify:2628fc10-2621-4fa5-81bd-7907359b951a",
     "simplify:4d84aeb5-87f2-4753-b799-0251e9cb9c65",
@@ -10668,7 +10662,6 @@
     "simplify:d55286fa-0956-4193-a9e3-61f41aac1687",
     "simplify:83ac316d-2b8d-47db-95d1-95815b9b71c5",
     "simplify:c5589ee5-b3d8-4fe6-a7d3-ed502610c6a6",
-    "simplify:ab40637c-dd97-4ddd-9559-8ce7366a044c",
     "simplify:28c9ad11-c524-400c-a923-30ef55704eac",
     "simplify:61d0007d-fa7f-4c94-b0d9-d843a3436234",
     "simplify:06688316-6740-4285-8399-d479a6effc9b",
@@ -10895,7 +10888,9 @@
     "simplify:c01da5bb-4abf-4111-8acd-d1cf14775359",
     "simplify:3db7fec6-aa39-4fcf-89f6-f9784349a457",
     "simplify:0e85fffa-a0d7-4f9f-a5bd-1414b09814be",
-    "simplify:5d07a338-7e90-4e44-b20a-fc12e318d0d4"
+    "simplify:5d07a338-7e90-4e44-b20a-fc12e318d0d4",
+    "simplify:00ee020a-e7d9-4a4e-a777-b7389b18dcde",
+    "simplify:cc07e63b-ac37-458d-83b1-c40ed9af146f"
   ],
   "vanshb03 New Grad": [
     "vansh:5dac35b2-b148-49f8-b3f5-828ba68da99c",
@@ -11624,7 +11619,6 @@
     "vansh:e7658413-1c44-47c6-9c52-8362b67a4b07",
     "vansh:9a815a51-7227-4316-a588-da1c8910f798",
     "vansh:53dfd7e8-f3c1-4c79-90d4-82c5224f11fd",
-    "vansh:43c1cf5e-d82d-4d66-a00f-ccf74933bcaf",
     "vansh:e834c7ea-fa90-47b3-bf3c-b6849be889e2",
     "vansh:fd3b31b8-9815-43eb-848c-e6a4355b9a5a",
     "vansh:eaa646a7-efdb-470f-8731-7f28ec8e65ae",
