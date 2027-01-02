@@ -37,8 +37,8 @@
   ],
   "Tower Research Capital": [
     "8126667",
-    "8138524",
     "7011493",
+    "8138524",
     "8044334",
     "8168750",
     "8168634",
@@ -53,17 +53,17 @@
     "8885733002",
     "7302611002",
     "8999287002",
-    "7586061002",
     "8999284002",
     "8486835002",
+    "7586061002",
     "7297657002",
     "7297666002"
   ],
   "Schonfeld": [
     "8171696",
     "8238451",
-    "8498389",
     "8356747",
+    "8498389",
     "8346891"
   ],
   "Old Mission": [],
@@ -109,17 +109,17 @@
     "8328664",
     "8257892",
     "8212517",
-    "8130867",
     "8130883",
+    "8130867",
     "8130807",
     "8130805",
     "8128745",
     "8097801",
-    "8157838",
-    "8202299",
-    "8130881",
     "8130922",
+    "8157838",
+    "8130881",
     "8128744",
+    "8202299",
     "8130927"
   ],
   "Databricks": [
@@ -183,9 +183,9 @@
   "Elastic": [],
   "Twilio": [],
   "Asana": [
-    "8443434",
+    "8443370",
     "8443383",
-    "8443370"
+    "8443434"
   ],
   "Airtable": [],
   "Webflow": [],
@@ -2775,7 +2775,8 @@
     "vansh:f8f841a3-8bf6-4996-ab05-32fd0fdf3a02",
     "vansh:7858177a-a2a7-403d-94ea-a805d346cb9b",
     "vansh:944925de-94da-4b14-9446-851c9fef8e5a",
-    "vansh:935ea524-ea1c-4f41-93e7-055f29df3f7e"
+    "vansh:935ea524-ea1c-4f41-93e7-055f29df3f7e",
+    "vansh:8225e4a6-ec21-4562-b0bc-3147e69206f1"
   ],
   "Rethinkjobs Summer 2026": [
     "github-md:rethinkjobs-summer-2026:72d06dae045a",
@@ -2959,9 +2960,6 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:samsungsemiconductor:8208600003",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:samsungsemiconductor:8208662003",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:andurilindustries:5274037007",
-    "github-json:zshah101-summer-2027-fall-2026:oracle:hdjq.fa.us2.oraclecloud.com:26013632",
-    "github-json:zshah101-summer-2027-fall-2026:workable:falcomm:41F139E6F7",
-    "github-json:zshah101-summer-2027-fall-2026:workable:falcomm:64D0E86EFE",
     "github-json:zshah101-summer-2027-fall-2026:workday:cmu:/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:pacificfusion:4505668009",
     "github-json:zshah101-summer-2027-fall-2026:amazon:amazon:10605132",
@@ -3190,6 +3188,7 @@
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:courierhealth:5258913007",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:purestorage:8249749",
     "github-json:zshah101-summer-2027-fall-2026:workday:globalhr:/job/US-IA-CEDAR-RAPIDS-124--400-Collins-Rd-NE--BLDG-124/Software-Engineering-Intern--Summer-2027-_01871884",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:wehrtyou:8257369",
     "github-json:zshah101-summer-2027-fall-2026:oracle:hdhl.fa.us6.oraclecloud.com:1008180",
     "github-json:zshah101-summer-2027-fall-2026:workday:jainglobal:/job/New-York-New-York/Data-Engineer-Intern_JR100605-1",
     "github-json:zshah101-summer-2027-fall-2026:workday:leidos:/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00193914",
@@ -3216,8 +3215,6 @@
     "github-json:zshah101-summer-2027-fall-2026:workday:generalmotors:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508",
     "github-json:zshah101-summer-2027-fall-2026:workday:generalmotors:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Software-Engineer--Autonomous-Vehicle--Simulation_JR-202621503",
     "github-json:zshah101-summer-2027-fall-2026:greenhouse:datacor:5242412007",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:pinterest:8138090",
-    "github-json:zshah101-summer-2027-fall-2026:greenhouse:pinterest:8138097",
     "github-json:zshah101-summer-2027-fall-2026:oracle:hdhl.fa.us6.oraclecloud.com:1008089",
     "github-json:zshah101-summer-2027-fall-2026:workday:caci:/job/Ashburn-VA-US/AI-Prompt-Engineer-High-School-Intern---Summer-2027_332816-1",
     "github-json:zshah101-summer-2027-fall-2026:workday:globalhr:/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Control-Software-Engineering-Intern--Summer-2027---Open-_01870974",
@@ -3521,6 +3518,11 @@
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155555",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155561",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155562",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5210813007",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5210942007",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5211595007",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5213881007",
+    "github-json:zshah101-summer-2027-fall-2026:greenhouse:verkada:5219131007",
     "github-json:zshah101-summer-2027-fall-2026:oracle:ibqbjb.fa.ocs.oraclecloud.com:155522",
     "github-json:zshah101-summer-2027-fall-2026:workday:globalfoundries:/job/USA---New-York---Malta/Cybersecurity-Intern--Summer-2027-_JR-2604459",
     "github-json:zshah101-summer-2027-fall-2026:workday:thehartford:/job/Columbus-OH/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Columbus-_R2626610",
@@ -5727,7 +5729,6 @@
     "simplify:0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3",
     "simplify:517c0cd9-55c8-4547-a9ea-9b2b7bf83dd0",
     "simplify:ed630fe4-1dba-4e5c-b050-e63d4a0628d9",
-    "simplify:bd869e43-56d8-4d28-8d64-f036b03e469b",
     "simplify:3128349e-83eb-4367-a9d9-e1965ff305f4",
     "simplify:13994ae1-e484-4b8d-857a-36fdc5cddde3",
     "simplify:2d530cf6-fd18-4b0f-9174-844a8558e292",
@@ -6229,7 +6230,8 @@
     "simplify:3323a04b-d78e-4fcf-b2b3-fdeec81e0569",
     "simplify:f7487d0b-6f1f-4df8-ae6c-3f999309caae",
     "simplify:c593c83f-767e-418e-a4c1-2099e353db44",
-    "simplify:29d31f2c-0bd6-4ee9-9614-b0e230a67e1e"
+    "simplify:29d31f2c-0bd6-4ee9-9614-b0e230a67e1e",
+    "simplify:c88207df-b92b-4bd8-b016-d13902b74c27"
   ],
   "DoorDash": [
     "8204111",
@@ -8317,7 +8319,6 @@
     "simplify:0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3",
     "simplify:517c0cd9-55c8-4547-a9ea-9b2b7bf83dd0",
     "simplify:ed630fe4-1dba-4e5c-b050-e63d4a0628d9",
-    "simplify:bd869e43-56d8-4d28-8d64-f036b03e469b",
     "simplify:3128349e-83eb-4367-a9d9-e1965ff305f4",
     "simplify:13994ae1-e484-4b8d-857a-36fdc5cddde3",
     "simplify:2d530cf6-fd18-4b0f-9174-844a8558e292",
@@ -8819,7 +8820,8 @@
     "simplify:3323a04b-d78e-4fcf-b2b3-fdeec81e0569",
     "simplify:f7487d0b-6f1f-4df8-ae6c-3f999309caae",
     "simplify:c593c83f-767e-418e-a4c1-2099e353db44",
-    "simplify:29d31f2c-0bd6-4ee9-9614-b0e230a67e1e"
+    "simplify:29d31f2c-0bd6-4ee9-9614-b0e230a67e1e",
+    "simplify:c88207df-b92b-4bd8-b016-d13902b74c27"
   ],
   "Wintermute": [],
   "QCP": [],
@@ -10248,7 +10250,6 @@
     "simplify:12f4b1ae-796a-4445-b93f-a7cc7c2aac36",
     "simplify:41454576-899e-4f9d-8130-c14409ffbc21",
     "simplify:0ddd7d15-1004-4311-baad-8f4ee9e53f37",
-    "simplify:921178da-4750-4d50-8492-736815e603bf",
     "simplify:6a0251b0-09ad-4bd1-8f2a-4c8944ce8d51",
     "simplify:2c0f820f-97a7-45ec-a07f-bd36b10cb00b",
     "simplify:c33482de-7307-413f-99c7-f5f2aaa2dadd",
@@ -10890,7 +10891,9 @@
     "simplify:5d07a338-7e90-4e44-b20a-fc12e318d0d4",
     "simplify:00ee020a-e7d9-4a4e-a777-b7389b18dcde",
     "simplify:cc07e63b-ac37-458d-83b1-c40ed9af146f",
-    "simplify:f3b03198-02a1-45ad-a969-18a559c1d6d5"
+    "simplify:f3b03198-02a1-45ad-a969-18a559c1d6d5",
+    "simplify:8647bb31-d14d-4106-9c07-76ab922da1f4",
+    "simplify:9fcdcfa8-456c-406a-b2fb-c681aebf6bfd"
   ],
   "vanshb03 New Grad": [
     "vansh:5dac35b2-b148-49f8-b3f5-828ba68da99c",
@@ -11758,22 +11761,22 @@
     "8696080002",
     "8696058002",
     "8730567002",
-    "8696143002",
-    "8696158002",
-    "8696156002",
     "8724316002",
+    "8696143002",
+    "8696156002",
+    "8696158002",
     "8854394002",
-    "8743362002",
     "8729121002",
+    "8743362002",
     "8743440002",
     "8621756002",
     "8621757002"
   ],
   "Epic Games": [
     "6251540004",
+    "5708589004",
     "6138134004",
-    "6138140004",
-    "5708589004"
+    "6138140004"
   ],
   "Calm": [],
   "Aquatic Capital Management": [
@@ -11897,8 +11900,8 @@
   "Quadrature Capital": [],
   "XTX Markets": [],
   "Virtu Financial": [
-    "8624424002",
     "7617953002",
+    "8624424002",
     "8551566002",
     "5513756002",
     "6440066002"
@@ -11909,8 +11912,8 @@
     "4732429005",
     "4742955005",
     "4719126005",
-    "4719125005",
-    "4719119005"
+    "4719119005",
+    "4719125005"
   ],
   "Chicago Trading Company": [],
   "Geneva Trading": [],
